@@ -1,0 +1,303 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 19 x 777.8 dashing 0
+  slope on 0 was 1 angle 0.8 slopeVel 0.00 curYVel 0.00
+  near 101 at x 720.0 y 143.0 rot 90.0 box 706.50 138.35 27.00 9.30 player 768.78 164.00 18.00 18.00
+  near 1859 at x 765.0 y 197.0 rot 0.0 box 750.00 182.00 30.00 30.00 player 768.78 164.00 18.00 18.00
+  route clicks near: 16
+  t 8 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 9 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 10 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 11 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 12 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 13 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 14 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 15 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 16 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 17 sim y 174.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 18 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 13.6 y 113.6 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 1 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks
+COMMIT tick 180 | x 202.0 y 207.8 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 180 drifted 0
+COMMIT tick 60 | x 264.8 y 239.2 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 264.8 y 239.2 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 3 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks
+COMMIT tick 180 | x 453.1 y 152.0 vy -15.00 cube speed 0.7 ground 0 flip 0 mini 0 hold 0
+CARRY len 180 drifted 0
+SPEED tick 10 x 463.60 speed 0.9 0 hold 0 0 touch [201@495 ] []
+SPEED sim step 1.2982 at tick 11
+SPEED sim step 1.2982 at tick 12
+SPEED tick 17 x 472.69 speed 0.9 0 hold 0 0 touch [201@495 201@495 ] []
+SPEED tick 26 x 484.37 speed 0.9 0 hold 0 0 touch [201@495 ] []
+SPEED tick 38 x 499.95 speed 0.9 0 hold 0 0 touch [201@495 201@495 ] []
+SPEED tick 51 x 516.83 speed 0.9 0 hold 0 0 touch [201@495 ] []
+SPEED tick 59 x 527.22 speed 0.9 0 hold 0 0 touch [] []
+COMMIT tick 60 | x 528.5 y 222.5 vy 5.85 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 5 player 1 tps 240 p1 x 528.5 y 222.5 vy 5.85 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 14 -> 10
+ROUTE chunk 5 play 173 of 293 ticks, stopped '', total tries 0 at 0/s, clicks 54 78 81 85 129
+COMMIT tick 173 | x 753.1 y 173.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 1 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 6 player 1 tps 240 p1 x 753.1 y 173.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 1 hold 1
+PRUNE clicks 15 -> 13
+ORB CUT chunk 6 orb at tick 173: play 165 instead of 180
+ROUTE chunk 6 play 165 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 16 28 64 76 93 135 139
+MISMATCH tick 19 x 777.8 dashing 0
+  slope on 0 was 1 angle 0.8 slopeVel 0.00 curYVel 0.00
+  near 101 at x 720.0 y 143.0 rot 90.0 box 706.50 138.35 27.00 9.30 player 768.78 164.00 18.00 18.00
+  near 1859 at x 765.0 y 197.0 rot 0.0 box 750.00 182.00 30.00 30.00 player 768.78 164.00 18.00 18.00
+  route clicks near: 16
+  t 8 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 9 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 10 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 11 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 12 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 13 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 14 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 15 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 1
+  t 16 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 17 sim y 174.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 18 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 19 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 2.96 st 0 hold 0
+  t 20 sim y 174.00 vy 2.96 st 0 | real y 173.00 vy 0.00 st 1 hold 0
+  t 21 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 22 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 2.96 st 0 hold 0
+  t 23 sim y 174.00 vy 2.96 st 0 | real y 173.00 vy 0.00 st 1 hold 0
+  t 24 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+  t 25 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 2.96 st 0 hold 0
+  t 26 sim y 174.00 vy 2.96 st 0 | real y 173.00 vy 0.00 st 1 hold 0
+  t 27 sim y 173.00 vy 0.00 st 1 | real y 173.00 vy 0.00 st 1 hold 0
+SPEED sim step 0.2983 at tick 115
+SPEED sim step 1.2983 at tick 117
+SPEED tick 135 x 927.38 speed 0.9 0 hold 1 0 touch [] []
+SPEED tick 139 x 932.58 speed 0.9 0 hold 0 0 touch [] []
+COMMIT tick 165 | x 966.3 y 226.8 vy 2.46 cube speed 0.9 ground 0 flip 0 mini 1 hold 0
+CARRY len 195 drifted 0
+COMMIT tick 77 | x 1066.3 y 192.8 vy 9.54 cube speed 0.9 ground 0 flip 0 mini 1 hold 1
+CARRY len 118 drifted 0
+SEARCH chunk 8 player 1 tps 240 p1 x 1066.3 y 192.8 vy 9.54 cube speed 0.9 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 16 -> 8
+ROUTE chunk 8 play 168 of 360 ticks, stopped 'breakable', total tries 0 at 0/s, clicks 1 30 34 70 95 126 130
+COMMIT tick 169 | x 1285.7 y 201.0 vy 0.00 cube speed 0.9 ground 1 flip 1 mini 1 hold 0
+CARRY len -1 drifted 0
+SEARCH chunk 9 player 1 tps 240 p1 x 1285.7 y 201.0 vy 0.00 cube speed 0.9 ground 1 flip 1 mini 1 hold 0
+PRUNE clicks 15 -> 13
+ROUTE chunk 9 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 0 36 62 66 108 112 177
+COMMIT tick 180 | x 1519.4 y 135.5 vy -5.12 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 180 drifted 0
+COMMIT tick 62 | x 1599.9 y 136.9 vy 7.94 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 118 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 1599.9 y 136.9 vy 7.94 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 11 -> 9
+ROUTE chunk 11 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 26 30 48 94 178
+COMMIT tick 181 | x 1834.8 y 136.2 vy -2.35 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 1912.7 y 198.0 vy -1.13 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 13 player 1 tps 240 p1 x 1912.7 y 198.0 vy -1.13 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 10 -> 6
+ROUTE chunk 13 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 51 80 143 175
+COMMIT tick 180 | x 2146.4 y 195.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 180 drifted 0
+COMMIT tick 61 | x 2225.6 y 195.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 15 player 1 tps 240 p1 x 2225.6 y 195.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 22 -> 4
+ROUTE chunk 15 play 120 of 360 ticks, stopped 'toggle orb', total tries 0 at 0/s, clicks 18 43
+COMMIT tick 120 | x 2381.4 y 190.5 vy 10.85 cube speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 0 drifted 0
+SEARCH chunk 16 player 1 tps 240 p1 x 2381.4 y 190.5 vy 10.85 cube speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 18 -> 2
+ROUTE chunk 16 play 24 of 360 ticks, stopped 'toggle orb', total tries 0 at 0/s, clicks 0
+COMMIT tick 24 | x 2412.6 y 195.0 vy 0.00 cube speed 0.9 ground 1 flip 1 mini 0 hold 1
+CARRY len -24 drifted 0
+SEARCH chunk 17 player 1 tps 240 p1 x 2412.6 y 195.0 vy 0.00 cube speed 0.9 ground 1 flip 1 mini 0 hold 1
+PRUNE clicks 18 -> 10
+ROUTE chunk 17 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 10 46 58 61 65 109 121 169
+COMMIT tick 180 | x 2646.3 y 129.7 vy 9.15 ball speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 180 drifted 0
+COMMIT tick 62 | x 2726.8 y 200.6 vy 1.15 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 118 drifted 0
+SEARCH chunk 19 player 1 tps 240 p1 x 2726.8 y 200.6 vy 1.15 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 12 -> 8
+ORB CUT chunk 19 orb at tick 141: play 133 instead of 141
+ROUTE chunk 19 play 133 of 261 ticks, stopped '', total tries 0 at 0/s, clicks 117 130
+COMMIT tick 133 | x 2899.5 y 211.0 vy 5.42 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 128 drifted 0
+SEARCH chunk 20 player 1 tps 240 p1 x 2899.5 y 211.0 vy 5.42 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 16 -> 14
+ROUTE chunk 20 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 9 30 64 68 125 129 179
+COMMIT tick 180 | x 3133.2 y 157.3 vy 3.26 ball speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 180 drifted 0
+COMMIT tick 60 | x 3211.1 y 167.6 vy 1.68 ball speed 0.9 ground 1 flip 1 mini 0 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 22 player 1 tps 240 p1 x 3211.1 y 167.6 vy 1.68 ball speed 0.9 ground 1 flip 1 mini 0 hold 0
+PRUNE clicks 17 -> 15
+ORB CUT chunk 22 orb at tick 169: play 161 instead of 180
+ROUTE chunk 22 play 161 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 4 24 25 29 35 39 151
+COMMIT tick 162 | x 3421.4 y 222.9 vy -15.00 ball speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 198 drifted 0
+COMMIT tick 79 | x 3524.0 y 190.5 vy 0.86 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 24 player 1 tps 240 p1 x 3524.0 y 190.5 vy 0.86 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 12 -> 8
+ORB CUT chunk 24 orb at tick 177: play 169 instead of 170
+ORB CUT chunk 24 orb at tick 163: play 155 instead of 169
+ROUTE chunk 24 play 155 of 290 ticks, stopped '', total tries 0 at 0/s, clicks 19 55 59 99 103 150 151
+COMMIT tick 156 | x 3726.5 y 257.0 vy -7.18 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 134 drifted 0
+SEARCH chunk 25 player 1 tps 240 p1 x 3726.5 y 257.0 vy -7.18 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 8 -> 6
+ORB CUT chunk 25 orb at tick 165: play 157 instead of 169
+ORB CUT chunk 25 orb at tick 96: play 88 instead of 157
+ORB CUT chunk 25 orb at tick 63: play 55 instead of 88
+ORB CUT chunk 25 orb at tick 42: play 34 instead of 55
+ORB CUT chunk 25 orb at tick 21: play 13 instead of 34
+ROUTE chunk 25 play 13 of 289 ticks, stopped '', total tries 0 at 0/s, clicks
+COMMIT tick 14 | x 3744.7 y 237.4 vy -5.38 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 275 drifted 0
+COMMIT tick 156 | x 3947.2 y 224.9 vy -0.26 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 27 player 1 tps 240 p1 x 3947.2 y 224.9 vy -0.26 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 14 -> 10
+ROUTE chunk 27 play 138 of 258 ticks, stopped '', total tries 0 at 0/s, clicks 9 25 26 30 71 75 132 136
+COMMIT tick 139 | x 4127.7 y 232.7 vy 6.92 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 28 player 1 tps 240 p1 x 4127.7 y 232.7 vy 6.92 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 10 -> 6
+ROUTE chunk 28 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 105 114 156 160
+COMMIT tick 180 | x 4361.4 y 228.2 vy -6.45 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 180 drifted 0
+COMMIT tick 62 | x 4441.9 y 173.7 vy 0.71 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 118 drifted 0
+SEARCH chunk 30 player 1 tps 240 p1 x 4441.9 y 173.7 vy 0.71 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 8 -> 2
+ORB CUT chunk 30 orb at tick 51: play 43 instead of 66
+ROUTE chunk 30 play 43 of 186 ticks, stopped '', total tries 0 at 0/s, clicks
+COMMIT tick 44 | x 4499.0 y 209.5 vy 6.39 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 142 drifted 0
+SEARCH chunk 31 player 1 tps 240 p1 x 4499.0 y 209.5 vy 6.39 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 8 -> 2
+REJECTED on replay: 142/360 ticks '' killer 741 x 4657.4 y 149.7
+SOFT wall chunk 31 tick 142: grouped or moving, walking up to look
+SEARCH chunk 31 player 1 tps 240 p1 x 4499.0 y 209.5 vy 6.39 ball speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 4 -> 2
+ROUTE chunk 31 play 47 of 142 ticks, stopped '', total tries 749 at 810/s, clicks 24
+SPEED tick 39 x 4549.65 speed 0.7 0 hold 1 0 touch [200@4599 200@4575 ] []
+SPEED sim step 1.0464 at tick 40
+SPEED sim step 1.0464 at tick 41
+SPEED tick 46 x 4556.98 speed 0.7 0 hold 1 0 touch [200@4575 200@4599 200@4575 ] []
+COMMIT tick 47 | x 4558.0 y 228.5 vy -6.18 cube speed 0.7 ground 0 flip 0 mini 0 hold 1
+CARRY len 95 drifted 0
+SEARCH chunk 32 player 1 tps 240 p1 x 4558.0 y 228.5 vy -6.18 cube speed 0.7 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 6 -> 0
+REJECTED on replay: 95/360 ticks '' killer 741 x 4657.4 y 149.7
+MAP x 4417..4777 y 60..240 | 84@(4515.0,255.0) 1330@(4907.0,247.0) 1330@(4867.0,267.0) 1330@(4829.0,269.0)
+|^^^^   OOOO                    ^    |
+|^^^^                                |
+|^^^^                                |
+|                                   ^|
+|            ^ ####                 ^|
+|           #######                ##|
+|           #######                ##|
+|           #######^^    ^^^^^^^   ##|
+|   ^^^^^///####^^^^^   .X^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^#  ###/         ^^^^^^^     |
+|     ^^ #  ###/  ^  ^^  ^^^^^^^ ^   |
+|^  ^ ^^ #^ ###/^ ^^ ^^  ^^ ^ ^^ ^^ ^|
+|     ^^  ^  ^       ^^             ^|
+|                                    |
+|                                    |
+DEAD END chunk 32 step 12 tries 90 at 898/s | farthest 95 at x 4657.4 y 149.7 | hit0=2 hit216=10 hit740=9 hit741=4 survived=24 | player box 30.0 x 30.0 mode 0 mini 0 killer 741 | sim killer 741 box x 4664.5 y 104.5 w 61.0 h 61.0 groups 2 moving 0
+ENTRIES
+PORTAL id 12 at 4575: 257 entries, x 4539.26..4559.07 y 222.40..230.39, best lived 100 ticks after entering at x 4553.84 y 230.39
+PORTAL id 12 at 4905: 1393 entries, x 4873.19..4873.19 y 192.76..192.76, best lived 577 ticks after entering at x 4873.19 y 192.76
+PORTAL id 13 at 3747: 1598 entries, x 3723.21..3734.72 y 235.73..272.44, best lived 1665 ticks after entering at x 3734.72 y 272.44
+PORTAL id 13 at 4479: 1592 entries, x 4456.73..4456.73 y 257.57..257.57, best lived 975 ticks after entering at x 4456.73 y 257.57
+PORTAL id 47 at 2653: 8 entries, x 2617.72..2641.09 y 121.25..160.38, best lived 185 ticks after entering at x 2641.09 y 121.25
+PORTAL id 47 at 3080: 3210 entries, x 3054.57..3055.61 y 209.79..217.21, best lived 2314 ticks after entering at x 3055.61 y 209.79
+PORTAL id 47 at 5475: 4 entries, x 5459.16..5459.16 y 224.55..224.55, best lived 17 ticks after entering at x 5459.16 y 224.55
+PORTAL id 1331 at 3973: 1603 entries, x 3949.23..3949.23 y 269.18..271.02, best lived 1460 ticks after entering at x 3949.23 y 269.18
+SOFT wall chunk 32 tick 95: grouped or moving, walking up to look
+SEARCH chunk 32 player 1 tps 240 p1 x 4558.0 y 228.5 vy -6.18 cube speed 0.7 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 3 -> 1
+MAP x 4417..4777 y 60..240 | 84@(4515.0,255.0) 1330@(4907.0,247.0) 1330@(4867.0,267.0) 1330@(4829.0,269.0)
+|^^^^   OOOO                    ^    |
+|^^^^                                |
+|^^^^                                |
+|                                   ^|
+|            ^ ####                 ^|
+|           #######                ##|
+|           #######                ##|
+|           #######^^    ^^^^^^^   ##|
+|   ^^^^^///####^^^^^   .X^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^#  ###/         ^^^^^^^     |
+|     ^^ #  ###/  ^  ^^  ^^^^^^^ ^   |
+|^  ^ ^^ #^ ###/^ ^^ ^^  ^^ ^ ^^ ^^ ^|
+|     ^^  ^  ^       ^^             ^|
+|                                    |
+|                                    |
+DEAD END chunk 32 step 12 tries 101 at 987/s | farthest 95 at x 4657.4 y 149.7 | hit0=2 hit216=10 hit740=9 hit741=4 survived=24 | sim killer 741 box x 4664.5 y 104.5 w 61.0 h 61.0 groups 2 moving 0
+ENTRIES
+PORTAL id 12 at 4575: 56 entries, x 4559.07..4559.07 y 227.03..227.03, best lived 95 ticks after entering at x 4559.07 y 227.03
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+MAP x 4417..4777 y 60..240 | 84@(4515.0,255.0) 1330@(4907.0,247.0) 1330@(4867.0,267.0) 1330@(4829.0,269.0)
+|^^^^   OOOO                    ^    |
+|^^^^                                |
+|^^^^                                |
+|                                   ^|
+|            ^ ####                 ^|
+|           #######                ##|
+|           #######                ##|
+|           #######^^    ^^^^^^^   ##|
+|   ^^^^^///####^^^^^   .X^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^#  ###/         ^^^^^^^     |
+|     ^^ #  ###/  ^  ^^  ^^^^^^^ ^   |
+|^  ^ ^^ #^ ###/^ ^^ ^^  ^^ ^ ^^ ^^ ^|
+|     ^^  ^  ^       ^^             ^|
+|                                    |
+|                                    |
+DEAD END chunk 32 step 4 tries 403 at 1329/s | farthest 95 at x 4657.4 y 149.7 | hit0=15 hit216=36 hit218=2 hit740=19 hit741=5 survived=256 | sim killer 741 box x 4664.5 y 104.5 w 61.0 h 61.0 groups 2 moving 0
+ENTRIES
+PORTAL id 12 at 4575: 18 entries, x 4559.07..4559.07 y 227.03..227.03, best lived 95 ticks after entering at x 4559.07 y 227.03
+PRUNE clicks 3 -> 1
+MAP x 4416..4776 y 62..242 | 84@(4515.0,255.0) 1330@(4907.0,247.0) 1330@(4867.0,267.0) 1330@(4829.0,269.0)
+|^^^^    OOOO                   ^    |
+|^^^^                                |
+|^^^^                                |
+|                                   ^|
+|            ^ ####                 ^|
+|            ^ ####                  |
+|           #######                ##|
+|           #######^^    ^^^^^^^   ##|
+|   ^^^^^ ^ ####^^^^^    X^^^^^^   ##|
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####^^^^^    ^^^^^^^     |
+|   ^^^^^///####         ^^^^^^^     |
+|     ^^ #  ###/  ^  ^^  ^^^^^^^ ^   |
+|^  ^ ^^ #^ ###/^ ^^ ^^  ^^ ^  ^ ^  ^|
+|     ^^ #^ ###/     ^^         ^ ^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 32 step 1 tries 2675 at 2985/s | farthest 95 at x 4656.4 y 152.2 | hit216=41 hit218=39 hit740=30 hit741=3 survived=2446
+ENTRIES
+PORTAL id 12 at 4575: 129 entries, x 4559.07..4559.07 y 227.03..227.03, best lived 95 ticks after entering at x 4559.07 y 227.03
+SIM says the remembered route dies at 95 of 180 ticks
+SEARCH chunk 29 player 1 tps 240 p1 x 4361.4 y 228.2 vy -6.45 ball speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 7 -> 1
