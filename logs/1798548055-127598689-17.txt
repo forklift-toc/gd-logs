@@ -1,0 +1,2387 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 109 x 444.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 98 sim y 414.00 vy 0.00 st 1 | real y 414.04 vy 0.00 st 1 hold 0
+  t 99 sim y 414.00 vy 0.00 st 1 | real y 414.05 vy 0.00 st 1 hold 0
+  t 100 sim y 414.00 vy 0.00 st 1 | real y 414.06 vy 0.00 st 1 hold 0
+  t 101 sim y 414.00 vy 0.00 st 1 | real y 414.08 vy 0.00 st 1 hold 0
+  t 102 sim y 414.00 vy 0.00 st 1 | real y 414.09 vy 0.00 st 1 hold 0
+  t 103 sim y 414.00 vy 0.00 st 1 | real y 414.10 vy 0.00 st 1 hold 0
+  t 104 sim y 414.00 vy 0.00 st 1 | real y 414.12 vy 0.00 st 1 hold 0
+  t 105 sim y 414.00 vy 0.00 st 1 | real y 414.14 vy 0.00 st 1 hold 0
+  t 106 sim y 414.00 vy 0.00 st 1 | real y 414.15 vy 0.00 st 1 hold 0
+  t 107 sim y 414.00 vy 0.00 st 1 | real y 414.17 vy 0.00 st 1 hold 0
+  t 108 sim y 414.00 vy 0.00 st 1 | real y 414.19 vy 0.00 st 1 hold 0
+  t 109 sim y 413.96 vy -0.19 st 0 | real y 414.21 vy 0.00 st 1 hold 0
+  t 110 sim y 413.87 vy -0.38 st 0 | real y 414.23 vy 0.00 st 1 hold 0
+  t 111 sim y 413.74 vy -0.57 st 0 | real y 414.26 vy 0.00 st 1 hold 0
+MISMATCH tick 103 x 626.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 92 sim y 425.19 vy 0.00 st 1 | real y 425.78 vy 0.00 st 1 hold 0
+  t 93 sim y 425.27 vy 0.00 st 1 | real y 425.85 vy 0.00 st 1 hold 0
+  t 94 sim y 425.35 vy 0.00 st 1 | real y 425.92 vy 0.00 st 1 hold 0
+  t 95 sim y 425.43 vy 0.00 st 1 | real y 425.99 vy 0.00 st 1 hold 0
+  t 96 sim y 425.50 vy 0.00 st 1 | real y 426.07 vy 0.00 st 1 hold 0
+  t 97 sim y 425.50 vy 0.00 st 1 | real y 426.14 vy 0.00 st 1 hold 0
+  t 98 sim y 425.50 vy 0.00 st 1 | real y 426.21 vy 0.00 st 1 hold 0
+  t 99 sim y 425.50 vy 0.00 st 1 | real y 426.28 vy 0.00 st 1 hold 0
+  t 100 sim y 425.50 vy 0.00 st 1 | real y 426.34 vy 0.00 st 1 hold 0
+  t 101 sim y 425.50 vy 0.00 st 1 | real y 426.41 vy 0.00 st 1 hold 0
+  t 102 sim y 425.50 vy 0.00 st 1 | real y 426.48 vy 0.00 st 1 hold 0
+  t 103 sim y 425.50 vy 0.00 st 1 | real y 426.54 vy 0.00 st 1 hold 0
+  t 104 sim y 425.50 vy 0.00 st 1 | real y 426.61 vy 0.00 st 1 hold 0
+  t 105 sim y 425.50 vy 0.00 st 1 | real y 426.68 vy 0.00 st 1 hold 0
+MISMATCH tick 5 x 1451.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 430.00 vy 14.42 st 2 | real y 430.00 vy 14.42 st 2 hold 1
+  t 1 sim y 433.29 vy 14.61 st 2 | real y 433.29 vy 14.61 st 2 hold 1
+  t 2 sim y 436.62 vy 14.80 st 2 | real y 436.62 vy 14.80 st 2 hold 1
+  t 3 sim y 439.99 vy 14.99 st 2 | real y 439.99 vy 14.99 st 2 hold 1
+  t 4 sim y 441.00 vy 0.00 st 3 | real y 441.00 vy 0.00 st 3 hold 1
+  t 5 sim y 441.00 vy 0.00 st 3 | real y 440.04 vy -4.25 st 2 hold 1
+  t 6 sim y 441.00 vy 0.00 st 3 | real y 439.09 vy -4.25 st 2 hold 1
+  t 7 sim y 441.00 vy 0.00 st 3 | real y 438.13 vy -4.25 st 2 hold 1
+  t 8 sim y 441.00 vy 0.00 st 3 | real y 437.18 vy -4.25 st 2 hold 1
+  t 9 sim y 441.00 vy 0.00 st 3 | real y 436.22 vy -4.25 st 2 hold 1
+  t 10 sim y 441.00 vy 0.00 st 3 | real y 435.27 vy -4.25 st 2 hold 1
+  t 11 sim y 441.00 vy 0.00 st 3 | real y 434.31 vy -4.25 st 2 hold 1
+  t 12 sim y 441.00 vy 0.00 st 3 | real y 433.35 vy -4.25 st 2 hold 1
+  t 13 sim y 441.00 vy 0.00 st 3 | real y 432.40 vy -4.25 st 2 hold 1
+chunk 4 DIED tick 26 player 1 killer id 8 | x 1473.5 y 420.0 vy -4.25 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+  before death: wave 0 ground 0 vy -4.25
+KILLER at x 1462.4 y 405.0 groups 0 moving 0
+MISMATCH tick 5 x 1451.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 430.00 vy 14.42 st 2 | real y 430.00 vy 14.42 st 2 hold 1
+  t 1 sim y 433.29 vy 14.61 st 2 | real y 433.29 vy 14.61 st 2 hold 1
+  t 2 sim y 436.62 vy 14.80 st 2 | real y 436.62 vy 14.80 st 2 hold 1
+  t 3 sim y 439.99 vy 14.99 st 2 | real y 439.99 vy 14.99 st 2 hold 1
+  t 4 sim y 441.00 vy 0.00 st 3 | real y 441.00 vy 0.00 st 3 hold 1
+  t 5 sim y 440.04 vy -4.25 st 2 | real y 441.00 vy 0.00 st 3 hold 1
+  t 6 sim y 439.09 vy -4.25 st 2 | real y 441.00 vy 0.00 st 3 hold 1
+  t 7 sim y 438.13 vy -4.25 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 8 sim y 437.22 vy -4.06 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 9 sim y 436.35 vy -3.87 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 10 sim y 435.52 vy -3.68 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 11 sim y 434.74 vy -3.49 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 12 sim y 433.99 vy -3.30 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 13 sim y 433.30 vy -3.11 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+MISMATCH tick 97 x 2302.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 86 sim y 319.51 vy 4.04 st 2 | real y 319.51 vy 4.04 st 2 hold 1
+  t 87 sim y 320.46 vy 4.23 st 2 | real y 320.46 vy 4.23 st 2 hold 1
+  t 88 sim y 321.46 vy 4.42 st 2 | real y 321.46 vy 4.42 st 2 hold 1
+  t 89 sim y 322.50 vy 4.61 st 2 | real y 322.50 vy 4.61 st 2 hold 1
+  t 90 sim y 323.58 vy 4.80 st 2 | real y 323.58 vy 4.80 st 2 hold 1
+  t 91 sim y 324.70 vy 4.99 st 2 | real y 324.70 vy 4.99 st 2 hold 1
+  t 92 sim y 325.87 vy 5.18 st 2 | real y 325.87 vy 5.18 st 2 hold 1
+  t 93 sim y 327.08 vy 5.37 st 2 | real y 327.08 vy 5.37 st 2 hold 1
+  t 94 sim y 328.33 vy 5.56 st 2 | real y 328.33 vy 5.56 st 2 hold 1
+  t 95 sim y 329.62 vy 5.75 st 2 | real y 329.62 vy 5.75 st 2 hold 1
+  t 96 sim y 321.00 vy 0.00 st 3 | real y 321.00 vy 0.00 st 3 hold 1
+  t 97 sim y 321.00 vy 0.00 st 3 | real y 320.04 vy -4.25 st 2 hold 1
+  t 98 sim y 321.00 vy 0.00 st 3 | real y 319.09 vy -4.25 st 2 hold 1
+  t 99 sim y 321.00 vy 0.00 st 3 | real y 318.13 vy -4.25 st 2 hold 1
+chunk 9 DIED tick 119 player 1 killer id 3610 | x 2325.3 y 299.3 vy -3.68 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+  before death: wave 0 ground 0 vy -3.68
+KILLER at x 2327.2 y 176.0 groups 0 moving 0
+chunk 15 DIED tick 28 player 1 killer id 8 | x 2796.2 y 661.7 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+  before death: wave 0 ground 0 vy 15.00
+KILLER at x -0.1 y 675.0 groups 1 moving 0
+chunk 15 DIED tick 39 player 1 killer id 8 | x 2744.9 y 660.9 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+  before death: wave 0 ground 0 vy 15.00
+KILLER at x -0.1 y 675.0 groups 1 moving 0
+chunk 15 DIED tick 43 player 1 killer id 8 | x 2773.2 y 661.0 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+  before death: wave 0 ground 0 vy 15.00
+KILLER at x -0.1 y 675.0 groups 1 moving 0
+chunk 48 DIED tick 55 player 1 killer id 8 | x 9787.5 y 183.9 vy -15.00 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+  before death: wave 0 ground 0 vy -15.00
+KILLER at x 9784.8 y 165.0 groups 1 moving 1
+MISMATCH tick 152 x 11708.4 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 141 sim y 335.16 vy 3.56 st 2 | real y 335.16 vy 3.56 st 2 hold 1
+  t 142 sim y 336.00 vy 3.76 st 2 | real y 336.00 vy 3.76 st 2 hold 1
+  t 143 sim y 336.89 vy 3.95 st 2 | real y 336.89 vy 3.95 st 2 hold 1
+  t 144 sim y 337.82 vy 4.15 st 2 | real y 337.82 vy 4.15 st 2 hold 1
+  t 145 sim y 338.80 vy 4.34 st 2 | real y 338.80 vy 4.34 st 2 hold 1
+  t 146 sim y 339.82 vy 4.53 st 2 | real y 339.82 vy 4.53 st 2 hold 1
+  t 147 sim y 340.88 vy 4.73 st 2 | real y 340.88 vy 4.73 st 2 hold 1
+  t 148 sim y 341.99 vy 4.92 st 2 | real y 341.99 vy 4.92 st 2 hold 1
+  t 149 sim y 343.14 vy 5.12 st 2 | real y 343.14 vy 5.12 st 2 hold 1
+  t 150 sim y 344.34 vy 5.31 st 2 | real y 344.34 vy 5.31 st 2 hold 1
+  t 151 sim y 345.00 vy 0.00 st 3 | real y 345.00 vy 0.00 st 3 hold 1
+  t 152 sim y 345.00 vy 0.00 st 3 | real y 343.74 vy -5.59 st 2 hold 1
+  t 153 sim y 345.00 vy 0.00 st 3 | real y 342.48 vy -5.59 st 2 hold 1
+  t 154 sim y 345.00 vy 0.00 st 3 | real y 341.23 vy -5.59 st 2 hold 1
+MISMATCH tick 138 x 11690.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 127 sim y 339.34 vy 1.62 st 2 | real y 339.34 vy 1.62 st 2 hold 1
+  t 128 sim y 339.75 vy 1.82 st 2 | real y 339.75 vy 1.82 st 2 hold 1
+  t 129 sim y 340.20 vy 2.01 st 2 | real y 340.20 vy 2.01 st 2 hold 1
+  t 130 sim y 340.70 vy 2.21 st 2 | real y 340.70 vy 2.21 st 2 hold 1
+  t 131 sim y 341.24 vy 2.40 st 2 | real y 341.24 vy 2.40 st 2 hold 1
+  t 132 sim y 341.82 vy 2.59 st 2 | real y 341.82 vy 2.59 st 2 hold 1
+  t 133 sim y 342.45 vy 2.79 st 2 | real y 342.45 vy 2.79 st 2 hold 1
+  t 134 sim y 343.12 vy 2.98 st 2 | real y 343.12 vy 2.98 st 2 hold 1
+  t 135 sim y 343.83 vy 3.18 st 2 | real y 343.83 vy 3.18 st 2 hold 1
+  t 136 sim y 344.59 vy 3.37 st 2 | real y 344.59 vy 3.37 st 2 hold 1
+  t 137 sim y 345.00 vy 0.00 st 3 | real y 345.00 vy 0.00 st 3 hold 1
+  t 138 sim y 345.00 vy 0.00 st 3 | real y 343.74 vy -5.59 st 2 hold 1
+  t 139 sim y 345.00 vy 0.00 st 3 | real y 342.48 vy -5.59 st 2 hold 1
+  t 140 sim y 345.00 vy 0.00 st 3 | real y 341.23 vy -5.59 st 2 hold 1
+chunk 57 DIED tick 155 player 1 killer id 8 | x 11712.2 y 322.4 vy -5.59 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy -5.59
+KILLER at x 11714.9 y 302.0 groups 0 moving 0
+MISMATCH tick 138 x 12394.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 127 sim y 444.43 vy -3.18 st 0 | real y 444.43 vy -3.18 st 0 hold 1
+  t 128 sim y 443.67 vy -3.37 st 0 | real y 443.67 vy -3.37 st 0 hold 1
+  t 129 sim y 442.87 vy -3.56 st 0 | real y 442.87 vy -3.56 st 0 hold 1
+  t 130 sim y 442.02 vy -3.76 st 0 | real y 442.02 vy -3.76 st 0 hold 1
+  t 131 sim y 441.13 vy -3.95 st 0 | real y 441.13 vy -3.95 st 0 hold 1
+  t 132 sim y 440.20 vy -4.15 st 0 | real y 440.20 vy -4.15 st 0 hold 1
+  t 133 sim y 439.22 vy -4.34 st 0 | real y 439.22 vy -4.34 st 0 hold 1
+  t 134 sim y 438.20 vy -4.53 st 0 | real y 438.20 vy -4.53 st 0 hold 1
+  t 135 sim y 437.14 vy -4.73 st 0 | real y 437.14 vy -4.73 st 0 hold 1
+  t 136 sim y 436.03 vy -4.92 st 0 | real y 436.03 vy -4.92 st 0 hold 1
+  t 137 sim y 435.00 vy 0.00 st 1 | real y 435.00 vy 0.00 st 1 hold 1
+  t 138 sim y 435.00 vy 0.00 st 1 | real y 436.26 vy 5.59 st 0 hold 1
+  t 139 sim y 435.00 vy 0.00 st 1 | real y 437.52 vy 5.59 st 0 hold 1
+  t 140 sim y 435.00 vy 0.00 st 1 | real y 438.77 vy 5.59 st 0 hold 1
+chunk 57 DIED tick 153 player 1 killer id 8 | x 12414.4 y 454.7 vy 4.81 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+  before death: wave 0 ground 0 vy 4.81
+KILLER at x 12404.9 y 475.0 groups 0 moving 0
+MISMATCH tick 48 x 12746.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 37 sim y 465.57 vy -6.04 st 0 | real y 465.57 vy -6.04 st 0 hold 1
+  t 38 sim y 464.16 vy -6.23 st 0 | real y 464.16 vy -6.23 st 0 hold 1
+  t 39 sim y 462.72 vy -6.43 st 0 | real y 462.72 vy -6.43 st 0 hold 1
+  t 40 sim y 461.23 vy -6.62 st 0 | real y 461.23 vy -6.62 st 0 hold 1
+  t 41 sim y 459.69 vy -6.82 st 0 | real y 459.69 vy -6.82 st 0 hold 1
+  t 42 sim y 458.12 vy -7.01 st 0 | real y 458.12 vy -7.01 st 0 hold 1
+  t 43 sim y 456.50 vy -7.20 st 0 | real y 456.50 vy -7.20 st 0 hold 1
+  t 44 sim y 454.83 vy -7.40 st 0 | real y 454.83 vy -7.40 st 0 hold 1
+  t 45 sim y 453.12 vy -7.59 st 0 | real y 453.12 vy -7.59 st 0 hold 1
+  t 46 sim y 451.37 vy -7.79 st 0 | real y 451.37 vy -7.79 st 0 hold 1
+  t 47 sim y 450.00 vy 0.00 st 1 | real y 450.00 vy 0.00 st 1 hold 1
+  t 48 sim y 450.00 vy 0.00 st 1 | real y 451.26 vy 5.59 st 0 hold 1
+  t 49 sim y 450.00 vy 0.00 st 1 | real y 452.52 vy 5.59 st 0 hold 1
+  t 50 sim y 450.00 vy 0.00 st 1 | real y 453.77 vy 5.59 st 0 hold 0
+chunk 60 DIED tick 55 player 1 killer id 8 | x 12755.7 y 459.4 vy 4.62 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+  before death: wave 0 ground 0 vy 4.62
+KILLER at x 12764.9 y 480.0 groups 0 moving 0
+MISMATCH tick 84 x 15090.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 73 sim y 352.50 vy 2.79 st 2 | real y 352.50 vy 2.79 st 2 hold 1
+  t 74 sim y 353.17 vy 2.98 st 2 | real y 353.17 vy 2.98 st 2 hold 1
+  t 75 sim y 353.89 vy 3.18 st 2 | real y 353.89 vy 3.18 st 2 hold 1
+  t 76 sim y 354.65 vy 3.37 st 2 | real y 354.65 vy 3.37 st 2 hold 1
+  t 77 sim y 355.45 vy 3.56 st 2 | real y 355.45 vy 3.56 st 2 hold 1
+  t 78 sim y 356.29 vy 3.76 st 2 | real y 356.29 vy 3.76 st 2 hold 1
+  t 79 sim y 357.18 vy 3.95 st 2 | real y 357.18 vy 3.95 st 2 hold 1
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 142.3 y 444.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+FARTHEST chunk 1 trying 673 ticks, playing 180
+PRUNE clicks 6 -> 4
+ROUTE chunk 1 play 180 of 673 ticks, stopped '', total tries 1194 at 2973/s, clicks 24 48 156
+COMMIT tick 180 | x 330.7 y 451.9 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 493 drifted 0
+MISMATCH tick 109 x 444.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 98 sim y 414.00 vy 0.00 st 1 | real y 414.04 vy 0.00 st 1 hold 0
+  t 99 sim y 414.00 vy 0.00 st 1 | real y 414.05 vy 0.00 st 1 hold 0
+  t 100 sim y 414.00 vy 0.00 st 1 | real y 414.06 vy 0.00 st 1 hold 0
+  t 101 sim y 414.00 vy 0.00 st 1 | real y 414.08 vy 0.00 st 1 hold 0
+  t 102 sim y 414.00 vy 0.00 st 1 | real y 414.09 vy 0.00 st 1 hold 0
+  t 103 sim y 414.00 vy 0.00 st 1 | real y 414.10 vy 0.00 st 1 hold 0
+  t 104 sim y 414.00 vy 0.00 st 1 | real y 414.12 vy 0.00 st 1 hold 0
+  t 105 sim y 414.00 vy 0.00 st 1 | real y 414.14 vy 0.00 st 1 hold 0
+  t 106 sim y 414.00 vy 0.00 st 1 | real y 414.15 vy 0.00 st 1 hold 0
+  t 107 sim y 414.00 vy 0.00 st 1 | real y 414.17 vy 0.00 st 1 hold 0
+  t 108 sim y 414.00 vy 0.00 st 1 | real y 414.19 vy 0.00 st 1 hold 0
+  t 109 sim y 413.96 vy -0.19 st 0 | real y 414.21 vy 0.00 st 1 hold 0
+  t 110 sim y 413.87 vy -0.38 st 0 | real y 414.23 vy 0.00 st 1 hold 0
+  t 111 sim y 413.74 vy -0.57 st 0 | real y 414.26 vy 0.00 st 1 hold 0
+  t 112 sim y 413.57 vy -0.76 st 0 | real y 414.28 vy 0.00 st 1 hold 0
+  t 113 sim y 413.36 vy -0.95 st 0 | real y 414.30 vy 0.00 st 1 hold 0
+  t 114 sim y 413.10 vy -1.14 st 0 | real y 414.33 vy 0.00 st 1 hold 0
+  t 115 sim y 412.80 vy -1.33 st 0 | real y 414.36 vy 0.00 st 1 hold 0
+  t 116 sim y 412.46 vy -1.52 st 0 | real y 414.38 vy 0.00 st 1 hold 0
+  t 117 sim y 412.08 vy -1.71 st 0 | real y 414.41 vy 0.00 st 1 hold 0
+COMMIT tick 180 | x 519.1 y 418.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len -180 drifted 1
+SEARCH chunk 3 player 1 tps 240 p1 x 519.1 y 418.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+FARTHEST chunk 3 trying 279 ticks, playing 180
+PRUNE clicks 6 -> 4
+ROUTE chunk 3 play 159 of 279 ticks, stopped '', total tries 2129 at 2998/s, clicks
+MISMATCH tick 103 x 626.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 92 sim y 425.19 vy 0.00 st 1 | real y 425.78 vy 0.00 st 1 hold 0
+  t 93 sim y 425.27 vy 0.00 st 1 | real y 425.85 vy 0.00 st 1 hold 0
+  t 94 sim y 425.35 vy 0.00 st 1 | real y 425.92 vy 0.00 st 1 hold 0
+  t 95 sim y 425.43 vy 0.00 st 1 | real y 425.99 vy 0.00 st 1 hold 0
+  t 96 sim y 425.50 vy 0.00 st 1 | real y 426.07 vy 0.00 st 1 hold 0
+  t 97 sim y 425.50 vy 0.00 st 1 | real y 426.14 vy 0.00 st 1 hold 0
+  t 98 sim y 425.50 vy 0.00 st 1 | real y 426.21 vy 0.00 st 1 hold 0
+  t 99 sim y 425.50 vy 0.00 st 1 | real y 426.28 vy 0.00 st 1 hold 0
+  t 100 sim y 425.50 vy 0.00 st 1 | real y 426.34 vy 0.00 st 1 hold 0
+  t 101 sim y 425.50 vy 0.00 st 1 | real y 426.41 vy 0.00 st 1 hold 0
+  t 102 sim y 425.50 vy 0.00 st 1 | real y 426.48 vy 0.00 st 1 hold 0
+  t 103 sim y 425.50 vy 0.00 st 1 | real y 426.54 vy 0.00 st 1 hold 0
+  t 104 sim y 425.50 vy 0.00 st 1 | real y 426.61 vy 0.00 st 1 hold 0
+  t 105 sim y 425.50 vy 0.00 st 1 | real y 426.68 vy 0.00 st 1 hold 0
+  t 106 sim y 425.50 vy 0.00 st 1 | real y 426.74 vy 0.00 st 1 hold 0
+  t 107 sim y 425.50 vy 0.00 st 1 | real y 426.80 vy 0.00 st 1 hold 0
+  t 108 sim y 425.50 vy 0.00 st 1 | real y 426.87 vy 0.00 st 1 hold 0
+  t 109 sim y 425.50 vy 0.00 st 1 | real y 426.93 vy 0.00 st 1 hold 0
+  t 110 sim y 425.50 vy 0.00 st 1 | real y 426.99 vy 0.00 st 1 hold 0
+  t 111 sim y 425.50 vy 0.00 st 1 | real y 427.05 vy 0.00 st 1 hold 0
+COMMIT tick 160 | x 686.5 y 429.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len -160 drifted 1
+SEARCH chunk 4 player 1 tps 240 p1 x 686.5 y 429.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+FARTHEST chunk 4 trying 1886 ticks, playing 180
+PRUNE clicks 52 -> 46
+ROUTE chunk 4 play 180 of 1886 ticks, stopped '', total tries 6165 at 2403/s, clicks 12 36 126
+COMMIT tick 182 | x 877.0 y 422.5 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 1704 drifted 0
+COMMIT tick 181 | x 1066.4 y 400.7 vy 9.74 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 1523 drifted 0
+COMMIT tick 182 | x 1256.9 y 399.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 1341 drifted 0
+COMMIT tick 181 | x 1446.3 y 430.0 vy 14.42 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 1160 drifted 0
+MISMATCH tick 5 x 1451.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 430.00 vy 14.42 st 2 | real y 430.00 vy 14.42 st 2 hold 1
+  t 1 sim y 433.29 vy 14.61 st 2 | real y 433.29 vy 14.61 st 2 hold 1
+  t 2 sim y 436.62 vy 14.80 st 2 | real y 436.62 vy 14.80 st 2 hold 1
+  t 3 sim y 439.99 vy 14.99 st 2 | real y 439.99 vy 14.99 st 2 hold 1
+  t 4 sim y 441.00 vy 0.00 st 3 | real y 441.00 vy 0.00 st 3 hold 1
+  t 5 sim y 441.00 vy 0.00 st 3 | real y 440.04 vy -4.25 st 2 hold 1
+  t 6 sim y 441.00 vy 0.00 st 3 | real y 439.09 vy -4.25 st 2 hold 1
+  t 7 sim y 441.00 vy 0.00 st 3 | real y 438.13 vy -4.25 st 2 hold 1
+  t 8 sim y 441.00 vy 0.00 st 3 | real y 437.18 vy -4.25 st 2 hold 1
+  t 9 sim y 441.00 vy 0.00 st 3 | real y 436.22 vy -4.25 st 2 hold 1
+  t 10 sim y 441.00 vy 0.00 st 3 | real y 435.27 vy -4.25 st 2 hold 1
+  t 11 sim y 441.00 vy 0.00 st 3 | real y 434.31 vy -4.25 st 2 hold 1
+  t 12 sim y 441.00 vy 0.00 st 3 | real y 433.35 vy -4.25 st 2 hold 1
+  t 13 sim y 441.00 vy 0.00 st 3 | real y 432.40 vy -4.25 st 2 hold 1
+DIED tick 26 player 1 killer id 8 | x 1473.5 y 420.0 vy -4.25 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+  before death: wave 0 ground 0 vy -4.25
+KILLER at x 1462.4 y 405.0 groups 0 moving 0
+MAP x 1233..1593 y 330..510 | 84@(1379.9,292.5) 1022@(1643.9,450.0)
+|      ^^^^^                         |
+|      ^^^^^                         |
+|      ^^^^^                         |
+|      ^^^^^      ##########         |
+|      ^^^^^      ##########         |
+|##### ^^^^^      ##########         |
+|##### ^^^^^          .......    ####|
+|##### ^^^^^       ^  .     ..   ####|
+|#####             ^     X   ..  ####|
+|  ^                          ..  ^  |
+|                      ^       ..    |
+|                      ^        ..   |
+|#####                            .. |
+|#####                             ..|
+|#####                              .|
+|                                    |
+|                                    |
+|                                    |
+SEARCH chunk 8 player 1 tps 240 p1 x 1446.3 y 430.0 vy 14.42 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+FARTHEST chunk 8 trying 632 ticks, playing 180
+PRUNE clicks 13 -> 9
+ROUTE chunk 8 play 180 of 632 ticks, stopped '', total tries 7735 at 2486/s, clicks 7 59 155
+REPRESS at chunk start, hold 1
+MISMATCH tick 5 x 1451.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 430.00 vy 14.42 st 2 | real y 430.00 vy 14.42 st 2 hold 1
+  t 1 sim y 433.29 vy 14.61 st 2 | real y 433.29 vy 14.61 st 2 hold 1
+  t 2 sim y 436.62 vy 14.80 st 2 | real y 436.62 vy 14.80 st 2 hold 1
+  t 3 sim y 439.99 vy 14.99 st 2 | real y 439.99 vy 14.99 st 2 hold 1
+  t 4 sim y 441.00 vy 0.00 st 3 | real y 441.00 vy 0.00 st 3 hold 1
+  t 5 sim y 440.04 vy -4.25 st 2 | real y 441.00 vy 0.00 st 3 hold 1
+  t 6 sim y 439.09 vy -4.25 st 2 | real y 441.00 vy 0.00 st 3 hold 1
+  t 7 sim y 438.13 vy -4.25 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 8 sim y 437.22 vy -4.06 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 9 sim y 436.35 vy -3.87 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 10 sim y 435.52 vy -3.68 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 11 sim y 434.74 vy -3.49 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 12 sim y 433.99 vy -3.30 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+  t 13 sim y 433.30 vy -3.11 st 2 | real y 441.00 vy 0.00 st 3 hold 0
+COMMIT tick 180 | x 1634.6 y 388.8 vy 6.01 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len -180 drifted 1
+SEARCH chunk 9 player 1 tps 240 p1 x 1634.6 y 388.8 vy 6.01 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+FARTHEST chunk 9 trying 980 ticks, playing 180
+PRUNE clicks 30 -> 22
+ROUTE chunk 9 play 180 of 980 ticks, stopped '', total tries 10064 at 2452/s, clicks 24 49 129 177
+COMMIT tick 181 | x 1824.1 y 448.3 vy 3.49 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 799 drifted 0
+COMMIT tick 180 | x 2012.4 y 495.8 vy -1.07 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 619 drifted 0
+COMMIT tick 180 | x 2200.8 y 400.2 vy -8.91 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 439 drifted 0
+MISMATCH tick 97 x 2302.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 86 sim y 319.51 vy 4.04 st 2 | real y 319.51 vy 4.04 st 2 hold 1
+  t 87 sim y 320.46 vy 4.23 st 2 | real y 320.46 vy 4.23 st 2 hold 1
+  t 88 sim y 321.46 vy 4.42 st 2 | real y 321.46 vy 4.42 st 2 hold 1
+  t 89 sim y 322.50 vy 4.61 st 2 | real y 322.50 vy 4.61 st 2 hold 1
+  t 90 sim y 323.58 vy 4.80 st 2 | real y 323.58 vy 4.80 st 2 hold 1
+  t 91 sim y 324.70 vy 4.99 st 2 | real y 324.70 vy 4.99 st 2 hold 1
+  t 92 sim y 325.87 vy 5.18 st 2 | real y 325.87 vy 5.18 st 2 hold 1
+  t 93 sim y 327.08 vy 5.37 st 2 | real y 327.08 vy 5.37 st 2 hold 1
+  t 94 sim y 328.33 vy 5.56 st 2 | real y 328.33 vy 5.56 st 2 hold 1
+  t 95 sim y 329.62 vy 5.75 st 2 | real y 329.62 vy 5.75 st 2 hold 1
+  t 96 sim y 321.00 vy 0.00 st 3 | real y 321.00 vy 0.00 st 3 hold 1
+  t 97 sim y 321.00 vy 0.00 st 3 | real y 320.04 vy -4.25 st 2 hold 1
+  t 98 sim y 321.00 vy 0.00 st 3 | real y 319.09 vy -4.25 st 2 hold 1
+  t 99 sim y 321.00 vy 0.00 st 3 | real y 318.13 vy -4.25 st 2 hold 1
+  t 100 sim y 321.00 vy 0.00 st 3 | real y 317.18 vy -4.25 st 2 hold 1
+  t 101 sim y 321.00 vy 0.00 st 3 | real y 316.22 vy -4.25 st 2 hold 1
+  t 102 sim y 321.00 vy 0.00 st 3 | real y 315.27 vy -4.25 st 2 hold 1
+  t 103 sim y 321.00 vy 0.00 st 3 | real y 314.31 vy -4.25 st 2 hold 1
+  t 104 sim y 321.00 vy 0.00 st 3 | real y 313.35 vy -4.25 st 2 hold 1
+  t 105 sim y 321.00 vy 0.00 st 3 | real y 312.40 vy -4.25 st 2 hold 1
+DIED tick 119 player 1 killer id 3610 | x 2325.3 y 299.3 vy -3.68 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+  before death: wave 0 ground 0 vy -3.68
+KILLER at x 2327.2 y 176.0 groups 0 moving 0
+MAP x 2085..2445 y 209..389 | 84@(2069.9,373.0) 84@(2324.9,420.0) 1022@(2204.9,360.0) 1022@(2459.9,330.0)
+|  ####      .  ####                 |
+|  ####    OOOO ####                 |
+|  ####    OOOO        #^########    |
+|   ^^     OOOO        ##########    |
+|   ^^     OOOO.       ##########   O|
+|   ^^         ..     .##########   O|
+|   ^^          .    ...^^.......   O|
+|   ^^           .....  ^^      ..  O|
+|   ^^                  ^X       ..  |
+|   ^^                  ^^        ...|
+|   ^^                  ^^          .|
+|   ^^                  ^^           |
+|   ^^                  ^^           |
+|   ^^                  ^^           |
+|   ^^                  ^^           |
+|   ^^                  ^^           |
+|   ^^                  ^^           |
+|   ^^                  ^^           |
+SEARCH chunk 12 player 1 tps 240 p1 x 2200.8 y 400.2 vy -8.91 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+FARTHEST chunk 12 trying 663 ticks, playing 180
+PRUNE clicks 10 -> 6
+ROUTE chunk 12 play 180 of 663 ticks, stopped '', total tries 11685 at 2531/s, clicks 23 119
+COMMIT tick 180 | x 2389.1 y 321.0 vy 0.00 robot speed 0.7 ground 1 flip 1 mini 1 hold 0
+CARRY len 483 drifted 0
+COMMIT tick 181 | x 2578.5 y 341.4 vy -4.25 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 302 drifted 0
+COMMIT tick 180 | x 2766.9 y 567.2 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 122 drifted 0
+SEARCH chunk 15 player 1 tps 240 p1 x 2766.9 y 567.2 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+MAP x 2719..3079 y 1098..1278 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        X           |
+|                       .            |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 15 step 12 tries 104 at 2545/s | farthest 184 at x 2959.4 y 1188.2 | hit99998=8 survived=96 | player box 18.0 x 18.0 mode 5 mini 1 killer 99998
+ENTRIES
+PORTAL id 12 at 135: 5 entries, x 93.13..126.61 y 524.82..556.94, best lived 23 ticks after entering at x 101.50 y 553.36
+FARTHEST chunk 15 trying 182 ticks, playing 180
+ROUTE chunk 15 play 62 of 182 ticks, stopped '', total tries 11789 at 2544/s, clicks
+DIED tick 28 player 1 killer id 8 | x 2796.2 y 661.7 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+  before death: wave 0 ground 0 vy 15.00
+KILLER at x -0.1 y 675.0 groups 1 moving 0
+MAP x 2556..2916 y 572..752 |
+|                          .         |
+|                          .         |
+|                         ..         |
+|                         .          |
+|                         .          |
+|                        ..          |
+|^^                      .           |
+|^^                      .           |
+|^^                      X           |
+|^^                     .  ^^        |
+|^^                     .  ^^        |
+|^^                     .  ^^        |
+|^^                    ..  ^^        |
+|^^                    .   ^^        |
+|^^                    .   ^^        |
+|^^                   ..   ^^        |
+|^^                   .    ^^        |
+|^^                   .    ^^        |
+  no mismatch before death, sim checked 183 ticks
+  t 16 sim y 621.17 vy 15.00 st 2 | real y 621.17 vy 15.00 st 2 hold 0
+  t 17 sim y 624.54 vy 15.00 st 2 | real y 624.54 vy 15.00 st 2 hold 0
+  t 18 sim y 627.92 vy 15.00 st 2 | real y 627.92 vy 15.00 st 2 hold 0
+  t 19 sim y 631.29 vy 15.00 st 2 | real y 631.29 vy 15.00 st 2 hold 0
+  t 20 sim y 634.67 vy 15.00 st 2 | real y 634.67 vy 15.00 st 2 hold 0
+  t 21 sim y 638.04 vy 15.00 st 2 | real y 638.04 vy 15.00 st 2 hold 0
+  t 22 sim y 641.42 vy 15.00 st 2 | real y 641.42 vy 15.00 st 2 hold 0
+  t 23 sim y 644.79 vy 15.00 st 2 | real y 644.79 vy 15.00 st 2 hold 0
+  t 24 sim y 648.17 vy 15.00 st 2 | real y 648.17 vy 15.00 st 2 hold 0
+  t 25 sim y 651.54 vy 15.00 st 2 | real y 651.54 vy 15.00 st 2 hold 0
+  t 26 sim y 654.92 vy 15.00 st 2 | real y 654.92 vy 15.00 st 2 hold 0
+  t 27 sim y 658.29 vy 15.00 st 2 | real y 658.29 vy 15.00 st 2 hold 0
+LEARNED death box id 8 at x 2796.2
+DEAD END chunk 15 step 12 tries 104 at 2544/s | farthest 0 at x 2959.4 y 1188.2 |
+ENTRIES
+MAP x 2555..2915 y 568..748 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|^^                                  |
+|^^                                  |
+|^^                                  |
+|^^                      X ^^        |
+|^^                     .  ^^        |
+|^^                     .  ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+DEAD END chunk 15 step 4 tries 26 at 2548/s | farthest 27 at x 2795.1 y 658.3 | hit99999=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 99999
+ENTRIES
+MAP x 2554..2914 y 565..745 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|^^                                  |
+|^^                                  |
+|^^                                  |
+|^^                      X ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+DEAD END chunk 15 step 1 tries 110 at 2570/s | farthest 27 at x 2794.1 y 654.9 | hit99999=4 survived=106
+ENTRIES
+SEARCH chunk 14 player 1 tps 240 p1 x 2578.5 y 341.4 vy -4.25 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+MAP x 2598..2958 y 871..1051 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        X           |
+|                       .            |
+|                       .            |
+|                       .            |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 14 step 12 tries 84 at 2540/s | farthest 248 at x 2838.0 y 961.2 | hit99998=6 survived=78 | player box 18.0 x 18.0 mode 5 mini 1 killer 99998
+ENTRIES
+FARTHEST chunk 14 trying 240 ticks, playing 180
+PRUNE clicks 5 -> 1
+ROUTE chunk 14 play 120 of 240 ticks, stopped '', total tries 12009 at 2537/s, clicks
+REPRESS at chunk start, hold 1
+COMMIT tick 120 | x 2704.1 y 529.2 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 15 player 1 tps 240 p1 x 2704.1 y 529.2 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+MAP x 2657..3017 y 1060..1240 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        X           |
+|                       .            |
+|                       .            |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 15 step 12 tries 92 at 2547/s | farthest 184 at x 2896.6 y 1150.2 | hit99998=6 survived=86 | player box 18.0 x 18.0 mode 5 mini 1 killer 99998
+ENTRIES
+FARTHEST chunk 15 trying 180 ticks, playing 180
+PRUNE clicks 3 -> 1
+ROUTE chunk 15 play 60 of 180 ticks, stopped '', total tries 12101 at 2545/s, clicks
+DIED tick 39 player 1 killer id 8 | x 2744.9 y 660.9 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+  before death: wave 0 ground 0 vy 15.00
+KILLER at x -0.1 y 675.0 groups 1 moving 0
+MAP x 2505..2865 y 571..751 |
+|                          .         |
+|                          .         |
+|                         ..         |
+|                         .          |
+|                         .          |
+|                        ..          |
+|     ^^                 .           |
+|     ^^                 .           |
+|     ^^                 X           |
+|     ^^                .       ^^   |
+|     ^^                .       ^^   |
+|     ^^                .       ^^   |
+|     ^^               ..       ^^   |
+|     ^^               .        ^^   |
+|     ^^               .        ^^   |
+|     ^^              ..        ^^   |
+|     ^^              .         ^^   |
+|     ^^              .         ^^   |
+  no mismatch before death, sim checked 181 ticks
+  t 27 sim y 620.36 vy 15.00 st 2 | real y 620.36 vy 15.00 st 2 hold 1
+  t 28 sim y 623.74 vy 15.00 st 2 | real y 623.74 vy 15.00 st 2 hold 1
+  t 29 sim y 627.11 vy 15.00 st 2 | real y 627.11 vy 15.00 st 2 hold 1
+  t 30 sim y 630.49 vy 15.00 st 2 | real y 630.49 vy 15.00 st 2 hold 1
+  t 31 sim y 633.86 vy 15.00 st 2 | real y 633.86 vy 15.00 st 2 hold 1
+  t 32 sim y 637.24 vy 15.00 st 2 | real y 637.24 vy 15.00 st 2 hold 1
+  t 33 sim y 640.61 vy 15.00 st 2 | real y 640.61 vy 15.00 st 2 hold 1
+  t 34 sim y 643.99 vy 15.00 st 2 | real y 643.99 vy 15.00 st 2 hold 1
+  t 35 sim y 647.36 vy 15.00 st 2 | real y 647.36 vy 15.00 st 2 hold 1
+  t 36 sim y 650.74 vy 15.00 st 2 | real y 650.74 vy 15.00 st 2 hold 1
+  t 37 sim y 654.11 vy 15.00 st 2 | real y 654.11 vy 15.00 st 2 hold 1
+  t 38 sim y 657.49 vy 15.00 st 2 | real y 657.49 vy 15.00 st 2 hold 1
+LEARNED death box id 8 at x 2744.9
+DEAD END chunk 15 step 12 tries 92 at 2545/s | farthest 0 at x 2896.6 y 1150.2 |
+ENTRIES
+MAP x 2504..2864 y 567..747 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|     ^^                             |
+|     ^^                             |
+|     ^^                             |
+|     ^^                 X      ^^   |
+|     ^^                .       ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+DEAD END chunk 15 step 4 tries 38 at 2551/s | farthest 38 at x 2743.9 y 657.5 | hit99999=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 99999
+ENTRIES
+MAP x 2503..2863 y 564..744 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|     ^^                             |
+|     ^^                             |
+|     ^^                             |
+|     ^^                 X      ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+|     ^^                        ^^   |
+DEAD END chunk 15 step 1 tries 154 at 2581/s | farthest 38 at x 2742.8 y 654.1 | hit99999=4 survived=150
+ENTRIES
+SEARCH chunk 13 player 1 tps 240 p1 x 2389.1 y 321.0 vy 0.00 robot speed 0.7 ground 1 flip 1 mini 1 hold 0
+FARTHEST chunk 13 trying 444 ticks, playing 180
+PRUNE clicks 11 -> 5
+ROUTE chunk 13 play 180 of 444 ticks, stopped '', total tries 13250 at 2627/s, clicks 12 60
+COMMIT tick 180 | x 2577.5 y 351.0 vy 0.00 robot speed 0.7 ground 1 flip 1 mini 1 hold 0
+CARRY len 264 drifted 0
+COMMIT tick 144 | x 2728.2 y 515.9 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 15 player 1 tps 240 p1 x 2728.2 y 515.9 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+MAP x 2681..3041 y 1047..1227 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        X           |
+|                       .            |
+|                       .            |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 15 step 12 tries 64 at 2633/s | farthest 184 at x 2920.7 y 1136.9 | hit99998=4 survived=60 | player box 18.0 x 18.0 mode 5 mini 1 killer 99998
+ENTRIES
+FARTHEST chunk 15 trying 180 ticks, playing 180
+PRUNE clicks 2 -> 0
+ROUTE chunk 15 play 60 of 180 ticks, stopped '', total tries 13314 at 2630/s, clicks
+DIED tick 43 player 1 killer id 8 | x 2773.2 y 661.0 vy 15.00 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+  before death: wave 0 ground 0 vy 15.00
+KILLER at x -0.1 y 675.0 groups 1 moving 0
+MAP x 2533..2893 y 571..751 |
+|                          .         |
+|                          .         |
+|                         ..         |
+|                         .          |
+|                         .          |
+|                        ..          |
+|  ^^                    .           |
+|  ^^                    .           |
+|  ^^                    X           |
+|  ^^                   .    ^^      |
+|  ^^                   .    ^^      |
+|  ^^                   .    ^^      |
+|  ^^                  ..    ^^      |
+|  ^^                  .     ^^      |
+|  ^^                  .     ^^      |
+|  ^^                 ..     ^^      |
+|  ^^                 .      ^^      |
+|  ^^                 .      ^^      |
+  no mismatch before death, sim checked 181 ticks
+  t 31 sim y 620.48 vy 15.00 st 2 | real y 620.48 vy 15.00 st 2 hold 0
+  t 32 sim y 623.85 vy 15.00 st 2 | real y 623.85 vy 15.00 st 2 hold 0
+  t 33 sim y 627.23 vy 15.00 st 2 | real y 627.23 vy 15.00 st 2 hold 0
+  t 34 sim y 630.60 vy 15.00 st 2 | real y 630.60 vy 15.00 st 2 hold 0
+  t 35 sim y 633.98 vy 15.00 st 2 | real y 633.98 vy 15.00 st 2 hold 0
+  t 36 sim y 637.35 vy 15.00 st 2 | real y 637.35 vy 15.00 st 2 hold 0
+  t 37 sim y 640.73 vy 15.00 st 2 | real y 640.73 vy 15.00 st 2 hold 0
+  t 38 sim y 644.10 vy 15.00 st 2 | real y 644.10 vy 15.00 st 2 hold 0
+  t 39 sim y 647.48 vy 15.00 st 2 | real y 647.48 vy 15.00 st 2 hold 0
+  t 40 sim y 650.85 vy 15.00 st 2 | real y 650.85 vy 15.00 st 2 hold 0
+  t 41 sim y 654.23 vy 15.00 st 2 | real y 654.23 vy 15.00 st 2 hold 0
+  t 42 sim y 657.60 vy 15.00 st 2 | real y 657.60 vy 15.00 st 2 hold 0
+LEARNED death box id 8 at x 2773.2
+DEAD END chunk 15 step 12 tries 64 at 2630/s | farthest 0 at x 2920.7 y 1136.9 |
+ENTRIES
+MAP x 2532..2892 y 568..748 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|  ^^                                |
+|  ^^                                |
+|  ^^                                |
+|  ^^                    X   ^^      |
+|  ^^                   .    ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+DEAD END chunk 15 step 4 tries 42 at 2637/s | farthest 42 at x 2772.1 y 657.6 | hit99999=4 survived=38 | player box 18.0 x 18.0 mode 5 mini 1 killer 99999
+ENTRIES
+MAP x 2531..2891 y 564..744 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|  ^^                                |
+|  ^^                                |
+|  ^^                                |
+|  ^^                    X   ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+|  ^^                        ^^      |
+DEAD END chunk 15 step 1 tries 170 at 2668/s | farthest 42 at x 2771.1 y 654.2 | hit99999=4 survived=166
+ENTRIES
+FINER step 6 at tick 422
+FINER step 3 at tick 422
+FINER step 1 at tick 422
+MAP x 2588..2948 y 917..1097 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        X           |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 12 step 1 tries 7671 at 1940/s | farthest 600 at x 2827.6 y 1007.0 | hit0=57 hit103=6 hit1705=361 hit3610=75 hit39=21 hit8=6 hit99998=20 hit99999=12 survived=5224
+ENTRIES
+SEARCH chunk 11 player 1 tps 240 p1 x 2012.4 y 495.8 vy -1.07 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 8 -> 6
+ORB CUT chunk 11 orb at tick 186: play 178 instead of 180
+ROUTE chunk 11 play 178 of 360 ticks, stopped '', total tries 22694 at 1928/s, clicks 56 86 151 155
+COMMIT tick 179 | x 2199.7 y 402.2 vy -8.72 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 181 drifted 0
+COMMIT tick 62 | x 2264.6 y 301.4 vy -1.28 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 13 player 1 tps 240 p1 x 2264.6 y 301.4 vy -1.28 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+ROUTE chunk 13 play 180 of 360 ticks, stopped '', total tries 22694 at 1924/s, clicks 58 130 178
+COMMIT tick 181 | x 2454.0 y 272.5 vy -3.68 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 179 drifted 0
+COMMIT tick 61 | x 2517.8 y 302.9 vy 7.91 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 118 drifted 0
+SEARCH chunk 15 player 1 tps 240 p1 x 2517.8 y 302.9 vy 7.91 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+ROUTE chunk 15 play 145 of 265 ticks, stopped '', total tries 22694 at 1922/s, clicks 48 96
+COMMIT tick 145 | x 2669.6 y 310.7 vy 5.06 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 16 player 1 tps 240 p1 x 2669.6 y 310.7 vy 5.06 robot speed 0.7 ground 0 flip 1 mini 1 hold 0
+MAP x 2554..2914 y 565..745 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|^^                                  |
+|^^                                  |
+|^^                                  |
+|^^                      X ^^        |
+|^^                     .  ^^        |
+|^^                     .  ^^        |
+|^^                     .  ^^        |
+|^^                    ..  ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+DEAD END chunk 16 step 12 tries 44 at 1923/s | farthest 120 at x 2794.1 y 654.9 | hit99999=4 survived=40
+ENTRIES
+MAP x 2554..2914 y 565..745 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|^^                                  |
+|^^                                  |
+|^^                                  |
+|^^                      X ^^        |
+|^^                     .  ^^        |
+|^^                     .  ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+DEAD END chunk 16 step 4 tries 122 at 1932/s | farthest 120 at x 2794.1 y 654.9 | hit99999=4 survived=118
+ENTRIES
+MAP x 2554..2914 y 565..745 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|^^                                  |
+|^^                                  |
+|^^                                  |
+|^^                      X ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+|^^                        ^^        |
+DEAD END chunk 16 step 1 tries 482 at 1970/s | farthest 120 at x 2794.1 y 654.9 | hit99999=4 survived=478
+ENTRIES
+PRUNE clicks 18 -> 14
+ROUTE chunk 15 play 180 of 667 ticks, stopped 'moving object', total tries 24407 at 2004/s, clicks 64 112 148
+COMMIT tick 181 | x 2707.2 y 342.4 vy 8.86 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 486 drifted 0
+COMMIT tick 180 | x 2895.6 y 310.5 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 306 drifted 0
+COMMIT tick 181 | x 3085.0 y 321.0 vy 0.00 robot speed 0.7 ground 1 flip 1 mini 1 hold 0
+CARRY len 125 drifted 0
+SEARCH chunk 18 player 1 tps 240 p1 x 3085.0 y 321.0 vy 0.00 robot speed 0.7 ground 1 flip 1 mini 1 hold 0
+FARTHEST chunk 18 trying 495 ticks, playing 180
+PRUNE clicks 14 -> 8
+ORB CUT chunk 18 orb at tick 179: play 171 instead of 180
+ROUTE chunk 18 play 171 of 495 ticks, stopped '', total tries 26085 at 2068/s, clicks 47
+COMMIT tick 171 | x 3263.9 y 273.1 vy 6.58 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 324 drifted 0
+COMMIT tick 180 | x 3452.3 y 275.8 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 144 drifted 0
+SEARCH chunk 20 player 1 tps 240 p1 x 3452.3 y 275.8 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 17 -> 13
+ROUTE chunk 20 play 180 of 479 ticks, stopped 'moving object', total tries 26538 at 2077/s, clicks 12 87 91 135 147 171
+COMMIT tick 181 | x 3641.7 y 297.5 vy -2.21 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 298 drifted 0
+COMMIT tick 179 | x 3829.0 y 281.4 vy -4.25 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 22 player 1 tps 240 p1 x 3829.0 y 281.4 vy -4.25 robot speed 0.7 ground 0 flip 1 mini 1 hold 1
+PRUNE clicks 14 -> 8
+ROUTE chunk 22 play 180 of 503 ticks, stopped 'moving object', total tries 26898 at 2075/s, clicks 48 106 110 178
+COMMIT tick 180 | x 4017.3 y 280.9 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 323 drifted 0
+COMMIT tick 181 | x 4206.7 y 289.9 vy -1.83 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 142 drifted 0
+SEARCH chunk 24 player 1 tps 240 p1 x 4206.7 y 289.9 vy -1.83 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 13 -> 5
+ROUTE chunk 24 play 180 of 414 ticks, stopped 'moving object', total tries 26934 at 2071/s, clicks 14 110 170
+SPEED tick 150 x 4363.67 speed 0.9 0 hold 0 0 touch [201@4395 201@4395 ] []
+SPEED sim step 1.2983 at tick 151
+SPEED sim step 1.2983 at tick 152
+SPEED tick 161 x 4377.95 speed 0.9 0 hold 0 0 touch [201@4395 ] []
+SPEED tick 170 x 4389.64 speed 0.9 0 hold 1 0 touch [201@4395 ] []
+SPEED tick 172 x 4392.23 speed 0.9 0 hold 1 0 touch [201@4395 201@4395 ] []
+COMMIT tick 181 | x 4403.9 y 298.8 vy 5.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 233 drifted 0
+SPEED tick 13 x 4420.80 speed 0.9 0 hold 0 0 touch [201@4395 201@4395 ] []
+SPEED tick 18 x 4427.29 speed 0.9 0 hold 0 0 touch [] []
+COMMIT tick 115 | x 4553.2 y 309.6 vy 5.99 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 118 drifted 0
+SEARCH chunk 26 player 1 tps 240 p1 x 4553.2 y 309.6 vy 5.99 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+FARTHEST chunk 26 trying 3053 ticks, playing 180
+PRUNE clicks 103 -> 99
+ROUTE chunk 26 play 180 of 3053 ticks, stopped '', total tries 31730 at 2079/s, clicks 48 72 108 133 x2 CLICKS
+COMMIT tick 181 | x 4788.2 y 445.7 vy 5.00 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 2872 drifted 0
+COMMIT tick 181 | x 5023.2 y 322.0 vy 6.47 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 2691 drifted 0
+COMMIT tick 180 | x 5256.9 y 409.8 vy -6.96 robot speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 2511 drifted 0
+COMMIT tick 181 | x 5491.9 y 389.5 vy -11.71 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 2330 drifted 0
+COMMIT tick 180 | x 5725.6 y 371.3 vy 8.12 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 2150 drifted 0
+COMMIT tick 180 | x 5959.3 y 436.5 vy 0.74 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 1970 drifted 0
+COMMIT tick 182 | x 6195.6 y 426.3 vy -7.81 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 1788 drifted 0
+COMMIT tick 181 | x 6430.6 y 481.5 vy 5.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 1607 drifted 0
+COMMIT tick 180 | x 6664.3 y 528.9 vy 2.29 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 1427 drifted 0
+COMMIT tick 182 | x 6900.6 y 585.1 vy 0.00 robot speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 1245 drifted 0
+COMMIT tick 182 | x 7136.9 y 544.0 vy 0.54 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 1063 drifted 0
+COMMIT tick 181 | x 7371.9 y 500.0 vy -0.04 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 882 drifted 0
+COMMIT tick 181 | x 7606.9 y 611.8 vy 4.23 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 701 drifted 0
+COMMIT tick 180 | x 7840.6 y 385.3 vy 2.40 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 521 drifted 0
+COMMIT tick 180 | x 8074.3 y 492.9 vy -11.79 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 341 drifted 0
+COMMIT tick 181 | x 8309.3 y 529.1 vy -2.98 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 160 drifted 0
+SEARCH chunk 42 player 1 tps 240 p1 x 8309.3 y 529.1 vy -2.98 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+FINER step 6 at tick 194
+FARTHEST chunk 42 trying 1228 ticks, playing 180
+PRUNE clicks 45 -> 37
+ROUTE chunk 42 play 180 of 1228 ticks, stopped '', total tries 36704 at 2184/s, clicks 0 24 36 42 115 171
+COMMIT tick 182 | x 8545.5 y 565.3 vy -7.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 1046 drifted 0
+COMMIT tick 181 | x 8780.4 y 431.1 vy -5.59 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 865 drifted 0
+COMMIT tick 180 | x 9014.0 y 430.0 vy -5.59 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 685 drifted 0
+COMMIT tick 180 | x 9247.6 y 397.5 vy 0.16 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 505 drifted 0
+COMMIT tick 180 | x 9481.2 y 453.7 vy 8.68 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 325 drifted 0
+COMMIT tick 181 | x 9716.2 y 369.6 vy -14.97 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 144 drifted 0
+SEARCH chunk 48 player 1 tps 240 p1 x 9716.2 y 369.6 vy -14.97 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+FINER step 6 at tick 85
+MAP x 9586..9946 y 311..491 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO    ..X      ^    |
+| ^^^^^^       OOOO             ^    |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                          ^  |
+| ^^^^^^                         ####|
+| ^^^^^^                         ####|
+DEAD END chunk 48 step 6 tries 2166 at 2213/s | farthest 85 at x 9826.5 y 400.5 | hit8=134 survived=86 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 9840.9 y 373.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+FINER step 2 at tick 85
+FINER step 1 at tick 85
+MAP x 9585..9945 y 312..492 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO     .X      ^    |
+| ^^^^^^       OOOO             ^    |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                          ^  |
+| ^^^^^^                         ####|
+| ^^^^^^                         ####|
+DEAD END chunk 48 step 1 tries 8000 at 2241/s | farthest 85 at x 9825.2 y 401.9 | hit8=82 survived=642
+ENTRIES
+PROBE chunk 48 playing 144 ticks
+DIED tick 55 player 1 killer id 8 | x 9787.5 y 183.9 vy -15.00 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+  before death: wave 0 ground 0 vy -15.00
+KILLER at x 9784.8 y 165.0 groups 1 moving 1
+MAP x 9548..9908 y 94..274 |
+|      ^             .               |
+|      ^              .              |
+|      ^              .              |
+|      ^              ..             |
+|      ^               .             |
+|      ^               .             |
+|      ^               ..            |
+|      ^                .            |
+|      ^                .X           |
+|      ^                             |
+|      ^                ^            |
+|      ^                ^            |
+|      ^                             |
+|      ^                             |
+|      ^                             |
+|                                    |
+|                                    |
+|                                    |
+  no mismatch before death, sim checked 55 ticks
+  t 43 sim y 224.43 vy -15.00 st 0 | real y 224.43 vy -15.00 st 0 hold 1
+  t 44 sim y 221.06 vy -15.00 st 0 | real y 221.06 vy -15.00 st 0 hold 1
+  t 45 sim y 217.68 vy -15.00 st 0 | real y 217.68 vy -15.00 st 0 hold 1
+  t 46 sim y 214.31 vy -15.00 st 0 | real y 214.31 vy -15.00 st 0 hold 1
+  t 47 sim y 210.93 vy -15.00 st 0 | real y 210.93 vy -15.00 st 0 hold 1
+  t 48 sim y 207.56 vy -15.00 st 0 | real y 207.56 vy -15.00 st 0 hold 1
+  t 49 sim y 204.18 vy -15.00 st 0 | real y 204.18 vy -15.00 st 0 hold 1
+  t 50 sim y 200.81 vy -15.00 st 0 | real y 200.81 vy -15.00 st 0 hold 1
+  t 51 sim y 197.43 vy -15.00 st 0 | real y 197.43 vy -15.00 st 0 hold 1
+  t 52 sim y 194.06 vy -15.00 st 0 | real y 194.06 vy -15.00 st 0 hold 1
+  t 53 sim y 190.68 vy -15.00 st 0 | real y 190.68 vy -15.00 st 0 hold 1
+  t 54 sim y 187.31 vy -15.00 st 0 | real y 187.31 vy -15.00 st 0 hold 1
+LEARNED death box id 8 at x 9787.5
+MAP x 9584..9944 y 309..489 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO      X      ^    |
+|  ^^^^^^      OOOO             ^    |
+|  ^^^^^^      OOOO       ^          |
+|  ^^^^^^      OOOO       ^          |
+|  ^^^^^^                            |
+|  ^^^^^^                            |
+|  ^^^^^^                            |
+|  ^^^^^^                        #^##|
+|  ^^^^^^                        ####|
+|  ^^^^^^                        ####|
+DEAD END chunk 48 step 1 tries 7420 at 2249/s | farthest 84 at x 9823.9 y 399.1 | hit8=18 hit99999=6 survived=252
+ENTRIES
+SEARCH chunk 47 player 1 tps 240 p1 x 9481.2 y 453.7 vy 8.68 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 6 -> 2
+ROUTE chunk 47 play 115 of 235 ticks, stopped '', total tries 55792 at 2242/s, clicks 71 75
+COMMIT tick 115 | x 9630.5 y 498.3 vy -2.17 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 48 player 1 tps 240 p1 x 9630.5 y 498.3 vy -2.17 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 2 -> 0
+REJECTED on replay: 120/360 ticks '' killer 99999 x 9786.2 y 187.3
+FINER step 6 at tick 151
+FINER step 3 at tick 151
+MAP x 9586..9946 y 311..491 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO    ..X      ^    |
+| ^^^^^^       OOOO             ^    |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                          ^  |
+| ^^^^^^                         ####|
+| ^^^^^^                         ####|
+DEAD END chunk 48 step 3 tries 3545 at 2097/s | farthest 151 at x 9826.5 y 400.5 | hit8=200 hit99999=44 survived=252 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 9840.9 y 373.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 9585..9945 y 312..492 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO      X      ^    |
+| ^^^^^^       OOOO             ^    |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                          ^  |
+| ^^^^^^                         ####|
+| ^^^^^^                         ####|
+DEAD END chunk 48 step 1 tries 3163 at 2152/s | farthest 151 at x 9825.2 y 401.9 | hit8=24 hit99999=6 survived=1635
+ENTRIES
+REMEMBERED chunk 48 playing 65 ticks without the sim
+COMMIT tick 25 | x 9662.9 y 471.9 vy -7.02 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len -25 drifted 0
+SEARCH chunk 49 player 1 tps 240 p1 x 9662.9 y 471.9 vy -7.02 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 2 -> 0
+REJECTED on replay: 95/360 ticks '' killer 99999 x 9786.2 y 187.3
+FINER step 6 at tick 126
+MAP x 9586..9946 y 311..491 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO    ..X      ^    |
+| ^^^^^^       OOOO             ^    |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                          ^  |
+| ^^^^^^                         ####|
+| ^^^^^^                         ####|
+DEAD END chunk 49 step 6 tries 3452 at 2084/s | farthest 126 at x 9826.5 y 400.5 | hit8=154 hit99999=32 survived=190 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 9840.9 y 373.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+FINER step 2 at tick 126
+FINER step 1 at tick 126
+MAP x 9585..9945 y 312..492 | 1333@(10064.9,342.0) 36@(9749.9,390.0)
+|                                    |
+|                                    |
+|#####                               |
+|#####                               |
+|#####                               |
+|#####                               |
+|  ^                                 |
+|  ^                                 |
+|  ^           OOOO     .X      ^    |
+| ^^^^^^       OOOO             ^    |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^       OOOO       ^          |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                             |
+| ^^^^^^                          ^  |
+| ^^^^^^                         ####|
+| ^^^^^^                         ####|
+DEAD END chunk 49 step 1 tries 6779 at 2017/s | farthest 126 at x 9825.2 y 401.9 | hit8=96 hit99999=20 survived=1198
+ENTRIES
+FARTHEST chunk 47 trying 325 ticks, playing 180
+PRUNE clicks 9 -> 3
+ROUTE chunk 47 play 180 of 325 ticks, stopped '', total tries 83985 at 2026/s, clicks 72 96
+COMMIT tick 180 | x 9714.9 y 460.0 vy -10.71 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 145 drifted 0
+SEARCH chunk 48 player 1 tps 240 p1 x 9714.9 y 460.0 vy -10.71 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+FINER step 6 at tick 146
+PRUNE clicks 20 -> 6
+ROUTE chunk 48 play 180 of 360 ticks, stopped 'moving object', total tries 88755 at 1990/s, clicks 32 128 141 173
+COMMIT tick 181 | x 9949.8 y 392.5 vy 4.04 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 179 drifted 0
+COMMIT tick 59 | x 10026.3 y 368.8 vy -7.41 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 50 player 1 tps 240 p1 x 10026.3 y 368.8 vy -7.41 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+FARTHEST chunk 50 trying 301 ticks, playing 180
+PRUNE clicks 8 -> 4
+ROUTE chunk 50 play 180 of 301 ticks, stopped '', total tries 89485 at 1993/s, clicks 25 121 169
+COMMIT tick 181 | x 10261.2 y 420.1 vy 5.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 51 player 1 tps 240 p1 x 10261.2 y 420.1 vy 5.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 10176..10536 y 368..548 | 1022@(10409.9,390.0) 36@(10589.9,360.0)
+|      ^              ^         ^    |
+|      ^              ^         ^    |
+|      ^              ^         ^    |
+|      ^              ^         ^    |
+|      ^              ^         ^    |
+|      ^              ^         ^    |
+|      ^              ^         ^    |
+|      ^              ^..       ^    |
+|      ^              ^ .X      ^    |
+|      ^^             ^         ^    |
+|       ^               ^       ^    |
+|                       ^       ^    |
+|                               ^    |
+|                               ^    |
+|                     OOOO      ^    |
+|   ####              OOOO      ^    |
+|   ####           ^  OOOO      ^    |
+|   ####           ^  OOOO    ##^####|
+DEAD END chunk 51 step 12 tries 1134 at 1995/s | farthest 120 at x 10415.7 y 458.2 | hit3610=6 hit8=20 survived=100
+ENTRIES
+FARTHEST chunk 51 trying 786 ticks, playing 180
+PRUNE clicks 31 -> 19
+ROUTE chunk 51 play 180 of 786 ticks, stopped '', total tries 91956 at 2014/s, clicks 16 98
+COMMIT tick 181 | x 10496.2 y 330.0 vy 0.00 robot speed 0.9 ground 1 flip 1 mini 0 hold 1
+CARRY len 605 drifted 0
+COMMIT tick 181 | x 10731.1 y 367.1 vy 9.14 robot speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 424 drifted 0
+COMMIT tick 180 | x 10964.7 y 442.5 vy 7.88 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 244 drifted 0
+COMMIT tick 125 | x 11126.9 y 446.1 vy 10.24 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 55 player 1 tps 240 p1 x 11126.9 y 446.1 vy 10.24 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 11044..11404 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|#            ^^^^^               ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 55 step 12 tries 42 at 2014/s | farthest 121 at x 11284.0 y 402.6 | hit3610=4 survived=38 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+MAP x 11044..11404 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|#            ^^^^^               ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 55 step 4 tries 122 at 2017/s | farthest 121 at x 11284.0 y 402.6 | hit3610=4 survived=118 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+MAP x 11043..11403 y 316..496 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|                       ####       ^ |
+|             ^^^^^     ####       ^ |
+|#            ^^^^^                ^ |
+|#            ^^^^^      X^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+DEAD END chunk 55 step 1 tries 486 at 2027/s | farthest 121 at x 11282.7 y 405.6 | hit3610=4 survived=482
+ENTRIES
+SEARCH chunk 54 player 1 tps 240 p1 x 10964.7 y 442.5 vy 7.88 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 4 -> 2
+ROUTE chunk 54 play 126 of 246 ticks, stopped '', total tries 92606 at 2023/s, clicks 79 104
+REPRESS at chunk start, hold 1
+COMMIT tick 126 | x 11128.2 y 448.4 vy 10.04 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 55 player 1 tps 240 p1 x 11128.2 y 448.4 vy 10.04 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 11043..11403 y 316..496 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|                       ####       ^ |
+|             ^^^^^    .####       ^ |
+|#            ^^^^^     .          ^ |
+|#            ^^^^^     .X^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+DEAD END chunk 55 step 12 tries 62 at 2024/s | farthest 120 at x 11282.7 y 405.6 | hit3610=6 survived=56
+ENTRIES
+MAP x 11043..11403 y 316..496 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|                       ####       ^ |
+|             ^^^^^     ####       ^ |
+|#            ^^^^^                ^ |
+|#            ^^^^^     .X^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+DEAD END chunk 55 step 4 tries 180 at 2028/s | farthest 120 at x 11282.7 y 405.6 | hit3610=6 survived=174
+ENTRIES
+MAP x 11043..11403 y 316..496 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|                       ####       ^ |
+|             ^^^^^     ####       ^ |
+|#            ^^^^^                ^ |
+|#            ^^^^^      X^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+DEAD END chunk 55 step 1 tries 720 at 2043/s | farthest 120 at x 11282.7 y 405.6 | hit3610=6 survived=714
+ENTRIES
+MAP x 11044..11404 y 311..491 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|#            ^^^^^      ^        ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 54 step 12 tries 550 at 2046/s | farthest 246 at x 11284.0 y 401.0 | hit0=2 hit3610=60 hit8=44 survived=280 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+FARTHEST chunk 54 trying 246 ticks, playing 180
+PRUNE clicks 5 -> 3
+ROUTE chunk 54 play 126 of 246 ticks, stopped '', total tries 94254 at 2046/s, clicks 0 114
+REPRESS at chunk start, hold 1
+COMMIT tick 127 | x 11129.5 y 396.4 vy 11.79 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 55 player 1 tps 240 p1 x 11129.5 y 396.4 vy 11.79 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 11044..11404 y 310..490 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|                       ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|#            ^^^^^    ..^        ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 55 step 12 tries 104 at 2047/s | farthest 119 at x 11284.0 y 400.4 | hit3610=18 survived=78 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+MAP x 11043..11403 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####       ^ |
+|             ^^^^^                ^ |
+|#            ^^^^^                ^ |
+|#            ^^^^^     .X^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+DEAD END chunk 55 step 4 tries 389 at 2054/s | farthest 119 at x 11282.7 y 402.9 | hit3610=20 survived=334
+ENTRIES
+MAP x 11043..11403 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####       ^ |
+|             ^^^^^                ^ |
+|#            ^^^^^                ^ |
+|#            ^^^^^      X^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|#  OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|   OOOO      ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|             ^^^^^       ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+|                         ^        ^ |
+DEAD END chunk 55 step 1 tries 1228 at 2074/s | farthest 119 at x 11282.7 y 402.9 | hit3610=6 survived=840
+ENTRIES
+DEAD END chunk 54 step 12 tries 550 at 2071/s | farthest 0 at x 11282.7 y 402.9 |
+ENTRIES
+FINER step 2 at tick 246
+FINER step 1 at tick 246
+MAP x 11044..11404 y 310..490 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|#            ^^^^^      ^        ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 54 step 1 tries 5793 at 2150/s | farthest 246 at x 11284.0 y 400.5 | hit3610=201 hit8=56 survived=4472 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+SEARCH chunk 53 player 1 tps 240 p1 x 10731.1 y 367.1 vy 9.14 robot speed 0.9 ground 0 flip 1 mini 0 hold 0
+PRUNE clicks 11 -> 5
+PRUNE clicks 12 -> 6
+ROUTE chunk 53 play 180 of 360 ticks, stopped 'moving object', total tries 102732 at 2146/s, clicks 24 165 RELEASE+CLICK
+COMMIT tick 181 | x 10966.0 y 446.9 vy 8.08 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 11043.9 y 476.0 vy -3.56 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 55 player 1 tps 240 p1 x 11043.9 y 476.0 vy -3.56 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+ROUTE chunk 55 play 69 of 189 ticks, stopped '', total tries 102732 at 2146/s, clicks 0 53
+COMMIT tick 69 | x 11133.4 y 416.7 vy 11.21 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 56 player 1 tps 240 p1 x 11133.4 y 416.7 vy 11.21 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 11048..11408 y 315..495 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^    .####      ^  |
+|#            ^^^^^     .         ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 56 step 12 tries 62 at 2147/s | farthest 120 at x 11287.8 y 405.0 | hit3610=6 survived=56
+ENTRIES
+MAP x 11048..11408 y 315..495 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^     ####      ^  |
+|#            ^^^^^               ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 56 step 4 tries 180 at 2150/s | farthest 120 at x 11287.8 y 405.0 | hit3610=6 survived=174
+ENTRIES
+MAP x 11048..11408 y 315..495 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                                 ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^     ####      ^  |
+|#            ^^^^^               ^  |
+|#            ^^^^^      X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 56 step 1 tries 720 at 2164/s | farthest 120 at x 11287.8 y 405.0 | hit3610=6 survived=714
+ENTRIES
+MAP x 11048..11408 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|             ^^^^^     ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^    .          ^  |
+|#            ^^^^^    ..         ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 55 step 12 tries 298 at 2166/s | farthest 189 at x 11287.8 y 402.6 | hit0=22 hit3610=20 hit8=16 survived=194
+ENTRIES
+FARTHEST chunk 55 trying 189 ticks, playing 180
+PRUNE clicks 5 -> 3
+ROUTE chunk 55 play 69 of 189 ticks, stopped '', total tries 104020 at 2166/s, clicks 36 57
+REPRESS at chunk start, hold 1
+COMMIT tick 70 | x 11134.7 y 396.1 vy 11.79 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 56 player 1 tps 240 p1 x 11134.7 y 396.1 vy 11.79 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 11049..11409 y 310..490 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####     ^   |
+|                       ####     ^   |
+|                       ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^    .          ^  |
+|             ^^^^^    ..^        ^  |
+|             ^^^^^     .X        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 56 step 12 tries 54 at 2167/s | farthest 119 at x 11289.1 y 400.0 | hit3610=6 survived=48 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+MAP x 11049..11409 y 310..490 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####     ^   |
+|                       ####     ^   |
+|                       ####      ^  |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^     .X        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 56 step 4 tries 174 at 2170/s | farthest 119 at x 11289.1 y 400.0 | hit3610=6 survived=168 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+MAP x 11048..11408 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|                       ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^               ^  |
+|#            ^^^^^               ^  |
+|#            ^^^^^      X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 56 step 1 tries 714 at 2184/s | farthest 119 at x 11287.8 y 402.6 | hit3610=6 survived=708
+ENTRIES
+DEAD END chunk 55 step 12 tries 298 at 2181/s | farthest 0 at x 11287.8 y 402.6 |
+ENTRIES
+FINER step 2 at tick 189
+FINER step 1 at tick 190
+MAP x 11050..11410 y 310..490 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                      ####      ^   |
+|                      ####      ^   |
+|             ^^^^^    ####       ^  |
+|             ^^^^^    ####       ^  |
+|             ^^^^^               ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^     .X        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 55 step 1 tries 5961 at 2283/s | farthest 190 at x 11290.4 y 400.3 | hit0=72 hit3610=122 hit8=20 survived=4997 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+SEARCH chunk 54 player 1 tps 240 p1 x 10966.0 y 446.9 vy 8.08 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 4 -> 2
+MAP x 11048..11408 y 313..493 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                       ####      ^  |
+|                       ####      ^  |
+|             ^^^^^     ####         |
+|             ^^^^^     ####      ^  |
+|             ^^^^^    .          ^  |
+|#            ^^^^^    ..         ^  |
+|#            ^^^^^     .X        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|#  OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 54 step 12 tries 582 at 2277/s | farthest 249 at x 11287.8 y 402.6 | hit0=28 hit3610=10 hit8=40 survived=200
+ENTRIES
+FARTHEST chunk 54 trying 249 ticks, playing 180
+PRUNE clicks 7 -> 3
+FINER step 2 at tick 249
+FINER step 1 at tick 249
+MAP x 11050..11410 y 310..490 | 1333@(11099.9,384.0) 36@(11429.9,435.0)
+|                                    |
+|                                    |
+|                      ####      ^   |
+|                      ####      ^   |
+|             ^^^^^    ####       ^  |
+|             ^^^^^    ####       ^  |
+|             ^^^^^               ^  |
+|             ^^^^^      ^        ^  |
+|             ^^^^^     .X        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|   OOOO      ^^^^^      ^        ^  |
+|             ^^^^^      ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+|                        ^        ^  |
+DEAD END chunk 54 step 1 tries 5641 at 2370/s | farthest 250 at x 11290.4 y 400.3 | hit0=68 hit3610=145 hit8=46 survived=4788 | player box 30.0 x 30.0 mode 5 mini 0 killer 3610 | sim killer 3610 box x 11292.9 y 112.1 w 5.1 h 305.0 groups 0 moving 0
+ENTRIES
+PRUNE clicks 10 -> 6
+ROUTE chunk 53 play 180 of 360 ticks, stopped 'moving object', total tries 118282 at 2366/s, clicks 23 154 RELEASE+CLICK
+COMMIT tick 180 | x 10964.7 y 432.2 vy 6.14 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 180 drifted 0
+COMMIT tick 60 | x 11042.6 y 435.1 vy -5.50 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 55 player 1 tps 240 p1 x 11042.6 y 435.1 vy -5.50 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+REJECTED on replay: 112/360 ticks '' killer 1705 x 11187.9 y 450.2
+PRUNE clicks 17 -> 9
+ROUTE chunk 55 play 180 of 494 ticks, stopped 'moving object', total tries 118536 at 2364/s, clicks 65 RELEASE+CLICK 161
+COMMIT tick 180 | x 11276.2 y 480.0 vy 0.00 robot speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 314 drifted 0
+COMMIT tick 181 | x 11511.1 y 478.4 vy 0.94 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 133 drifted 0
+SEARCH chunk 57 player 1 tps 240 p1 x 11511.1 y 478.4 vy 0.94 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+FARTHEST chunk 57 trying 2406 ticks, playing 180
+ROUTE chunk 57 play 180 of 2406 ticks, stopped '', total tries 122963 at 2375/s, clicks 64 65 x2 CLICKS 161
+MISMATCH tick 152 x 11708.4 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 141 sim y 335.16 vy 3.56 st 2 | real y 335.16 vy 3.56 st 2 hold 1
+  t 142 sim y 336.00 vy 3.76 st 2 | real y 336.00 vy 3.76 st 2 hold 1
+  t 143 sim y 336.89 vy 3.95 st 2 | real y 336.89 vy 3.95 st 2 hold 1
+  t 144 sim y 337.82 vy 4.15 st 2 | real y 337.82 vy 4.15 st 2 hold 1
+  t 145 sim y 338.80 vy 4.34 st 2 | real y 338.80 vy 4.34 st 2 hold 1
+  t 146 sim y 339.82 vy 4.53 st 2 | real y 339.82 vy 4.53 st 2 hold 1
+  t 147 sim y 340.88 vy 4.73 st 2 | real y 340.88 vy 4.73 st 2 hold 1
+  t 148 sim y 341.99 vy 4.92 st 2 | real y 341.99 vy 4.92 st 2 hold 1
+  t 149 sim y 343.14 vy 5.12 st 2 | real y 343.14 vy 5.12 st 2 hold 1
+  t 150 sim y 344.34 vy 5.31 st 2 | real y 344.34 vy 5.31 st 2 hold 1
+  t 151 sim y 345.00 vy 0.00 st 3 | real y 345.00 vy 0.00 st 3 hold 1
+  t 152 sim y 345.00 vy 0.00 st 3 | real y 343.74 vy -5.59 st 2 hold 1
+  t 153 sim y 345.00 vy 0.00 st 3 | real y 342.48 vy -5.59 st 2 hold 1
+  t 154 sim y 345.00 vy 0.00 st 3 | real y 341.23 vy -5.59 st 2 hold 1
+  t 155 sim y 345.00 vy 0.00 st 3 | real y 339.97 vy -5.59 st 2 hold 1
+  t 156 sim y 345.00 vy 0.00 st 3 | real y 338.71 vy -5.59 st 2 hold 1
+  t 157 sim y 345.00 vy 0.00 st 3 | real y 337.45 vy -5.59 st 2 hold 1
+  t 158 sim y 345.00 vy 0.00 st 3 | real y 336.20 vy -5.59 st 2 hold 1
+  t 159 sim y 345.00 vy 0.00 st 3 | real y 334.94 vy -5.59 st 2 hold 1
+  t 160 sim y 345.00 vy 0.00 st 3 | real y 333.68 vy -5.59 st 2 hold 1
+COMMIT tick 180 | x 11744.7 y 316.8 vy -1.90 robot speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len -180 drifted 1
+SEARCH chunk 58 player 1 tps 240 p1 x 11744.7 y 316.8 vy -1.90 robot speed 0.9 ground 0 flip 1 mini 0 hold 0
+MAP x 11576..11936 y 270..450 | 1330@(11992.9,435.0) 1330@(12067.9,405.0) 1022@(11603.9,396.0) 1022@(11887.4,390.5)
+|  ^              ^^^^^              |
+|                 ^^^^^              |
+|                 ^^^^^              |
+|                 ^^^^^              |
+|OOOO                         OOOO   |
+|OOOO                         OOOO   |
+|OOOO     ##########          OOOO   |
+|OOOO     ##########      ^   OOOO   |
+|         ##########     X^          |
+|         ##########    .            |
+|                       .        ^   |
+|                                ^   |
+|                                    |
+|                                    |
+|    ^  ^  ^  ^                      |
+|    ^  ^  ^  ^                      |
+|                     #######        |
+|                     #######        |
+DEAD END chunk 58 step 12 tries 18 at 2375/s | farthest 55 at x 11816.1 y 360.5 | hit8=4 survived=14 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 11832.0 y 369.1 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 11576..11936 y 270..450 | 1330@(11992.9,435.0) 1330@(12067.9,405.0) 1022@(11603.9,396.0) 1022@(11887.4,390.5)
+|  ^              ^^^^^              |
+|                 ^^^^^              |
+|                 ^^^^^              |
+|                 ^^^^^              |
+|OOOO                         OOOO   |
+|OOOO                         OOOO   |
+|OOOO     ##########          OOOO   |
+|OOOO     ##########      ^   OOOO   |
+|         ##########     X^          |
+|         ##########    .            |
+|                                ^   |
+|                                ^   |
+|                                    |
+|                                    |
+|    ^  ^  ^  ^                      |
+|    ^  ^  ^  ^                      |
+|                     #######        |
+|                     #######        |
+DEAD END chunk 58 step 4 tries 54 at 2376/s | farthest 55 at x 11816.1 y 360.5 | hit8=4 survived=50 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 11832.0 y 369.1 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 11575..11935 y 269..449 | 1330@(11992.9,435.0) 1330@(12067.9,405.0) 1022@(11603.9,396.0) 1022@(11887.4,390.5)
+|  ^              ^^^^^              |
+|                 ^^^^^              |
+|                 ^^^^^              |
+|                 ^^^^^              |
+| OOOO                        OOOO   |
+| OOOO    ##########          OOOO   |
+| OOOO    ##########      ^   OOOO   |
+| OOOO    ##########      ^   OOOO   |
+|         ##########     X           |
+|                                ^   |
+|                                ^   |
+|                                    |
+|                                    |
+|                                    |
+|    ^  ^  ^  ^                      |
+|    ^  ^  ^  ^                      |
+|                     #######        |
+|                     #######        |
+DEAD END chunk 58 step 1 tries 222 at 2380/s | farthest 55 at x 11814.8 y 358.5 | hit8=4 survived=218
+ENTRIES
+SOFT wall chunk 57 tick 2202: grouped or moving, walking up to look
+SEARCH chunk 57 player 1 tps 240 p1 x 11511.1 y 478.4 vy 0.94 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+ROUTE chunk 57 play 180 of 2205 ticks, stopped '', total tries 128498 at 2376/s, clicks 48 61 x2 CLICKS 157
+REPRESS at chunk start, hold 1
+MISMATCH tick 138 x 11690.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 127 sim y 339.34 vy 1.62 st 2 | real y 339.34 vy 1.62 st 2 hold 1
+  t 128 sim y 339.75 vy 1.82 st 2 | real y 339.75 vy 1.82 st 2 hold 1
+  t 129 sim y 340.20 vy 2.01 st 2 | real y 340.20 vy 2.01 st 2 hold 1
+  t 130 sim y 340.70 vy 2.21 st 2 | real y 340.70 vy 2.21 st 2 hold 1
+  t 131 sim y 341.24 vy 2.40 st 2 | real y 341.24 vy 2.40 st 2 hold 1
+  t 132 sim y 341.82 vy 2.59 st 2 | real y 341.82 vy 2.59 st 2 hold 1
+  t 133 sim y 342.45 vy 2.79 st 2 | real y 342.45 vy 2.79 st 2 hold 1
+  t 134 sim y 343.12 vy 2.98 st 2 | real y 343.12 vy 2.98 st 2 hold 1
+  t 135 sim y 343.83 vy 3.18 st 2 | real y 343.83 vy 3.18 st 2 hold 1
+  t 136 sim y 344.59 vy 3.37 st 2 | real y 344.59 vy 3.37 st 2 hold 1
+  t 137 sim y 345.00 vy 0.00 st 3 | real y 345.00 vy 0.00 st 3 hold 1
+  t 138 sim y 345.00 vy 0.00 st 3 | real y 343.74 vy -5.59 st 2 hold 1
+  t 139 sim y 345.00 vy 0.00 st 3 | real y 342.48 vy -5.59 st 2 hold 1
+  t 140 sim y 345.00 vy 0.00 st 3 | real y 341.23 vy -5.59 st 2 hold 1
+  t 141 sim y 345.00 vy 0.00 st 3 | real y 339.97 vy -5.59 st 2 hold 1
+  t 142 sim y 345.00 vy 0.00 st 3 | real y 338.71 vy -5.59 st 2 hold 1
+  t 143 sim y 345.00 vy 0.00 st 3 | real y 337.45 vy -5.59 st 2 hold 1
+  t 144 sim y 345.00 vy 0.00 st 3 | real y 336.20 vy -5.59 st 2 hold 1
+  t 145 sim y 345.00 vy 0.00 st 3 | real y 334.94 vy -5.59 st 2 hold 1
+  t 146 sim y 345.00 vy 0.00 st 3 | real y 333.68 vy -5.59 st 2 hold 1
+DIED tick 155 player 1 killer id 8 | x 11712.2 y 322.4 vy -5.59 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy -5.59
+KILLER at x 11714.9 y 302.0 groups 0 moving 0
+MAP x 11472..11832 y 232..412 | 1330@(11992.9,435.0) 1022@(11603.9,396.0) 1022@(11887.4,390.5) 36@(11429.9,435.0)
+|    ^  ^   OOOO                     |
+| ^  ^  ^   OOOO                     |
+|           OOOO    ##########       |
+|       ^   OOOO    ##########      ^|
+|       ^      .    ##########      ^|
+|       ^      ..   ##########       |
+|       ^       ...   .........      |
+|       ^         .....       ..     |
+|       ^                X     ..    |
+|       ^                       .....|
+|       ^      ^  ^  ^  ^            |
+|       ^      ^  ^  ^  ^            |
+|       ^                       #####|
+|       ^                       #####|
+|       ^                       #####|
+|       ^                       #####|
+|       ^                            |
+|       ^                            |
+BANNED entry x 14372.8 y 412.4
+ROUTE chunk 57 play 180 of 2472 ticks, stopped '', total tries 130386 at 2345/s, clicks 48 60 72 73 x2 CLICKS 121
+REPRESS at chunk start, hold 1
+COMMIT tick 181 | x 11746.0 y 345.0 vy 0.00 robot speed 0.9 ground 1 flip 1 mini 0 hold 0
+CARRY len 2291 drifted 0
+COMMIT tick 181 | x 11980.9 y 435.0 vy 0.00 robot speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 2110 drifted 0
+COMMIT tick 181 | x 12215.8 y 304.5 vy 1.04 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 1929 drifted 0
+MISMATCH tick 138 x 12394.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 127 sim y 444.43 vy -3.18 st 0 | real y 444.43 vy -3.18 st 0 hold 1
+  t 128 sim y 443.67 vy -3.37 st 0 | real y 443.67 vy -3.37 st 0 hold 1
+  t 129 sim y 442.87 vy -3.56 st 0 | real y 442.87 vy -3.56 st 0 hold 1
+  t 130 sim y 442.02 vy -3.76 st 0 | real y 442.02 vy -3.76 st 0 hold 1
+  t 131 sim y 441.13 vy -3.95 st 0 | real y 441.13 vy -3.95 st 0 hold 1
+  t 132 sim y 440.20 vy -4.15 st 0 | real y 440.20 vy -4.15 st 0 hold 1
+  t 133 sim y 439.22 vy -4.34 st 0 | real y 439.22 vy -4.34 st 0 hold 1
+  t 134 sim y 438.20 vy -4.53 st 0 | real y 438.20 vy -4.53 st 0 hold 1
+  t 135 sim y 437.14 vy -4.73 st 0 | real y 437.14 vy -4.73 st 0 hold 1
+  t 136 sim y 436.03 vy -4.92 st 0 | real y 436.03 vy -4.92 st 0 hold 1
+  t 137 sim y 435.00 vy 0.00 st 1 | real y 435.00 vy 0.00 st 1 hold 1
+  t 138 sim y 435.00 vy 0.00 st 1 | real y 436.26 vy 5.59 st 0 hold 1
+  t 139 sim y 435.00 vy 0.00 st 1 | real y 437.52 vy 5.59 st 0 hold 1
+  t 140 sim y 435.00 vy 0.00 st 1 | real y 438.77 vy 5.59 st 0 hold 1
+  t 141 sim y 435.00 vy 0.00 st 1 | real y 440.03 vy 5.59 st 0 hold 1
+  t 142 sim y 435.00 vy 0.00 st 1 | real y 441.29 vy 5.59 st 0 hold 1
+  t 143 sim y 435.00 vy 0.00 st 1 | real y 442.55 vy 5.59 st 0 hold 1
+  t 144 sim y 435.00 vy 0.00 st 1 | real y 443.80 vy 5.59 st 0 hold 1
+  t 145 sim y 435.00 vy 0.00 st 1 | real y 445.06 vy 5.59 st 0 hold 1
+  t 146 sim y 435.00 vy 0.00 st 1 | real y 446.32 vy 5.59 st 0 hold 1
+DIED tick 153 player 1 killer id 8 | x 12414.4 y 454.7 vy 4.81 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+  before death: wave 0 ground 0 vy 4.81
+KILLER at x 12404.9 y 475.0 groups 0 moving 0
+MAP x 12174..12534 y 365..545 | 1022@(12142.9,375.0) 1022@(12284.9,384.0) 36@(12622.4,442.5)
+|                               ^    |
+|                               ^    |
+|                                    |
+|                                   .|
+|                                  ..|
+|                                 .. |
+|             ^  ^  ^  ^         ..  |
+|             ^  ^  ^  ^        ..   |
+|                        X     ..    |
+|                .....        ..     |
+|               ..   ..........      |
+|              .                     |
+|             . #############        |
+|^           .. #############        |
+|^        OOOO  #############        |
+|###      OOOO  #############        |
+|###      OOOO                  ^  ^ |
+|###      OOOO                  ^  ^ |
+SEARCH chunk 60 player 1 tps 240 p1 x 12215.8 y 304.5 vy 1.04 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+FARTHEST chunk 60 trying 1241 ticks, playing 180
+PRUNE clicks 36 -> 28
+ROUTE chunk 60 play 180 of 1241 ticks, stopped '', total tries 132950 at 2356/s, clicks 36 48 68 69 73 177
+REPRESS at chunk start, hold 1
+COMMIT tick 180 | x 12449.4 y 438.8 vy 5.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 1061 drifted 0
+COMMIT tick 181 | x 12684.3 y 486.8 vy 1.14 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 880 drifted 0
+MISMATCH tick 48 x 12746.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 37 sim y 465.57 vy -6.04 st 0 | real y 465.57 vy -6.04 st 0 hold 1
+  t 38 sim y 464.16 vy -6.23 st 0 | real y 464.16 vy -6.23 st 0 hold 1
+  t 39 sim y 462.72 vy -6.43 st 0 | real y 462.72 vy -6.43 st 0 hold 1
+  t 40 sim y 461.23 vy -6.62 st 0 | real y 461.23 vy -6.62 st 0 hold 1
+  t 41 sim y 459.69 vy -6.82 st 0 | real y 459.69 vy -6.82 st 0 hold 1
+  t 42 sim y 458.12 vy -7.01 st 0 | real y 458.12 vy -7.01 st 0 hold 1
+  t 43 sim y 456.50 vy -7.20 st 0 | real y 456.50 vy -7.20 st 0 hold 1
+  t 44 sim y 454.83 vy -7.40 st 0 | real y 454.83 vy -7.40 st 0 hold 1
+  t 45 sim y 453.12 vy -7.59 st 0 | real y 453.12 vy -7.59 st 0 hold 1
+  t 46 sim y 451.37 vy -7.79 st 0 | real y 451.37 vy -7.79 st 0 hold 1
+  t 47 sim y 450.00 vy 0.00 st 1 | real y 450.00 vy 0.00 st 1 hold 1
+  t 48 sim y 450.00 vy 0.00 st 1 | real y 451.26 vy 5.59 st 0 hold 1
+  t 49 sim y 450.00 vy 0.00 st 1 | real y 452.52 vy 5.59 st 0 hold 1
+  t 50 sim y 450.00 vy 0.00 st 1 | real y 453.77 vy 5.59 st 0 hold 0
+  t 51 sim y 450.00 vy 0.00 st 1 | real y 454.99 vy 5.40 st 0 hold 0
+  t 52 sim y 450.00 vy 0.00 st 1 | real y 456.16 vy 5.20 st 0 hold 0
+  t 53 sim y 450.00 vy 0.00 st 1 | real y 457.28 vy 5.01 st 0 hold 0
+  t 54 sim y 450.00 vy 0.00 st 1 | real y 458.37 vy 4.81 st 0 hold 0
+DIED tick 55 player 1 killer id 8 | x 12755.7 y 459.4 vy 4.62 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+  before death: wave 0 ground 0 vy 4.62
+KILLER at x 12764.9 y 480.0 groups 0 moving 0
+MAP x 12516..12876 y 369..549 | 1022@(12914.9,480.0) 36@(12622.4,442.5)
+|                                    |
+|                                    |
+|                       #######      |
+|                       #######   ...|
+|                       ####### ...  |
+|           ^           #######..    |
+|           ^    ....    ^    ..     |
+|                    ..  ^   ..      |
+|                     .. X  ..      ^|
+|        OOOO          ......       ^|
+|        OOOO                        |
+|      ^ OOOO           ####         |
+|      ^ OOOO           ####         |
+|                       ####         |
+|                       #### ^^^^^   |
+|                            ^^^^^   |
+|                            ^^^^^   |
+|^              ^  ^         ^^^^^   |
+SEARCH chunk 62 player 1 tps 240 p1 x 12684.3 y 486.8 vy 1.14 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+FARTHEST chunk 62 trying 1502 ticks, playing 180
+PRUNE clicks 43 -> 35
+ORB CUT chunk 62 orb at tick 152: play 144 instead of 180
+ROUTE chunk 62 play 144 of 1502 ticks, stopped '', total tries 137280 at 2375/s, clicks 36 72 108 132
+REPRESS at chunk start, hold 1
+COMMIT tick 145 | x 12872.5 y 511.1 vy -1.59 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 1357 drifted 0
+COMMIT tick 181 | x 13107.4 y 437.4 vy 1.94 robot speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 1176 drifted 0
+COMMIT tick 180 | x 13341.0 y 459.8 vy -5.59 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 996 drifted 0
+COMMIT tick 182 | x 13577.3 y 446.3 vy -9.77 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 814 drifted 0
+COMMIT tick 181 | x 13812.2 y 399.0 vy 3.65 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 633 drifted 0
+COMMIT tick 180 | x 14045.8 y 264.2 vy 1.62 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 453 drifted 0
+COMMIT tick 182 | x 14282.0 y 497.7 vy 5.40 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 271 drifted 0
+COMMIT tick 151 | x 14478.0 y 227.0 vy -15.00 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 70 player 1 tps 240 p1 x 14478.0 y 227.0 vy -15.00 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 14254..14614 y 96..276 |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                     .      ^      |
+|^                     .      ^      |
+|^                     ..     ^      |
+|^                      .     ^      |
+|^                      .X    ^      |
+|^                            ^      |
+|^                     ^      ^      |
+|^                     ^             |
+|^                                   |
+|^                                   |
+|^                                   |
+|^                                   |
+|                                    |
+|                                    |
+DEAD END chunk 70 step 12 tries 8 at 2375/s | farthest 12 at x 14493.5 y 186.5 | hit8=6 survived=2 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 14473.6 y 159.0 w 6.0 h 12.0 groups 1 moving 1
+ENTRIES
+MAP x 14252..14612 y 100..280 |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                     .     ^      |
+| ^                     .X    ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                    ^      ^      |
+| ^                    ^             |
+| ^                                  |
+| ^                                  |
+| ^                                  |
+| ^                                  |
+|                                    |
+DEAD END chunk 70 step 4 tries 14 at 2375/s | farthest 12 at x 14492.2 y 189.9 | hit8=4 survived=10
+ENTRIES
+SEARCH chunk 69 player 1 tps 240 p1 x 14282.0 y 497.7 vy 5.40 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+REJECTED on replay: 163/360 ticks '' killer 8 x 14493.5 y 186.5
+MAP x 14254..14614 y 96..276 |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                      .     ^      |
+|^                      .     ^      |
+|^                      .X    ^      |
+|^                            ^      |
+|^ ^                          ^      |
+|^ ^                                 |
+|^                                   |
+|^                                   |
+|^                                   |
+|^                                   |
+|                                    |
+|                                    |
+DEAD END chunk 69 step 12 tries 54 at 2373/s | farthest 163 at x 14493.5 y 186.5 | hit8=4 survived=50 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 14277.6 y 159.0 w 6.0 h 12.0 groups 1 moving 1
+ENTRIES
+MAP x 14254..14614 y 96..276 |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                      .     ^      |
+|^                      .X    ^      |
+|^                            ^      |
+|^ ^                          ^      |
+|^ ^                                 |
+|^                                   |
+|^                                   |
+|^                                   |
+|^                                   |
+|                                    |
+|                                    |
+DEAD END chunk 69 step 4 tries 162 at 2375/s | farthest 163 at x 14493.5 y 186.5 | hit8=4 survived=158 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 14277.6 y 159.0 w 6.0 h 12.0 groups 1 moving 1
+ENTRIES
+MAP x 14252..14612 y 100..280 |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                      X    ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^^                          ^      |
+| ^^                                 |
+| ^                                  |
+| ^                                  |
+| ^                                  |
+| ^                                  |
+|                                    |
+DEAD END chunk 69 step 1 tries 654 at 2386/s | farthest 163 at x 14492.2 y 189.9 | hit8=4 survived=650
+ENTRIES
+REMEMBERED chunk 69 playing 84 ticks without the sim
+COMMIT tick 37 | x 14330.0 y 511.9 vy -1.78 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len -37 drifted 0
+SEARCH chunk 70 player 1 tps 240 p1 x 14330.0 y 511.9 vy -1.78 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+REJECTED on replay: 126/360 ticks '' killer 8 x 14493.5 y 186.5
+MAP x 14254..14614 y 96..276 |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                      .     ^      |
+|^                      .     ^      |
+|^                      .X    ^      |
+|^                            ^      |
+|^      ^                     ^      |
+|^      ^                            |
+|^                                   |
+|^                                   |
+|^                                   |
+|^                                   |
+|                                    |
+|                                    |
+DEAD END chunk 70 step 12 tries 42 at 2386/s | farthest 126 at x 14493.5 y 186.5 | hit8=4 survived=38 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 14325.6 y 159.0 w 6.0 h 12.0 groups 1 moving 1
+ENTRIES
+MAP x 14254..14614 y 96..276 |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                            ^      |
+|^                      .X    ^      |
+|^                            ^      |
+|^      ^                     ^      |
+|^      ^                            |
+|^                                   |
+|^                                   |
+|^                                   |
+|^                                   |
+|                                    |
+|                                    |
+DEAD END chunk 70 step 4 tries 126 at 2388/s | farthest 126 at x 14493.5 y 186.5 | hit8=4 survived=122 | player box 30.0 x 30.0 mode 5 mini 0 killer 8 | sim killer 8 box x 14325.6 y 159.0 w 6.0 h 12.0 groups 1 moving 1
+ENTRIES
+MAP x 14252..14612 y 100..280 |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^                      X    ^      |
+| ^                           ^      |
+| ^                           ^      |
+| ^     ^                     ^      |
+| ^     ^                            |
+| ^                                  |
+| ^                                  |
+| ^                                  |
+| ^                                  |
+|                                    |
+DEAD END chunk 70 step 1 tries 506 at 2396/s | farthest 126 at x 14492.2 y 189.9 | hit8=4 survived=502
+ENTRIES
+SEARCH chunk 68 player 1 tps 240 p1 x 14045.8 y 264.2 vy 1.62 robot speed 0.9 ground 0 flip 1 mini 0 hold 1
+FARTHEST chunk 68 trying 1166 ticks, playing 180
+PRUNE clicks 33 -> 29
+ROUTE chunk 68 play 180 of 1166 ticks, stopped '', total tries 140399 at 2400/s, clicks 24 74 170
+REPRESS at chunk start, hold 1
+COMMIT tick 180 | x 14279.4 y 465.0 vy 0.00 robot speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 986 drifted 0
+COMMIT tick 180 | x 14513.0 y 511.3 vy 7.71 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 806 drifted 0
+COMMIT tick 180 | x 14746.6 y 467.2 vy -2.95 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 626 drifted 0
+COMMIT tick 181 | x 14981.5 y 421.3 vy -10.52 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 445 drifted 0
+MISMATCH tick 84 x 15090.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 73 sim y 352.50 vy 2.79 st 2 | real y 352.50 vy 2.79 st 2 hold 1
+  t 74 sim y 353.17 vy 2.98 st 2 | real y 353.17 vy 2.98 st 2 hold 1
+  t 75 sim y 353.89 vy 3.18 st 2 | real y 353.89 vy 3.18 st 2 hold 1
+  t 76 sim y 354.65 vy 3.37 st 2 | real y 354.65 vy 3.37 st 2 hold 1
+  t 77 sim y 355.45 vy 3.56 st 2 | real y 355.45 vy 3.56 st 2 hold 1
+  t 78 sim y 356.29 vy 3.76 st 2 | real y 356.29 vy 3.76 st 2 hold 1
+  t 79 sim y 357.18 vy 3.95 st 2 | real y 357.18 vy 3.95 st 2 hold 1
+  t 80 sim y 358.12 vy 4.15 st 2 | real y 358.12 vy 4.15 st 2 hold 1
+  t 81 sim y 359.09 vy 4.34 st 2 | real y 359.09 vy 4.34 st 2 hold 1
+  t 82 sim y 360.11 vy 4.53 st 2 | real y 360.11 vy 4.53 st 2 hold 1
+  t 83 sim y 361.18 vy 4.73 st 2 | real y 361.18 vy 4.73 st 2 hold 1
+  t 84 sim y 362.28 vy 4.92 st 2 | real y 362.28 vy 2.46 st 0 hold 1
+  t 85 sim y 363.44 vy 5.12 st 2 | real y 362.79 vy 2.27 st 0 hold 1
+  t 86 sim y 364.63 vy 5.31 st 2 | real y 363.26 vy 2.07 st 0 hold 1
+  t 87 sim y 365.87 vy 5.50 st 2 | real y 363.68 vy 1.88 st 0 hold 1
+  t 88 sim y 367.15 vy 5.70 st 2 | real y 364.06 vy 1.68 st 0 hold 1
+  t 89 sim y 368.48 vy 5.89 st 2 | real y 364.40 vy 1.49 st 0 hold 1
+  t 90 sim y 369.85 vy 6.09 st 2 | real y 364.69 vy 1.30 st 0 hold 1
+  t 91 sim y 371.26 vy 6.28 st 2 | real y 364.94 vy 1.10 st 0 hold 1
+  t 92 sim y 372.72 vy 6.47 st 2 | real y 365.14 vy 0.91 st 0 hold 1
+COMMIT tick 180 | x 15150.3 y 306.7 vy -0.54 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len -180 drifted 1
+SEARCH chunk 73 player 1 tps 240 p1 x 15150.3 y 306.7 vy -0.54 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 14883..15243 y 204..384 | 1022@(14977.4,435.0)
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                   /X/////      |
+|   ^                   ///////      |
+|   ^                   ///////      |
+|   ^                  #^//^//^##    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+DEAD END chunk 73 step 12 tries 6 at 2400/s | farthest 21 at x 15123.0 y 294.1 | hit39=4 survived=2 | player box 30.0 x 30.0 mode 5 mini 0 killer 39 | sim killer 39 box x 15116.9 y 273.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+MAP x 14883..15243 y 204..384 | 1022@(14977.4,435.0)
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                   /X/////      |
+|   ^                   ///////      |
+|   ^                   ///////      |
+|   ^                  #^//^//^##    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+DEAD END chunk 73 step 4 tries 22 at 2400/s | farthest 21 at x 15123.0 y 294.1 | hit39=4 survived=18 | player box 30.0 x 30.0 mode 5 mini 0 killer 39 | sim killer 39 box x 15116.9 y 273.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+SEARCH chunk 72 player 1 tps 240 p1 x 14981.5 y 421.3 vy -10.52 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 5 -> 3
+ROUTE chunk 72 play 180 of 360 ticks, stopped '', total tries 140427 at 2398/s, clicks 1 97 133
+MISMATCH tick 84 x 15090.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 73 sim y 352.50 vy 2.79 st 2 | real y 352.50 vy 2.79 st 2 hold 1
+  t 74 sim y 353.17 vy 2.98 st 2 | real y 353.17 vy 2.98 st 2 hold 1
+  t 75 sim y 353.89 vy 3.18 st 2 | real y 353.89 vy 3.18 st 2 hold 1
+  t 76 sim y 354.65 vy 3.37 st 2 | real y 354.65 vy 3.37 st 2 hold 1
+  t 77 sim y 355.45 vy 3.56 st 2 | real y 355.45 vy 3.56 st 2 hold 1
+  t 78 sim y 356.29 vy 3.76 st 2 | real y 356.29 vy 3.76 st 2 hold 1
+  t 79 sim y 357.18 vy 3.95 st 2 | real y 357.18 vy 3.95 st 2 hold 1
+  t 80 sim y 358.12 vy 4.15 st 2 | real y 358.12 vy 4.15 st 2 hold 1
+  t 81 sim y 359.09 vy 4.34 st 2 | real y 359.09 vy 4.34 st 2 hold 1
+  t 82 sim y 360.11 vy 4.53 st 2 | real y 360.11 vy 4.53 st 2 hold 1
+  t 83 sim y 361.18 vy 4.73 st 2 | real y 361.18 vy 4.73 st 2 hold 1
+  t 84 sim y 362.28 vy 4.92 st 2 | real y 362.28 vy 2.46 st 0 hold 1
+  t 85 sim y 363.44 vy 5.12 st 2 | real y 362.79 vy 2.27 st 0 hold 1
+  t 86 sim y 364.63 vy 5.31 st 2 | real y 363.26 vy 2.07 st 0 hold 1
+  t 87 sim y 365.87 vy 5.50 st 2 | real y 363.68 vy 1.88 st 0 hold 1
+  t 88 sim y 367.15 vy 5.70 st 2 | real y 364.06 vy 1.68 st 0 hold 1
+  t 89 sim y 368.48 vy 5.89 st 2 | real y 364.40 vy 1.49 st 0 hold 1
+  t 90 sim y 369.85 vy 6.09 st 2 | real y 364.69 vy 1.30 st 0 hold 1
+  t 91 sim y 371.26 vy 6.28 st 2 | real y 364.94 vy 1.10 st 0 hold 1
+  t 92 sim y 372.72 vy 6.47 st 2 | real y 365.14 vy 0.91 st 0 hold 1
+COMMIT tick 180 | x 15150.3 y 306.7 vy -0.54 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len -180 drifted 1
+SEARCH chunk 73 player 1 tps 240 p1 x 15150.3 y 306.7 vy -0.54 robot speed 0.9 ground 0 flip 0 mini 0 hold 1
+MAP x 14883..15243 y 204..384 | 1022@(14977.4,435.0)
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                   /X/////      |
+|   ^                   ///////      |
+|   ^                   ///////      |
+|   ^                  #^//^//^##    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+DEAD END chunk 73 step 12 tries 6 at 2398/s | farthest 21 at x 15123.0 y 294.1 | hit39=4 survived=2 | player box 30.0 x 30.0 mode 5 mini 0 killer 39 | sim killer 39 box x 15116.9 y 273.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+MAP x 14883..15243 y 204..384 | 1022@(14977.4,435.0)
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                   /X/////      |
+|   ^                   ///////      |
+|   ^                   ///////      |
+|   ^                  #^//^//^##    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+DEAD END chunk 73 step 4 tries 22 at 2398/s | farthest 21 at x 15123.0 y 294.1 | hit39=4 survived=18 | player box 30.0 x 30.0 mode 5 mini 0 killer 39 | sim killer 39 box x 15116.9 y 273.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+FARTHEST chunk 72 trying 397 ticks, playing 180
+PRUNE clicks 14 -> 4
+ROUTE chunk 72 play 180 of 397 ticks, stopped '', total tries 141260 at 2404/s, clicks 0 88 89 121
+MISMATCH tick 84 x 15090.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 73 sim y 355.58 vy 2.98 st 2 | real y 355.58 vy 2.98 st 2 hold 1
+  t 74 sim y 356.30 vy 3.18 st 2 | real y 356.30 vy 3.18 st 2 hold 1
+  t 75 sim y 357.06 vy 3.37 st 2 | real y 357.06 vy 3.37 st 2 hold 1
+  t 76 sim y 357.86 vy 3.56 st 2 | real y 357.86 vy 3.56 st 2 hold 1
+  t 77 sim y 358.71 vy 3.76 st 2 | real y 358.71 vy 3.76 st 2 hold 1
+  t 78 sim y 359.59 vy 3.95 st 2 | real y 359.59 vy 3.95 st 2 hold 1
+  t 79 sim y 360.53 vy 4.15 st 2 | real y 360.53 vy 4.15 st 2 hold 1
+  t 80 sim y 361.50 vy 4.34 st 2 | real y 361.50 vy 4.34 st 2 hold 1
+  t 81 sim y 362.52 vy 4.53 st 2 | real y 362.52 vy 4.53 st 2 hold 1
+  t 82 sim y 363.59 vy 4.73 st 2 | real y 363.59 vy 4.73 st 2 hold 1
+  t 83 sim y 364.70 vy 4.92 st 2 | real y 364.70 vy 4.92 st 2 hold 1
+  t 84 sim y 365.85 vy 5.12 st 2 | real y 365.85 vy 2.56 st 0 hold 1
+  t 85 sim y 367.04 vy 5.31 st 2 | real y 366.38 vy 2.36 st 0 hold 1
+  t 86 sim y 368.28 vy 5.50 st 2 | real y 366.87 vy 2.17 st 0 hold 1
+  t 87 sim y 369.56 vy 5.70 st 2 | real y 367.31 vy 1.98 st 0 hold 1
+  t 88 sim y 370.89 vy 5.89 st 2 | real y 367.71 vy 1.78 st 0 hold 0
+  t 89 sim y 372.26 vy 6.09 st 2 | real y 368.07 vy 1.59 st 0 hold 1
+  t 90 sim y 373.67 vy 6.28 st 2 | real y 368.38 vy 1.39 st 0 hold 1
+  t 91 sim y 375.00 vy 0.00 st 3 | real y 368.65 vy 1.20 st 0 hold 1
+  t 92 sim y 373.74 vy -5.59 st 2 | real y 368.88 vy 1.01 st 0 hold 1
+COMMIT tick 180 | x 15150.3 y 306.9 vy -0.15 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len -180 drifted 1
+SEARCH chunk 73 player 1 tps 240 p1 x 15150.3 y 306.9 vy -0.15 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+MAP x 14880..15240 y 204..384 | 1022@(14977.4,435.0)
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                   /X/////      |
+|   ^                   ///////      |
+|   ^                   ///////      |
+|   ^                  #^//^//^##    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+DEAD END chunk 73 step 12 tries 6 at 2404/s | farthest 23 at x 15120.4 y 294.1 | hit39=4 survived=2 | player box 30.0 x 30.0 mode 5 mini 0 killer 39 | sim killer 39 box x 15116.9 y 273.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+MAP x 14880..15240 y 204..384 | 1022@(14977.4,435.0)
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+|   ^                   /X/////      |
+|   ^                   ///////      |
+|   ^                   ///////      |
+|   ^                  #^//^//^##    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                  ##########    |
+|   ^                                |
+|   ^                                |
+|   ^                                |
+DEAD END chunk 73 step 4 tries 22 at 2404/s | farthest 23 at x 15120.4 y 294.1 | hit39=4 survived=18 | player box 30.0 x 30.0 mode 5 mini 0 killer 39 | sim killer 39 box x 15116.9 y 273.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+FINER step 6 at tick 489
+FINER step 3 at tick 489
+FINER step 1 at tick 489
+MAP x 15385..15745 y 929..1109 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        X           |
+|                       .            |
+|                       .            |
+|                       .            |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 72 step 1 tries 8000 at 2508/s | farthest 496 at x 15625.3 y 1019.2 | hit0=16 hit99998=217 survived=7538 | player box 30.0 x 30.0 mode 5 mini 0 killer 99998
+ENTRIES
+SEARCH chunk 71 player 1 tps 240 p1 x 14746.6 y 467.2 vy -2.95 robot speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 9 -> 5
+ORB CUT chunk 71 orb at tick 155: play 147 instead of 180
+ROUTE chunk 71 play 147 of 360 ticks, stopped '', total tries 149422 at 2506/s, clicks 53
