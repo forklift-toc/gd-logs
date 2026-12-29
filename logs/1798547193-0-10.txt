@@ -1,0 +1,60 @@
+=== HAND CLICKS ===
+RELEASE before t 0.3208 x 80.58 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  after t 0.3208 x 80.58 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3208 x 81.63 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3208 x 81.63 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3208 x 81.63 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3250 x 82.67 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3250 x 82.67 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3250 x 82.67 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3292 x 83.72 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3292 x 83.72 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3292 x 83.72 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3333 x 84.77 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3333 x 84.77 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3333 x 84.77 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3375 x 85.81 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3375 x 85.81 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3375 x 85.81 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3417 x 86.86 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3417 x 86.86 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3417 x 86.86 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3458 x 87.91 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+  orb fired t 0.3458 x 87.91 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.3458 x 87.91 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  step t 0.3500 x 88.95 y 98.96 vy -0.19 ground 0 ringjump 0 buffered 0
+PRESS before t 0.5375 x 135.00 y 99.00 vy 0.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+  orb fired t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+  after t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+RELEASE before t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+  after t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 0
+PRESS before t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 0
+  orb fired t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+  after t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+RELEASE before t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 1
+  after t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 0
+PRESS before t 0.5375 x 135.00 y 99.00 vy -15.00 ground 1 ringjump 0 buffered 0
+  after t 0.5375 x 135.00 y 99.00 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5375 x 136.05 y 99.96 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5375 x 136.05 y 99.96 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5375 x 136.05 y 99.96 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5417 x 137.09 y 100.91 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5417 x 137.09 y 100.91 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5417 x 137.09 y 100.91 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5458 x 138.14 y 101.87 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5458 x 138.14 y 101.87 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5458 x 138.14 y 101.87 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5500 x 139.18 y 102.82 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5500 x 139.18 y 102.82 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5500 x 139.18 y 102.82 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5542 x 140.23 y 103.78 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5542 x 140.23 y 103.78 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5542 x 140.23 y 103.78 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5583 x 141.28 y 104.73 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5583 x 141.28 y 104.73 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5583 x 141.28 y 104.73 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5625 x 142.32 y 105.69 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5625 x 142.32 y 105.69 vy 4.25 ground 0 ringjump 0 buffered 1
+  orb fired t 0.5625 x 142.32 y 105.69 vy 4.25 ground 0 ringjump 0 buffered 1
+  step t 0.5667 x 143.37 y 106.65 vy 4.25 ground 0 ringjump 0 buffered 1
