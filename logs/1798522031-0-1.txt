@@ -1,0 +1,630 @@
+=== TREE LOG ===
+--- every death this run ---
+P2 MISMATCH tick 204 x 35.4
+  near 10 at x 60.0 y 180.0 rot -60.0 box 21.27 150.42 77.45 59.15 player 32.40 172.80 6.00 6.00
+  p2 t 193 sim y 172.50 vy 9.60 | real x 33.7 y 172.50 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 194 sim y 172.80 vy 9.60 | real x 33.9 y 172.80 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 195 sim y 173.10 vy 9.60 | real x 34.0 y 173.10 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 196 sim y 173.40 vy 9.60 | real x 34.2 y 173.40 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 197 sim y 173.70 vy 9.60 | real x 34.3 y 173.70 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 198 sim y 174.00 vy 9.60 | real x 34.5 y 174.00 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 199 sim y 174.30 vy 9.60 | real x 34.6 y 174.30 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 200 sim y 174.60 vy 9.60 | real x 34.8 y 174.60 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 201 sim y 174.90 vy 9.60 | real x 34.9 y 174.90 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 202 sim y 175.20 vy 9.60 | real x 35.1 y 175.20 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 203 sim y 175.50 vy 4.80 | real x 35.2 y 175.50 vy 9.60 flip 1 ground 0 hold 0
+  p2 t 204 sim y 175.20 vy -9.60 | real x 35.4 y 175.80 vy 4.80 flip 0 ground 0 hold 0
+SEARCH chunk 1 player 1 tps 3840 p1 x 4.8 y 96.0 vy 0.00 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+ROUTE chunk 1 play 1920 of 4800 ticks, stopped '', total tries 29394 at 17436/s, clicks 48 352 360 368 376 388 396 408 416 428 432 440 448 456 460 472 480 492 496 504 512 524 528 536 544 556 560 568 576 588 592 600 608 620 624 632 640 652 656 664 672 684 688 696 704 716 720 728 736 748 756 764 772 780 788 796 804 808 816 820 828 836 848 852 860 868 880 884 892 900 912 916 924 932 944 948 956 964 976 980 988 996 1008 1012 1020 1028 1040 1044 1052 1060 1072 1076 1084 1092 1104 1108 1116 1124 1136 1140 1148 1156 1168 1172 1180 1188 1200 1204 1212 1220 1232 1236 1244 1252 1264 1268 1276 1284 1296 1300 1308 1316 1328 1332 1340 1348 1360 1364 1372 1380 1392 1396 1404 1412 1424 1428 1436 1444 1456 1460 1468 1476 1488 1492 1500 1508 1520 1524 1532 1540 1552 1560 1568 1576 1584 1592 1600 1612 1616 1624 1632 1644 1648 1656 1664 1676 1680 1688 1696 1708 1712 1720 1728 1740 1744 1752 1760 1772 1776 1784 1792 1804 1808 1816 1824 1836 1840 1848 1856 1868 1872 1880 1888 1900 1904 1912
+MISMATCH tick 1897 x 2799.6 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 1886 sim y 197.75 vy 4.19 st 1 | real y 197.75 vy 4.19 st 1 hold 1
+  t 1887 sim y 197.88 vy 4.19 st 1 | real y 197.88 vy 4.19 st 1 hold 1
+  t 1888 sim y 198.01 vy 4.19 st 1 | real y 198.01 vy 4.19 st 1 hold 0
+  t 1889 sim y 197.88 vy -4.19 st 1 | real y 197.88 vy -4.19 st 1 hold 0
+  t 1890 sim y 197.75 vy -4.19 st 1 | real y 197.75 vy -4.19 st 1 hold 0
+  t 1891 sim y 197.62 vy -4.19 st 1 | real y 197.62 vy -4.19 st 1 hold 0
+  t 1892 sim y 197.49 vy -4.19 st 1 | real y 197.49 vy -4.19 st 1 hold 0
+  t 1893 sim y 197.36 vy -4.19 st 1 | real y 197.36 vy -4.19 st 1 hold 0
+  t 1894 sim y 197.23 vy -4.19 st 1 | real y 197.23 vy -4.19 st 1 hold 0
+  t 1895 sim y 197.10 vy -4.19 st 1 | real y 197.10 vy -4.19 st 1 hold 0
+  t 1896 sim y 196.96 vy -4.19 st 1 | real y 196.96 vy -4.19 st 1 hold 0
+  t 1897 sim y 196.72 vy -7.80 st 1 | real y 196.83 vy -4.19 st 1 hold 0
+SPEED sim step 0.1218 at tick 1897
+SPEED tick 1897 x 2799.63 speed 0.7 0.7 hold 0 0 touch [] []
+P2 MISMATCH tick 1900 x 2799.8
+  p2 t 1889 sim y 198.01 vy -4.19 | real x 2799.1 y 198.01 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1890 sim y 197.87 vy -4.19 | real x 2799.2 y 197.87 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1891 sim y 197.74 vy -4.19 | real x 2799.2 y 197.74 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1892 sim y 197.61 vy -4.19 | real x 2799.3 y 197.61 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1893 sim y 197.48 vy -4.19 | real x 2799.4 y 197.48 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1894 sim y 197.35 vy -4.19 | real x 2799.4 y 197.35 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1895 sim y 197.22 vy -4.19 | real x 2799.5 y 197.22 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1896 sim y 197.09 vy -4.19 | real x 2799.6 y 197.09 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1897 sim y 196.85 vy -7.80 | real x 2799.6 y 196.96 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1898 sim y 196.60 vy -7.80 | real x 2799.7 y 196.83 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1899 sim y 196.36 vy -7.80 | real x 2799.8 y 196.70 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1900 sim y 196.11 vy -7.80 | real x 2799.8 y 196.57 vy -4.19 flip 0 ground 0 hold 0
+  t 1901 sim y 195.75 vy -7.80 st 1 | real y 196.31 vy -4.19 st 1 hold 0
+  t 1902 sim y 195.50 vy -7.80 st 1 | real y 196.18 vy -4.19 st 1 hold 0
+  t 1903 sim y 195.26 vy -7.80 st 1 | real y 196.05 vy -4.19 st 1 hold 0
+chunk 13 DIED tick 1910 player 1 killer id 0 | x 2800.8 y 197.4 vy 7.80 wave speed 1.3 ground 1 flip 0 mini 1 hold 1
+  before death: wave 1 ground 1 vy 7.80
+MISMATCH tick 1925 x 3375.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 1914 sim y 161.09 vy -4.19 st 1 | real y 161.09 vy -4.19 st 1 hold 0
+  t 1915 sim y 160.96 vy -4.19 st 1 | real y 160.96 vy -4.19 st 1 hold 0
+  t 1916 sim y 160.83 vy -4.19 st 1 | real y 160.83 vy -4.19 st 1 hold 1
+  t 1917 sim y 160.96 vy 4.19 st 1 | real y 160.96 vy 4.19 st 1 hold 1
+  t 1918 sim y 161.09 vy 4.19 st 1 | real y 161.09 vy 4.19 st 1 hold 1
+  t 1919 sim y 161.22 vy 4.19 st 1 | real y 161.22 vy 4.19 st 1 hold 1
+  t 1920 sim y 161.35 vy 4.19 st 1 | real y 161.35 vy 4.19 st 1 hold 1
+  t 1921 sim y 161.49 vy 4.19 st 1 | real y 161.49 vy 4.19 st 1 hold 1
+  t 1922 sim y 161.62 vy 4.19 st 1 | real y 161.62 vy 4.19 st 1 hold 1
+  t 1923 sim y 161.75 vy 4.19 st 1 | real y 161.75 vy 4.19 st 1 hold 1
+  t 1924 sim y 161.88 vy 4.19 st 1 | real y 161.88 vy 4.19 st 1 hold 1
+  t 1925 sim y 162.04 vy 5.19 st 1 | real y 162.01 vy 4.19 st 1 hold 1
+LEARNED late speed portal at x 3375.5 (off -0.016)
+  t 1926 sim y 162.20 vy 5.19 st 1 | real y 162.14 vy 4.19 st 1 hold 1
+MISMATCH tick 1934 x 3376.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 1923 sim y 161.75 vy 4.19 st 1 | real y 161.75 vy 4.19 st 1 hold 1
+  t 1924 sim y 161.88 vy 4.19 st 1 | real y 161.88 vy 4.19 st 1 hold 1
+  t 1925 sim y 162.01 vy 4.19 st 1 | real y 162.01 vy 4.19 st 1 hold 1
+  t 1926 sim y 162.14 vy 4.19 st 1 | real y 162.14 vy 4.19 st 1 hold 1
+  t 1927 sim y 162.27 vy 4.19 st 1 | real y 162.27 vy 4.19 st 1 hold 1
+  t 1928 sim y 162.40 vy 4.19 st 1 | real y 162.40 vy 4.19 st 1 hold 1
+  t 1929 sim y 162.53 vy 4.19 st 1 | real y 162.53 vy 4.19 st 1 hold 1
+  t 1930 sim y 162.66 vy 4.19 st 1 | real y 162.66 vy 4.19 st 1 hold 1
+  t 1931 sim y 162.79 vy 4.19 st 1 | real y 162.79 vy 4.19 st 1 hold 1
+  t 1932 sim y 162.92 vy 4.19 st 1 | real y 162.92 vy 4.19 st 1 hold 1
+  t 1933 sim y 163.06 vy 4.19 st 1 | real y 163.06 vy 4.19 st 1 hold 1
+  t 1934 sim y 163.19 vy 4.19 st 1 | real y 163.22 vy 5.19 st 1 hold 1
+  t 1935 sim y 163.35 vy 5.19 st 1 | real y 163.38 vy 5.19 st 1 hold 1
+  t 1936 sim y 163.51 vy 5.19 st 1 | real y 163.54 vy 5.19 st 1 hold 1
+MISMATCH tick 116 x 4347.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 105 sim y 168.69 vy 9.60 st 1 | real y 168.69 vy 9.60 st 1 hold 1
+  t 106 sim y 168.99 vy 9.60 st 1 | real y 168.99 vy 9.60 st 1 hold 1
+  t 107 sim y 169.29 vy 9.60 st 1 | real y 169.29 vy 9.60 st 1 hold 1
+  t 108 sim y 169.59 vy 9.60 st 1 | real y 169.59 vy 9.60 st 1 hold 0
+  t 109 sim y 169.29 vy -9.60 st 1 | real y 169.29 vy -9.60 st 1 hold 0
+  t 110 sim y 168.99 vy -9.60 st 1 | real y 168.99 vy -9.60 st 1 hold 0
+  t 111 sim y 168.69 vy -9.60 st 1 | real y 168.69 vy -9.60 st 1 hold 0
+  t 112 sim y 168.39 vy -9.60 st 1 | real y 168.39 vy -9.60 st 1 hold 0
+  t 113 sim y 168.09 vy -9.60 st 1 | real y 168.09 vy -9.60 st 1 hold 0
+  t 114 sim y 167.79 vy -9.60 st 1 | real y 167.79 vy -9.60 st 1 hold 0
+  t 115 sim y 167.49 vy -9.60 st 1 | real y 167.49 vy -9.60 st 1 hold 0
+  t 116 sim y 167.36 vy -4.19 st 1 | real y 167.19 vy -9.60 st 1 hold 1
+SPEED sim step 0.0654 at tick 116
+SPEED tick 116 x 4347.13 speed 1.6 1.6 hold 1 1 touch [] []
+P2 MISMATCH tick 118 x 4347.4
+  p2 t 107 sim y 166.65 vy -9.60 | real x 4345.8 y 166.65 vy -9.60 flip 0 ground 0 hold 0
+  p2 t 108 sim y 166.35 vy -9.60 | real x 4345.9 y 166.35 vy -9.60 flip 0 ground 0 hold 1
+  p2 t 109 sim y 166.65 vy 9.60 | real x 4346.1 y 166.65 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 110 sim y 166.95 vy 9.60 | real x 4346.2 y 166.95 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 111 sim y 167.25 vy 9.60 | real x 4346.4 y 167.25 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 112 sim y 167.55 vy 9.60 | real x 4346.5 y 167.55 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 113 sim y 167.85 vy 9.60 | real x 4346.7 y 167.85 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 114 sim y 168.15 vy 9.60 | real x 4346.8 y 168.15 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 115 sim y 168.45 vy 9.60 | real x 4347.0 y 168.45 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 116 sim y 168.59 vy 4.19 | real x 4347.1 y 168.75 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 117 sim y 168.72 vy 4.19 | real x 4347.3 y 169.05 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 118 sim y 168.85 vy 4.19 | real x 4347.4 y 169.35 vy 9.60 flip 0 ground 0 hold 1
+  t 119 sim y 167.75 vy 4.19 st 1 | real y 168.09 vy 9.60 st 1 hold 1
+  t 120 sim y 167.89 vy 4.19 st 1 | real y 168.39 vy 9.60 st 1 hold 1
+  t 121 sim y 168.02 vy 4.19 st 1 | real y 168.69 vy 9.60 st 1 hold 1
+chunk 21 DIED tick 126 player 2 killer id 0 | x 4348.2 y 170.9 vy 4.19 wave speed 0.7 ground 0 flip 0 mini 1 hold 1
+  before death: wave 1 ground 0 vy 4.19
+MISMATCH tick 122 x 4347.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 111 sim y 168.69 vy -9.60 st 1 | real y 168.69 vy -9.60 st 1 hold 0
+  t 112 sim y 168.39 vy -9.60 st 1 | real y 168.39 vy -9.60 st 1 hold 0
+  t 113 sim y 168.09 vy -9.60 st 1 | real y 168.09 vy -9.60 st 1 hold 0
+  t 114 sim y 167.79 vy -9.60 st 1 | real y 167.79 vy -9.60 st 1 hold 0
+  t 115 sim y 167.49 vy -9.60 st 1 | real y 167.49 vy -9.60 st 1 hold 0
+  t 116 sim y 167.19 vy -9.60 st 1 | real y 167.19 vy -9.60 st 1 hold 1
+  t 117 sim y 167.49 vy 9.60 st 1 | real y 167.49 vy 9.60 st 1 hold 1
+  t 118 sim y 167.79 vy 9.60 st 1 | real y 167.79 vy 9.60 st 1 hold 1
+  t 119 sim y 168.09 vy 9.60 st 1 | real y 168.09 vy 9.60 st 1 hold 1
+  t 120 sim y 168.39 vy 9.60 st 1 | real y 168.39 vy 9.60 st 1 hold 1
+  t 121 sim y 168.69 vy 9.60 st 1 | real y 168.69 vy 9.60 st 1 hold 1
+  t 122 sim y 168.99 vy 9.60 st 1 | real y 168.82 vy 4.19 st 1 hold 1
+  t 123 sim y 169.12 vy 4.19 st 1 | real y 168.95 vy 4.19 st 1 hold 1
+SPEED sim step 0.0654 at tick 123
+chunk 21 DIED tick 1508 player 1 killer id 0 | x 4438.6 y 212.0 vy -4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+  before death: wave 1 ground 1 vy -4.19
+MISMATCH tick 693 x 5295.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 682 sim y 161.79 vy 4.19 st 1 | real y 161.79 vy 4.19 st 1 hold 1
+  t 683 sim y 161.92 vy 4.19 st 1 | real y 161.92 vy 4.19 st 1 hold 1
+  t 684 sim y 162.05 vy 4.19 st 1 | real y 162.05 vy 4.19 st 1 hold 1
+  t 685 sim y 162.18 vy 4.19 st 1 | real y 162.18 vy 4.19 st 1 hold 1
+  t 686 sim y 162.31 vy 4.19 st 1 | real y 162.31 vy 4.19 st 1 hold 1
+  t 687 sim y 162.44 vy 4.19 st 1 | real y 162.44 vy 4.19 st 1 hold 1
+  t 688 sim y 162.58 vy 4.19 st 1 | real y 162.58 vy 4.19 st 1 hold 1
+  t 689 sim y 162.71 vy 4.19 st 1 | real y 162.71 vy 4.19 st 1 hold 1
+  t 690 sim y 162.84 vy 4.19 st 1 | real y 162.84 vy 4.19 st 1 hold 1
+  t 691 sim y 162.97 vy 4.19 st 1 | real y 162.97 vy 4.19 st 1 hold 1
+  t 692 sim y 163.10 vy 4.19 st 1 | real y 163.10 vy 4.19 st 1 hold 1
+  t 693 sim y 163.40 vy 9.60 st 1 | real y 163.23 vy 4.19 st 1 hold 1
+SPEED sim step 0.1499 at tick 693
+LEARNED late speed portal at x 5295.1 (off -0.084)
+P2 MISMATCH tick 695 x 5295.3
+  p2 t 684 sim y 161.71 vy -4.19 | real x 5294.5 y 161.71 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 685 sim y 161.58 vy -4.19 | real x 5294.6 y 161.58 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 686 sim y 161.44 vy -4.19 | real x 5294.7 y 161.44 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 687 sim y 161.31 vy -4.19 | real x 5294.7 y 161.31 vy -4.19 flip 0 ground 0 hold 0
+--- log ---
+SPEED tick 1904 x 6322.33 speed 0.7 0.7 hold 0 0 touch [200@6315 ] [200@6315 ]
+SPEED tick 1912 x 6322.85 speed 0.7 0.7 hold 0 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 1920 x 6323.38 speed 0.7 0.7 hold 1 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 1936 x 6324.42 speed 0.7 0.7 hold 1 0 touch [200@6315 ] [200@6315 ]
+SPEED tick 1952 x 6325.47 speed 0.7 0.7 hold 0 1 touch [200@6315 ] [200@6315 ]
+COMMIT tick 1964 | x 6326.3 y 197.9 vy -4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 2836 drifted 0
+SEARCH chunk 29 player 1 tps 3840 p1 x 6326.3 y 197.9 vy -4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 20/5760 ticks '' killer 0 x 6327.6 y 200.5
+SWEEP player 1 ran out at tick 1104 y 195.6
+SWEEP player 1 ran out at tick 1104 y 195.6
+ROUTE chunk 29 play 1920 of 4800 ticks, stopped '', total tries 319094 at 14310/s, clicks 0 16 32 56 72 104 120 144 160 184 200 232 248 272 288 312 328 360 376 400 416 440 456 488 504 520 536 552 576 592 616 632 656 672 704 720 744 760 784 800 832 848 872 888 912 928 960 976 1000 1016 1040 1056 1088 1096 1108 1116 1128 1132 1140 1148 1160 1164 1172 1180 1192 1196 1204 1212 1224 1228 1236 1244 1256 1260 1268 1276 1288 1292 1300 1308 1320 1324 1332 1340 1352 1356 1364 1372 1384 1388 1396 1404 1416 1420 1428 1436 1448 1452 1460 1468 1480 1484 1492 1500 1512 1516 1524 1532 1544 1548 1556 1564 1576 1580 1588 1596 1608 1612 1620 1628 1636 1644 1652 1660 1668 1680 1688 1700 1704 1712 1720 1732 1736 1744 1752 1764 1768 1776 1784 1796 1800 1808 1816 1828 1832 1840 1848 1860 1864 1872 1880 1892 1896 1904 1912
+SEARCH chunk 29 player 2 tps 3840 p1 x 6326.3 y 197.9 vy -4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 10/5760 ticks '' killer 0 x 6326.9 y 196.8
+SWEEP player 2 ran out at tick 1104 y 195.9
+SWEEP player 2 ran out at tick 1104 y 195.9
+ROUTE chunk 29 play 1920 of 4804 ticks, stopped '', total tries 324777 at 14364/s, clicks 16 32 56 72 96 112 144 160 184 200 224 240 272 288 312 328 352 368 400 416 440 456 480 496 528 560 576 600 616 640 656 680 696 728 744 768 784 808 824 856 872 896 912 936 952 984 1000 1024 1040 1064 1080 1096 1100 1108 1112 1120 1128 1140 1144 1152 1160 1172 1176 1184 1192 1204 1208 1216 1224 1236 1240 1248 1256 1268 1272 1280 1288 1300 1304 1312 1320 1332 1336 1344 1352 1364 1368 1376 1384 1396 1400 1408 1416 1428 1432 1440 1448 1460 1464 1472 1480 1492 1496 1504 1512 1524 1528 1536 1544 1556 1560 1568 1576 1588 1592 1600 1608 1620 1628 1636 1644 1652 1660 1668 1676 1680 1688 1692 1700 1708 1720 1724 1732 1740 1752 1756 1764 1772 1784 1788 1796 1804 1816 1820 1828 1836 1848 1852 1860 1868 1880 1884 1892 1900 1912 1916
+SPEED tick 0 x 6326.25 speed 0.7 0.7 hold 1 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 16 x 6327.30 speed 0.7 0.7 hold 0 0 touch [200@6315 ] [200@6315 ]
+SPEED tick 32 x 6328.35 speed 0.7 0.7 hold 1 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 56 x 6329.92 speed 0.7 0.7 hold 0 0 touch [200@6315 ] [200@6315 ]
+SPEED tick 72 x 6330.97 speed 0.7 0.7 hold 1 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 96 x 6332.54 speed 0.7 0.7 hold 1 0 touch [200@6315 ] [200@6315 ]
+SPEED tick 104 x 6333.06 speed 0.7 0.7 hold 0 0 touch [200@6315 ] [200@6315 ]
+SPEED tick 112 x 6333.58 speed 0.7 0.7 hold 0 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 120 x 6334.11 speed 0.7 0.7 hold 1 1 touch [200@6315 ] [200@6315 ]
+SPEED tick 142 x 6335.55 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 144 x 6335.68 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 160 x 6336.72 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 184 x 6338.29 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 200 x 6339.34 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 224 x 6340.91 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 232 x 6341.43 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 240 x 6341.96 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 248 x 6342.48 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 272 x 6344.05 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 288 x 6345.10 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 312 x 6346.67 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 328 x 6347.72 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 352 x 6349.29 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 360 x 6349.81 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 368 x 6350.33 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 376 x 6350.86 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 400 x 6352.43 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 416 x 6353.47 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 440 x 6355.04 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 456 x 6356.09 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 480 x 6357.66 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 488 x 6358.18 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 496 x 6358.71 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 504 x 6359.23 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 520 x 6360.28 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 528 x 6360.80 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 536 x 6361.33 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 552 x 6362.37 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 560 x 6362.90 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 576 x 6363.94 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 592 x 6364.99 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 600 x 6365.51 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 616 x 6366.56 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 632 x 6367.61 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 640 x 6368.13 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 656 x 6369.18 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 672 x 6370.22 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 680 x 6370.75 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 696 x 6371.79 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 704 x 6372.32 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 720 x 6373.36 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 728 x 6373.89 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 744 x 6374.93 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 760 x 6375.98 speed 0.7 0.7 hold 0 0 touch [] []
+SPEED tick 768 x 6376.50 speed 0.7 0.7 hold 0 1 touch [] []
+SPEED tick 784 x 6377.55 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 1089 x 6397.51 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED sim step 0.1499 at tick 1090
+SPEED sim step 0.1499 at tick 1091
+SPEED tick 1096 x 6398.56 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1100 x 6399.16 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1108 x 6400.36 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1112 x 6400.96 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1116 x 6401.56 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1120 x 6402.15 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1128 x 6403.35 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1132 x 6403.95 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1140 x 6405.15 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1144 x 6405.75 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1148 x 6406.35 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1152 x 6406.95 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1160 x 6408.15 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1164 x 6408.75 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1172 x 6409.95 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1176 x 6410.55 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1180 x 6411.15 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1184 x 6411.75 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1192 x 6412.95 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1196 x 6413.55 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1204 x 6414.75 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1208 x 6415.35 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1212 x 6415.95 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1216 x 6416.55 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1224 x 6417.74 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1228 x 6418.34 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1236 x 6419.54 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1240 x 6420.14 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1244 x 6420.74 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1248 x 6421.34 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1256 x 6422.54 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1260 x 6423.14 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1268 x 6424.34 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1272 x 6424.94 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1276 x 6425.54 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1280 x 6426.14 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1288 x 6427.34 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1292 x 6427.94 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1300 x 6429.14 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1304 x 6429.74 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1308 x 6430.34 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1312 x 6430.94 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1320 x 6432.14 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1324 x 6432.73 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1332 x 6433.93 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1336 x 6434.53 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1340 x 6435.13 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1344 x 6435.73 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1352 x 6436.93 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1356 x 6437.53 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1364 x 6438.73 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1368 x 6439.33 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1372 x 6439.93 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1376 x 6440.53 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1384 x 6441.73 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1388 x 6442.33 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1396 x 6443.53 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1400 x 6444.13 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1404 x 6444.73 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1408 x 6445.33 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1416 x 6446.53 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1420 x 6447.13 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1428 x 6448.32 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1432 x 6448.92 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1436 x 6449.52 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1440 x 6450.12 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1448 x 6451.32 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1452 x 6451.92 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1460 x 6453.12 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1464 x 6453.72 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1468 x 6454.32 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1472 x 6454.92 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1480 x 6456.12 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1484 x 6456.72 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1492 x 6457.92 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1496 x 6458.52 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1500 x 6459.12 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1504 x 6459.72 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1512 x 6460.92 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1516 x 6461.52 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1522 x 6462.42 speed 1.6 1.6 hold 0 0 touch [] [1334@6435 ]
+SPEED tick 1523 x 6462.57 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1524 x 6462.72 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1526 x 6463.02 speed 1.6 1.6 hold 1 1 touch [] [1334@6435 ]
+SPEED tick 1527 x 6463.17 speed 1.6 1.6 hold 1 1 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1528 x 6463.31 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] [1334@6435 ]
+SPEED tick 1531 x 6463.76 speed 1.6 1.6 hold 1 0 touch [1334@6435 ] []
+SPEED tick 1532 x 6463.91 speed 1.6 1.6 hold 0 0 touch [1334@6435 ] []
+SPEED tick 1536 x 6464.51 speed 1.6 1.6 hold 0 1 touch [1334@6435 ] []
+SPEED tick 1538 x 6464.81 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1542 x 6465.41 speed 1.6 1.6 hold 0 1 touch [] [1334@6435 ]
+SPEED tick 1544 x 6465.71 speed 1.6 1.6 hold 1 0 touch [] [1334@6435 ]
+SPEED tick 1547 x 6466.16 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1548 x 6466.31 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1556 x 6467.51 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1560 x 6468.11 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1564 x 6468.71 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1568 x 6469.31 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1576 x 6470.51 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1580 x 6471.11 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1588 x 6472.31 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1592 x 6472.91 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1596 x 6473.51 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1600 x 6474.11 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1608 x 6475.31 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1612 x 6475.91 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1620 x 6477.11 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1628 x 6478.31 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1636 x 6479.50 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1644 x 6480.70 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1652 x 6481.90 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1660 x 6483.10 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1668 x 6484.30 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1676 x 6485.50 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1680 x 6486.10 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1688 x 6487.30 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1692 x 6487.90 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1700 x 6489.10 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1704 x 6489.70 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1708 x 6490.30 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1712 x 6490.90 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1720 x 6492.10 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1724 x 6492.70 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1732 x 6493.90 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1736 x 6494.49 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1740 x 6495.09 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1744 x 6495.69 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1752 x 6496.89 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1756 x 6497.49 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1764 x 6498.69 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1768 x 6499.29 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1772 x 6499.89 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1776 x 6500.49 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1784 x 6501.69 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1788 x 6502.29 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1796 x 6503.49 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1800 x 6504.09 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1804 x 6504.69 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1808 x 6505.29 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1816 x 6506.49 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1820 x 6507.09 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1828 x 6508.29 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1832 x 6508.89 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1836 x 6509.48 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1840 x 6510.08 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1848 x 6511.28 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1852 x 6511.88 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1860 x 6513.08 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1864 x 6513.68 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1868 x 6514.28 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1872 x 6514.88 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1880 x 6516.08 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1884 x 6516.68 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1892 x 6517.88 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1896 x 6518.48 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1900 x 6519.08 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1904 x 6519.68 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1912 x 6520.88 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1916 x 6521.48 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1924 x 6522.68 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1928 x 6523.28 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1932 x 6523.88 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1936 x 6524.48 speed 1.6 1.6 hold 0 1 touch [] []
+COMMIT tick 1940 | x 6525.1 y 177.6 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+CARRY len 2860 drifted 0
+SEARCH chunk 30 player 1 tps 3840 p1 x 6525.1 y 177.6 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 7/5760 ticks '' killer 0 x 6526.1 y 179.7
+SWEEP player 1 ran out at tick 0 y 0.0
+SWEEP player 1 ran out at tick 0 y 0.0
+ROUTE chunk 30 play 1920 of 4800 ticks, stopped '', total tries 330009 at 14425/s, clicks 4 16 20 28 36 48 52 60 68 80 84 92 100 112 116 124 132 144 148 156 164 176 180 188 196 208 212 220 228 240 244 252 260 272 276 284 292 304 308 316 324 336 340 348 356 368 372 380 388 400 404 412 420 432 436 444 452 464 468 476 484 492 500 508 516 524 532 536 544 552 564 568 576 584 596 600 608 616 628 632 640 648 660 664 672 680 692 696 704 712 724 728 736 744 756 760 768 776 788 792 800 808 820 824 832 840 852 856 864 872 884 888 896 904 916 920 928 936 948 952 960 968 980 984 992 1000 1012 1016 1024 1032 1044 1048 1056 1064 1076 1080 1088 1096 1108 1112 1120 1128 1140 1144 1152 1160 1172 1176 1184 1192 1204 1208 1216 1224 1236 1240 1248 1256 1268 1272 1280 1288 1296 1304 1312 1320 1328 1340 1348 1360 1368 1380 1384 1392 1400 1412 1416 1424 1432 1444 1448 1456 1464 1476 1480 1488 1496 1508 1512 1520 1528 1540 1544 1552 1560 1572 1576 1584 1592 1604 1608 1616 1624 1636 1640 1648 1656 1668 1672 1680 1688 1700 1704 1712 1720 1732 1736 1744 1752 1764 1768 1776 1784 1796 1800 1808 1816 1828 1832 1840 1848 1860 1864 1872 1880 1892 1896 1904 1912
+SEARCH chunk 30 player 2 tps 3840 p1 x 6525.1 y 177.6 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 5/5760 ticks '' killer 0 x 6525.8 y 176.4
+SWEEP player 2 ran out at tick 0 y 0.0
+SWEEP player 2 ran out at tick 0 y 0.0
+ROUTE chunk 30 play 1920 of 4804 ticks, stopped '', total tries 335235 at 14492/s, clicks 4 8 16 24 36 40 48 56 68 72 80 88 100 104 112 120 132 136 144 152 164 168 176 184 196 200 208 216 228 232 240 248 260 264 272 280 292 296 304 312 324 328 336 344 356 360 368 376 388 392 400 408 420 424 432 440 452 456 464 472 484 492 500 508 516 524 532 544 548 556 564 576 580 588 596 608 612 620 628 640 644 652 660 672 676 684 692 704 708 716 724 736 740 748 756 768 772 780 788 800 804 812 820 832 836 844 852 864 868 876 884 896 900 908 916 928 932 940 948 960 964 972 980 992 996 1004 1012 1024 1028 1036 1044 1056 1060 1068 1076 1088 1092 1100 1108 1120 1124 1132 1140 1152 1156 1164 1172 1184 1188 1196 1204 1216 1220 1228 1236 1248 1252 1260 1268 1280 1288 1296 1304 1312 1320 1328 1336 1340 1348 1352 1360 1368 1380 1384 1392 1400 1412 1416 1424 1432 1444 1448 1456 1464 1476 1480 1488 1496 1508 1512 1520 1528 1540 1544 1552 1560 1572 1576 1584 1592 1604 1608 1616 1624 1636 1640 1648 1656 1668 1672 1680 1688 1700 1704 1712 1720 1732 1736 1744 1752 1764 1768 1776 1784 1796 1800 1808 1816 1828 1832 1840 1848 1860 1864 1872 1880 1892 1896 1904 1912
+SPEED tick 4 x 6525.67 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 8 x 6526.27 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 16 x 6527.47 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 20 x 6528.07 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 24 x 6528.67 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 28 x 6529.27 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 36 x 6530.47 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 40 x 6531.07 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 48 x 6532.27 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 52 x 6532.87 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 56 x 6533.47 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 60 x 6534.07 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 68 x 6535.27 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 72 x 6535.87 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 80 x 6537.07 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 84 x 6537.67 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 88 x 6538.27 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 92 x 6538.87 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 100 x 6540.06 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 104 x 6540.66 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 112 x 6541.86 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 116 x 6542.46 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 120 x 6543.06 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 124 x 6543.66 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 132 x 6544.86 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 136 x 6545.46 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 144 x 6546.66 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 148 x 6547.26 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 152 x 6547.86 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 156 x 6548.46 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 164 x 6549.66 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 168 x 6550.26 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 176 x 6551.46 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 180 x 6552.06 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 184 x 6552.66 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 188 x 6553.26 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 196 x 6554.46 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 200 x 6555.06 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 208 x 6556.25 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 212 x 6556.85 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 216 x 6557.45 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 220 x 6558.05 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 228 x 6559.25 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 232 x 6559.85 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 240 x 6561.05 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 244 x 6561.65 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 248 x 6562.25 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 252 x 6562.85 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 260 x 6564.05 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 264 x 6564.65 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 272 x 6565.85 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 276 x 6566.45 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 280 x 6567.05 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 284 x 6567.65 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 292 x 6568.85 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 296 x 6569.45 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 304 x 6570.65 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 308 x 6571.24 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 312 x 6571.84 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 316 x 6572.44 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 324 x 6573.64 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 328 x 6574.24 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 336 x 6575.44 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 340 x 6576.04 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 344 x 6576.64 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 348 x 6577.24 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 356 x 6578.44 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 360 x 6579.04 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 368 x 6580.24 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 372 x 6580.84 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 376 x 6581.44 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 380 x 6582.04 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 388 x 6583.24 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 392 x 6583.84 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 400 x 6585.04 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 404 x 6585.64 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 408 x 6586.23 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 412 x 6586.83 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 420 x 6588.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 424 x 6588.63 speed 1.6 1.6 hold 1 1 touch [] []
+COMMIT tick 1968 | x 6820.1 y 206.4 vy 9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 1
+CARRY len 2832 drifted 0
+SEARCH chunk 31 player 1 tps 3840 p1 x 6820.1 y 206.4 vy 9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 1
+REJECTED on replay: 1/5760 ticks '' killer 0 x 6820.2 y 206.7
+SWEEP player 1 ran out at tick 16 y 206.4
+SWEEP player 1 ran out at tick 16 y 206.4
+ROUTE chunk 31 play 1920 of 4828 ticks, stopped '', total tries 339752 at 14541/s, clicks 0 8 20 24 32 40 52 56 64 72 84 88 96 104 116 124 132 140 148 156 164 176 184 196 200 208 216 228 232 240 248 260 264 272 280 292 296 304 312 324 328 336 344 356 360 368 376 388 392 400 408 420 424 432 440 452 460 472 476 484 492 504 508 516 524 536 540 548 556 568 572 580 588 600 604 612 620 632 636 644 652 664 668 676 684 696 700 708 716 728 732 740 748 760 764 772 780 792 796 804 812 824 828 836 844 856 860 868 876 888 892 900 908 920 928 936 944 952 960 968 980 984 992 1000 1012 1016 1024 1032 1044 1048 1056 1064 1076 1080 1088 1096 1108 1112 1120 1128 1140 1144 1152 1160 1172 1176 1184 1192 1204 1208 1216 1224 1236 1240 1248 1256 1268 1272 1280 1288 1300 1304 1312 1320 1332 1336 1344 1352 1364 1368 1376 1384 1396 1400 1408 1416 1428 1432 1440 1448 1460 1464 1472 1480 1492 1496 1504 1512 1524 1528 1536 1544 1556 1560 1568 1576 1588 1592 1600 1608 1620 1624 1632 1640 1652 1656 1664 1672 1684 1688 1696 1704 1716 1724 1732 1740 1748 1756 1764 1776 1784 1796 1804 1816 1820 1828 1836 1848 1852 1860 1868 1880 1884 1892 1900 1912 1916
+SEARCH chunk 31 player 2 tps 3840 p1 x 6820.1 y 206.4 vy 9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 1
+REJECTED on replay: 2/5760 ticks '' killer 0 x 6820.4 y 203.7
+SWEEP player 2 ran out at tick 8 y 206.7
+SWEEP player 2 ran out at tick 8 y 206.7
+ROUTE chunk 31 play 1920 of 5500 ticks, stopped '', total tries 344226 at 14581/s, clicks 8 12 20 28 40 44 52 60 72 76 84 92 104 108 116 124 132 140 148 156 164 176 184 196 200 208 216 228 232 240 248 260 264 272 280 292 296 304 312 324 328 336 344 356 360 368 376 388 392 400 408 420 424 432 440 452 456 464 472 484 488 496 504 516 520 528 536 548 552 560 568 580 584 592 600 612 616 624 632 644 648 656 664 676 680 688 696 708 712 720 728 740 744 752 760 772 776 784 792 804 808 816 824 836 840 848 856 868 872 880 888 900 904 912 920 928 936 944 952 960 968 972 980 988 1000 1004 1012 1020 1032 1036 1044 1052 1064 1068 1076 1084 1096 1100 1108 1116 1128 1132 1140 1148 1160 1164 1172 1180 1192 1196 1204 1212 1224 1228 1236 1244 1256 1260 1268 1276 1288 1292 1300 1308 1320 1324 1332 1340 1356 1364 1376 1384 1396 1404 1416 1420 1428 1436 1448 1452 1460 1468 1480 1484 1492 1500 1512 1516 1524 1532 1544 1548 1556 1564 1576 1580 1588 1596 1608 1612 1620 1628 1640 1644 1652 1660 1672 1676 1684 1692 1704 1708 1716 1724 1732 1740 1748 1756 1764 1776 1784 1796 1800 1808 1816 1828 1832 1840 1848 1860 1864 1872 1880 1892 1896 1904 1912
+COMMIT tick 1985 | x 7117.6 y 196.5 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+CARRY len 2843 drifted 0
+SEARCH chunk 32 player 1 tps 3840 p1 x 7117.6 y 196.5 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 6/5760 ticks '' killer 0 x 7118.5 y 198.3
+SWEEP player 1 ran out at tick 0 y 0.0
+SWEEP player 1 ran out at tick 0 y 0.0
+ROUTE chunk 32 play 1920 of 4808 ticks, stopped '', total tries 346617 at 14595/s, clicks 4 12 24 32 44 48 56 64 76 80 88 96 108 112 120 128 140 144 152 160 176 184 196 204 216 224 236 240 248 256 268 272 280 288 300 304 312 320 332 336 344 352 364 368 376 384 396 400 408 416 428 432 440 448 460 464 472 480 492 496 504 512 524 528 536 544 552 560 568 576 580 588 596 608 612 620 628 640 644 652 660 672 676 684 692 704 708 716 724 736 740 748 756 768 772 780 788 800 804 812 820 832 836 844 852 864 868 876 884 896 900 908 916 928 932 940 948 960 964 972 980 992 996 1004 1012 1024 1028 1036 1044 1056 1060 1068 1076 1088 1092 1100 1108 1120 1124 1132 1140 1152 1156 1164 1172 1184 1188 1196 1204 1216 1220 1228 1236 1248 1252 1260 1268 1280 1284 1292 1300 1312 1316 1324 1332 1340 1348 1356 1364 1372 1380 1388 1400 1408 1420 1424 1432 1440 1452 1456 1464 1472 1484 1488 1496 1504 1516 1520 1528 1536 1548 1552 1560 1568 1580 1584 1592 1600 1612 1616 1624 1632 1644 1648 1656 1664 1676 1680 1688 1696 1708 1712 1720 1728 1740 1744 1752 1760 1776 1784 1796 1804 1816 1824 1836 1840 1848 1856 1868 1872 1880 1888 1900 1904 1912
+SEARCH chunk 32 player 2 tps 3840 p1 x 7117.6 y 196.5 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 5/5760 ticks '' killer 0 x 7118.4 y 195.3
+SWEEP player 2 ran out at tick 0 y 0.0
+SWEEP player 2 ran out at tick 0 y 0.0
+ROUTE chunk 32 play 1920 of 4827 ticks, stopped '', total tries 349029 at 14553/s, clicks 4 12 24 28 36 44 56 60 68 76 88 92 100 108 120 124 132 140 152 156 164 172 184 188 196 204 216 220 228 236 248 252 260 268 280 284 292 300 312 316 324 332 344 348 356 364 376 380 388 396 408 412 420 428 440 444 452 460 472 476 484 492 504 508 516 524 536 544 552 560 568 576 584 596 600 608 616 628 632 640 648 660 664 672 680 692 696 704 712 724 728 736 744 756 760 768 776 788 792 800 808 820 824 832 840 852 856 864 872 884 888 896 904 916 920 928 936 948 952 960 968 980 984 992 1000 1012 1016 1024 1032 1044 1048 1056 1064 1076 1080 1088 1096 1108 1112 1120 1128 1140 1144 1152 1160 1172 1176 1184 1192 1204 1208 1216 1224 1236 1240 1248 1256 1268 1272 1280 1288 1300 1304 1312 1320 1332 1340 1356 1372 1380 1388 1392 1400 1404 1412 1420 1432 1436 1444 1452 1464 1468 1476 1484 1496 1500 1508 1516 1528 1532 1540 1548 1560 1564 1572 1580 1592 1596 1604 1612 1624 1628 1636 1644 1656 1660 1668 1676 1688 1692 1700 1708 1720 1724 1732 1740 1752 1756 1764 1772 1784 1788 1796 1804 1816 1820 1828 1836 1848 1852 1860 1868 1880 1884 1892 1900 1912 1916
+COMMIT tick 1940 | x 7408.4 y 171.3 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+CARRY len 2868 drifted 0
+SEARCH chunk 33 player 1 tps 3840 p1 x 7408.4 y 171.3 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 5/5760 ticks '' killer 0 x 7409.2 y 172.8
+SWEEP player 1 ran out at tick 0 y 0.0
+SWEEP player 1 ran out at tick 0 y 0.0
+ROUTE chunk 33 play 1920 of 4820 ticks, stopped '', total tries 349405 at 14536/s, clicks 4 12 24 28 36 44 56 60 68 76 88 92 100 108 120 124 132 140 152 156 164 172 196 212 244 260 276
+SEARCH chunk 33 player 2 tps 3840 p1 x 7408.4 y 171.3 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 6/5760 ticks '' killer 0 x 7409.3 y 169.8
+SWEEP player 2 ran out at tick 0 y 0.0
+SWEEP player 2 ran out at tick 0 y 0.0
+ROUTE chunk 33 play 1920 of 4807 ticks, stopped '', total tries 349829 at 14374/s, clicks 4 8 16 24 36 40 48 56 68 72 80 88 100 104 112 120 132 136 144 152 164 168 176 192 216 232 264 296 807 1575
+SPEED tick 174 x 7434.53 speed 0.7 0.7 hold 0 0 touch [200@7455 ] [200@7455 ]
+SPEED sim step 0.0654 at tick 175
+SPEED sim step 0.0654 at tick 176
+SPEED tick 176 x 7434.66 speed 0.7 0.7 hold 0 1 touch [200@7455 ] [200@7455 ]
+SPEED tick 192 x 7435.71 speed 0.7 0.7 hold 0 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 196 x 7435.97 speed 0.7 0.7 hold 1 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 212 x 7437.02 speed 0.7 0.7 hold 0 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 216 x 7437.28 speed 0.7 0.7 hold 0 1 touch [200@7455 ] [200@7455 ]
+SPEED tick 232 x 7438.33 speed 0.7 0.7 hold 0 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 244 x 7439.11 speed 0.7 0.7 hold 1 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 260 x 7440.16 speed 0.7 0.7 hold 0 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 264 x 7440.42 speed 0.7 0.7 hold 0 1 touch [200@7455 ] [200@7455 ]
+SPEED tick 276 x 7441.21 speed 0.7 0.7 hold 1 1 touch [200@7455 ] [200@7455 ]
+SPEED tick 296 x 7442.51 speed 0.7 0.7 hold 1 0 touch [200@7455 ] [200@7455 ]
+SPEED tick 439 x 7451.87 speed 0.7 0.7 hold 1 0 touch [200@7455 ] []
+SPEED tick 544 x 7458.74 speed 0.7 0.7 hold 1 0 touch [] []
+SPEED tick 807 x 7475.95 speed 0.7 0.7 hold 1 1 touch [] []
+SPEED tick 1099 x 7495.05 speed 0.7 0.7 hold 0 0 touch [] []
+P2 MISMATCH tick 1103 x 7495.1
+  p2 t 1092 sim y 133.28 vy 4.19 | real x 7494.6 y 133.28 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1093 sim y 133.41 vy 4.19 | real x 7494.7 y 133.41 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1094 sim y 133.54 vy 4.19 | real x 7494.7 y 133.54 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1095 sim y 133.67 vy 4.19 | real x 7494.8 y 133.67 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1096 sim y 133.81 vy 4.19 | real x 7494.9 y 133.81 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1097 sim y 133.94 vy 4.19 | real x 7494.9 y 133.94 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1098 sim y 134.07 vy 4.19 | real x 7495.0 y 134.07 vy 4.19 flip 0 ground 1 hold 1
+  p2 t 1099 sim y 134.20 vy 4.19 | real x 7495.1 y 134.20 vy 4.19 flip 0 ground 1 hold 0
+  p2 t 1100 sim y 134.33 vy 4.19 | real x 7495.1 y 134.20 vy 4.19 flip 0 ground 1 hold 0
+  p2 t 1101 sim y 134.46 vy 4.19 | real x 7495.1 y 134.20 vy 4.19 flip 0 ground 1 hold 0
+  p2 t 1102 sim y 134.59 vy 4.19 | real x 7495.1 y 134.20 vy 4.19 flip 0 ground 1 hold 0
+  p2 t 1103 sim y 134.72 vy 4.19 | real x 7495.1 y 134.20 vy 4.19 flip 0 ground 1 hold 0
+MISMATCH tick 1107 x 7495.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 1096 sim y 262.22 vy 4.19 st 1 | real y 262.22 vy 4.19 st 1 hold 1
+  t 1097 sim y 262.35 vy 4.19 st 1 | real y 262.35 vy 4.19 st 1 hold 1
+  t 1098 sim y 262.48 vy 4.19 st 1 | real y 262.48 vy 4.19 st 1 hold 1
+  t 1099 sim y 262.61 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1100 sim y 262.74 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1101 sim y 262.88 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1102 sim y 263.01 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1103 sim y 263.14 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1104 sim y 263.27 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1105 sim y 263.40 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1106 sim y 263.53 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1107 sim y 263.66 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1108 sim y 263.79 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1109 sim y 263.92 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1110 sim y 264.05 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1111 sim y 264.18 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1112 sim y 264.31 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1113 sim y 264.45 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1114 sim y 264.58 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+  t 1115 sim y 264.71 vy 4.19 st 1 | real y 262.61 vy 4.19 st 1 hold 0
+COMMIT tick 1935 | x 7498.3 y 269.4 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len -1935 drifted 1
+SEARCH chunk 34 player 1 tps 3840 p1 x 7498.3 y 269.4 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+ROUTE chunk 34 play 2880 of 5760 ticks, stopped '', total tries 349829 at 14357/s, clicks 84 244 308 564 1300 1556 1876 2100
+SEARCH chunk 34 player 2 tps 3840 p1 x 7498.3 y 269.4 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+ROUTE chunk 34 play 2880 of 5760 ticks, stopped '', total tries 349829 at 14344/s, clicks
+REPRESS at chunk start, hold 1
+P2 MISMATCH tick 0 x 7498.7
+  p2 t 0 sim y 148.46 vy 4.19 | real x 7498.7 y 149.87 vy 4.19 flip 0 ground 1 hold 0
+MISMATCH tick 34 x 7502.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 23 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 24 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 25 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 26 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 27 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 28 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 29 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 30 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 31 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 32 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 33 sim y 269.45 vy 4.19 st 1 | real y 270.11 vy 4.19 st 1 hold 1
+  t 34 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 35 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 36 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 37 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 38 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 39 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 40 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 41 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+  t 42 sim y 269.45 vy 4.19 st 1 | real y 275.82 vy 4.19 st 1 hold 1
+COMMIT tick 2907 | x 7834.1 y 225.9 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+CARRY len -2907 drifted 1
+SEARCH chunk 35 player 1 tps 3840 p1 x 7834.1 y 225.9 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+ROUTE chunk 35 play 2880 of 5760 ticks, stopped '', total tries 349829 at 14332/s, clicks 121 377 473 729 1049 1065 1865 1897 1929 2265
+SEARCH chunk 35 player 2 tps 3840 p1 x 7834.1 y 225.9 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+ROUTE chunk 35 play 2880 of 5760 ticks, stopped '', total tries 349829 at 14323/s, clicks
+MISMATCH tick 0 x 7843.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+P2 MISMATCH tick 0 x 7843.7
+  p2 t 0 sim y 225.88 vy 4.19 | real x 7843.7 y 220.73 vy 4.19 flip 0 ground 1 hold 0
+  t 1 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 2 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 3 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 4 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 5 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 6 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 7 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+  t 8 sim y 225.93 vy 4.19 st 1 | real y 220.74 vy 4.19 st 1 hold 1
+COST 9 ticks per try, 109 orb tries, whole level 0
+STOP Tree: level complete | total tries 349829 at 14323/s over 24.4s | farthest 0 at x 7737.6 y 96.0 |
