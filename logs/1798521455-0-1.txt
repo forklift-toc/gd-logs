@@ -1,0 +1,9 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 20000 p1 x 2.0 y 101.0 vy -9.60 wave speed 1.6 ground 0 flip 0 mini 1 hold 0
+REJECTED on replay: 1755/5760 ticks '' killer 0 x 52.5 y 191.4
+COST 8 ticks per try, 0 orb tries, whole level 1
+STOP off | total tries 2472 at 11797/s over 0.2s | farthest 0 at x 0.0 y 0.0 |
