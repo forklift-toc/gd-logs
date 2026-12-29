@@ -1,0 +1,15 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 2.1 y 104.9 vy -0.38 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+LOCKED chunk 1 replaying 180 ticks
+COMMIT tick 180 | x 190.5 y 153.5 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -180 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 190.5 y 153.5 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+LOCKED chunk 2 replaying 180 ticks
+COMMIT tick 180 | x 378.8 y 111.9 vy -1.26 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len -180 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 378.8 y 111.9 vy -1.26 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+STUDY chunk 3 playing 360 watched ticks
