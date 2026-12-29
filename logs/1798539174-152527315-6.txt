@@ -1,0 +1,913 @@
+=== TREE LOG ===
+--- every death this run ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 1.0 y 370.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 1 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 23 35 47 59 71 83 95 107 119 131 143 155 167
+SEARCH chunk 1 player 2 tps 240 p1 x 1.0 y 370.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 27 -> 25
+ROUTE chunk 1 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 23 35 47 59 71 87 95 107 119 131 143 155 167
+STEP dt 0.25000 (was 0.02000) tick 0
+COMMIT tick 180 | x 189.4 y 373.9 vy -0.86 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 180 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 189.4 y 373.9 vy -0.86 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 162/360 ticks '' killer 216 x 358.9 y 382.0
+MAP x 120..480 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 1.0 y 370.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 1 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 23 35 47 59 71 83 95 107 119 131 143 155 167
+SEARCH chunk 1 player 2 tps 240 p1 x 1.0 y 370.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 27 -> 25
+ROUTE chunk 1 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 23 35 47 59 71 87 95 107 119 131 143 155 167
+STEP dt 0.25000 (was 0.02000) tick 0
+COMMIT tick 180 | x 189.4 y 373.9 vy -0.86 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 180 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 189.4 y 373.9 vy -0.86 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 162/360 ticks '' killer 216 x 358.9 y 382.0
+MAP x 120..480 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^##^# ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^##^# ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^##^# ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+|                                    |
+DEAD END chunk 2 step 8 tries 216 at 760/s | farthest 163 at x 360.0 y 381.4 | hit216=53 survived=163 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 342.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 59 entries, x 2.09..2.09 y 369.96..370.04, best lived 360 ticks after entering at x 2.09 y 369.96
+MAP x 120..480 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^##^# ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^##^# ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^##^# ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+| ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^ |
+|                                    |
+DEAD END chunk 2 step 4 tries 576 at 1917/s | farthest 163 at x 360.0 y 380.8 | hit216=74 survived=502 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 342.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 125..485 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|    ####                X           |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 2 step 1 tries 4336 at 6290/s | farthest 169 at x 365.2 y 380.8 | hit216=240 survived=4096
+ENTRIES
+ROUTE chunk 1 play 120 of 304 ticks, stopped '', total tries 5184 at 5730/s, clicks 24 56 64 96 104 112
+COMMIT tick 120 | x 126.6 y 374.3 vy -0.69 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 184 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 126.6 y 374.3 vy -0.69 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 25 -> 17
+ROUTE chunk 2 play 102 of 222 ticks, stopped '', total tries 5184 at 5434/s, clicks 0 11 23 35 47 71 83
+SEARCH chunk 2 player 2 tps 240 p1 x 126.6 y 374.3 vy -0.69 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 24 -> 16
+ROUTE chunk 2 play 102 of 222 ticks, stopped '', total tries 5184 at 5166/s, clicks 11 23 35 47 71 83
+COMMIT tick 104 | x 235.5 y 373.2 vy -1.12 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 118 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 235.5 y 373.2 vy -1.12 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 26 -> 10
+REJECTED on replay: 138/360 ticks '' killer 216 x 379.9 y 381.9
+MAP x 157..517 y 292..472 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|      ####              X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 208 at 5003/s | farthest 154 at x 396.6 y 381.8 | hit216=51 survived=157 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 402.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 23 entries, x 2.09..2.09 y 369.96..369.96, best lived 304 ticks after entering at x 2.09 y 369.96
+MAP x 166..526 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 574 at 5293/s | farthest 163 at x 406.0 y 380.8 | hit216=77 survived=497 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 402.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 169..529 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 3443 at 7314/s | farthest 167 at x 409.2 y 380.4 | hit216=181 survived=3262
+ENTRIES
+FARTHEST chunk 2 trying 264 ticks, playing 180
+ROUTE chunk 2 play 90 of 264 ticks, stopped '', total tries 10109 at 6767/s, clicks 24 56 64
+COMMIT tick 93 | x 224.0 y 370.5 vy -1.81 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 171 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 224.0 y 370.5 vy -1.81 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 1
+REJECTED on replay: 12/360 ticks '' killer 216 x 236.5 y 364.1
+MAP x 163..523 y 292..472 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 8 tries 226 at 6729/s | farthest 171 at x 402.9 y 382.0 | hit216=57 survived=169 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 402.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 167..527 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 594 at 6883/s | farthest 175 at x 407.1 y 380.8 | hit216=78 survived=516 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 402.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 170..530 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|   ####                 X           |
+|                                    |
+|                                    |
+|                                    |
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+| ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|                                    |
+DEAD END chunk 3 step 1 tries 4379 at 8394/s | farthest 179 at x 410.2 y 380.4 | hit216=249 survived=4130
+ENTRIES
+ROUTE chunk 1 play 120 of 304 ticks, stopped '', total tries 15364 at 8006/s, clicks 16 40 48 72 80 88 96 104 112
+COMMIT tick 121 | x 127.7 y 374.5 vy -0.60 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 183 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 127.7 y 374.5 vy -0.60 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 24 -> 16
+ROUTE chunk 2 play 121 of 241 ticks, stopped '', total tries 15364 at 7796/s, clicks 10 22 34 46 70 82 105
+SEARCH chunk 2 player 2 tps 240 p1 x 127.7 y 374.5 vy -0.60 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 24 -> 16
+ROUTE chunk 2 play 121 of 241 ticks, stopped '', total tries 15364 at 7600/s, clicks 10 22 34 46 70 82 105
+COMMIT tick 124 | x 257.4 y 370.0 vy 6.61 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 117 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 257.4 y 370.0 vy 6.61 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 153/360 ticks '' killer 216 x 417.6 y 382.0
+MAP x 188..548 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 240 at 7437/s | farthest 163 at x 428.0 y 381.4 | hit216=61 survived=179 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 432.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 23 entries, x 2.09..2.09 y 369.96..369.96, best lived 304 ticks after entering at x 2.09 y 369.96
+MAP x 188..548 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 4 tries 534 at 7504/s | farthest 163 at x 428.0 y 381.4 | hit216=66 survived=468 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 432.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 190..550 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 3464 at 8468/s | farthest 166 at x 430.1 y 380.8 | hit216=197 survived=3267
+ENTRIES
+ROUTE chunk 1 play 120 of 304 ticks, stopped '', total tries 19650 at 8173/s, clicks 16 24 40 64 72 80 88 96
+COMMIT tick 121 | x 127.7 y 366.9 vy 6.87 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 183 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 127.7 y 366.9 vy 6.87 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 24 -> 20
+ROUTE chunk 2 play 157 of 277 ticks, stopped '', total tries 19650 at 7996/s, clicks 10 22 34 46 70 82 105 121 137 153
+SEARCH chunk 2 player 2 tps 240 p1 x 127.7 y 366.9 vy 6.87 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 24 -> 20
+ROUTE chunk 2 play 157 of 277 ticks, stopped '', total tries 19650 at 7836/s, clicks 10 22 34 46 70 82 105 121 137 153
+COMMIT tick 160 | x 295.1 y 374.9 vy -0.17 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 117 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 295.1 y 374.9 vy -0.17 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 26 -> 10
+REJECTED on replay: 135/360 ticks '' killer 216 x 436.4 y 380.9
+MAP x 226..586 y 292..472 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 8 tries 256 at 7681/s | farthest 163 at x 465.7 y 382.0 | hit216=63 survived=193 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 462.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 25 entries, x 2.09..2.09 y 369.96..369.96, best lived 304 ticks after entering at x 2.09 y 369.96
+MAP x 226..586 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 546 at 7746/s | farthest 163 at x 465.7 y 380.8 | hit216=66 survived=480 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 462.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 227..587 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 3402 at 8525/s | farthest 165 at x 466.7 y 380.4 | hit216=154 survived=3248
+ENTRIES
+ROUTE chunk 1 play 120 of 304 ticks, stopped '', total tries 23943 at 8263/s, clicks 8 24 32 48 56 64 88 96 104
+COMMIT tick 121 | x 127.7 y 372.4 vy -1.38 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 183 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 127.7 y 372.4 vy -1.38 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 175 of 295 ticks, stopped '', total tries 23943 at 8103/s, clicks 0 10 22 34 46 70 82 105 121 137 153 162
+SEARCH chunk 2 player 2 tps 240 p1 x 127.7 y 372.4 vy -1.38 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 24 -> 20
+ROUTE chunk 2 play 175 of 295 ticks, stopped '', total tries 23943 at 7966/s, clicks 10 22 34 46 70 82 105 121 137 153 162
+COMMIT tick 176 | x 311.9 y 371.7 vy -1.55 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 311.9 y 371.7 vy -1.55 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 26 -> 12
+REJECTED on replay: 156/360 ticks '' killer 216 x 475.1 y 381.4
+MAP x 242..602 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 256 at 7844/s | farthest 163 at x 482.4 y 380.8 | hit216=61 survived=195 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 25 entries, x 2.09..2.09 y 369.96..369.96, best lived 304 ticks after entering at x 2.09 y 369.96
+MAP x 245..605 y 292..472 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 4 tries 540 at 7891/s | farthest 165 at x 484.5 y 382.0 | hit216=76 survived=464 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 241..601 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 1 tries 3461 at 8611/s | farthest 163 at x 481.4 y 380.4 | hit216=215 survived=3246
+ENTRIES
+MAP x -98..262 y 285..465 |
+|                                    |
+|                                    |
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|        #### ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|        #### ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|        #### ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|        ####                        |
+|                       .X           |
+|         ^             .            |
+|         ^                          |
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|             ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^|
+|                                    |
+|                                    |
+DEAD END chunk 1 step 8 tries 167 at 7940/s | farthest 136 at x 142.3 y 374.9 | hit0=63 hit216=14 survived=90
+ENTRIES
+PORTAL id 111 at 15: 95 entries, x 2.09..2.09 y 369.96..371.55, best lived 303 ticks after entering at x 2.09 y 369.96
+PRUNE clicks 22 -> 20
+ROUTE chunk 1 play 120 of 300 ticks, stopped '', total tries 28446 at 7826/s, clicks 24 40 56 64 88 116
+COMMIT tick 121 | x 127.7 y 367.7 vy -2.32 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 179 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 127.7 y 367.7 vy -2.32 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 332 ticks, stopped '', total tries 28446 at 7703/s, clicks 0 10 22 34 46 70 82 105 121 137 153 162 178
+SEARCH chunk 2 player 2 tps 240 p1 x 127.7 y 367.7 vy -2.32 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 332 ticks, stopped '', total tries 28446 at 7594/s, clicks 10 22 34 46 70 82 105 121 137 153 162 178
+COMMIT tick 182 | x 318.1 y 375.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 150 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 318.1 y 375.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 150/360 ticks '' killer 216 x 475.1 y 381.4
+MAP x 249..609 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 378 at 7492/s | farthest 163 at x 488.7 y 381.4 | hit216=101 survived=277 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 22 entries, x 2.09..2.09 y 369.96..369.96, best lived 300 ticks after entering at x 2.09 y 369.96
+MAP x 249..609 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 4 tries 538 at 7541/s | farthest 163 at x 488.7 y 381.4 | hit216=70 survived=468 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 248..608 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 1 tries 3448 at 8103/s | farthest 163 at x 487.7 y 380.4 | hit216=212 survived=3236
+ENTRIES
+PRUNE clicks 25 -> 23
+ROUTE chunk 1 play 120 of 300 ticks, stopped '', total tries 32892 at 7928/s, clicks 24 40 48 76 80 100 108 116
+COMMIT tick 124 | x 130.8 y 373.2 vy -1.12 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 176 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 130.8 y 373.2 vy -1.12 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 329 ticks, stopped '', total tries 32892 at 7818/s, clicks 0 7 19 31 43 67 79 102 118 134 150 159 175
+SEARCH chunk 2 player 2 tps 240 p1 x 130.8 y 373.2 vy -1.12 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 329 ticks, stopped '', total tries 32892 at 7719/s, clicks 7 19 31 43 67 79 102 118 134 150 159 175
+COMMIT tick 183 | x 322.3 y 374.7 vy -0.43 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 146 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 322.3 y 374.7 vy -0.43 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 26 -> 10
+REJECTED on replay: 146/360 ticks '' killer 216 x 475.1 y 381.4
+MAP x 254..614 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 8 tries 366 at 7626/s | farthest 164 at x 493.9 y 381.4 | hit216=99 survived=267 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 23 entries, x 2.09..2.09 y 369.96..369.96, best lived 300 ticks after entering at x 2.09 y 369.96
+MAP x 253..613 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 556 at 7656/s | farthest 163 at x 492.9 y 380.8 | hit216=76 survived=480 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 257..617 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 4382 at 8180/s | farthest 168 at x 497.1 y 380.4 | hit216=247 survived=4135
+ENTRIES
+ROUTE chunk 1 play 120 of 300 ticks, stopped '', total tries 38279 at 8020/s, clicks 20 24 36 44 68 84 100 108 116
+COMMIT tick 121 | x 127.7 y 374.8 vy -0.34 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 179 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 127.7 y 374.8 vy -0.34 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+ROUTE chunk 2 play 180 of 332 ticks, stopped '', total tries 38279 at 7933/s, clicks 10 22 34 46 70 82 105 121 137 153 162 178
+SEARCH chunk 2 player 2 tps 240 p1 x 127.7 y 374.8 vy -0.34 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+ROUTE chunk 2 play 180 of 332 ticks, stopped '', total tries 38279 at 7843/s, clicks 10 22 34 46 70 82 105 121 137 153 162 178
+COMMIT tick 180 | x 316.0 y 374.0 vy 6.74 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 152 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 316.0 y 374.0 vy 6.74 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 152/360 ticks '' killer 216 x 475.1 y 381.4
+MAP x 250..610 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 398 at 7747/s | farthest 166 at x 489.8 y 381.3 | hit216=104 survived=294 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 22 entries, x 2.09..2.09 y 369.96..369.96, best lived 300 ticks after entering at x 2.09 y 369.96
+MAP x 251..611 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 544 at 7768/s | farthest 167 at x 490.8 y 381.4 | hit216=66 survived=478 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 257..617 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 4323 at 8254/s | farthest 174 at x 497.1 y 380.4 | hit216=216 survived=4107
+ENTRIES
+ROUTE chunk 1 play 120 of 300 ticks, stopped '', total tries 43689 at 8134/s, clicks 12 16 48 56 64 68 80 92 112 116
+COMMIT tick 122 | x 128.7 y 374.9 vy -0.26 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 178 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 128.7 y 374.9 vy -0.26 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 331 ticks, stopped '', total tries 43689 at 8045/s, clicks 0 9 21 33 45 69 81 104 120 136 152 161 177
+SEARCH chunk 2 player 2 tps 240 p1 x 128.7 y 374.9 vy -0.26 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 331 ticks, stopped '', total tries 43689 at 7968/s, clicks 9 21 33 45 69 81 104 120 136 152 161 177
+COMMIT tick 183 | x 320.2 y 374.9 vy -0.26 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 148 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 320.2 y 374.9 vy -0.26 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 148/360 ticks '' killer 216 x 475.1 y 381.4
+MAP x 250..610 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 286 at 7885/s | farthest 162 at x 489.8 y 381.3 | hit216=67 survived=219 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 24 entries, x 2.09..2.09 y 369.96..369.96, best lived 300 ticks after entering at x 2.09 y 369.96
+MAP x 255..615 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 554 at 7908/s | farthest 167 at x 495.0 y 380.8 | hit216=70 survived=484 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 256..616 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 3406 at 8281/s | farthest 169 at x 496.0 y 380.4 | hit216=164 survived=3242
+ENTRIES
+PRUNE clicks 25 -> 23
+PRUNE clicks 24 -> 22
+PRUNE clicks 25 -> 23
+PRUNE clicks 22 -> 20
+MAP x 74..434 y 284..464 |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+|                        X           |
+|                       .            |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 1 step 4 tries 733 at 7275/s | farthest 300 at x 313.9 y 374.2 | hit0=73 hit216=28 survived=632
+ENTRIES
+PORTAL id 111 at 15: 319 entries, x 2.09..2.09 y 369.96..369.96, best lived 300 ticks after entering at x 2.09 y 369.96
+FARTHEST chunk 1 trying 296 ticks, playing 180
+PRUNE clicks 24 -> 22
+ROUTE chunk 1 play 120 of 300 ticks, stopped '', total tries 48968 at 7194/s, clicks 0 7 14 15 22 23 29 30 37 38 45 46 52 53 60 61 68 75 76 83 84 90 91 98 99 106 107 113 114
+COMMIT tick 120 | x 126.6 y 374.7 vy -0.43 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 180 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 126.6 y 374.7 vy -0.43 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+ROUTE chunk 2 play 180 of 333 ticks, stopped '', total tries 48968 at 7134/s, clicks 11 23 35 47 71 83 106 122 138 154 163 179
+SEARCH chunk 2 player 2 tps 240 p1 x 126.6 y 374.7 vy -0.43 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+ROUTE chunk 2 play 180 of 333 ticks, stopped '', total tries 48968 at 7077/s, clicks 11 23 35 47 71 83 106 122 138 154 163 179
+COMMIT tick 183 | x 318.1 y 375.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+CARRY len 150 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 318.1 y 375.0 vy -0.09 ufo speed 0.7 ground 1 flip 0 mini 0 hold 1
+PRUNE clicks 25 -> 11
+REJECTED on replay: 150/360 ticks '' killer 216 x 475.1 y 381.4
+MAP x 250..610 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|     ####               X           |
+|                       .            |
+|                                    |
+|                                    |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ |
+|                                    |
+DEAD END chunk 3 step 8 tries 376 at 7024/s | farthest 164 at x 489.8 y 381.3 | hit216=92 survived=284 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+PORTAL id 111 at 15: 37 entries, x 2.09..2.09 y 369.96..371.55, best lived 300 ticks after entering at x 2.09 y 371.55
+MAP x 253..613 y 291..471 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^#^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|    ####                X           |
+|                       .            |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 4 tries 594 at 7046/s | farthest 167 at x 492.9 y 380.8 | hit216=87 survived=507 | player box 30.0 x 30.0 mode 2 mini 0 killer 216 | sim killer 216 box x 492.0 y 397.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 252..612 y 290..470 |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^#^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|     ####               X           |
+|                                    |
+|                                    |
+|                                    |
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^^ ^|
+|                                    |
+DEAD END chunk 3 step 1 tries 3465 at 7354/s | farthest 167 at x 491.9 y 380.4 | hit216=219 survived=3246
+ENTRIES
+ROUTE chunk 1 play 120 of 300 ticks, stopped '', total tries 53699 at 7291/s, clicks 0 7 14 15 22 23 29 37 44 45 46 52 58 59 61 68 74 75 82 83 90 91 97 98 105 106 113 115
+COMMIT tick 120 | x 126.6 y 374.6 vy -0.52 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+CARRY len 180 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 126.6 y 374.6 vy -0.52 ufo speed 0.7 ground 1 flip 0 mini 0 hold 0
+ROUTE chunk 2 play 180 of 333 ticks, stopped '', total tries 53699 at 7235/s, clicks 0 11 23 35 47 71 83 106 122 138 154 163 179
