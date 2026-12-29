@@ -1,0 +1,13 @@
+=== NOCLIP HITS ===
+P1 x 326.47 y 1926.47 vy 9.164 dart 0 mini 0 dashing 0 box 311.5 1911.5 30.0 30.0 | id 39 at 315.0 1944.0 box 312.0 1941.2 6.0 5.6 groups 0
+P1 x 1137.11 y 2012.61 vy 5.951 dart 0 mini 0 dashing 0 box 1122.1 1997.6 30.0 30.0 | id 39 at 1155.0 2004.0 box 1152.0 2001.2 6.0 5.6 groups 0
+P1 x 1224.55 y 1977.12 vy -15.000 dart 0 mini 0 dashing 0 box 1209.5 1962.1 30.0 30.0 | id 103 at 1215.0 1959.0 box 1213.0 1955.2 4.0 7.6 groups 0
+P1 x 3257.06 y 1912.85 vy -3.405 dart 0 mini 0 dashing 0 box 3242.1 1897.9 30.0 30.0 | id 1705 at 3285.0 1875.0 box 3263.0 1832.5 44.0 85.0 groups 0
+P1 x 3333.81 y 1900.27 vy 1.115 dart 0 mini 0 dashing 0 box 3318.8 1885.3 30.0 30.0 | id 1707 at 3360.0 1905.0 box 3340.0 1885.0 40.0 40.0 groups 0
+P1 x 3748.87 y 1884.32 vy 5.720 dart 0 mini 0 dashing 0 box 3733.9 1869.3 30.0 30.0 | id 8 at 3765.0 1905.0 box 3762.0 1899.0 6.0 12.0 groups 0
+P1 x 3867.24 y 1886.12 vy 0.765 dart 0 mini 0 dashing 0 box 3852.2 1871.1 30.0 30.0 | id 8 at 3885.0 1875.0 box 3882.0 1869.0 6.0 12.0 groups 0
+P1 x 3912.29 y 1890.79 vy -0.931 dart 0 mini 0 dashing 0 box 3897.3 1875.8 30.0 30.0 | id 1706 at 3945.0 1875.0 box 3915.0 1845.0 60.0 60.0 groups 0
+P1 x 4137.19 y 1876.88 vy 4.380 dart 0 mini 0 dashing 0 box 4122.2 1861.9 30.0 30.0 | id 39 at 4155.0 1866.0 box 4152.0 1863.2 6.0 5.6 groups 0
+P1 x 4228.45 y 1952.27 vy 2.112 dart 0 mini 0 dashing 0 box 4213.5 1937.3 30.0 30.0 | id 103 at 4215.0 1971.0 box 4213.0 1967.2 4.0 7.6 groups 0
+P1 x 4738.20 y 1980.00 vy 0.000 dart 0 mini 0 dashing 0 box 4723.2 1965.0 30.0 30.0 | id 103 at 4755.0 1986.0 box 4753.0 1982.2 4.0 7.6 groups 1
+P1 x 4797.01 y 1980.00 vy 0.000 dart 0 mini 0 dashing 0 box 4782.0 1965.0 30.0 30.0 | id 8 at 4815.0 1980.0 box 4812.0 1974.0 6.0 12.0 groups 1
