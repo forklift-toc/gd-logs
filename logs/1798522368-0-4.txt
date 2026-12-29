@@ -1,0 +1,118 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 3840 p1 x 37.3 y 96.0 vy 0.00 wave speed 0.7 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 965/5760 ticks '' killer 0 x 100.4 y 96.4
+SWEEP player 1 ran out at tick 1136 y 150.4
+SWEEP player 1 ran out at tick 1144 y 150.4
+MAP x -127..233 y 60..240 |
+|            #                       |
+|            #//////////////////     |
+|            #//////////////////     |
+|            ///////////////////     |
+|            ////////////////////////|
+|                  //////////////////|
+|         ^^       //////////////////|
+|         ^^       ///////     //////|
+|         ^^       //////X     //////|
+|        #^^#      ///////     //////|
+|        #^^#      ///////           |
+|        ####      ///////           |
+|        ####      ///////           |
+|        ####^     ///////           |
+|        ####^     ///////           |
+|        ####      ///////           |
+|        ####      ///////           |
+|        ####      ///////           |
+DEAD END chunk 1 step 32 tries 1060 at 17762/s | farthest 1159 at x 113.1 y 150.0 | hit0=264 survived=740 | player box 6.0 x 6.0 mode 4 mini 1 killer 0
+MAP x -127..233 y 60..240 |
+|            #                       |
+|            #//////////////////     |
+|            #//////////////////     |
+|            ///////////////////     |
+|            ////////////////////////|
+|                  //////////////////|
+|         ^^       //////////////////|
+|         ^^       ///////     //////|
+|         ^^       //////X     //////|
+|        #^^#      ///////     //////|
+|        #^^#      ///////           |
+|        ####      ///////           |
+|        ####      ///////           |
+|        ####^     ///////           |
+|        ####^     ///////           |
+|        ####      ///////           |
+|        ####      ///////           |
+|        ####      ///////           |
+DEAD END chunk 1 step 16 tries 3762 at 15046/s | farthest 1159 at x 113.1 y 150.0 | hit0=340 survived=3366 | player box 6.0 x 6.0 mode 4 mini 1 killer 0
+MAP x -139..221 y 6..186 |
+|                   /////////////////|
+|          ^^       ///////     /////|
+|          ^^       ///////     /////|
+|          ^^       ///////     /////|
+|         #^^#      ///////          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####^     ///////          |
+|         ####^     /////X/          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####      ///////          |
+|         ####                       |
+|         ####                       |
+DEAD END chunk 1 step 1 tries 8000 at 19548/s | farthest 978 at x 101.2 y 96.0 | hit0=90 survived=7910
+BEST player 1 held 0 lived 978 limits 90.0 to 390.0 clicks
+  t 0 x 37.28 y 96.00 vy 0.00 st 1
+  t 24 x 38.85 y 96.00 vy 0.00 st 1
+  t 48 x 40.42 y 96.00 vy 0.00 st 1
+  t 72 x 41.99 y 96.00 vy 0.00 st 1
+  t 96 x 43.56 y 96.00 vy 0.00 st 1
+  t 120 x 45.13 y 96.00 vy 0.00 st 1
+  t 144 x 46.70 y 96.00 vy 0.00 st 1
+  t 168 x 48.27 y 96.00 vy 0.00 st 1
+  t 192 x 49.84 y 96.00 vy 0.00 st 1
+  t 216 x 51.41 y 96.00 vy 0.00 st 1
+  t 240 x 52.98 y 96.00 vy 0.00 st 1
+  t 264 x 54.55 y 96.00 vy 0.00 st 1
+  t 288 x 56.12 y 96.00 vy 0.00 st 1
+  t 312 x 57.69 y 96.00 vy 0.00 st 1
+  t 336 x 59.26 y 96.00 vy 0.00 st 1
+  t 360 x 60.83 y 96.00 vy 0.00 st 1
+  t 384 x 62.40 y 96.00 vy 0.00 st 1
+  t 408 x 63.97 y 96.00 vy 0.00 st 1
+  t 432 x 65.54 y 96.00 vy 0.00 st 1
+  t 456 x 67.11 y 96.00 vy 0.00 st 1
+  t 480 x 68.68 y 96.00 vy 0.00 st 1
+  t 504 x 70.25 y 96.00 vy 0.00 st 1
+  t 528 x 71.82 y 96.00 vy 0.00 st 1
+  t 552 x 73.39 y 96.00 vy 0.00 st 1
+  t 576 x 74.96 y 96.00 vy 0.00 st 1
+  t 600 x 76.53 y 96.00 vy 0.00 st 1
+  t 624 x 78.10 y 96.00 vy 0.00 st 1
+  t 648 x 79.67 y 96.00 vy 0.00 st 1
+  t 672 x 81.24 y 96.00 vy 0.00 st 1
+  t 696 x 82.80 y 96.00 vy 0.00 st 1
+  t 720 x 84.37 y 96.00 vy 0.00 st 1
+  t 744 x 85.94 y 96.00 vy 0.00 st 1
+  t 768 x 87.51 y 96.00 vy 0.00 st 1
+  t 792 x 89.08 y 96.00 vy 0.00 st 1
+  t 816 x 90.65 y 96.00 vy 0.00 st 1
+  t 840 x 92.22 y 96.00 vy 0.00 st 1
+  t 864 x 93.79 y 96.00 vy 0.00 st 1
+  t 888 x 95.36 y 96.00 vy 0.00 st 1
+  t 912 x 96.93 y 96.00 vy 0.00 st 1
+  t 936 x 98.50 y 96.00 vy 0.00 st 1
+  t 960 x 100.07 y 96.00 vy 0.00 st 1
+OBJECTS around x 101.2 y 96.0
+  id 1339 type 25 pos 90.00 135.00 box 60.00 120.00 60.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1339 type 25 pos 90.00 105.00 box 60.00 90.00 60.00 30.00 rot 0.0 scale 1.00 -1.00 flip 0 1 groups 0 notouch 0 off 0
+  id 1339 type 25 pos 90.00 75.00 box 60.00 60.00 60.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1339 type 25 pos 90.00 45.00 box 60.00 30.00 60.00 30.00 rot 0.0 scale 1.00 -1.00 flip 0 1 groups 0 notouch 0 off 0
+COST 8 ticks per try, 0 orb tries, whole level 0
+STOP Tree: no route found. Try starting a bit earlier | total tries 27508 at 19473/s over 1.4s | farthest 0 at x 101.2 y 96.0 |
