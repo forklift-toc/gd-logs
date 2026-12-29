@@ -1,0 +1,13 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 80.6 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+REJECTED on replay: 69/360 ticks '' killer 216 x 152.8 y 99.0
+FINER step 6 at tick 69
+FINER step 3 at tick 69
+GRAVITY per step real 0.190000 (102 steps) sim 0.190000 (196295 steps) dt 0.250000
+COST 68 ticks per try, 6579 orb tries, whole level 1
+STOP off | total tries 6655 at 2704/s over 2.5s | farthest 69 at x 152.8 y 99.0 | hit216=30 survived=26 | player box 18.0 x 18.0 mode 5 mini 1 killer 216 | sim killer 216 box x 162.0 y 99.0 w 6.0 h 12.0 groups 0 moving 0
