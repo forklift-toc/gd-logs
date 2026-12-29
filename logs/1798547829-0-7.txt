@@ -1,0 +1,47 @@
+=== TREE LOG ===
+--- every death this run ---
+chunk 1 DIED tick 145 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 2.1 y 104.9 vy -0.38 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+LOCKED chunk 1 replaying 181 ticks
+DIED tick 145 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0) 1330@(105.0,105.0) 1330@(105.0,105.0) 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|        ^  ....OOOOOOOO ^  ^  ^     |
+|        ^...  .OOOOOOOO.X  ^  ^     |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+  no mismatch before death, sim checked 145 ticks
+  t 133 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 134 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 135 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 136 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 137 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 138 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 139 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 140 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 141 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 142 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 143 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 144 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+ROUTE chunk 1 play 180 of 1068 ticks, stopped '', total tries 107 at 558/s, clicks 17 21 101 113 114 x7 CLICKS
+COMMIT tick 180 | x 190.5 y 162.1 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 888 drifted 0
