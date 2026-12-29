@@ -1,0 +1,370 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 165.3 y 294.2 vy 3.92 cube speed 0.7 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 4 -> 0
+REJECTED on replay: 105/360 ticks '' killer 1725 x 275.2 y 127.6
+SOFT wall chunk 1 tick 124: grouped or moving, walking up to look
+SEARCH chunk 1 player 1 tps 240 p1 x 165.3 y 294.2 vy 3.92 cube speed 0.7 ground 0 flip 0 mini 0 hold 0
+ROUTE chunk 1 play 36 of 109 ticks, stopped '', total tries 971 at 1310/s, clicks
+COMMIT tick 36 | x 203.0 y 294.2 vy -3.72 cube speed 0.7 ground 0 flip 0 mini 0 hold 0
+CARRY len 73 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 203.0 y 294.2 vy -3.72 cube speed 0.7 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 6 -> 2
+REJECTED on replay: 147/360 ticks '' killer 1731 x 356.9 y 113.5
+SOFT wall chunk 2 tick 147: grouped or moving, walking up to look
+SEARCH chunk 2 player 1 tps 240 p1 x 203.0 y 294.2 vy -3.72 cube speed 0.7 ground 0 flip 0 mini 0 hold 0
+FINER step 6 at tick 88
+FINER step 3 at tick 88
+FINER step 1 at tick 88
+MAP x 55..415 y 141..321 | 140@(41.0,150.0) 140@(41.0,154.0) 1594@(53.0,203.0) 35@(105.0,152.0) 35@(135.0,152.0) 141@(285.0,135.0) 36@(245.0,235.0) 84@(375.0,120.0)
+|                ^       #### ^^  ###|
+|                        ####    ^##^|
+|                        ####     ###|
+|                        ####     ###|
+|                        ####     #^#|
+|                       ^####^  ^ ###|
+|             ^          ####     ###|
+|             ^   OOOO   ####^ ^ ^###|
+|             ^   OOOO   X######^####|
+|             ^   OOOO  .############|
+|O                OOOO  .#^##     ###|
+|O           ###^        ####     ###|
+|O           ####   OOOO  ^       ###|
+|O           ###^   OOOO  ^       ###|
+|            ###^   OOOO          ###|
+|            ####   OOOO          ###|
+|            ####               ###^#|
+|   ___####  ####     OOOO      #####|
+DEAD END chunk 2 step 1 tries 8000 at 826/s | farthest 88 at x 295.1 y 230.9 | hit0=22 hit1719=42 hit1725=2 hit1730=173 hit1731=55 hit216=22 survived=443 | player box 30.0 x 30.0 mode 0 mini 0 killer 0
+ENTRIES
+PORTAL id 12 at 855: 333 entries, x 859.66..862.80 y 819.25..820.02, best lived 358 ticks after entering at x 860.71 y 819.37
+PORTAL id 12 at 1087: 88 entries, x 1058.06..1058.06 y 839.87..840.01, best lived 278 ticks after entering at x 1058.06 y 839.87
+PORTAL id 13 at 855: 224 entries, x 847.10..852.34 y 778.01..778.09, best lived 371 ticks after entering at x 847.10 y 778.03
+PORTAL id 660 at 2775: 1 entries, x 2752.99..2752.99 y 985.69..985.69, best lived 11 ticks after entering at x 2752.99 y 985.69
+SIM says the remembered route dies at 147 of 180 ticks
+MAP x -13..347 y 184..364 | 140@(41.0,150.0) 140@(41.0,154.0) 1594@(53.0,203.0) 35@(105.0,152.0) 35@(135.0,152.0) 141@(285.0,135.0) 36@(245.0,235.0) 141@(525.0,195.0)
+|                     ^#####^####### |
+|               ^^^    ^############ |
+|               ^^^    ####^ ^^ #### |
+|               ^^^    #^##     #### |
+|                       ^       #### |
+|                       ^       #### |
+|                 .....         #### |
+|                 .   ..        #### |
+|                      ..X      #### |
+|^^^^^                  .      ^####^|
+|^^^^^               ^          ####^|
+|^^^^^               ^  OOOO    #### |
+|^^^^^                  OOOO    #####|
+|^^^^^               ^  OOOO    #####|
+|^^^^OOOO               OOOO    #### |
+|    OOOO           ###^        #^## |
+|    OOOO           ####  OOOO   ^   |
+|    OOOO          ^###^  OOOO   ^   |
+DEAD END chunk 1 step 12 tries 103 at 816/s | farthest 36 at x 227.1 y 274.3 | hit0=4 | player box 30.0 x 30.0 mode 0 mini 0 killer 0
+ENTRIES
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 9 -> 1
+PRUNE clicks 10 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 4
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 12 -> 2
+PRUNE clicks 12 -> 4
+PRUNE clicks 10 -> 4
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 7 -> 1
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 8 -> 4
+PRUNE clicks 7 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 4
+PRUNE clicks 10 -> 4
+PRUNE clicks 10 -> 4
+PRUNE clicks 10 -> 4
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 10 -> 2
+PRUNE clicks 10 -> 4
+PRUNE clicks 10 -> 4
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 9 -> 3
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 0
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 12 -> 4
+PRUNE clicks 12 -> 4
+PRUNE clicks 12 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 11 -> 5
+PRUNE clicks 14 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 13 -> 5
+PRUNE clicks 16 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 11 -> 5
+PRUNE clicks 14 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 13 -> 5
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 6
+PRUNE clicks 16 -> 12
+PRUNE clicks 12 -> 6
+PRUNE clicks 11 -> 5
+PRUNE clicks 13 -> 7
+PRUNE clicks 12 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 11 -> 5
+PRUNE clicks 13 -> 7
+PRUNE clicks 12 -> 6
+PRUNE clicks 12 -> 6
+PRUNE clicks 11 -> 5
+PRUNE clicks 13 -> 7
+PRUNE clicks 12 -> 6
+PRUNE clicks 14 -> 6
+PRUNE clicks 14 -> 8
+PRUNE clicks 14 -> 8
+PRUNE clicks 14 -> 8
+PRUNE clicks 14 -> 8
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 15 -> 9
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 15 -> 9
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 18 -> 12
+PRUNE clicks 16 -> 10
+PRUNE clicks 18 -> 12
+PRUNE clicks 15 -> 9
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 14 -> 8
+PRUNE clicks 18 -> 12
+PRUNE clicks 13 -> 7
+PRUNE clicks 18 -> 12
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 15 -> 9
+PRUNE clicks 18 -> 12
+PRUNE clicks 14 -> 8
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 12 -> 6
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 15 -> 9
+PRUNE clicks 18 -> 12
+PRUNE clicks 14 -> 8
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 16 -> 10
+PRUNE clicks 18 -> 12
+PRUNE clicks 15 -> 9
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 15 -> 9
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 18 -> 12
+PRUNE clicks 16 -> 10
+PRUNE clicks 18 -> 12
+PRUNE clicks 15 -> 9
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 18 -> 12
+PRUNE clicks 14 -> 8
+PRUNE clicks 18 -> 12
+PRUNE clicks 13 -> 7
+PRUNE clicks 18 -> 12
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+PRUNE clicks 16 -> 10
+PRUNE clicks 13 -> 7
+PRUNE clicks 16 -> 10
+PRUNE clicks 14 -> 8
+PRUNE clicks 16 -> 10
+FARTHEST chunk 1 trying 357 ticks, playing 180
+PRUNE clicks 14 -> 8
+PRUNE clicks 20 -> 12
+PRUNE clicks 20 -> 12
+PRUNE clicks 20 -> 12
+PRUNE clicks 20 -> 12
+PRUNE clicks 20 -> 12
+PRUNE clicks 20 -> 12
+PRUNE clicks 18 -> 8
+PRUNE clicks 20 -> 10
+PRUNE clicks 19 -> 9
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 19 -> 9
+PRUNE clicks 22 -> 14
+PRUNE clicks 20 -> 12
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 19 -> 9
+PRUNE clicks 22 -> 14
+PRUNE clicks 20 -> 12
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 20 -> 12
+PRUNE clicks 22 -> 14
+PRUNE clicks 21 -> 13
+PRUNE clicks 24 -> 16
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 19 -> 9
+PRUNE clicks 22 -> 14
+PRUNE clicks 20 -> 12
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 20 -> 12
+PRUNE clicks 22 -> 14
+PRUNE clicks 21 -> 11
+PRUNE clicks 24 -> 12
+PRUNE clicks 22 -> 12
+PRUNE clicks 22 -> 12
+PRUNE clicks 24 -> 12
+PRUNE clicks 21 -> 11
+PRUNE clicks 24 -> 12
+PRUNE clicks 22 -> 12
+PRUNE clicks 24 -> 12
+PRUNE clicks 22 -> 12
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 22 -> 14
+PRUNE clicks 19 -> 11
+PRUNE clicks 22 -> 14
+PRUNE clicks 20 -> 12
+GRAVITY per step real 0.204860 (1635 steps) sim 0.174592 (2741884 steps) dt 0.250000
+COST 60 ticks per try, 9493 orb tries, whole level 1
+STOP off | total tries 11477 at 410/s over 28.0s | farthest 360 at x 542.1 y 158.1 | hit0=13 hit135=70 hit1719=53 hit1725=1 hit1730=7 hit1731=9 hit216=2 hit218=2 hit458=23 moving object=36 survived=354
