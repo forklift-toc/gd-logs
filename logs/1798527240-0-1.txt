@@ -1,0 +1,1288 @@
+=== TREE LOG ===
+--- every death this run ---
+chunk 1 DIED tick 1476 player 2 killer id 0 | x 117.5 y 204.2 vy 4.19 wave speed 0.7 ground 0 flip 0 mini 1 hold 1
+  before death: wave 1 ground 0 vy 4.19
+chunk 1 DIED tick 1476 player 2 killer id 0 | x 117.5 y 204.2 vy 4.19 wave speed 0.7 ground 0 flip 0 mini 1 hold 1
+  before death: wave 1 ground 0 vy 4.19
+P2 MISMATCH tick 1417 x 113.6
+  near 10 at x 150.0 y 180.0 rot -60.0 box 111.27 150.42 77.45 59.15 player 110.61 195.79 6.00 6.00
+  p2 t 1406 sim y 197.88 vy 4.19 | real x 112.9 y 197.88 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1407 sim y 198.01 vy 4.19 | real x 113.0 y 198.01 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1408 sim y 198.14 vy 4.19 | real x 113.0 y 198.14 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1409 sim y 198.27 vy 4.19 | real x 113.1 y 198.27 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1410 sim y 198.40 vy 4.19 | real x 113.2 y 198.40 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1411 sim y 198.53 vy 4.19 | real x 113.2 y 198.53 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1412 sim y 198.66 vy 4.19 | real x 113.3 y 198.66 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1413 sim y 198.79 vy 4.19 | real x 113.3 y 198.79 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1414 sim y 198.92 vy 4.19 | real x 113.4 y 198.92 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1415 sim y 199.05 vy 4.19 | real x 113.5 y 199.05 vy 2.09 flip 0 ground 0 hold 0
+  p2 t 1416 sim y 199.19 vy 4.19 | real x 113.5 y 198.92 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1417 sim y 199.32 vy 4.19 | real x 113.6 y 198.79 vy -4.19 flip 0 ground 0 hold 0
+COMMIT tick 1927 | x 147.0 y 189.0 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+CARRY len 3833 drifted 0
+--- log ---
+BEAM p2 fine tick 1364 alive 61 died 1 merged 2 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 99.2h 100.3 100.3h 101.3 175.6h 176.7 176.7h 177.7 178.8h 179.8 179.8h 180.9 181.9h 183.0 183.0h 184.0 185.1 186.1 186.1h 187.2 187.2h 188.2 188.2h 189.0 189.2h 190.0 190.0h 191.1h 191.9 192.9h 193.4 193.4h 194.5 194.5h 195.5 195.5h 196.6 196.6h 197.6 197.6h 198.7 198.7h 199.7 199.7h 200.8 200.8h 201.8 201.8h 202.8 202.8h 203.9 206.0h 207.0 207.0h
+BEAM p2 fine tick 1404 alive 53 died 0 merged 1 | 96.0h 96.5 97.0 98.2h 99.2 99.2h 100.3 170.4h 171.5 171.5h 172.5 173.5h 174.6 174.6h 175.6 176.7h 177.7 177.7h 178.8 180.9 181.9 181.9h 183.0h 184.0 185.1 185.1h 186.1h 186.9 187.9 187.9h 188.7 189.0h 189.8 189.8h 190.8h 191.6 192.6 192.6h 193.7h 194.5 195.5 195.5h 196.6h 197.6h 198.7 198.7h 199.7 200.8h 201.8 202.8h 203.9 204.9h 206.0
+BEAM p2 fine tick 1444 alive 59 died 0 merged 3 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 165.2h 166.2 166.2h 167.3 168.3h 169.4 169.4h 170.4 171.5h 172.5 172.5h 173.5 175.6 176.7 176.7h 177.7h 178.8 179.8 179.8h 180.9h 181.7 182.7 182.7h 183.5 183.7h 184.5 184.5h 185.6h 186.4 187.4 187.4h 188.5h 189.2 190.3 190.3h 191.3h 193.2 194.2 194.2h 195.3h 196.0 197.1 197.1h 198.1h 199.2 200.2 200.2h 201.3h 202.1h 202.8 203.9h 204.9
+BEAM p2 fine tick 1484 alive 59 died 0 merged 1 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 159.9h 161.0 161.0h 162.0 163.1h 164.1 164.1h 165.2 166.2h 167.3 167.3h 168.3 170.4 171.5 171.5h 172.5h 173.5 174.6 174.6h 175.6h 176.4 177.5 177.5h 178.3 178.5h 179.3 179.3h 180.3h 181.1 182.2 182.2h 183.2h 184.0 185.1 185.1h 186.1h 187.9 189.0 189.0h 190.0h 190.8 191.9 191.9h 192.9h 194.0 195.0 195.0h 196.0h 199.7 200.8 200.8h 201.8h
+BEAM p2 fine tick 1524 alive 62 died 1 merged 1 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 154.7h 155.8 155.8h 156.8 157.8h 158.9 158.9h 159.9 161.0h 162.0 162.0h 163.1 165.2 166.2 166.2h 167.3h 168.3 169.4 169.4h 170.4h 171.2 172.2 172.2h 173.0 173.3h 174.1 174.1h 175.1h 175.9 176.9 176.9h 178.0h 178.8 179.8 179.8h 180.9h 182.7 183.7 183.7h 184.8h 185.6 186.6 186.6h 187.7h 188.7 189.8 189.8h 190.8 190.8h 191.9 191.9h 192.9h 200.8 201.8 201.8h
+BEAM p2 fine tick 1564 alive 57 died 0 merged 1 | 96.0h 96.5 97.0 149.5h 150.5 150.5h 151.6 152.6h 153.7 153.7h 154.7 155.8h 156.8 156.8h 157.8 159.9 161.0 161.0h 162.0h 163.1 164.1 164.1h 165.2h 166.0 167.0 167.0h 168.1h 168.8 169.9 169.9h 170.9h 171.7 172.8 172.8h 173.8h 174.6 175.6 175.6h 176.7h 177.5 178.5 178.5h 179.6h 180.3 181.4 181.4h 182.4h 183.5 184.5 184.5h 185.6h 187.7 188.7h 189.8 190.8h 199.7 200.8h
+BEAM p2 fine tick 1604 alive 61 died 0 merged 3 | 96.0h 96.5 97.0 144.2h 145.3 145.3h 146.3 147.4h 148.4 148.4h 149.5 150.5h 151.6 151.6h 152.6 154.7 155.8 155.8h 156.8h 157.8 158.9 158.9h 159.9h 160.7 161.8 161.8h 162.8h 163.6 164.7 164.7h 165.7h 166.5 167.5 167.5h 168.6h 169.4 170.4 170.4h 171.5h 172.2 173.3 173.3h 174.3h 175.1 176.2 176.2h 177.2h 178.3 179.3 179.3h 180.3h 182.4 183.5 183.5h 184.5h 186.6 187.7 187.7h 188.7h 198.7 199.7h
+BEAM p2 fine tick 1644 alive 60 died 2 merged 2 | 96.0h 96.5 97.0 139.0h 140.1 140.1h 141.1 142.2h 143.2 143.2h 144.2 145.3h 146.3 146.3h 147.4 149.5 150.5 150.5h 151.6h 152.6 153.7 153.7h 154.7h 155.5 156.5 156.5h 157.6h 158.4 159.4 159.4h 160.5h 161.2 162.3 162.3h 163.3h 164.1 165.2 165.2h 166.2h 167.0 168.1 168.1h 169.1h 169.9 170.9 170.9h 172.0h 173.0 174.1 174.1h 175.1h 177.2 178.3 178.3h 179.3h 181.4 182.4 182.4h 183.5h 197.6
+BEAM p2 fine tick 1684 alive 62 died 1 merged 1 | 96.0h 96.5 97.0 133.8h 134.8 134.8h 135.9 136.9h 138.0 138.0h 139.0 140.1h 141.1 141.1h 142.2 144.2 145.3 145.3h 146.3h 147.4 148.4 148.4h 149.5h 150.3 151.3 151.3h 152.4h 153.1 154.2 154.2h 155.2h 156.0 157.1 157.1h 158.1h 158.9 159.9 159.9h 161.0h 161.8 162.8 162.8h 163.9h 164.7 165.7 165.7h 166.7h 167.8 168.8 168.8h 169.9h 172.0 173.0 173.0h 174.1h 176.2 177.2 177.2h 178.3h 195.5 196.6 196.6h
+BEAM p2 fine tick 1724 alive 61 died 0 merged 1 | 96.0h 96.5 97.0 128.5h 129.6 129.6h 130.6 131.7h 132.7 132.7h 133.8 134.8h 135.9 135.9h 136.9 139.0 140.1 140.1h 141.1h 142.2 143.2 143.2h 144.2h 145.0 146.1 146.1h 147.1h 147.9 149.0 149.0h 150.0h 150.8 151.8 151.8h 152.9h 153.7 154.7 154.7h 155.8h 156.5 157.6 157.6h 158.6h 159.4 160.5 160.5h 161.5h 162.6 163.6 163.6h 164.7h 166.7 167.8 167.8h 168.8h 170.9 172.0h 173.0 174.1h 194.5 195.5h
+BEAM p2 fine tick 1764 alive 61 died 0 merged 3 | 96.0h 96.5 97.0 123.3h 124.4 124.4h 125.4 126.5h 127.5 127.5h 128.5 129.6h 130.6 130.6h 131.7 133.8 134.8 134.8h 135.9h 136.9 138.0 138.0h 139.0h 139.8 140.8 140.8h 141.9h 142.7 143.7 143.7h 144.8h 145.6 146.6 146.6h 147.6h 148.4 149.5 149.5h 150.5h 151.3 152.4 152.4h 153.4h 154.2 155.2 155.2h 156.3h 157.3 158.4 158.4h 159.4h 161.5 162.6 162.6h 163.6h 165.7 166.7 166.7h 167.8h 193.4 194.5h
+BEAM p2 fine tick 1804 alive 60 died 2 merged 2 | 96.0h 96.5 97.0 118.1h 119.1 119.1h 120.2 121.2h 122.3 122.3h 123.3 124.4h 125.4 125.4h 126.5 128.5 129.6 129.6h 130.6h 131.7 132.7 132.7h 133.8h 134.6 135.6 135.6h 136.7h 137.4 138.5 138.5h 139.5h 140.3 141.4 141.4h 142.4h 143.2 144.2 144.2h 145.3h 146.1 147.1 147.1h 148.2h 149.0 150.0 150.0h 151.0h 152.1 153.1 153.1h 154.2h 156.3 157.3 157.3h 158.4h 160.5 161.5 161.5h 162.6h 192.4
+BEAM p2 fine tick 1844 alive 62 died 1 merged 1 | 96.0h 96.5 97.0 112.8h 113.9 113.9h 114.9 116.0h 117.0 117.0h 118.1 119.1h 120.2 120.2h 121.2 123.3 124.4 124.4h 125.4h 126.5 127.5 127.5h 128.5h 129.3 130.4 130.4h 131.4h 132.2 133.3 133.3h 134.3h 135.1 136.1 136.1h 137.2h 138.0 139.0 139.0h 140.1h 140.8 141.9 141.9h 142.9h 143.7 144.8 144.8h 145.8h 146.9 147.9 147.9h 149.0h 151.0 152.1 152.1h 153.1h 155.2 156.3 156.3h 157.3h 190.3 191.3 191.3h
+BEAM p2 fine tick 1884 alive 61 died 0 merged 1 | 96.0h 96.5 97.0 107.6h 108.7 108.7h 109.7 110.8h 111.8 111.8h 112.8 113.9h 114.9 114.9h 116.0 118.1 119.1 119.1h 120.2h 121.2 122.3 122.3h 123.3h 124.1 125.1 125.1h 126.2h 127.0 128.0 128.0h 129.1h 129.9 130.9 130.9h 131.9h 132.7 133.8 133.8h 134.8h 135.6 136.7 136.7h 137.7h 138.5 139.5 139.5h 140.6h 141.6 142.7 142.7h 143.7h 145.8 146.9 146.9h 147.9h 150.0 151.0h 152.1 153.1h 189.2 190.3h
+BEAM p2 fine tick 1924 alive 61 died 0 merged 3 | 96.0h 96.5 97.0 102.4h 103.4 103.4h 104.5 105.5h 106.6 106.6h 107.6 108.7h 109.7 109.7h 110.8 112.8 113.9 113.9h 114.9h 116.0 117.0 117.0h 118.1h 118.9 119.9 119.9h 121.0h 121.7 122.8 122.8h 123.8h 124.6 125.7 125.7h 126.7h 127.5 128.5 128.5h 129.6h 130.4 131.4 131.4h 132.5h 133.3 134.3 134.3h 135.3h 136.4 137.4 137.4h 138.5h 140.6 141.6 141.6h 142.7h 144.8 145.8 145.8h 146.9h 188.2 189.2h
+BEAM p2 fine tick 1964 alive 57 died 2 merged 1 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 100.3h 101.3 101.3h 102.4 103.4h 104.5 104.5h 105.5 107.6 108.7 108.7h 109.7h 110.8 111.8 111.8h 112.8h 123.6 123.6h 124.4 124.6h 125.4 125.4h 126.2 126.5h 127.2 127.2h 128.0 128.3h 129.1 129.1h 130.1h 131.2 132.2 132.2h 133.3h 135.3 136.4 136.4h 137.4h 139.5 140.6 140.6h 141.6 141.6h 142.7 142.7h 143.7h 187.2 188.2 188.2h
+BEAM p2 fine tick 2004 alive 52 died 1 merged 5 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 99.2h 100.3 100.3h 101.3 101.3h 102.4 102.4h 103.4 104.5 105.5h 106.6 107.6h 124.6 125.4 125.7h 126.5 126.5h 127.2 127.5h 128.3 128.3h 129.1 129.3h 130.1 130.1h 131.2 131.2h 132.2 132.2h 133.3 133.3h 134.3 134.3h 135.3 135.3h 136.4 136.4h 137.4 137.4h 138.5 138.5h 139.5h 187.2 188.2 188.2h
+BEAM p2 fine tick 2044 alive 38 died 1 merged 21 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 99.2h 100.3 100.3h 101.3 101.3h 102.4 102.4h 103.4 104.5 105.5h 106.6 107.6h 125.7 126.7h 127.5 128.5h 129.3 130.4h 131.2 132.2h 133.3 134.3h 135.3 136.4h 137.4 138.5h 139.5 140.6h 187.2 188.2 188.2h
+BEAM p2 fine tick 2084 alive 38 died 2 merged 20 | 96.0h 96.5 97.0 97.2h 98.2 98.2h 99.2 99.2h 100.3 100.3h 101.3 101.3h 102.4 102.4h 103.4 104.5 105.5h 106.6 107.6h 127.8h 128.5 129.6h 130.4 131.4h 132.2 133.3h 134.3 135.3h 136.4 137.4h 138.5 139.5h 140.6 141.6h 188.2 189.2 189.2h 190.3h
+BEAM p2 fine tick 2124 alive 52 died 3 merged 5 | 96.0h 96.5h 97.2 97.5h 97.7 98.6h 98.9 99.6h 99.9 100.7h 101.0 101.7h 102.0 103.1 103.8 104.1 105.9 106.2h 108.3h 128.9 129.5h 130.0 130.5h 130.7 131.3h 131.8 132.4h 132.6 133.1h 133.6 134.2h 134.7 135.0h 135.7 136.0h 136.8 137.1h 137.8 138.1h 138.9 139.2h 139.9 140.2h 141.0 141.3h 142.0 142.3h 143.4h 144.4h 188.6 189.6 191.0h
+BEAM p2 fine tick 2164 alive 36 died 2 merged 26 | 96.0h 97.2 97.2h 98.4 98.4h 99.6 99.6h 100.7h 100.8 102.0 103.1 103.1h 105.5 105.5h 107.9 133.8 133.8h 136.2 136.2h 138.6 138.6h 141.0 141.0h 143.4 143.4h 145.8 145.8h 148.2 148.2h 150.6 150.6h 153.0 153.0h 155.4h 192.0 194.4h
+BEAM p2 fine tick 2204 alive 33 died 3 merged 2 | 96.0h 97.2 98.3h 98.4 100.7 100.7h 103.1 103.1h 105.5 136.2 136.2h 138.6 138.6h 141.0 141.0h 143.4 143.4h 145.8 145.8h 148.2 148.2h 150.6 150.6h 153.0 153.0h 155.4 155.4h 157.8 157.8h 160.2 160.2h 162.6h 196.8h
+BEAM p2 fine tick 2244 alive 33 died 4 merged 21 | 96.0h 97.2 97.2h 98.4 98.4h 99.6 99.6h 100.8 100.8h 102.0 138.6 138.6h 141.0 141.0h 143.4 143.4h 145.8 145.8h 148.2 148.2h 150.6 150.6h 153.0 153.0h 155.4 155.4h 157.8 157.8h 160.2 160.2h 162.6h 199.2 199.2h
+BEAM p2 fine tick 2284 alive 22 died 7 merged 19 | 96.0h 97.2 97.2h 98.4 98.4h 141.0 143.4 143.4h 145.8 145.8h 148.2 148.2h 150.6 150.6h 153.0 153.0h 155.4 155.4h 157.8 157.8h 201.6 201.6h
+BEAM p2 fine tick 2324 alive 13 died 4 merged 9 | 96.0h 145.8 145.8h 148.2 148.2h 150.6 150.6h 153.0 153.0h 155.4 155.4h 204.0 206.4h
+BEAM p2 fine tick 2364 alive 6 died 3 merged 5 | 148.2 148.2h 150.6 150.6h 153.0h 208.8h
+BEAM p2 fine tick 2404 alive 3 died 3 merged 0 | 150.6h 211.2 211.2h
+BEAM p2 fine tick 2444 alive 2 died 2 merged 0 | 213.6 213.6h
+BEAM p2 fine tick 2484 alive 2 died 3 merged 1 | 213.6 213.6h
+BEAM p2 fine tick 2524 alive 2 died 2 merged 0 | 211.2 211.2h
+BEAM p2 fine tick 2564 alive 2 died 0 merged 0 | 206.4 208.8h
+BEAM p2 fine tick 2604 alive 2 died 0 merged 2 | 204.0 206.4h
+BEAM p2 fine tick 2644 alive 1 died 2 merged 1 | 201.6
+BEAM p2 fine tick 2684 alive 2 died 2 merged 0 | 199.2 199.2h
+BEAM p2 fine tick 2724 alive 2 died 0 merged 0 | 194.4 196.8h
+BEAM p2 fine tick 2764 alive 2 died 0 merged 2 | 192.0 194.4h
+BEAM p2 fine tick 2804 alive 1 died 2 merged 1 | 189.6
+BEAM p2 fine tick 2844 alive 2 died 2 merged 0 | 187.2 187.2h
+BEAM p2 fine tick 2884 alive 2 died 0 merged 0 | 182.4 184.8h
+BEAM p2 fine tick 2924 alive 2 died 0 merged 2 | 180.0 182.4h
+BEAM p2 fine tick 2964 alive 1 died 2 merged 1 | 177.6
+BEAM p2 fine tick 3004 alive 2 died 2 merged 0 | 175.2 175.2h
+BEAM p2 fine tick 3044 alive 2 died 0 merged 0 | 170.4 172.8h
+BEAM p2 fine tick 3084 alive 2 died 0 merged 2 | 168.0 170.4h
+BEAM p2 fine tick 3124 alive 1 died 2 merged 1 | 165.6
+BEAM p2 fine tick 3164 alive 2 died 2 merged 0 | 163.2 163.2h
+BEAM p2 fine tick 3204 alive 2 died 0 merged 0 | 158.4 160.8h
+BEAM p2 fine tick 3244 alive 2 died 0 merged 2 | 156.0 158.4h
+BEAM p2 fine tick 3284 alive 2 died 3 merged 1 | 153.6 153.6h
+BEAM p2 fine tick 3324 alive 2 died 2 merged 0 | 151.2 151.2h
+BEAM p2 fine tick 3364 alive 2 died 0 merged 0 | 146.4 148.8h
+BEAM p2 fine tick 3404 alive 2 died 0 merged 2 | 144.0 146.4h
+BEAM p2 fine tick 3444 alive 1 died 2 merged 1 | 141.6
+BEAM p2 fine tick 3484 alive 2 died 2 merged 0 | 139.2 139.2h
+BEAM p2 fine tick 3524 alive 2 died 0 merged 0 | 134.4 136.8h
+BEAM p2 fine tick 3564 alive 2 died 0 merged 2 | 132.0 134.4h
+BEAM p2 fine tick 3604 alive 1 died 2 merged 1 | 129.6
+BEAM p2 fine tick 3644 alive 2 died 2 merged 0 | 127.2 127.2h
+BEAM p2 fine tick 3684 alive 2 died 0 merged 0 | 122.4 124.8h
+BEAM p2 fine tick 3724 alive 2 died 0 merged 2 | 120.0 122.4h
+BEAM p2 fine tick 3764 alive 1 died 2 merged 1 | 117.6
+BEAM p2 fine tick 3804 alive 2 died 2 merged 0 | 115.2 115.2h
+BEAM p2 fine tick 3844 alive 2 died 0 merged 0 | 110.4 112.8h
+BEAM p2 fine tick 3884 alive 2 died 0 merged 2 | 108.0 110.4h
+BEAM p2 fine tick 3924 alive 1 died 2 merged 1 | 105.6
+BEAM p2 fine tick 3964 alive 2 died 2 merged 0 | 103.2 103.2h
+BEAM p2 fine tick 4004 alive 2 died 0 merged 0 | 98.4 100.8h
+BEAM p2 fine tick 4044 alive 4 died 0 merged 2 | 96.0 96.0 97.2h 98.4h
+BEAM p2 fine tick 4084 alive 6 died 1 merged 5 | 96.0 96.0 97.2 97.2h 98.4h 98.4h
+BEAM p2 fine tick 4124 alive 4 died 6 merged 2 | 99.6 99.6h 100.8h 100.8h
+BEAM p2 fine tick 4164 alive 6 died 4 merged 0 | 102.0 103.2 103.2h 103.2 103.2h 104.4h
+BEAM p2 fine tick 4204 alive 5 died 6 merged 1 | 105.6 105.6h 105.6 105.6h 106.8h
+BEAM p2 fine tick 4244 alive 6 died 2 merged 0 | 108.0 108.0 109.2 109.2h 110.4h 110.4h
+BEAM p2 fine tick 4284 alive 4 died 6 merged 2 | 111.6 111.6h 112.8h 112.8h
+BEAM p2 fine tick 4324 alive 6 died 4 merged 0 | 114.0 115.2 115.2h 115.2 115.2h 116.4h
+BEAM p2 fine tick 4364 alive 5 died 6 merged 1 | 117.6 117.6h 117.6 117.6h 118.8h
+BEAM p2 fine tick 4404 alive 6 died 2 merged 0 | 120.0 120.0 121.2 121.2h 122.4h 122.4h
+BEAM p2 fine tick 4444 alive 4 died 6 merged 2 | 123.6 123.6h 124.8h 124.8h
+BEAM p2 fine tick 4484 alive 6 died 4 merged 0 | 126.0 127.2 127.2h 127.2 127.2h 128.4h
+BEAM p2 fine tick 4524 alive 5 died 6 merged 1 | 129.6 129.6h 129.6 129.6h 130.8h
+BEAM p2 fine tick 4564 alive 6 died 2 merged 0 | 132.0 132.0 133.2 133.2h 134.4h 134.4h
+BEAM p2 fine tick 4604 alive 4 died 6 merged 2 | 135.6 135.6h 136.8h 136.8h
+BEAM p2 fine tick 4644 alive 6 died 4 merged 0 | 138.0 139.2 139.2h 139.2 139.2h 140.4h
+BEAM p2 fine tick 4684 alive 5 died 6 merged 1 | 141.6 141.6h 141.6 141.6h 142.8h
+BEAM p2 fine tick 4724 alive 6 died 2 merged 0 | 144.0 144.0 145.2 145.2h 146.4h 146.4h
+BEAM p2 fine tick 4764 alive 4 died 6 merged 2 | 147.6 147.6h 148.8h 148.8h
+BEAM p2 fine tick 4804 alive 6 died 4 merged 0 | 150.0 151.2 151.2h 151.2 151.2h 152.4h
+BEAM p2 fine tick 4844 alive 5 died 6 merged 1 | 153.6 153.6h 153.6 153.6h 154.8h
+BEAM p2 fine tick 4884 alive 6 died 2 merged 0 | 156.0 156.0 157.2 157.2h 158.4h 158.4h
+BEAM p2 fine tick 4924 alive 4 died 6 merged 2 | 159.6 159.6h 160.8h 160.8h
+BEAM p2 fine tick 4964 alive 6 died 4 merged 0 | 162.0 163.2 163.2h 163.2 163.2h 164.4h
+BEAM p2 fine tick 5004 alive 5 died 6 merged 1 | 165.6 165.6h 165.6 165.6h 166.8h
+BEAM p2 fine tick 5044 alive 6 died 2 merged 0 | 168.0 168.0 169.2 169.2h 170.4h 170.4h
+BEAM p2 fine tick 5084 alive 4 died 6 merged 2 | 171.6 171.6h 172.8h 172.8h
+BEAM p2 fine tick 5124 alive 6 died 4 merged 0 | 174.0 175.2 175.2h 175.2 175.2h 176.4h
+BEAM p2 fine tick 5164 alive 5 died 6 merged 1 | 177.6 177.6h 177.6 177.6h 178.8h
+BEAM p2 fine tick 5204 alive 6 died 2 merged 0 | 180.0 180.0 181.2 181.2h 182.4h 182.4h
+BEAM p2 fine tick 5244 alive 4 died 6 merged 2 | 183.6 183.6h 184.8h 184.8h
+BEAM p2 fine tick 5284 alive 6 died 4 merged 0 | 186.0 187.2 187.2h 187.2 187.2h 188.4h
+BEAM p2 fine tick 5324 alive 5 died 6 merged 1 | 189.6 189.6h 189.6 189.6h 190.8h
+BEAM p2 fine tick 5364 alive 6 died 2 merged 0 | 192.0 192.0 193.2 193.2h 194.4h 194.4h
+BEAM p2 fine tick 5404 alive 4 died 6 merged 2 | 195.6 195.6h 196.8h 196.8h
+BEAM p2 fine tick 5444 alive 6 died 4 merged 0 | 198.0 199.2 199.2h 199.2 199.2h 200.4h
+BEAM p2 fine tick 5484 alive 5 died 6 merged 1 | 201.6 201.6h 201.6 201.6h 202.8h
+BEAM p2 fine tick 5524 alive 6 died 2 merged 0 | 204.0 204.0 205.2 205.2h 206.4h 206.4h
+BEAM p2 fine tick 5564 alive 4 died 6 merged 2 | 207.6 207.6h 208.8h 208.8h
+BEAM p2 fine tick 5604 alive 6 died 4 merged 0 | 210.0 211.2 211.2h 211.2 211.2h 212.4h
+BEAM p2 fine tick 5644 alive 5 died 6 merged 1 | 213.6 213.6h 213.6 213.6h 214.8h
+BEAM p2 fine tick 5684 alive 6 died 2 merged 4 | 216.0 216.0 217.2 217.2h 218.4h 218.4h
+BEAM p2 fine tick 5724 alive 4 died 6 merged 2 | 219.6 219.6h 220.8h 220.8h
+SWEEP player 2 got through at tick 5760
+ROUTE chunk 1 play 1920 of 5760 ticks, stopped '', total tries 185348 at 27245/s, clicks 360 368 380 384 392 400 412 420 432 436 440 444 456 464 476 480 488 496 508 512 520 528 540 544 552 560 572 576 584 592 604 608 616 624 636 640 648 656 668 672 680 688 700 704 712 720 732 736 744 752 764 768 776 784 796 800 808 816 828 832 840 848 860 864 872 880 892 896 904 912 924 928 936 944 956 960 968 976 988 992 1000 1008 1020 1024 1032 1040 1052 1080 1088 1128 1132 1140 1144 1156 1164 1176 1184 1188 1196 1200 1208 1232 1240 1252 1260 1264 1272 1284 1292 1320 1324 1356 1364 1368 1372 1380 1384 1392 1396 1404 1444 1448 1468 1492 1500 1508 1516 1520 1532 1540 1548 1552 1564 1572 1580 1584 1596 1604 1612 1616 1628 1636 1644 1648 1660 1668 1676 1680 1692 1700 1708 1712 1724 1732 1740 1744 1756 1764 1772 1776 1788 1796 1804 1808 1820 1828 1836 1840 1852 1860 1868 1872 1884 1892 1900 1904 1916
+P2 MISMATCH tick 1417 x 113.6
+  near 10 at x 150.0 y 180.0 rot -60.0 box 111.27 150.42 77.45 59.15 player 110.61 195.79 6.00 6.00
+  p2 t 1406 sim y 197.88 vy 4.19 | real x 112.9 y 197.88 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1407 sim y 198.01 vy 4.19 | real x 113.0 y 198.01 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1408 sim y 198.14 vy 4.19 | real x 113.0 y 198.14 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1409 sim y 198.27 vy 4.19 | real x 113.1 y 198.27 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1410 sim y 198.40 vy 4.19 | real x 113.2 y 198.40 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1411 sim y 198.53 vy 4.19 | real x 113.2 y 198.53 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1412 sim y 198.66 vy 4.19 | real x 113.3 y 198.66 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1413 sim y 198.79 vy 4.19 | real x 113.3 y 198.79 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1414 sim y 198.92 vy 4.19 | real x 113.4 y 198.92 vy 4.19 flip 1 ground 0 hold 0
+  p2 t 1415 sim y 199.05 vy 4.19 | real x 113.5 y 199.05 vy 2.09 flip 0 ground 0 hold 0
+  p2 t 1416 sim y 199.19 vy 4.19 | real x 113.5 y 198.92 vy -4.19 flip 0 ground 0 hold 0
+  p2 t 1417 sim y 199.32 vy 4.19 | real x 113.6 y 198.79 vy -4.19 flip 0 ground 0 hold 0
+COMMIT tick 1927 | x 147.0 y 189.0 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+CARRY len 3833 drifted 0
+SEARCH chunk 2 player 1 tps 3840 p1 x 147.0 y 189.0 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+REJECTED on replay: 43/5760 ticks '' killer 0 x 149.8 y 183.4
+BEAM p1 coarse tick 8 alive 1 died 1 merged 0 | 188.0
+BEAM p1 coarse tick 48 alive 5 died 1 merged 4 | 184.8 184.8h 186.9 186.9h 189.0h
+BEAM p1 coarse tick 88 alive 4 died 2 merged 2 | 185.9 185.9h 188.0 188.0h
+BEAM p1 coarse tick 128 alive 3 died 1 merged 2 | 186.9 186.9h 189.0h
+BEAM p1 coarse tick 168 alive 2 died 0 merged 2 | 188.0 190.1h
+BEAM p1 coarse tick 208 alive 1 died 3 merged 0 | 191.4h
+BEAM p1 coarse tick 208 alive 0 died 2 merged 0 | last alive: 191.4h
+SWEEP player 1 ran out at tick 208 y 191.4
+BEAM p1 fine tick 4 alive 1 died 1 merged 0 | 188.5
+BEAM p1 fine tick 44 alive 10 died 2 merged 8 | 184.3 184.3h 185.3 185.3h 186.4 186.4h 187.4 187.4h 188.5 188.5h
+BEAM p1 fine tick 84 alive 8 died 2 merged 6 | 185.3 185.3h 186.4 186.4h 187.4 187.4h 188.5 188.5h
+BEAM p1 fine tick 124 alive 6 died 2 merged 4 | 186.4 186.4h 187.4 187.4h 188.5 188.5h
+BEAM p1 fine tick 164 alive 6 died 0 merged 4 | 187.4 188.5 188.5h 189.5 189.5h 190.6h
+BEAM p1 fine tick 204 alive 7 died 5 merged 0 | 189.0 190.0 190.0h 190.2 190.2h 191.1h 191.4h
+BEAM p1 fine tick 244 alive 8 died 5 merged 1 | 192.4 192.6 193.5 193.5h 193.8 193.8h 194.8h 195.0h
+BEAM p1 fine tick 284 alive 7 died 7 merged 2 | 195.9 195.9h 196.2 196.2h 197.2h 197.4h 198.3h
+BEAM p1 fine tick 324 alive 8 died 4 merged 2 | 198.3 198.6 199.6 199.6h 199.8 199.8h 200.7h 201.0h
+BEAM p1 fine tick 364 alive 7 died 6 merged 3 | 201.0 202.0 202.0h 202.2 202.2h 203.1h 203.4h
+BEAM p1 fine tick 404 alive 8 died 5 merged 1 | 204.4 204.6 205.5 205.5h 205.8 205.8h 206.8h 207.0h
+BEAM p1 fine tick 444 alive 7 died 7 merged 2 | 207.9 207.9h 208.2 208.2h 209.2h 209.4h 210.3h
+BEAM p1 fine tick 484 alive 8 died 4 merged 2 | 210.3 210.6 211.6 211.6h 211.8 211.8h 212.7h 213.0h
+BEAM p1 fine tick 524 alive 8 died 4 merged 4 | 212.7 213.0 214.0 214.0h 214.2 214.2h 215.1h 215.4h
+BEAM p1 fine tick 564 alive 7 died 4 merged 3 | 211.8 212.7 213.0 214.0 214.0h 214.2h 215.1h
+BEAM p1 fine tick 604 alive 8 died 5 merged 3 | 209.2 209.4 210.3 210.3h 210.6 210.6h 211.6h 211.8h
+BEAM p1 fine tick 644 alive 7 died 7 merged 2 | 205.8 206.8 207.0 207.9 207.9h 208.2 208.2h
+BEAM p1 fine tick 684 alive 8 died 4 merged 2 | 203.1 203.4 204.4 204.4h 204.6 204.6h 205.5h 205.8h
+BEAM p1 fine tick 724 alive 7 died 4 merged 3 | 199.8 200.7 201.0 202.0 202.0h 202.2h 203.1h
+BEAM p1 fine tick 764 alive 8 died 5 merged 3 | 197.2 197.4 198.3 198.3h 198.6 198.6h 199.6h 199.8h
+BEAM p1 fine tick 804 alive 7 died 7 merged 2 | 193.8 194.8 195.0 195.9 195.9h 196.2 196.2h
+BEAM p1 fine tick 844 alive 8 died 4 merged 2 | 191.1 191.4 192.4 192.4h 192.6 192.6h 193.5h 193.8h
+BEAM p1 fine tick 884 alive 7 died 4 merged 3 | 187.8 188.7 189.0 190.0 190.0h 190.2h 191.1h
+BEAM p1 fine tick 924 alive 8 died 5 merged 3 | 185.2 185.4 186.3 186.3h 186.6 186.6h 187.6h 187.8h
+BEAM p1 fine tick 964 alive 7 died 7 merged 2 | 181.8 182.8 183.0 183.9 183.9h 184.2 184.2h
+BEAM p1 fine tick 1004 alive 8 died 4 merged 2 | 179.1 179.4 180.4 180.4h 180.6 180.6h 181.5h 181.8h
+BEAM p1 fine tick 1044 alive 7 died 4 merged 3 | 175.8 176.7 177.0 178.0 178.0h 178.2h 179.1h
+BEAM p1 fine tick 1084 alive 8 died 5 merged 3 | 173.2 173.4 174.3 174.3h 174.6 174.6h 175.6h 175.8h
+BEAM p1 fine tick 1124 alive 7 died 7 merged 2 | 169.8 170.8 171.0 171.9 171.9h 172.2 172.2h
+BEAM p1 fine tick 1164 alive 8 died 4 merged 2 | 167.1 167.4 168.4 168.4h 168.6 168.6h 169.5h 169.8h
+BEAM p1 fine tick 1204 alive 7 died 4 merged 3 | 163.8 164.7 165.0 166.0 166.0h 166.2h 167.1h
+BEAM p1 fine tick 1244 alive 8 died 5 merged 3 | 161.2 161.4 162.3 162.3h 162.6 162.6h 163.6h 163.8h
+BEAM p1 fine tick 1284 alive 7 died 7 merged 2 | 157.8 158.8 159.0 159.9 159.9h 160.2 160.2h
+BEAM p1 fine tick 1324 alive 8 died 4 merged 2 | 155.1 155.4 156.4 156.4h 156.6 156.6h 157.5h 157.8h
+BEAM p1 fine tick 1364 alive 7 died 4 merged 3 | 151.8 152.7 153.0 154.0 154.0h 154.2h 155.1h
+BEAM p1 fine tick 1404 alive 8 died 5 merged 3 | 149.2 149.4 150.3 150.3h 150.6 150.6h 151.6h 151.8h
+BEAM p1 fine tick 1444 alive 7 died 7 merged 2 | 145.8 146.8 147.0 147.9 147.9h 148.2 148.2h
+BEAM p1 fine tick 1484 alive 8 died 4 merged 2 | 143.1 143.4 144.4 144.4h 144.6 144.6h 145.5h 145.8h
+BEAM p1 fine tick 1524 alive 7 died 4 merged 3 | 139.8 140.7 141.0 142.0 142.0h 142.2h 143.1h
+BEAM p1 fine tick 1564 alive 8 died 5 merged 3 | 137.2 137.4 138.3 138.3h 138.6 138.6h 139.6h 139.8h
+BEAM p1 fine tick 1604 alive 7 died 7 merged 2 | 133.8 134.8 135.0 135.9 135.9h 136.2 136.2h
+BEAM p1 fine tick 1644 alive 8 died 4 merged 2 | 131.1 131.4 132.4 132.4h 132.6 132.6h 133.5h 133.8h
+BEAM p1 fine tick 1684 alive 7 died 4 merged 3 | 127.8 128.7 129.0 130.0 130.0h 130.2h 131.1h
+BEAM p1 fine tick 1724 alive 8 died 5 merged 3 | 125.2 125.4 126.3 126.3h 126.6 126.6h 127.6h 127.8h
+BEAM p1 fine tick 1764 alive 7 died 7 merged 2 | 121.8 122.8 123.0 123.9 123.9h 124.2 124.2h
+BEAM p1 fine tick 1804 alive 8 died 4 merged 2 | 119.1 119.4 120.4 120.4h 120.6 120.6h 121.5h 121.8h
+BEAM p1 fine tick 1844 alive 7 died 4 merged 3 | 115.8 116.7 117.0 118.0 118.0h 118.2h 119.1h
+BEAM p1 fine tick 1884 alive 8 died 5 merged 3 | 113.2 113.4 114.3 114.3h 114.6 114.6h 115.6h 115.8h
+BEAM p1 fine tick 1924 alive 7 died 7 merged 2 | 109.8 110.8 111.0 111.9 111.9h 112.2 112.2h
+BEAM p1 fine tick 1964 alive 8 died 4 merged 2 | 107.1 107.4 108.4 108.4h 108.6 108.6h 109.5h 109.8h
+BEAM p1 fine tick 2004 alive 7 died 4 merged 3 | 103.8 104.7 105.0 106.0 106.0h 106.2h 107.1h
+BEAM p1 fine tick 2044 alive 8 died 5 merged 3 | 101.2 101.4 102.3 102.3h 102.6 102.6h 103.6h 103.8h
+BEAM p1 fine tick 2084 alive 7 died 7 merged 2 | 97.8 98.8 99.0 99.9 99.9h 100.2 100.2h
+BEAM p1 fine tick 2124 alive 12 died 3 merged 7 | 96.0 96.4 96.6 97.2 97.2h 97.5 97.5h 97.8 97.8h 98.4h 98.8h 99.0h
+BEAM p1 fine tick 2164 alive 12 died 3 merged 9 | 96.0 96.4 96.6 97.2 97.2h 97.5 97.5h 97.8 97.8h 98.4h 98.8h 99.0h
+BEAM p1 fine tick 2204 alive 11 died 10 merged 3 | 99.6 99.9 99.9h 100.2 100.2h 100.8 100.8h 101.2h 101.4h 102.0h 102.3h
+BEAM p1 fine tick 2244 alive 12 died 6 merged 4 | 102.0 102.3 102.6 103.2 103.2h 103.6 103.6h 103.8 103.8h 104.4h 104.7h 105.0h
+BEAM p1 fine tick 2284 alive 11 died 9 merged 4 | 105.0 105.6 106.0 106.0h 106.2 106.2h 106.8 106.8h 107.1h 107.4h 108.0h
+BEAM p1 fine tick 2324 alive 12 died 7 merged 3 | 108.0 108.4 108.6 109.2 109.2h 109.5 109.5h 109.8 109.8h 110.4h 110.8h 111.0h
+BEAM p1 fine tick 2364 alive 11 died 10 merged 3 | 111.6 111.9 111.9h 112.2 112.2h 112.8 112.8h 113.2h 113.4h 114.0h 114.3h
+BEAM p1 fine tick 2404 alive 12 died 6 merged 4 | 114.0 114.3 114.6 115.2 115.2h 115.6 115.6h 115.8 115.8h 116.4h 116.7h 117.0h
+BEAM p1 fine tick 2444 alive 11 died 9 merged 4 | 117.0 117.6 118.0 118.0h 118.2 118.2h 118.8 118.8h 119.1h 119.4h 120.0h
+BEAM p1 fine tick 2484 alive 12 died 7 merged 3 | 120.0 120.4 120.6 121.2 121.2h 121.5 121.5h 121.8 121.8h 122.4h 122.8h 123.0h
+BEAM p1 fine tick 2524 alive 11 died 10 merged 3 | 123.6 123.9 123.9h 124.2 124.2h 124.8 124.8h 125.2h 125.4h 126.0h 126.3h
+BEAM p1 fine tick 2564 alive 12 died 6 merged 6 | 126.0 126.3 126.6 127.2 127.2h 127.6 127.6h 127.8 127.8h 128.4h 128.7h 129.0h
+BEAM p1 fine tick 2604 alive 11 died 9 merged 4 | 129.0 129.6 130.0 130.0h 130.2 130.2h 130.8 130.8h 131.1h 131.4h 132.0h
+BEAM p1 fine tick 2644 alive 12 died 7 merged 3 | 132.0 132.4 132.6 133.2 133.2h 133.5 133.5h 133.8 133.8h 134.4h 134.8h 135.0h
+BEAM p1 fine tick 2684 alive 11 died 10 merged 3 | 135.6 135.9 135.9h 136.2 136.2h 136.8 136.8h 137.2h 137.4h 138.0h 138.3h
+BEAM p1 fine tick 2724 alive 12 died 6 merged 4 | 138.0 138.3 138.6 139.2 139.2h 139.6 139.6h 139.8 139.8h 140.4h 140.7h 141.0h
+BEAM p1 fine tick 2764 alive 11 died 9 merged 4 | 141.0 141.6 142.0 142.0h 142.2 142.2h 142.8 142.8h 143.1h 143.4h 144.0h
+BEAM p1 fine tick 2804 alive 12 died 7 merged 3 | 144.0 144.4 144.6 145.2 145.2h 145.5 145.5h 145.8 145.8h 146.4h 146.8h 147.0h
+BEAM p1 fine tick 2844 alive 11 died 10 merged 3 | 147.6 147.9 147.9h 148.2 148.2h 148.8 148.8h 149.2h 149.4h 150.0h 150.3h
+BEAM p1 fine tick 2884 alive 12 died 6 merged 4 | 150.0 150.3 150.6 151.2 151.2h 151.6 151.6h 151.8 151.8h 152.4h 152.7h 153.0h
+BEAM p1 fine tick 2924 alive 11 died 9 merged 4 | 153.0 153.6 154.0 154.0h 154.2 154.2h 154.8 154.8h 155.1h 155.4h 156.0h
+BEAM p1 fine tick 2964 alive 12 died 7 merged 7 | 156.0 156.4 156.6 157.2 157.2h 157.5 157.5h 157.8 157.8h 158.4h 158.8h 159.0h
+BEAM p1 fine tick 3004 alive 11 died 10 merged 3 | 159.6 159.9 159.9h 160.2 160.2h 160.8 160.8h 161.2h 161.4h 162.0h 162.3h
+BEAM p1 fine tick 3044 alive 12 died 6 merged 4 | 162.0 162.3 162.6 163.2 163.2h 163.6 163.6h 163.8 163.8h 164.4h 164.7h 165.0h
+BEAM p1 fine tick 3084 alive 11 died 9 merged 4 | 165.0 165.6 166.0 166.0h 166.2 166.2h 166.8 166.8h 167.1h 167.4h 168.0h
+BEAM p1 fine tick 3124 alive 12 died 7 merged 3 | 168.0 168.4 168.6 169.2 169.2h 169.5 169.5h 169.8 169.8h 170.4h 170.8h 171.0h
+BEAM p1 fine tick 3164 alive 11 died 10 merged 3 | 171.6 171.9 171.9h 172.2 172.2h 172.8 172.8h 173.2h 173.4h 174.0h 174.3h
+BEAM p1 fine tick 3204 alive 12 died 6 merged 4 | 174.0 174.3 174.6 175.2 175.2h 175.6 175.6h 175.8 175.8h 176.4h 176.7h 177.0h
+BEAM p1 fine tick 3244 alive 11 died 9 merged 4 | 177.0 177.6 178.0 178.0h 178.2 178.2h 178.8 178.8h 179.1h 179.4h 180.0h
+BEAM p1 fine tick 3284 alive 12 died 7 merged 3 | 180.0 180.4 180.6 181.2 181.2h 181.5 181.5h 181.8 181.8h 182.4h 182.8h 183.0h
+BEAM p1 fine tick 3324 alive 11 died 10 merged 3 | 183.6 183.9 183.9h 184.2 184.2h 184.8 184.8h 185.2h 185.4h 186.0h 186.3h
+BEAM p1 fine tick 3364 alive 12 died 6 merged 6 | 186.0 186.3 186.6 187.2 187.2h 187.6 187.6h 187.8 187.8h 188.4h 188.7h 189.0h
+BEAM p1 fine tick 3404 alive 11 died 9 merged 4 | 189.0 189.6 190.0 190.0h 190.2 190.2h 190.8 190.8h 191.1h 191.4h 192.0h
+BEAM p1 fine tick 3444 alive 12 died 7 merged 3 | 192.0 192.4 192.6 193.2 193.2h 193.5 193.5h 193.8 193.8h 194.4h 194.8h 195.0h
+BEAM p1 fine tick 3484 alive 11 died 10 merged 3 | 195.6 195.9 195.9h 196.2 196.2h 196.8 196.8h 197.2h 197.4h 198.0h 198.3h
+BEAM p1 fine tick 3524 alive 12 died 6 merged 4 | 198.0 198.3 198.6 199.2 199.2h 199.6 199.6h 199.8 199.8h 200.4h 200.7h 201.0h
+BEAM p1 fine tick 3564 alive 11 died 9 merged 4 | 201.0 201.6 202.0 202.0h 202.2 202.2h 202.8 202.8h 203.1h 203.4h 204.0h
+BEAM p1 fine tick 3604 alive 12 died 7 merged 3 | 204.0 204.4 204.6 205.2 205.2h 205.5 205.5h 205.8 205.8h 206.4h 206.8h 207.0h
+BEAM p1 fine tick 3644 alive 11 died 10 merged 3 | 207.6 207.9 207.9h 208.2 208.2h 208.8 208.8h 209.2h 209.4h 210.0h 210.3h
+BEAM p1 fine tick 3684 alive 12 died 6 merged 4 | 210.0 210.3 210.6 211.2 211.2h 211.6 211.6h 211.8 211.8h 212.4h 212.7h 213.0h
+BEAM p1 fine tick 3724 alive 11 died 9 merged 4 | 213.0 213.6 214.0 214.0h 214.2 214.2h 214.8 214.8h 215.1h 215.4h 216.0h
+BEAM p1 fine tick 3764 alive 12 died 7 merged 7 | 216.0 216.4 216.6 217.2 217.2h 217.5 217.5h 217.8 217.8h 218.4h 218.8h 219.0h
+BEAM p1 fine tick 3804 alive 11 died 10 merged 3 | 219.6 219.9 219.9h 220.2 220.2h 220.8 220.8h 221.2h 221.4h 222.0h 222.3h
+BEAM p1 fine tick 3844 alive 12 died 6 merged 4 | 222.0 222.3 222.6 223.2 223.2h 223.6 223.6h 223.8 223.8h 224.4h 224.7h 225.0h
+BEAM p1 fine tick 3884 alive 11 died 9 merged 4 | 225.0 225.6 226.0 226.0h 226.2 226.2h 226.8 226.8h 227.1h 227.4h 228.0h
+BEAM p1 fine tick 3924 alive 12 died 7 merged 3 | 228.0 228.4 228.6 229.2 229.2h 229.5 229.5h 229.8 229.8h 230.4h 230.8h 231.0h
+BEAM p1 fine tick 3964 alive 11 died 10 merged 3 | 231.6 231.9 231.9h 232.2 232.2h 232.8 232.8h 233.2h 233.4h 234.0h 234.3h
+BEAM p1 fine tick 4004 alive 12 died 6 merged 4 | 234.0 234.3 234.6 235.2 235.2h 235.6 235.6h 235.8 235.8h 236.4h 236.7h 237.0h
+BEAM p1 fine tick 4044 alive 11 died 9 merged 4 | 237.0 237.6 238.0 238.0h 238.2 238.2h 238.8 238.8h 239.1h 239.4h 240.0h
+BEAM p1 fine tick 4084 alive 12 died 7 merged 3 | 240.0 240.4 240.6 241.2 241.2h 241.5 241.5h 241.8 241.8h 242.4h 242.8h 243.0h
+BEAM p1 fine tick 4124 alive 15 died 5 merged 6 | 242.4 242.8 243.0 243.6 243.6h 243.9 243.9h 244.2 244.2h 244.8 244.8h 245.2h 245.4h 246.0h 246.3h
+BEAM p1 fine tick 4164 alive 10 died 8 merged 4 | 241.8 242.4 242.8 243.0 243.6 243.6h 243.9 243.9h 244.2h 244.8h
+BEAM p1 fine tick 4204 alive 12 died 7 merged 3 | 238.8 239.1 239.4 240.0 240.4 240.4h 240.6 240.6h 241.2 241.2h 241.5h 241.8h
+BEAM p1 fine tick 4244 alive 11 died 6 merged 5 | 235.8 236.4 236.7 237.0 237.6 237.6h 238.0 238.0h 238.2h 238.8h 239.1h
+BEAM p1 fine tick 4284 alive 12 died 8 merged 4 | 232.8 233.2 233.4 234.0 234.3 234.3h 234.6 234.6h 235.2 235.2h 235.6h 235.8h
+BEAM p1 fine tick 4324 alive 10 died 8 merged 4 | 229.8 230.4 230.8 231.0 231.6 231.6h 231.9 231.9h 232.2h 232.8h
+BEAM p1 fine tick 4364 alive 12 died 7 merged 3 | 226.8 227.1 227.4 228.0 228.4 228.4h 228.6 228.6h 229.2 229.2h 229.5h 229.8h
+BEAM p1 fine tick 4404 alive 11 died 6 merged 5 | 223.8 224.4 224.7 225.0 225.6 225.6h 226.0 226.0h 226.2h 226.8h 227.1h
+BEAM p1 fine tick 4444 alive 12 died 8 merged 4 | 220.8 221.2 221.4 222.0 222.3 222.3h 222.6 222.6h 223.2 223.2h 223.6h 223.8h
+BEAM p1 fine tick 4484 alive 10 died 8 merged 4 | 217.8 218.4 218.8 219.0 219.6 219.6h 219.9 219.9h 220.2h 220.8h
+BEAM p1 fine tick 4524 alive 12 died 7 merged 3 | 214.8 215.1 215.4 216.0 216.4 216.4h 216.6 216.6h 217.2 217.2h 217.5h 217.8h
+BEAM p1 fine tick 4564 alive 11 died 6 merged 5 | 211.8 212.4 212.7 213.0 213.6 213.6h 214.0 214.0h 214.2h 214.8h 215.1h
+BEAM p1 fine tick 4604 alive 12 died 8 merged 4 | 208.8 209.2 209.4 210.0 210.3 210.3h 210.6 210.6h 211.2 211.2h 211.6h 211.8h
+BEAM p1 fine tick 4644 alive 10 died 8 merged 4 | 205.8 206.4 206.8 207.0 207.6 207.6h 207.9 207.9h 208.2h 208.8h
+BEAM p1 fine tick 4684 alive 12 died 7 merged 3 | 202.8 203.1 203.4 204.0 204.4 204.4h 204.6 204.6h 205.2 205.2h 205.5h 205.8h
+BEAM p1 fine tick 4724 alive 11 died 6 merged 5 | 199.8 200.4 200.7 201.0 201.6 201.6h 202.0 202.0h 202.2h 202.8h 203.1h
+BEAM p1 fine tick 4764 alive 12 died 8 merged 4 | 196.8 197.2 197.4 198.0 198.3 198.3h 198.6 198.6h 199.2 199.2h 199.6h 199.8h
+BEAM p1 fine tick 4804 alive 10 died 8 merged 4 | 193.8 194.4 194.8 195.0 195.6 195.6h 195.9 195.9h 196.2h 196.8h
+BEAM p1 fine tick 4844 alive 12 died 7 merged 3 | 190.8 191.1 191.4 192.0 192.4 192.4h 192.6 192.6h 193.2 193.2h 193.5h 193.8h
+BEAM p1 fine tick 4884 alive 11 died 6 merged 5 | 187.8 188.4 188.7 189.0 189.6 189.6h 190.0 190.0h 190.2h 190.8h 191.1h
+BEAM p1 fine tick 4924 alive 12 died 8 merged 4 | 184.8 185.2 185.4 186.0 186.3 186.3h 186.6 186.6h 187.2 187.2h 187.6h 187.8h
+BEAM p1 fine tick 4964 alive 10 died 8 merged 4 | 181.8 182.4 182.8 183.0 183.6 183.6h 183.9 183.9h 184.2h 184.8h
+BEAM p1 fine tick 5004 alive 12 died 7 merged 3 | 178.8 179.1 179.4 180.0 180.4 180.4h 180.6 180.6h 181.2 181.2h 181.5h 181.8h
+BEAM p1 fine tick 5044 alive 11 died 6 merged 5 | 175.8 176.4 176.7 177.0 177.6 177.6h 178.0 178.0h 178.2h 178.8h 179.1h
+BEAM p1 fine tick 5084 alive 12 died 8 merged 4 | 172.8 173.2 173.4 174.0 174.3 174.3h 174.6 174.6h 175.2 175.2h 175.6h 175.8h
+BEAM p1 fine tick 5124 alive 10 died 8 merged 4 | 169.8 170.4 170.8 171.0 171.6 171.6h 171.9 171.9h 172.2h 172.8h
+BEAM p1 fine tick 5164 alive 12 died 7 merged 3 | 166.8 167.1 167.4 168.0 168.4 168.4h 168.6 168.6h 169.2 169.2h 169.5h 169.8h
+BEAM p1 fine tick 5204 alive 11 died 6 merged 5 | 163.8 164.4 164.7 165.0 165.6 165.6h 166.0 166.0h 166.2h 166.8h 167.1h
+BEAM p1 fine tick 5244 alive 12 died 8 merged 4 | 160.8 161.2 161.4 162.0 162.3 162.3h 162.6 162.6h 163.2 163.2h 163.6h 163.8h
+BEAM p1 fine tick 5284 alive 10 died 8 merged 4 | 157.8 158.4 158.8 159.0 159.6 159.6h 159.9 159.9h 160.2h 160.8h
+BEAM p1 fine tick 5324 alive 11 died 6 merged 3 | 154.8 155.1 155.4 156.0 156.4 156.4h 156.6 156.6h 157.2h 157.5h 157.8h
+BEAM p1 fine tick 5364 alive 11 died 6 merged 5 | 151.8 152.4 152.7 153.0 153.6 153.6h 154.0 154.0h 154.2h 154.8h 155.1h
+BEAM p1 fine tick 5404 alive 11 died 7 merged 4 | 148.8 149.2 149.4 150.0 150.3 150.3h 150.6 150.6h 151.2h 151.6h 151.8h
+BEAM p1 fine tick 5444 alive 10 died 8 merged 4 | 145.8 146.4 146.8 147.0 147.6 147.6h 147.9 147.9h 148.2h 148.8h
+BEAM p1 fine tick 5484 alive 11 died 6 merged 3 | 142.8 143.1 143.4 144.0 144.4 144.4h 144.6 144.6h 145.2h 145.5h 145.8h
+BEAM p1 fine tick 5524 alive 11 died 6 merged 5 | 139.8 140.4 140.7 141.0 141.6 141.6h 142.0 142.0h 142.2h 142.8h 143.1h
+BEAM p1 fine tick 5564 alive 11 died 7 merged 4 | 136.8 137.2 137.4 138.0 138.3 138.3h 138.6 138.6h 139.2h 139.6h 139.8h
+BEAM p1 fine tick 5604 alive 10 died 8 merged 4 | 133.8 134.4 134.8 135.0 135.6 135.6h 135.9 135.9h 136.2h 136.8h
+BEAM p1 fine tick 5644 alive 11 died 6 merged 3 | 130.8 131.1 131.4 132.0 132.4 132.4h 132.6 132.6h 133.2h 133.5h 133.8h
+BEAM p1 fine tick 5684 alive 11 died 6 merged 5 | 127.8 128.4 128.7 129.0 129.6 129.6h 130.0 130.0h 130.2h 130.8h 131.1h
+BEAM p1 fine tick 5724 alive 11 died 7 merged 4 | 124.8 125.2 125.4 126.0 126.3 126.3h 126.6 126.6h 127.2h 127.6h 127.8h
+SWEEP player 1 got through at tick 5760
+ROUTE chunk 2 play 1920 of 5760 ticks, stopped '', total tries 214180 at 27283/s, clicks 0 40 80 104 132 152 184 196 208 216 228 236 248 252 260 268 280 284 292 300 312 316 324 332 344 348 356 364 376 380 388 396 408 412 420 428 440 444 452 460 472 476 484 492 504 508 516 524 536 548 556 568 576 588 592 600 608 620 624 632 640 652 656 664 672 684 688 696 704 716 720 728 736 748 752 760 768 780 784 792 800 812 816 824 832 844 848 856 864 876 880 888 896 908 912 920 928 940 944 952 960 972 976 984 992 1004 1008 1016 1024 1036 1040 1048 1056 1068 1072 1080 1088 1100 1104 1112 1120 1132 1136 1144 1152 1164 1168 1176 1184 1196 1200 1208 1216 1228 1232 1240 1248 1260 1264 1272 1280 1292 1296 1304 1312 1324 1328 1336 1344 1356 1360 1368 1376 1388 1392 1400 1408 1420 1424 1432 1440 1452 1456 1464 1472 1484 1488 1496 1504 1516 1520 1528 1536 1548 1552 1560 1568 1580 1584 1592 1600 1612 1616 1624 1632 1644 1648 1656 1664 1676 1680 1688 1696 1708 1712 1720 1728 1740 1744 1752 1760 1772 1776 1784 1792 1804 1808 1816 1824 1836 1840 1848 1856 1868 1872 1880 1888 1900 1904 1912
+SEARCH chunk 2 player 2 tps 3840 p1 x 147.0 y 189.0 vy 4.19 wave speed 0.7 ground 1 flip 0 mini 1 hold 1
+REJECTED on replay: 51/5760 ticks '' killer 0 x 150.3 y 189.0
+BEAM p2 coarse tick 8 alive 1 died 1 merged 0 | 183.4h
+BEAM p2 coarse tick 48 alive 5 died 1 merged 2 | 184.4 184.4h 186.5 186.5h 188.6h
+BEAM p2 coarse tick 88 alive 3 died 1 merged 2 | 185.5 187.5 187.5h
+BEAM p2 coarse tick 128 alive 2 died 0 merged 2 | 186.5 188.6h
+BEAM p2 coarse tick 168 alive 2 died 0 merged 2 | 187.5 189.6h
+BEAM p2 coarse tick 200 alive 0 died 2 merged 0 | last alive: 190.8h
+SWEEP player 2 ran out at tick 200 y 190.8
+BEAM p2 fine tick 4 alive 1 died 1 merged 0 | 182.8h
+BEAM p2 fine tick 44 alive 9 died 1 merged 6 | 183.9 183.9h 184.9 184.9h 186.0 186.0h 187.0 187.0h 188.1h
+BEAM p2 fine tick 84 alive 7 died 1 merged 6 | 184.9 186.0 186.0h 187.0 187.0h 188.1 188.1h
+BEAM p2 fine tick 124 alive 6 died 0 merged 4 | 186.0 187.0 187.0h 188.1 188.1h 189.1h
+BEAM p2 fine tick 164 alive 5 died 2 merged 5 | 188.1 188.1h 189.1 189.1h 190.2h
+BEAM p2 fine tick 204 alive 8 died 5 merged 1 | 189.3 189.7 190.7 190.7h 191.0h 191.4h 191.7h 192.1h
+BEAM p2 fine tick 244 alive 9 died 8 merged 3 | 192.1 193.1 193.1h 193.4 193.4h 193.8 193.8h 194.1h 194.5h
+BEAM p2 fine tick 284 alive 11 died 6 merged 1 | 195.5 195.8 196.2 196.2h 196.5 196.5h 196.9 196.9h 197.9h 198.2h 198.6h
+BEAM p2 fine tick 324 alive 10 died 5 merged 5 | 198.2 198.6 198.9 198.9h 199.3 199.3h 200.3h 200.6h 201.0h 201.3h
+BEAM p2 fine tick 364 alive 8 died 6 merged 4 | 201.3 201.7 202.7 202.7h 203.0h 203.4h 203.7h 204.1h
+BEAM p2 fine tick 404 alive 9 died 8 merged 3 | 204.1 205.1 205.1h 205.4 205.4h 205.8 205.8h 206.1h 206.5h
+BEAM p2 fine tick 444 alive 11 died 6 merged 1 | 207.5 207.8 208.2 208.2h 208.5 208.5h 208.9 208.9h 209.9h 210.2h 210.6h
+BEAM p2 fine tick 484 alive 10 died 5 merged 5 | 210.2 210.6 210.9 210.9h 211.3 211.3h 212.3h 212.6h 213.0h 213.3h
+BEAM p2 fine tick 524 alive 13 died 3 merged 8 | 212.3 212.6 213.0 213.3 213.3h 213.7 213.7h 214.7 214.7h 215.0h 215.4h 215.7h 216.1h
+BEAM p2 fine tick 564 alive 9 died 7 merged 6 | 212.3 212.6 213.0 213.3 213.3h 213.7 213.7h 214.7h 215.0h
+BEAM p2 fine tick 604 alive 8 died 8 merged 2 | 208.9 209.9 210.2 210.6 210.6h 210.9 210.9h 211.3h
+BEAM p2 fine tick 644 alive 10 died 4 merged 2 | 205.8 206.1 206.5 207.5 207.5h 207.8 207.8h 208.2h 208.5h 208.9h
+BEAM p2 fine tick 684 alive 9 died 4 merged 5 | 203.0 203.4 203.7 204.1 205.1 205.1h 205.4h 205.8h 206.1h
+BEAM p2 fine tick 724 alive 9 died 7 merged 4 | 200.3 200.6 201.0 201.3 201.3h 201.7 201.7h 202.7h 203.0h
+BEAM p2 fine tick 764 alive 8 died 8 merged 2 | 196.9 197.9 198.2 198.6 198.6h 198.9 198.9h 199.3h
+BEAM p2 fine tick 804 alive 10 died 4 merged 2 | 193.8 194.1 194.5 195.5 195.5h 195.8 195.8h 196.2h 196.5h 196.9h
+BEAM p2 fine tick 844 alive 9 died 4 merged 5 | 191.0 191.4 191.7 192.1 193.1 193.1h 193.4h 193.8h 194.1h
+BEAM p2 fine tick 884 alive 9 died 7 merged 4 | 188.3 188.6 189.0 189.3 189.3h 189.7 189.7h 190.7h 191.0h
+BEAM p2 fine tick 924 alive 8 died 8 merged 2 | 184.9 185.9 186.2 186.6 186.6h 186.9 186.9h 187.3h
+BEAM p2 fine tick 964 alive 10 died 4 merged 4 | 181.8 182.1 182.5 183.5 183.5h 183.8 183.8h 184.2h 184.5h 184.9h
+BEAM p2 fine tick 1004 alive 9 died 4 merged 5 | 179.0 179.4 179.7 180.1 181.1 181.1h 181.4h 181.8h 182.1h
+BEAM p2 fine tick 1044 alive 9 died 7 merged 4 | 176.3 176.6 177.0 177.3 177.3h 177.7 177.7h 178.7h 179.0h
+BEAM p2 fine tick 1084 alive 8 died 8 merged 2 | 172.9 173.9 174.2 174.6 174.6h 174.9 174.9h 175.3h
+BEAM p2 fine tick 1124 alive 10 died 4 merged 2 | 169.8 170.1 170.5 171.5 171.5h 171.8 171.8h 172.2h 172.5h 172.9h
+BEAM p2 fine tick 1164 alive 9 died 4 merged 5 | 167.0 167.4 167.7 168.1 169.1 169.1h 169.4h 169.8h 170.1h
+BEAM p2 fine tick 1204 alive 9 died 7 merged 4 | 164.3 164.6 165.0 165.3 165.3h 165.7 165.7h 166.7h 167.0h
+BEAM p2 fine tick 1244 alive 8 died 8 merged 2 | 160.9 161.9 162.2 162.6 162.6h 162.9 162.9h 163.3h
+BEAM p2 fine tick 1284 alive 10 died 4 merged 2 | 157.8 158.1 158.5 159.5 159.5h 159.8 159.8h 160.2h 160.5h 160.9h
+BEAM p2 fine tick 1324 alive 9 died 4 merged 5 | 155.0 155.4 155.7 156.1 157.1 157.1h 157.4h 157.8h 158.1h
+BEAM p2 fine tick 1364 alive 9 died 7 merged 6 | 152.3 152.6 153.0 153.3 153.3h 153.7 153.7h 154.7h 155.0h
+BEAM p2 fine tick 1404 alive 8 died 8 merged 2 | 148.9 149.9 150.2 150.6 150.6h 150.9 150.9h 151.3h
+BEAM p2 fine tick 1444 alive 10 died 4 merged 2 | 145.8 146.1 146.5 147.5 147.5h 147.8 147.8h 148.2h 148.5h 148.9h
+BEAM p2 fine tick 1484 alive 9 died 4 merged 5 | 143.0 143.4 143.7 144.1 145.1 145.1h 145.4h 145.8h 146.1h
+BEAM p2 fine tick 1524 alive 9 died 7 merged 4 | 140.3 140.6 141.0 141.3 141.3h 141.7 141.7h 142.7h 143.0h
+BEAM p2 fine tick 1564 alive 8 died 8 merged 2 | 136.9 137.9 138.2 138.6 138.6h 138.9 138.9h 139.3h
+BEAM p2 fine tick 1604 alive 10 died 4 merged 2 | 133.8 134.1 134.5 135.5 135.5h 135.8 135.8h 136.2h 136.5h 136.9h
+BEAM p2 fine tick 1644 alive 9 died 4 merged 5 | 131.0 131.4 131.7 132.1 133.1 133.1h 133.4h 133.8h 134.1h
+BEAM p2 fine tick 1684 alive 9 died 7 merged 4 | 128.3 128.6 129.0 129.3 129.3h 129.7 129.7h 130.7h 131.0h
+BEAM p2 fine tick 1724 alive 8 died 8 merged 2 | 124.9 125.9 126.2 126.6 126.6h 126.9 126.9h 127.3h
+BEAM p2 fine tick 1764 alive 10 died 4 merged 4 | 121.8 122.1 122.5 123.5 123.5h 123.8 123.8h 124.2h 124.5h 124.9h
+BEAM p2 fine tick 1804 alive 9 died 4 merged 5 | 119.0 119.4 119.7 120.1 121.1 121.1h 121.4h 121.8h 122.1h
+BEAM p2 fine tick 1844 alive 9 died 7 merged 4 | 116.3 116.6 117.0 117.3 117.3h 117.7 117.7h 118.7h 119.0h
+BEAM p2 fine tick 1884 alive 8 died 8 merged 2 | 112.9 113.9 114.2 114.6 114.6h 114.9 114.9h 115.3h
+BEAM p2 fine tick 1924 alive 10 died 4 merged 2 | 109.8 110.1 110.5 111.5 111.5h 111.8 111.8h 112.2h 112.5h 112.9h
+BEAM p2 fine tick 1964 alive 9 died 4 merged 5 | 107.0 107.4 107.7 108.1 109.1 109.1h 109.4h 109.8h 110.1h
+BEAM p2 fine tick 2004 alive 9 died 7 merged 4 | 104.3 104.6 105.0 105.3 105.3h 105.7 105.7h 106.7h 107.0h
+BEAM p2 fine tick 2044 alive 8 died 8 merged 2 | 100.9 101.9 102.2 102.6 102.6h 102.9 102.9h 103.3h
+BEAM p2 fine tick 2084 alive 10 died 4 merged 2 | 97.8 98.1 98.5 99.5 99.5h 99.8 99.8h 100.2h 100.5h 100.9h
+BEAM p2 fine tick 2124 alive 12 died 4 merged 8 | 96.0 96.1 97.1 97.2 97.2h 97.4 97.4h 97.8 97.8h 98.1h 98.4h 98.5h
+BEAM p2 fine tick 2164 alive 12 died 5 merged 7 | 96.0 96.1 97.1 97.2 97.2h 97.4 97.4h 97.8 97.8h 98.1h 98.4h 98.5h
+BEAM p2 fine tick 2204 alive 15 died 9 merged 2 | 99.5 99.6 99.8 100.2 100.2h 100.5 100.5h 100.8 100.8h 100.9 100.9h 101.9h 102.0h 102.2h 102.6h
+BEAM p2 fine tick 2244 alive 14 died 7 merged 7 | 102.0 102.2 102.6 102.9 102.9h 103.2 103.2h 103.3 103.3h 104.3h 104.4h 104.6h 105.0h 105.3h
+BEAM p2 fine tick 2284 alive 12 died 9 merged 5 | 105.3 105.6 105.7 106.7 106.7h 106.8 106.8h 107.0h 107.4h 107.7h 108.0h 108.1h
+BEAM p2 fine tick 2324 alive 13 died 10 merged 5 | 108.0 108.1 109.1 109.1h 109.2 109.2h 109.4 109.4h 109.8 109.8h 110.1h 110.4h 110.5h
+BEAM p2 fine tick 2364 alive 15 died 9 merged 2 | 111.5 111.6 111.8 112.2 112.2h 112.5 112.5h 112.8 112.8h 112.9 112.9h 113.9h 114.0h 114.2h 114.6h
+BEAM p2 fine tick 2404 alive 14 died 7 merged 7 | 114.0 114.2 114.6 114.9 114.9h 115.2 115.2h 115.3 115.3h 116.3h 116.4h 116.6h 117.0h 117.3h
+BEAM p2 fine tick 2444 alive 12 died 9 merged 5 | 117.3 117.6 117.7 118.7 118.7h 118.8 118.8h 119.0h 119.4h 119.7h 120.0h 120.1h
+BEAM p2 fine tick 2484 alive 13 died 10 merged 5 | 120.0 120.1 121.1 121.1h 121.2 121.2h 121.4 121.4h 121.8 121.8h 122.1h 122.4h 122.5h
+BEAM p2 fine tick 2524 alive 15 died 9 merged 2 | 123.5 123.6 123.8 124.2 124.2h 124.5 124.5h 124.8 124.8h 124.9 124.9h 125.9h 126.0h 126.2h 126.6h
+BEAM p2 fine tick 2564 alive 14 died 7 merged 7 | 126.0 126.2 126.6 126.9 126.9h 127.2 127.2h 127.3 127.3h 128.3h 128.4h 128.6h 129.0h 129.3h
+BEAM p2 fine tick 2604 alive 12 died 9 merged 5 | 129.3 129.6 129.7 130.7 130.7h 130.8 130.8h 131.0h 131.4h 131.7h 132.0h 132.1h
+BEAM p2 fine tick 2644 alive 13 died 10 merged 5 | 132.0 132.1 133.1 133.1h 133.2 133.2h 133.4 133.4h 133.8 133.8h 134.1h 134.4h 134.5h
+BEAM p2 fine tick 2684 alive 15 died 9 merged 2 | 135.5 135.6 135.8 136.2 136.2h 136.5 136.5h 136.8 136.8h 136.9 136.9h 137.9h 138.0h 138.2h 138.6h
+BEAM p2 fine tick 2724 alive 14 died 7 merged 7 | 138.0 138.2 138.6 138.9 138.9h 139.2 139.2h 139.3 139.3h 140.3h 140.4h 140.6h 141.0h 141.3h
+BEAM p2 fine tick 2764 alive 12 died 9 merged 5 | 141.3 141.6 141.7 142.7 142.7h 142.8 142.8h 143.0h 143.4h 143.7h 144.0h 144.1h
+BEAM p2 fine tick 2804 alive 13 died 10 merged 5 | 144.0 144.1 145.1 145.1h 145.2 145.2h 145.4 145.4h 145.8 145.8h 146.1h 146.4h 146.5h
+BEAM p2 fine tick 2844 alive 15 died 9 merged 2 | 147.5 147.6 147.8 148.2 148.2h 148.5 148.5h 148.8 148.8h 148.9 148.9h 149.9h 150.0h 150.2h 150.6h
+BEAM p2 fine tick 2884 alive 14 died 7 merged 7 | 150.0 150.2 150.6 150.9 150.9h 151.2 151.2h 151.3 151.3h 152.3h 152.4h 152.6h 153.0h 153.3h
+BEAM p2 fine tick 2924 alive 12 died 9 merged 5 | 153.3 153.6 153.7 154.7 154.7h 154.8 154.8h 155.0h 155.4h 155.7h 156.0h 156.1h
+BEAM p2 fine tick 2964 alive 13 died 10 merged 5 | 156.0 156.1 157.1 157.1h 157.2 157.2h 157.4 157.4h 157.8 157.8h 158.1h 158.4h 158.5h
+BEAM p2 fine tick 3004 alive 15 died 9 merged 2 | 159.5 159.6 159.8 160.2 160.2h 160.5 160.5h 160.8 160.8h 160.9 160.9h 161.9h 162.0h 162.2h 162.6h
+BEAM p2 fine tick 3044 alive 14 died 7 merged 7 | 162.0 162.2 162.6 162.9 162.9h 163.2 163.2h 163.3 163.3h 164.3h 164.4h 164.6h 165.0h 165.3h
+BEAM p2 fine tick 3084 alive 12 died 9 merged 5 | 165.3 165.6 165.7 166.7 166.7h 166.8 166.8h 167.0h 167.4h 167.7h 168.0h 168.1h
+BEAM p2 fine tick 3124 alive 13 died 10 merged 5 | 168.0 168.1 169.1 169.1h 169.2 169.2h 169.4 169.4h 169.8 169.8h 170.1h 170.4h 170.5h
+BEAM p2 fine tick 3164 alive 15 died 9 merged 2 | 171.5 171.6 171.8 172.2 172.2h 172.5 172.5h 172.8 172.8h 172.9 172.9h 173.9h 174.0h 174.2h 174.6h
+BEAM p2 fine tick 3204 alive 14 died 7 merged 7 | 174.0 174.2 174.6 174.9 174.9h 175.2 175.2h 175.3 175.3h 176.3h 176.4h 176.6h 177.0h 177.3h
+BEAM p2 fine tick 3244 alive 12 died 9 merged 5 | 177.3 177.6 177.7 178.7 178.7h 178.8 178.8h 179.0h 179.4h 179.7h 180.0h 180.1h
+BEAM p2 fine tick 3284 alive 13 died 10 merged 5 | 180.0 180.1 181.1 181.1h 181.2 181.2h 181.4 181.4h 181.8 181.8h 182.1h 182.4h 182.5h
+BEAM p2 fine tick 3324 alive 15 died 9 merged 2 | 183.5 183.6 183.8 184.2 184.2h 184.5 184.5h 184.8 184.8h 184.9 184.9h 185.9h 186.0h 186.2h 186.6h
+BEAM p2 fine tick 3364 alive 14 died 7 merged 7 | 186.0 186.2 186.6 186.9 186.9h 187.2 187.2h 187.3 187.3h 188.3h 188.4h 188.6h 189.0h 189.3h
+BEAM p2 fine tick 3404 alive 12 died 9 merged 5 | 189.3 189.6 189.7 190.7 190.7h 190.8 190.8h 191.0h 191.4h 191.7h 192.0h 192.1h
+BEAM p2 fine tick 3444 alive 13 died 10 merged 5 | 192.0 192.1 193.1 193.1h 193.2 193.2h 193.4 193.4h 193.8 193.8h 194.1h 194.4h 194.5h
+BEAM p2 fine tick 3484 alive 15 died 9 merged 2 | 195.5 195.6 195.8 196.2 196.2h 196.5 196.5h 196.8 196.8h 196.9 196.9h 197.9h 198.0h 198.2h 198.6h
+BEAM p2 fine tick 3524 alive 14 died 7 merged 7 | 198.0 198.2 198.6 198.9 198.9h 199.2 199.2h 199.3 199.3h 200.3h 200.4h 200.6h 201.0h 201.3h
+BEAM p2 fine tick 3564 alive 12 died 9 merged 5 | 201.3 201.6 201.7 202.7 202.7h 202.8 202.8h 203.0h 203.4h 203.7h 204.0h 204.1h
+BEAM p2 fine tick 3604 alive 13 died 10 merged 5 | 204.0 204.1 205.1 205.1h 205.2 205.2h 205.4 205.4h 205.8 205.8h 206.1h 206.4h 206.5h
+BEAM p2 fine tick 3644 alive 15 died 9 merged 2 | 207.5 207.6 207.8 208.2 208.2h 208.5 208.5h 208.8 208.8h 208.9 208.9h 209.9h 210.0h 210.2h 210.6h
+BEAM p2 fine tick 3684 alive 14 died 7 merged 7 | 210.0 210.2 210.6 210.9 210.9h 211.2 211.2h 211.3 211.3h 212.3h 212.4h 212.6h 213.0h 213.3h
+BEAM p2 fine tick 3724 alive 12 died 9 merged 5 | 213.3 213.6 213.7 214.7 214.7h 214.8 214.8h 215.0h 215.4h 215.7h 216.0h 216.1h
+BEAM p2 fine tick 3764 alive 13 died 10 merged 5 | 216.0 216.1 217.1 217.1h 217.2 217.2h 217.4 217.4h 217.8 217.8h 218.1h 218.4h 218.5h
+BEAM p2 fine tick 3804 alive 15 died 9 merged 2 | 219.5 219.6 219.8 220.2 220.2h 220.5 220.5h 220.8 220.8h 220.9 220.9h 221.9h 222.0h 222.2h 222.6h
+BEAM p2 fine tick 3844 alive 14 died 7 merged 7 | 222.0 222.2 222.6 222.9 222.9h 223.2 223.2h 223.3 223.3h 224.3h 224.4h 224.6h 225.0h 225.3h
+BEAM p2 fine tick 3884 alive 12 died 9 merged 5 | 225.3 225.6 225.7 226.7 226.7h 226.8 226.8h 227.0h 227.4h 227.7h 228.0h 228.1h
+BEAM p2 fine tick 3924 alive 13 died 10 merged 5 | 228.0 228.1 229.1 229.1h 229.2 229.2h 229.4 229.4h 229.8 229.8h 230.1h 230.4h 230.5h
+BEAM p2 fine tick 3964 alive 15 died 9 merged 2 | 231.5 231.6 231.8 232.2 232.2h 232.5 232.5h 232.8 232.8h 232.9 232.9h 233.9h 234.0h 234.2h 234.6h
+BEAM p2 fine tick 4004 alive 14 died 7 merged 7 | 234.0 234.2 234.6 234.9 234.9h 235.2 235.2h 235.3 235.3h 236.3h 236.4h 236.6h 237.0h 237.3h
+BEAM p2 fine tick 4044 alive 12 died 9 merged 5 | 237.3 237.6 237.7 238.7 238.7h 238.8 238.8h 239.0h 239.4h 239.7h 240.0h 240.1h
+BEAM p2 fine tick 4084 alive 13 died 10 merged 5 | 240.0 240.1 241.1 241.1h 241.2 241.2h 241.4 241.4h 241.8 241.8h 242.1h 242.4h 242.5h
+BEAM p2 fine tick 4124 alive 21 died 7 merged 6 | 242.1 242.4 242.5 243.5 243.5h 243.6 243.6h 243.8 243.8h 244.2 244.2h 244.5 244.5h 244.8 244.8h 244.9 244.9h 245.9h 246.0h 246.2h 246.6h
+BEAM p2 fine tick 4164 alive 14 died 6 merged 6 | 241.8 242.1 242.4 242.5 243.5 243.5h 243.6 243.6h 243.8 243.8h 244.2h 244.5h 244.8h 244.9h
+BEAM p2 fine tick 4204 alive 12 died 9 merged 5 | 238.8 239.0 239.4 239.7 240.0 240.1 241.1 241.1h 241.2 241.2h 241.4h 241.8h
+BEAM p2 fine tick 4244 alive 14 died 9 merged 5 | 236.3 236.4 236.6 237.0 237.0h 237.3 237.3h 237.6 237.6h 237.7 237.7h 238.7h 238.8h 239.0h
+BEAM p2 fine tick 4284 alive 12 died 11 merged 3 | 232.8 232.9 233.9 234.0 234.2 234.6 234.6h 234.9 234.9h 235.2 235.2h 235.3h
+BEAM p2 fine tick 4324 alive 14 died 6 merged 4 | 229.8 230.1 230.4 230.5 231.5 231.5h 231.6 231.6h 231.8 231.8h 232.2h 232.5h 232.8h 232.9h
+BEAM p2 fine tick 4364 alive 12 died 9 merged 5 | 226.8 227.0 227.4 227.7 228.0 228.1 229.1 229.1h 229.2 229.2h 229.4h 229.8h
+BEAM p2 fine tick 4404 alive 14 died 9 merged 5 | 224.3 224.4 224.6 225.0 225.0h 225.3 225.3h 225.6 225.6h 225.7 225.7h 226.7h 226.8h 227.0h
+BEAM p2 fine tick 4444 alive 12 died 11 merged 3 | 220.8 220.9 221.9 222.0 222.2 222.6 222.6h 222.9 222.9h 223.2 223.2h 223.3h
+BEAM p2 fine tick 4484 alive 14 died 6 merged 4 | 217.8 218.1 218.4 218.5 219.5 219.5h 219.6 219.6h 219.8 219.8h 220.2h 220.5h 220.8h 220.9h
+BEAM p2 fine tick 4524 alive 12 died 9 merged 5 | 214.8 215.0 215.4 215.7 216.0 216.1 217.1 217.1h 217.2 217.2h 217.4h 217.8h
+BEAM p2 fine tick 4564 alive 14 died 9 merged 7 | 212.3 212.4 212.6 213.0 213.0h 213.3 213.3h 213.6 213.6h 213.7 213.7h 214.7h 214.8h 215.0h
+BEAM p2 fine tick 4604 alive 12 died 11 merged 3 | 208.8 208.9 209.9 210.0 210.2 210.6 210.6h 210.9 210.9h 211.2 211.2h 211.3h
+BEAM p2 fine tick 4644 alive 14 died 6 merged 4 | 205.8 206.1 206.4 206.5 207.5 207.5h 207.6 207.6h 207.8 207.8h 208.2h 208.5h 208.8h 208.9h
+BEAM p2 fine tick 4684 alive 12 died 9 merged 5 | 202.8 203.0 203.4 203.7 204.0 204.1 205.1 205.1h 205.2 205.2h 205.4h 205.8h
+BEAM p2 fine tick 4724 alive 14 died 9 merged 5 | 200.3 200.4 200.6 201.0 201.0h 201.3 201.3h 201.6 201.6h 201.7 201.7h 202.7h 202.8h 203.0h
+BEAM p2 fine tick 4764 alive 12 died 11 merged 3 | 196.8 196.9 197.9 198.0 198.2 198.6 198.6h 198.9 198.9h 199.2 199.2h 199.3h
+BEAM p2 fine tick 4804 alive 14 died 6 merged 4 | 193.8 194.1 194.4 194.5 195.5 195.5h 195.6 195.6h 195.8 195.8h 196.2h 196.5h 196.8h 196.9h
+BEAM p2 fine tick 4844 alive 12 died 9 merged 5 | 190.8 191.0 191.4 191.7 192.0 192.1 193.1 193.1h 193.2 193.2h 193.4h 193.8h
+BEAM p2 fine tick 4884 alive 14 died 9 merged 5 | 188.3 188.4 188.6 189.0 189.0h 189.3 189.3h 189.6 189.6h 189.7 189.7h 190.7h 190.8h 191.0h
+BEAM p2 fine tick 4924 alive 12 died 11 merged 3 | 184.8 184.9 185.9 186.0 186.2 186.6 186.6h 186.9 186.9h 187.2 187.2h 187.3h
+BEAM p2 fine tick 4964 alive 14 died 6 merged 6 | 181.8 182.1 182.4 182.5 183.5 183.5h 183.6 183.6h 183.8 183.8h 184.2h 184.5h 184.8h 184.9h
+BEAM p2 fine tick 5004 alive 12 died 9 merged 5 | 178.8 179.0 179.4 179.7 180.0 180.1 181.1 181.1h 181.2 181.2h 181.4h 181.8h
+BEAM p2 fine tick 5044 alive 14 died 9 merged 5 | 176.3 176.4 176.6 177.0 177.0h 177.3 177.3h 177.6 177.6h 177.7 177.7h 178.7h 178.8h 179.0h
+BEAM p2 fine tick 5084 alive 12 died 11 merged 3 | 172.8 172.9 173.9 174.0 174.2 174.6 174.6h 174.9 174.9h 175.2 175.2h 175.3h
+BEAM p2 fine tick 5124 alive 14 died 6 merged 4 | 169.8 170.1 170.4 170.5 171.5 171.5h 171.6 171.6h 171.8 171.8h 172.2h 172.5h 172.8h 172.9h
+BEAM p2 fine tick 5164 alive 12 died 9 merged 5 | 166.8 167.0 167.4 167.7 168.0 168.1 169.1 169.1h 169.2 169.2h 169.4h 169.8h
+BEAM p2 fine tick 5204 alive 14 died 9 merged 5 | 164.3 164.4 164.6 165.0 165.0h 165.3 165.3h 165.6 165.6h 165.7 165.7h 166.7h 166.8h 167.0h
+BEAM p2 fine tick 5244 alive 12 died 11 merged 3 | 160.8 160.9 161.9 162.0 162.2 162.6 162.6h 162.9 162.9h 163.2 163.2h 163.3h
+BEAM p2 fine tick 5284 alive 14 died 6 merged 4 | 157.8 158.1 158.4 158.5 159.5 159.5h 159.6 159.6h 159.8 159.8h 160.2h 160.5h 160.8h 160.9h
+BEAM p2 fine tick 5324 alive 11 died 8 merged 5 | 154.8 155.0 155.4 155.7 156.0 156.1 157.1 157.1h 157.2h 157.4h 157.8h
+BEAM p2 fine tick 5364 alive 14 died 9 merged 7 | 152.3 152.4 152.6 153.0 153.0h 153.3 153.3h 153.6 153.6h 153.7 153.7h 154.7h 154.8h 155.0h
+BEAM p2 fine tick 5404 alive 11 died 10 merged 3 | 148.8 148.9 149.9 150.0 150.2 150.6 150.6h 150.9 150.9h 151.2h 151.3h
+BEAM p2 fine tick 5444 alive 14 died 6 merged 4 | 145.8 146.1 146.4 146.5 147.5 147.5h 147.6 147.6h 147.8 147.8h 148.2h 148.5h 148.8h 148.9h
+BEAM p2 fine tick 5484 alive 11 died 8 merged 5 | 142.8 143.0 143.4 143.7 144.0 144.1 145.1 145.1h 145.2h 145.4h 145.8h
+BEAM p2 fine tick 5524 alive 14 died 9 merged 5 | 140.3 140.4 140.6 141.0 141.0h 141.3 141.3h 141.6 141.6h 141.7 141.7h 142.7h 142.8h 143.0h
+BEAM p2 fine tick 5564 alive 11 died 10 merged 3 | 136.8 136.9 137.9 138.0 138.2 138.6 138.6h 138.9 138.9h 139.2h 139.3h
+BEAM p2 fine tick 5604 alive 14 died 6 merged 4 | 133.8 134.1 134.4 134.5 135.5 135.5h 135.6 135.6h 135.8 135.8h 136.2h 136.5h 136.8h 136.9h
+BEAM p2 fine tick 5644 alive 11 died 8 merged 5 | 130.8 131.0 131.4 131.7 132.0 132.1 133.1 133.1h 133.2h 133.4h 133.8h
+BEAM p2 fine tick 5684 alive 14 died 9 merged 5 | 128.3 128.4 128.6 129.0 129.0h 129.3 129.3h 129.6 129.6h 129.7 129.7h 130.7h 130.8h 131.0h
+BEAM p2 fine tick 5724 alive 12 died 11 merged 3 | 124.8 124.9 125.9 126.0 126.2 126.2h 126.6 126.6h 126.9 126.9h 127.2h 127.3h
+SWEEP player 2 got through at tick 5760
+ROUTE chunk 2 play 1920 of 5760 ticks, stopped '', total tries 248032 at 27746/s, clicks 0 48 76 104 124 156 172 196 204 216 224 236 240 248 256 268 272 280 288 300 304 312 320 332 336 344 352 364 368 376 384 396 400 408 416 428 432 440 448 460 464 472 480 492 496 504 512 524 536 548 560 568 580 588 600 604 612 620 632 636 644 652 664 668 676 684 696 700 708 716 728 732 740 748 760 764 772 780 792 796 804 812 824 828 836 844 856 860 868 876 888 892 900 908 920 924 932 940 956 964 976 984 996 1004 1016 1020 1028 1036 1048 1052 1060 1068 1080 1084 1092 1100 1112 1116 1124 1132 1144 1148 1156 1164 1176 1180 1188 1196 1208 1212 1220 1228 1240 1244 1252 1260 1272 1276 1284 1292 1304 1308 1316 1324 1336 1340 1352 1360 1368 1372 1380 1388 1400 1404 1412 1420 1432 1436 1444 1452 1464 1468 1476 1484 1496 1500 1508 1516 1528 1532 1540 1548 1560 1564 1572 1580 1592 1596 1604 1612 1624 1628 1636 1644 1656 1660 1668 1676 1688 1692 1700 1708 1720 1724 1732 1740 1756 1764 1776 1784 1796 1804 1816 1820 1828 1836 1848 1852 1860 1868 1880 1884 1892 1900 1912 1916
+SPEED tick 193 x 159.59 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED sim step 0.1500 at tick 194
+SPEED sim step 0.1500 at tick 195
+SPEED tick 196 x 160.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 204 x 161.24 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 208 x 161.84 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 216 x 163.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 224 x 164.24 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 228 x 164.84 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 236 x 166.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 240 x 166.64 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 248 x 167.84 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 252 x 168.44 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 256 x 169.04 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 260 x 169.64 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 268 x 170.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 272 x 171.44 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 280 x 172.64 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 284 x 173.24 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 288 x 173.84 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 292 x 174.44 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 300 x 175.64 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 304 x 176.24 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 312 x 177.44 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 316 x 178.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 320 x 178.64 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 324 x 179.24 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 332 x 180.44 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 336 x 181.04 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 344 x 182.24 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 348 x 182.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 352 x 183.44 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 356 x 184.04 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 364 x 185.24 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 368 x 185.84 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 376 x 187.04 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 380 x 187.64 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 384 x 188.24 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 388 x 188.84 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 396 x 190.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 400 x 190.64 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 408 x 191.84 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 412 x 192.44 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 416 x 193.04 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 420 x 193.64 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 428 x 194.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 432 x 195.44 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 440 x 196.64 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 444 x 197.24 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 448 x 197.84 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 452 x 198.44 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 460 x 199.64 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 464 x 200.24 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 472 x 201.44 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 476 x 202.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 480 x 202.64 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 484 x 203.24 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 492 x 204.44 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 496 x 205.04 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 504 x 206.24 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 508 x 206.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 512 x 207.44 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 516 x 208.04 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 524 x 209.24 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 536 x 211.04 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 548 x 212.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 556 x 214.04 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 560 x 214.64 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 568 x 215.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 576 x 217.04 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 580 x 217.64 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 588 x 218.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 592 x 219.44 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 600 x 220.64 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 604 x 221.24 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 608 x 221.84 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 612 x 222.44 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 620 x 223.64 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 624 x 224.24 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 632 x 225.44 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 636 x 226.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 640 x 226.64 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 644 x 227.24 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 652 x 228.44 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 656 x 229.04 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 664 x 230.24 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 668 x 230.84 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 672 x 231.44 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 676 x 232.04 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 684 x 233.24 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 688 x 233.84 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 696 x 235.04 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 700 x 235.64 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 704 x 236.24 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 708 x 236.84 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 716 x 238.04 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 720 x 238.64 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 728 x 239.84 speed 1.6 1.6 hold 1 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 732 x 240.44 speed 1.6 1.6 hold 1 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 736 x 241.04 speed 1.6 1.6 hold 0 0 touch [1334@195 ] [1334@195 ]
+SPEED tick 740 x 241.64 speed 1.6 1.6 hold 0 1 touch [1334@195 ] [1334@195 ]
+SPEED tick 744 x 242.24 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 748 x 242.84 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 752 x 243.44 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 760 x 244.64 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 764 x 245.24 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 768 x 245.84 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 772 x 246.44 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 780 x 247.64 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 784 x 248.24 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 792 x 249.44 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 796 x 250.04 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 800 x 250.64 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 804 x 251.24 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 812 x 252.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 816 x 253.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 824 x 254.23 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 828 x 254.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 832 x 255.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 836 x 256.03 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 844 x 257.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 848 x 257.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 856 x 259.03 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 860 x 259.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 864 x 260.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 868 x 260.83 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 876 x 262.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 880 x 262.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 888 x 263.83 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 892 x 264.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 896 x 265.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 900 x 265.63 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 908 x 266.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 912 x 267.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 920 x 268.63 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 924 x 269.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 928 x 269.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 932 x 270.43 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 940 x 271.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 944 x 272.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 952 x 273.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 956 x 274.03 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 960 x 274.63 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 964 x 275.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 972 x 276.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 976 x 277.03 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 984 x 278.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 992 x 279.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 996 x 280.03 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1004 x 281.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1008 x 281.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1016 x 283.03 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1020 x 283.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1024 x 284.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1028 x 284.83 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1036 x 286.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1040 x 286.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1048 x 287.83 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1052 x 288.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1056 x 289.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1060 x 289.63 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1068 x 290.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1072 x 291.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1080 x 292.63 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1084 x 293.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1088 x 293.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1092 x 294.43 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1100 x 295.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1104 x 296.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1112 x 297.43 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1116 x 298.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1120 x 298.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1124 x 299.23 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1132 x 300.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1136 x 301.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1144 x 302.23 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1148 x 302.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1152 x 303.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1156 x 304.03 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1164 x 305.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1168 x 305.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1176 x 307.03 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1180 x 307.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1184 x 308.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1188 x 308.83 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1196 x 310.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1200 x 310.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1208 x 311.83 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1212 x 312.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1216 x 313.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1220 x 313.63 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1228 x 314.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1232 x 315.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1240 x 316.63 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1244 x 317.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1248 x 317.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1252 x 318.43 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1260 x 319.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1264 x 320.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1272 x 321.43 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1276 x 322.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1280 x 322.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1284 x 323.23 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1292 x 324.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1296 x 325.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1304 x 326.23 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1308 x 326.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1312 x 327.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1316 x 328.03 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1324 x 329.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1328 x 329.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1336 x 331.03 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1340 x 331.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1344 x 332.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1352 x 333.43 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1356 x 334.03 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1360 x 334.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1368 x 335.83 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1372 x 336.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1376 x 337.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1380 x 337.63 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1388 x 338.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1392 x 339.43 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1400 x 340.63 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1404 x 341.23 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1408 x 341.83 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1412 x 342.43 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1420 x 343.63 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1424 x 344.23 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1432 x 345.43 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1436 x 346.03 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1440 x 346.63 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1444 x 347.23 speed 1.6 1.6 hold 0 1 touch [] []
+SPEED tick 1452 x 348.43 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1456 x 349.03 speed 1.6 1.6 hold 0 0 touch [] []
+SPEED tick 1464 x 350.23 speed 1.6 1.6 hold 1 1 touch [] []
+SPEED tick 1468 x 350.83 speed 1.6 1.6 hold 1 0 touch [] []
+SPEED tick 1472 x 351.43 speed 1.6 1.6 hold 0 0 touch [] []
+COMMIT tick 1931 | x 420.3 y 110.1 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+CARRY len 3829 drifted 0
+SEARCH chunk 3 player 1 tps 3840 p1 x 420.3 y 110.1 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+PRUNE clicks 14 -> 2
+REJECTED on replay: 6/5760 ticks '' killer 0 x 421.2 y 111.9
+BEAM p1 coarse tick 0 alive 0 died 2 merged 0 | last alive: 0.0
+SWEEP player 1 ran out at tick 0 y 0.0
+BEAM p1 fine tick 4 alive 2 died 0 merged 0 | 108.9 111.3h
+BEAM p1 fine tick 44 alive 2 died 0 merged 2 | 106.5 108.9h
+BEAM p1 fine tick 84 alive 1 died 2 merged 1 | 104.1
+BEAM p1 fine tick 124 alive 2 died 2 merged 0 | 101.7 101.7h
+BEAM p1 fine tick 164 alive 3 died 1 merged 0 | 96.9 99.3 99.3h
+BEAM p1 fine tick 204 alive 5 died 2 merged 3 | 96.0 96.9 97.2 97.2h 98.4h
+BEAM p1 fine tick 244 alive 6 died 2 merged 2 | 96.9 97.2 98.4 98.4h 99.3h 99.6h
+BEAM p1 fine tick 284 alive 4 died 6 merged 2 | 100.8 100.8h 101.7h 102.0h
+BEAM p1 fine tick 324 alive 6 died 4 merged 0 | 103.2 104.1 104.1h 104.4 104.4h 105.6h
+BEAM p1 fine tick 364 alive 5 died 4 merged 1 | 106.5 106.8 106.8h 108.0h 108.9h
+BEAM p1 fine tick 404 alive 6 died 2 merged 2 | 108.9 109.2 110.4 110.4h 111.3h 111.6h
+BEAM p1 fine tick 444 alive 4 died 6 merged 2 | 112.8 112.8h 113.7h 114.0h
+BEAM p1 fine tick 484 alive 6 died 4 merged 0 | 115.2 116.1 116.1h 116.4 116.4h 117.6h
+BEAM p1 fine tick 524 alive 5 died 4 merged 1 | 118.5 118.8 118.8h 120.0h 120.9h
+BEAM p1 fine tick 564 alive 6 died 2 merged 2 | 120.9 121.2 122.4 122.4h 123.3h 123.6h
+BEAM p1 fine tick 604 alive 4 died 6 merged 2 | 124.8 124.8h 125.7h 126.0h
+BEAM p1 fine tick 644 alive 6 died 4 merged 0 | 127.2 128.1 128.1h 128.4 128.4h 129.6h
+BEAM p1 fine tick 684 alive 5 died 4 merged 1 | 130.5 130.8 130.8h 132.0h 132.9h
+BEAM p1 fine tick 724 alive 6 died 2 merged 2 | 132.9 133.2 134.4 134.4h 135.3h 135.6h
+BEAM p1 fine tick 764 alive 4 died 6 merged 2 | 136.8 136.8h 137.7h 138.0h
+BEAM p1 fine tick 804 alive 6 died 4 merged 0 | 139.2 140.1 140.1h 140.4 140.4h 141.6h
+BEAM p1 fine tick 844 alive 5 died 4 merged 1 | 142.5 142.8 142.8h 144.0h 144.9h
+BEAM p1 fine tick 884 alive 6 died 2 merged 2 | 144.9 145.2 146.4 146.4h 147.3h 147.6h
+BEAM p1 fine tick 924 alive 4 died 6 merged 2 | 148.8 148.8h 149.7h 150.0h
+BEAM p1 fine tick 964 alive 6 died 4 merged 0 | 151.2 152.1 152.1h 152.4 152.4h 153.6h
+BEAM p1 fine tick 1004 alive 5 died 4 merged 1 | 154.5 154.8 154.8h 156.0h 156.9h
+BEAM p1 fine tick 1044 alive 6 died 2 merged 2 | 156.9 157.2 158.4 158.4h 159.3h 159.6h
+BEAM p1 fine tick 1084 alive 4 died 6 merged 2 | 160.8 160.8h 161.7h 162.0h
+BEAM p1 fine tick 1124 alive 6 died 4 merged 0 | 163.2 164.1 164.1h 164.4 164.4h 165.6h
+BEAM p1 fine tick 1164 alive 5 died 4 merged 1 | 166.5 166.8 166.8h 168.0h 168.9h
+BEAM p1 fine tick 1204 alive 6 died 2 merged 2 | 168.9 169.2 170.4 170.4h 171.3h 171.6h
+BEAM p1 fine tick 1244 alive 4 died 6 merged 2 | 172.8 172.8h 173.7h 174.0h
+BEAM p1 fine tick 1284 alive 6 died 4 merged 0 | 175.2 176.1 176.1h 176.4 176.4h 177.6h
+BEAM p1 fine tick 1324 alive 5 died 4 merged 1 | 178.5 178.8 178.8h 180.0h 180.9h
+BEAM p1 fine tick 1364 alive 6 died 2 merged 2 | 180.9 181.2 182.4 182.4h 183.3h 183.6h
+BEAM p1 fine tick 1404 alive 4 died 6 merged 2 | 184.8 184.8h 185.7h 186.0h
+BEAM p1 fine tick 1444 alive 6 died 4 merged 0 | 187.2 188.1 188.1h 188.4 188.4h 189.6h
+BEAM p1 fine tick 1484 alive 5 died 4 merged 1 | 190.5 190.8 190.8h 192.0h 192.9h
+BEAM p1 fine tick 1524 alive 6 died 2 merged 2 | 192.9 193.2 194.4 194.4h 195.3h 195.6h
+BEAM p1 fine tick 1564 alive 4 died 6 merged 2 | 196.8 196.8h 197.7h 198.0h
+BEAM p1 fine tick 1604 alive 6 died 4 merged 0 | 199.2 200.1 200.1h 200.4 200.4h 201.6h
+BEAM p1 fine tick 1644 alive 5 died 4 merged 1 | 202.5 202.8 202.8h 204.0h 204.9h
+BEAM p1 fine tick 1684 alive 6 died 2 merged 2 | 204.9 205.2 206.4 206.4h 207.3h 207.6h
+BEAM p1 fine tick 1724 alive 4 died 6 merged 2 | 208.8 208.8h 209.7h 210.0h
+BEAM p1 fine tick 1764 alive 6 died 4 merged 0 | 211.2 212.1 212.1h 212.4 212.4h 213.6h
+BEAM p1 fine tick 1804 alive 5 died 4 merged 1 | 214.5 214.8 214.8h 216.0h 216.9h
+BEAM p1 fine tick 1844 alive 6 died 2 merged 2 | 216.9 217.2 218.4 218.4h 219.3h 219.6h
+BEAM p1 fine tick 1884 alive 4 died 6 merged 2 | 220.8 220.8h 221.7h 222.0h
+BEAM p1 fine tick 1924 alive 6 died 4 merged 0 | 223.2 224.1 224.1h 224.4 224.4h 225.6h
+BEAM p1 fine tick 1964 alive 5 died 4 merged 1 | 226.5 226.8 226.8h 228.0h 228.9h
+BEAM p1 fine tick 2004 alive 6 died 2 merged 2 | 228.9 229.2 230.4 230.4h 231.3h 231.6h
+BEAM p1 fine tick 2044 alive 4 died 6 merged 2 | 232.8 232.8h 233.7h 234.0h
+BEAM p1 fine tick 2084 alive 6 died 4 merged 0 | 235.2 236.1 236.1h 236.4 236.4h 237.6h
+BEAM p1 fine tick 2124 alive 6 died 3 merged 1 | 238.5 238.8 238.8h 240.0h 240.9h 241.2h
+BEAM p1 fine tick 2164 alive 6 died 2 merged 4 | 240.9 241.2 242.4 242.4h 243.3h 243.6h
+BEAM p1 fine tick 2204 alive 10 died 2 merged 6 | 242.4 243.3 243.3h 243.6 243.6h 244.8 244.8h 245.7h 246.0h 247.2h
+BEAM p1 fine tick 2244 alive 7 died 4 merged 1 | 240.9 241.2 242.4 242.4h 243.3 243.3h 243.6h
+BEAM p1 fine tick 2284 alive 6 died 2 merged 4 | 238.5 238.8 240.0 240.0h 240.9h 241.2h
+BEAM p1 fine tick 2324 alive 5 died 5 merged 2 | 235.2 236.1 236.4 236.4h 237.6h
+BEAM p1 fine tick 2364 alive 6 died 4 merged 2 | 232.8 233.7 233.7h 234.0 234.0h 235.2h
+BEAM p1 fine tick 2404 alive 7 died 4 merged 1 | 228.9 229.2 230.4 230.4h 231.3 231.3h 231.6h
+BEAM p1 fine tick 2444 alive 6 died 2 merged 4 | 226.5 226.8 228.0 228.0h 228.9h 229.2h
+BEAM p1 fine tick 2484 alive 5 died 5 merged 2 | 223.2 224.1 224.4 224.4h 225.6h
+BEAM p1 fine tick 2524 alive 6 died 4 merged 2 | 220.8 221.7 221.7h 222.0 222.0h 223.2h
+BEAM p1 fine tick 2564 alive 7 died 4 merged 1 | 216.9 217.2 218.4 218.4h 219.3 219.3h 219.6h
+BEAM p1 fine tick 2604 alive 6 died 2 merged 4 | 214.5 214.8 216.0 216.0h 216.9h 217.2h
+BEAM p1 fine tick 2644 alive 5 died 5 merged 2 | 211.2 212.1 212.4 212.4h 213.6h
+BEAM p1 fine tick 2684 alive 6 died 4 merged 2 | 208.8 209.7 209.7h 210.0 210.0h 211.2h
+BEAM p1 fine tick 2724 alive 7 died 4 merged 1 | 204.9 205.2 206.4 206.4h 207.3 207.3h 207.6h
+BEAM p1 fine tick 2764 alive 6 died 2 merged 4 | 202.5 202.8 204.0 204.0h 204.9h 205.2h
+BEAM p1 fine tick 2804 alive 5 died 5 merged 2 | 199.2 200.1 200.4 200.4h 201.6h
+BEAM p1 fine tick 2844 alive 6 died 4 merged 2 | 196.8 197.7 197.7h 198.0 198.0h 199.2h
+BEAM p1 fine tick 2884 alive 7 died 4 merged 1 | 192.9 193.2 194.4 194.4h 195.3 195.3h 195.6h
+BEAM p1 fine tick 2924 alive 6 died 2 merged 4 | 190.5 190.8 192.0 192.0h 192.9h 193.2h
+BEAM p1 fine tick 2964 alive 5 died 5 merged 2 | 187.2 188.1 188.4 188.4h 189.6h
+BEAM p1 fine tick 3004 alive 6 died 4 merged 2 | 184.8 185.7 185.7h 186.0 186.0h 187.2h
+BEAM p1 fine tick 3044 alive 7 died 4 merged 1 | 180.9 181.2 182.4 182.4h 183.3 183.3h 183.6h
+BEAM p1 fine tick 3084 alive 6 died 2 merged 4 | 178.5 178.8 180.0 180.0h 180.9h 181.2h
+BEAM p1 fine tick 3124 alive 5 died 5 merged 2 | 175.2 176.1 176.4 176.4h 177.6h
+BEAM p1 fine tick 3164 alive 6 died 4 merged 2 | 172.8 173.7 173.7h 174.0 174.0h 175.2h
+BEAM p1 fine tick 3204 alive 7 died 4 merged 1 | 168.9 169.2 170.4 170.4h 171.3 171.3h 171.6h
+BEAM p1 fine tick 3244 alive 6 died 2 merged 4 | 166.5 166.8 168.0 168.0h 168.9h 169.2h
+BEAM p1 fine tick 3284 alive 5 died 5 merged 2 | 163.2 164.1 164.4 164.4h 165.6h
+BEAM p1 fine tick 3324 alive 6 died 4 merged 2 | 160.8 161.7 161.7h 162.0 162.0h 163.2h
+BEAM p1 fine tick 3364 alive 7 died 4 merged 1 | 156.9 157.2 158.4 158.4h 159.3 159.3h 159.6h
+BEAM p1 fine tick 3404 alive 6 died 2 merged 4 | 154.5 154.8 156.0 156.0h 156.9h 157.2h
+BEAM p1 fine tick 3444 alive 5 died 5 merged 2 | 151.2 152.1 152.4 152.4h 153.6h
+BEAM p1 fine tick 3484 alive 6 died 4 merged 2 | 148.8 149.7 149.7h 150.0 150.0h 151.2h
+BEAM p1 fine tick 3524 alive 7 died 4 merged 1 | 144.9 145.2 146.4 146.4h 147.3 147.3h 147.6h
+BEAM p1 fine tick 3564 alive 6 died 2 merged 4 | 142.5 142.8 144.0 144.0h 144.9h 145.2h
+BEAM p1 fine tick 3604 alive 5 died 5 merged 2 | 139.2 140.1 140.4 140.4h 141.6h
+BEAM p1 fine tick 3644 alive 6 died 4 merged 2 | 136.8 137.7 137.7h 138.0 138.0h 139.2h
+BEAM p1 fine tick 3684 alive 7 died 4 merged 1 | 132.9 133.2 134.4 134.4h 135.3 135.3h 135.6h
+BEAM p1 fine tick 3724 alive 6 died 2 merged 4 | 130.5 130.8 132.0 132.0h 132.9h 133.2h
+BEAM p1 fine tick 3764 alive 5 died 5 merged 2 | 127.2 128.1 128.4 128.4h 129.6h
+BEAM p1 fine tick 3804 alive 6 died 4 merged 2 | 124.8 125.7 125.7h 126.0 126.0h 127.2h
+BEAM p1 fine tick 3844 alive 7 died 4 merged 1 | 120.9 121.2 122.4 122.4h 123.3 123.3h 123.6h
+BEAM p1 fine tick 3884 alive 6 died 2 merged 4 | 118.5 118.8 120.0 120.0h 120.9h 121.2h
+BEAM p1 fine tick 3924 alive 5 died 5 merged 2 | 115.2 116.1 116.4 116.4h 117.6h
+BEAM p1 fine tick 3964 alive 6 died 4 merged 2 | 112.8 113.7 113.7h 114.0 114.0h 115.2h
+BEAM p1 fine tick 4004 alive 7 died 4 merged 1 | 108.9 109.2 110.4 110.4h 111.3 111.3h 111.6h
+BEAM p1 fine tick 4044 alive 6 died 2 merged 4 | 106.5 106.8 108.0 108.0h 108.9h 109.2h
+BEAM p1 fine tick 4084 alive 5 died 5 merged 2 | 103.2 104.1 104.4 104.4h 105.6h
+BEAM p1 fine tick 4124 alive 6 died 4 merged 2 | 100.8 101.7 101.7h 102.0 102.0h 103.2h
+BEAM p1 fine tick 4164 alive 7 died 4 merged 1 | 96.9 97.2 98.4 98.4h 99.3 99.3h 99.6h
+BEAM p1 fine tick 4204 alive 5 died 2 merged 3 | 96.0 96.9 97.2 97.2h 98.4h
+BEAM p1 fine tick 4244 alive 6 died 2 merged 4 | 96.9 97.2 98.4 98.4h 99.3h 99.6h
+BEAM p1 fine tick 4284 alive 6 died 6 merged 2 | 100.8 100.8h 101.7 101.7h 102.0h 103.2h
+BEAM p1 fine tick 4324 alive 6 died 4 merged 2 | 103.2 104.1 104.1h 104.4 104.4h 105.6h
+BEAM p1 fine tick 4364 alive 6 died 3 merged 1 | 106.5 106.8 106.8h 108.0h 108.9h 109.2h
+BEAM p1 fine tick 4404 alive 6 died 2 merged 4 | 108.9 109.2 110.4 110.4h 111.3h 111.6h
+BEAM p1 fine tick 4444 alive 6 died 6 merged 2 | 112.8 112.8h 113.7 113.7h 114.0h 115.2h
+BEAM p1 fine tick 4484 alive 6 died 4 merged 2 | 115.2 116.1 116.1h 116.4 116.4h 117.6h
+BEAM p1 fine tick 4524 alive 6 died 3 merged 1 | 118.5 118.8 118.8h 120.0h 120.9h 121.2h
+BEAM p1 fine tick 4564 alive 6 died 2 merged 4 | 120.9 121.2 122.4 122.4h 123.3h 123.6h
+BEAM p1 fine tick 4604 alive 6 died 6 merged 2 | 124.8 124.8h 125.7 125.7h 126.0h 127.2h
+BEAM p1 fine tick 4644 alive 6 died 4 merged 2 | 127.2 128.1 128.1h 128.4 128.4h 129.6h
+BEAM p1 fine tick 4684 alive 6 died 3 merged 1 | 130.5 130.8 130.8h 132.0h 132.9h 133.2h
+BEAM p1 fine tick 4724 alive 6 died 2 merged 4 | 132.9 133.2 134.4 134.4h 135.3h 135.6h
+BEAM p1 fine tick 4764 alive 6 died 6 merged 2 | 136.8 136.8h 137.7 137.7h 138.0h 139.2h
+BEAM p1 fine tick 4804 alive 6 died 4 merged 2 | 139.2 140.1 140.1h 140.4 140.4h 141.6h
+BEAM p1 fine tick 4844 alive 6 died 3 merged 1 | 142.5 142.8 142.8h 144.0h 144.9h 145.2h
+BEAM p1 fine tick 4884 alive 6 died 2 merged 4 | 144.9 145.2 146.4 146.4h 147.3h 147.6h
+BEAM p1 fine tick 4924 alive 6 died 6 merged 2 | 148.8 148.8h 149.7 149.7h 150.0h 151.2h
+BEAM p1 fine tick 4964 alive 6 died 4 merged 2 | 151.2 152.1 152.1h 152.4 152.4h 153.6h
+BEAM p1 fine tick 5004 alive 6 died 3 merged 1 | 154.5 154.8 154.8h 156.0h 156.9h 157.2h
+BEAM p1 fine tick 5044 alive 6 died 2 merged 4 | 156.9 157.2 158.4 158.4h 159.3h 159.6h
+BEAM p1 fine tick 5084 alive 6 died 6 merged 2 | 160.8 160.8h 161.7 161.7h 162.0h 163.2h
+BEAM p1 fine tick 5124 alive 6 died 4 merged 2 | 163.2 164.1 164.1h 164.4 164.4h 165.6h
+BEAM p1 fine tick 5164 alive 6 died 3 merged 1 | 166.5 166.8 166.8h 168.0h 168.9h 169.2h
+BEAM p1 fine tick 5204 alive 6 died 2 merged 4 | 168.9 169.2 170.4 170.4h 171.3h 171.6h
+BEAM p1 fine tick 5244 alive 6 died 6 merged 2 | 172.8 172.8h 173.7 173.7h 174.0h 175.2h
+BEAM p1 fine tick 5284 alive 6 died 4 merged 2 | 175.2 176.1 176.1h 176.4 176.4h 177.6h
+BEAM p1 fine tick 5324 alive 6 died 3 merged 1 | 178.5 178.8 178.8h 180.0h 180.9h 181.2h
+BEAM p1 fine tick 5364 alive 6 died 2 merged 4 | 180.9 181.2 182.4 182.4h 183.3h 183.6h
+BEAM p1 fine tick 5404 alive 6 died 6 merged 2 | 184.8 184.8h 185.7 185.7h 186.0h 187.2h
+BEAM p1 fine tick 5444 alive 6 died 4 merged 2 | 187.2 188.1 188.1h 188.4 188.4h 189.6h
+BEAM p1 fine tick 5484 alive 6 died 3 merged 1 | 190.5 190.8 190.8h 192.0h 192.9h 193.2h
+BEAM p1 fine tick 5524 alive 6 died 2 merged 4 | 192.9 193.2 194.4 194.4h 195.3h 195.6h
+BEAM p1 fine tick 5564 alive 6 died 6 merged 2 | 196.8 196.8h 197.7 197.7h 198.0h 199.2h
+BEAM p1 fine tick 5604 alive 6 died 4 merged 2 | 199.2 200.1 200.1h 200.4 200.4h 201.6h
+BEAM p1 fine tick 5644 alive 6 died 3 merged 1 | 202.5 202.8 202.8h 204.0h 204.9h 205.2h
+BEAM p1 fine tick 5684 alive 6 died 2 merged 4 | 204.9 205.2 206.4 206.4h 207.3h 207.6h
+BEAM p1 fine tick 5724 alive 6 died 6 merged 2 | 208.8 208.8h 209.7 209.7h 210.0h 211.2h
+SWEEP player 1 got through at tick 5760
+ROUTE chunk 3 play 1920 of 5760 ticks, stopped '', total tries 264278 at 27583/s, clicks 4 12 24 32 44 48 56 64 76 80 88 96 108 112 120 128 140 144 152 160 172 176 228 240 248 260 264 272 280 292 296 304 312 324 328 336 344 356 360 368 376 388 392 400 408 420 424 432 440 452 456 464 472 484 488 496 504 516 520 528 536 548 552 560 568 580 584 592 600 612 616 624 632 644 648 656 664 676 680 688 696 708 712 720 728 740 744 752 760 772 776 784 792 804 808 816 824 836 840 848 856 868 872 880 888 900 904 912 920 932 936 944 952 964 968 976 984 996 1000 1008 1016 1028 1032 1040 1048 1060 1064 1072 1080 1092 1096 1104 1112 1124 1128 1136 1144 1156 1160 1168 1176 1188 1192 1200 1208 1220 1224 1232 1240 1252 1256 1264 1272 1284 1288 1296 1304 1316 1320 1328 1336 1348 1352 1360 1368 1380 1384 1392 1400 1412 1416 1424 1432 1444 1448 1456 1464 1476 1480 1488 1496 1508 1512 1520 1528 1540 1544 1552 1560 1572 1576 1584 1592 1604 1608 1616 1624 1636 1640 1648 1656 1668 1672 1680 1688 1700 1704 1712 1720 1732 1736 1744 1752 1764 1768 1776 1784 1796 1800 1808 1816 1828 1832 1840 1848 1860 1864 1872 1880 1892 1896 1904 1912
+SEARCH chunk 3 player 2 tps 3840 p1 x 420.3 y 110.1 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 13/5760 ticks '' killer 0 x 422.2 y 108.3
+BEAM p2 coarse tick 8 alive 1 died 1 merged 0 | 109.8
+BEAM p2 coarse tick 8 alive 0 died 2 merged 0 | last alive: 109.8
+SWEEP player 2 ran out at tick 8 y 109.8
+BEAM p2 fine tick 4 alive 1 died 1 merged 0 | 111.0
+BEAM p2 fine tick 44 alive 2 died 0 merged 0 | 106.2 108.6h
+BEAM p2 fine tick 84 alive 2 died 0 merged 2 | 103.8 106.2h
+BEAM p2 fine tick 124 alive 1 died 2 merged 1 | 101.4
+BEAM p2 fine tick 164 alive 2 died 2 merged 0 | 99.0 99.0h
+BEAM p2 fine tick 204 alive 6 died 1 merged 5 | 96.0 96.6 97.2 97.2h 98.4h 99.0h
+BEAM p2 fine tick 244 alive 5 died 4 merged 1 | 97.2 98.4 98.4h 99.0h 99.6h
+BEAM p2 fine tick 284 alive 5 died 6 merged 1 | 100.8 100.8h 101.4 101.4h 102.0h
+BEAM p2 fine tick 324 alive 6 died 4 merged 0 | 103.2 103.8 103.8h 104.4 104.4h 105.6h
+BEAM p2 fine tick 364 alive 5 died 4 merged 1 | 106.2 106.8 106.8h 108.0h 108.6h
+BEAM p2 fine tick 404 alive 5 died 4 merged 1 | 109.2 110.4 110.4h 111.0h 111.6h
+BEAM p2 fine tick 444 alive 5 died 6 merged 1 | 112.8 112.8h 113.4 113.4h 114.0h
+BEAM p2 fine tick 484 alive 6 died 4 merged 0 | 115.2 115.8 115.8h 116.4 116.4h 117.6h
+BEAM p2 fine tick 524 alive 5 died 4 merged 1 | 118.2 118.8 118.8h 120.0h 120.6h
+BEAM p2 fine tick 564 alive 5 died 4 merged 1 | 121.2 122.4 122.4h 123.0h 123.6h
+BEAM p2 fine tick 604 alive 5 died 6 merged 1 | 124.8 124.8h 125.4 125.4h 126.0h
+BEAM p2 fine tick 644 alive 6 died 4 merged 0 | 127.2 127.8 127.8h 128.4 128.4h 129.6h
+BEAM p2 fine tick 684 alive 5 died 4 merged 1 | 130.2 130.8 130.8h 132.0h 132.6h
+BEAM p2 fine tick 724 alive 5 died 4 merged 1 | 133.2 134.4 134.4h 135.0h 135.6h
+BEAM p2 fine tick 764 alive 5 died 6 merged 1 | 136.8 136.8h 137.4 137.4h 138.0h
+BEAM p2 fine tick 804 alive 6 died 4 merged 0 | 139.2 139.8 139.8h 140.4 140.4h 141.6h
+BEAM p2 fine tick 844 alive 5 died 4 merged 1 | 142.2 142.8 142.8h 144.0h 144.6h
+BEAM p2 fine tick 884 alive 5 died 4 merged 1 | 145.2 146.4 146.4h 147.0h 147.6h
+BEAM p2 fine tick 924 alive 5 died 6 merged 1 | 148.8 148.8h 149.4 149.4h 150.0h
+BEAM p2 fine tick 964 alive 6 died 4 merged 0 | 151.2 151.8 151.8h 152.4 152.4h 153.6h
+BEAM p2 fine tick 1004 alive 5 died 4 merged 1 | 154.2 154.8 154.8h 156.0h 156.6h
+BEAM p2 fine tick 1044 alive 5 died 4 merged 1 | 157.2 158.4 158.4h 159.0h 159.6h
+BEAM p2 fine tick 1084 alive 5 died 6 merged 1 | 160.8 160.8h 161.4 161.4h 162.0h
+BEAM p2 fine tick 1124 alive 6 died 4 merged 0 | 163.2 163.8 163.8h 164.4 164.4h 165.6h
+BEAM p2 fine tick 1164 alive 5 died 4 merged 1 | 166.2 166.8 166.8h 168.0h 168.6h
+BEAM p2 fine tick 1204 alive 5 died 4 merged 1 | 169.2 170.4 170.4h 171.0h 171.6h
+BEAM p2 fine tick 1244 alive 5 died 6 merged 1 | 172.8 172.8h 173.4 173.4h 174.0h
+BEAM p2 fine tick 1284 alive 6 died 4 merged 0 | 175.2 175.8 175.8h 176.4 176.4h 177.6h
+BEAM p2 fine tick 1324 alive 5 died 4 merged 1 | 178.2 178.8 178.8h 180.0h 180.6h
+BEAM p2 fine tick 1364 alive 5 died 4 merged 1 | 181.2 182.4 182.4h 183.0h 183.6h
+BEAM p2 fine tick 1404 alive 5 died 6 merged 1 | 184.8 184.8h 185.4 185.4h 186.0h
+BEAM p2 fine tick 1444 alive 6 died 4 merged 0 | 187.2 187.8 187.8h 188.4 188.4h 189.6h
+BEAM p2 fine tick 1484 alive 5 died 4 merged 1 | 190.2 190.8 190.8h 192.0h 192.6h
+BEAM p2 fine tick 1524 alive 5 died 4 merged 1 | 193.2 194.4 194.4h 195.0h 195.6h
+BEAM p2 fine tick 1564 alive 5 died 6 merged 1 | 196.8 196.8h 197.4 197.4h 198.0h
+BEAM p2 fine tick 1604 alive 6 died 4 merged 0 | 199.2 199.8 199.8h 200.4 200.4h 201.6h
+BEAM p2 fine tick 1644 alive 5 died 4 merged 1 | 202.2 202.8 202.8h 204.0h 204.6h
+BEAM p2 fine tick 1684 alive 5 died 4 merged 1 | 205.2 206.4 206.4h 207.0h 207.6h
+BEAM p2 fine tick 1724 alive 5 died 6 merged 1 | 208.8 208.8h 209.4 209.4h 210.0h
+BEAM p2 fine tick 1764 alive 6 died 4 merged 0 | 211.2 211.8 211.8h 212.4 212.4h 213.6h
+BEAM p2 fine tick 1804 alive 5 died 4 merged 1 | 214.2 214.8 214.8h 216.0h 216.6h
+BEAM p2 fine tick 1844 alive 5 died 4 merged 1 | 217.2 218.4 218.4h 219.0h 219.6h
+BEAM p2 fine tick 1884 alive 5 died 6 merged 1 | 220.8 220.8h 221.4 221.4h 222.0h
+BEAM p2 fine tick 1924 alive 6 died 4 merged 0 | 223.2 223.8 223.8h 224.4 224.4h 225.6h
+BEAM p2 fine tick 1964 alive 5 died 4 merged 1 | 226.2 226.8 226.8h 228.0h 228.6h
+BEAM p2 fine tick 2004 alive 5 died 4 merged 1 | 229.2 230.4 230.4h 231.0h 231.6h
+BEAM p2 fine tick 2044 alive 5 died 6 merged 1 | 232.8 232.8h 233.4 233.4h 234.0h
+BEAM p2 fine tick 2084 alive 6 died 4 merged 0 | 235.2 235.8 235.8h 236.4 236.4h 237.6h
+BEAM p2 fine tick 2124 alive 6 died 3 merged 1 | 238.2 238.8 238.8h 240.0h 240.6h 241.2h
+BEAM p2 fine tick 2164 alive 5 died 4 merged 3 | 241.2 242.4 242.4h 243.0h 243.6h
+BEAM p2 fine tick 2204 alive 10 died 2 merged 6 | 242.4 243.0 243.6 243.6h 244.8 244.8h 245.4 245.4h 246.0h 247.2h
+BEAM p2 fine tick 2244 alive 6 died 5 merged 1 | 241.2 242.4 242.4h 243.0 243.0h 243.6h
+BEAM p2 fine tick 2284 alive 6 died 2 merged 2 | 238.2 238.8 240.0 240.0h 240.6h 241.2h
+BEAM p2 fine tick 2324 alive 6 died 3 merged 3 | 235.2 235.8 236.4 236.4h 237.6h 238.2h
+BEAM p2 fine tick 2364 alive 6 died 5 merged 3 | 232.8 233.4 233.4h 234.0 234.0h 235.2h
+BEAM p2 fine tick 2404 alive 6 died 5 merged 1 | 229.2 230.4 230.4h 231.0 231.0h 231.6h
+BEAM p2 fine tick 2444 alive 6 died 2 merged 2 | 226.2 226.8 228.0 228.0h 228.6h 229.2h
+BEAM p2 fine tick 2484 alive 6 died 3 merged 3 | 223.2 223.8 224.4 224.4h 225.6h 226.2h
+BEAM p2 fine tick 2524 alive 6 died 5 merged 3 | 220.8 221.4 221.4h 222.0 222.0h 223.2h
+BEAM p2 fine tick 2564 alive 6 died 5 merged 1 | 217.2 218.4 218.4h 219.0 219.0h 219.6h
+BEAM p2 fine tick 2604 alive 6 died 2 merged 2 | 214.2 214.8 216.0 216.0h 216.6h 217.2h
+BEAM p2 fine tick 2644 alive 6 died 3 merged 3 | 211.2 211.8 212.4 212.4h 213.6h 214.2h
+BEAM p2 fine tick 2684 alive 6 died 5 merged 3 | 208.8 209.4 209.4h 210.0 210.0h 211.2h
+BEAM p2 fine tick 2724 alive 6 died 5 merged 1 | 205.2 206.4 206.4h 207.0 207.0h 207.6h
+BEAM p2 fine tick 2764 alive 6 died 2 merged 2 | 202.2 202.8 204.0 204.0h 204.6h 205.2h
+BEAM p2 fine tick 2804 alive 6 died 3 merged 3 | 199.2 199.8 200.4 200.4h 201.6h 202.2h
+BEAM p2 fine tick 2844 alive 6 died 5 merged 3 | 196.8 197.4 197.4h 198.0 198.0h 199.2h
+BEAM p2 fine tick 2884 alive 6 died 5 merged 1 | 193.2 194.4 194.4h 195.0 195.0h 195.6h
+BEAM p2 fine tick 2924 alive 6 died 2 merged 2 | 190.2 190.8 192.0 192.0h 192.6h 193.2h
+BEAM p2 fine tick 2964 alive 6 died 3 merged 3 | 187.2 187.8 188.4 188.4h 189.6h 190.2h
+BEAM p2 fine tick 3004 alive 6 died 5 merged 3 | 184.8 185.4 185.4h 186.0 186.0h 187.2h
+BEAM p2 fine tick 3044 alive 6 died 5 merged 1 | 181.2 182.4 182.4h 183.0 183.0h 183.6h
+BEAM p2 fine tick 3084 alive 6 died 2 merged 2 | 178.2 178.8 180.0 180.0h 180.6h 181.2h
+BEAM p2 fine tick 3124 alive 6 died 3 merged 3 | 175.2 175.8 176.4 176.4h 177.6h 178.2h
+BEAM p2 fine tick 3164 alive 6 died 5 merged 3 | 172.8 173.4 173.4h 174.0 174.0h 175.2h
+BEAM p2 fine tick 3204 alive 6 died 5 merged 1 | 169.2 170.4 170.4h 171.0 171.0h 171.6h
+BEAM p2 fine tick 3244 alive 6 died 2 merged 2 | 166.2 166.8 168.0 168.0h 168.6h 169.2h
+BEAM p2 fine tick 3284 alive 6 died 3 merged 3 | 163.2 163.8 164.4 164.4h 165.6h 166.2h
+BEAM p2 fine tick 3324 alive 6 died 5 merged 3 | 160.8 161.4 161.4h 162.0 162.0h 163.2h
+BEAM p2 fine tick 3364 alive 6 died 5 merged 1 | 157.2 158.4 158.4h 159.0 159.0h 159.6h
+BEAM p2 fine tick 3404 alive 6 died 2 merged 2 | 154.2 154.8 156.0 156.0h 156.6h 157.2h
+BEAM p2 fine tick 3444 alive 6 died 3 merged 3 | 151.2 151.8 152.4 152.4h 153.6h 154.2h
+BEAM p2 fine tick 3484 alive 6 died 5 merged 3 | 148.8 149.4 149.4h 150.0 150.0h 151.2h
+BEAM p2 fine tick 3524 alive 6 died 5 merged 1 | 145.2 146.4 146.4h 147.0 147.0h 147.6h
+BEAM p2 fine tick 3564 alive 6 died 2 merged 2 | 142.2 142.8 144.0 144.0h 144.6h 145.2h
+BEAM p2 fine tick 3604 alive 6 died 3 merged 3 | 139.2 139.8 140.4 140.4h 141.6h 142.2h
+BEAM p2 fine tick 3644 alive 6 died 5 merged 3 | 136.8 137.4 137.4h 138.0 138.0h 139.2h
+BEAM p2 fine tick 3684 alive 6 died 5 merged 1 | 133.2 134.4 134.4h 135.0 135.0h 135.6h
+BEAM p2 fine tick 3724 alive 6 died 2 merged 2 | 130.2 130.8 132.0 132.0h 132.6h 133.2h
+BEAM p2 fine tick 3764 alive 6 died 3 merged 3 | 127.2 127.8 128.4 128.4h 129.6h 130.2h
+BEAM p2 fine tick 3804 alive 6 died 5 merged 3 | 124.8 125.4 125.4h 126.0 126.0h 127.2h
+BEAM p2 fine tick 3844 alive 6 died 5 merged 1 | 121.2 122.4 122.4h 123.0 123.0h 123.6h
+BEAM p2 fine tick 3884 alive 6 died 2 merged 2 | 118.2 118.8 120.0 120.0h 120.6h 121.2h
+BEAM p2 fine tick 3924 alive 6 died 3 merged 3 | 115.2 115.8 116.4 116.4h 117.6h 118.2h
+BEAM p2 fine tick 3964 alive 6 died 5 merged 3 | 112.8 113.4 113.4h 114.0 114.0h 115.2h
+BEAM p2 fine tick 4004 alive 6 died 5 merged 1 | 109.2 110.4 110.4h 111.0 111.0h 111.6h
+BEAM p2 fine tick 4044 alive 6 died 2 merged 2 | 106.2 106.8 108.0 108.0h 108.6h 109.2h
+BEAM p2 fine tick 4084 alive 6 died 3 merged 3 | 103.2 103.8 104.4 104.4h 105.6h 106.2h
+BEAM p2 fine tick 4124 alive 6 died 5 merged 3 | 100.8 101.4 101.4h 102.0 102.0h 103.2h
+BEAM p2 fine tick 4164 alive 6 died 5 merged 1 | 97.2 98.4 98.4h 99.0 99.0h 99.6h
+BEAM p2 fine tick 4204 alive 6 died 1 merged 5 | 96.0 96.6 97.2 97.2h 98.4h 99.0h
+BEAM p2 fine tick 4244 alive 5 died 4 merged 3 | 97.2 98.4 98.4h 99.0h 99.6h
+BEAM p2 fine tick 4284 alive 6 died 5 merged 1 | 100.8 100.8h 101.4 101.4h 102.0h 103.2h
+BEAM p2 fine tick 4324 alive 7 died 3 merged 2 | 103.2 103.8 103.8h 104.4 104.4h 105.6h 106.2h
+BEAM p2 fine tick 4364 alive 6 died 3 merged 3 | 106.2 106.8 106.8h 108.0h 108.6h 109.2h
+BEAM p2 fine tick 4404 alive 5 died 4 merged 3 | 109.2 110.4 110.4h 111.0h 111.6h
+BEAM p2 fine tick 4444 alive 6 died 5 merged 1 | 112.8 112.8h 113.4 113.4h 114.0h 115.2h
+BEAM p2 fine tick 4484 alive 7 died 3 merged 2 | 115.2 115.8 115.8h 116.4 116.4h 117.6h 118.2h
+BEAM p2 fine tick 4524 alive 6 died 3 merged 3 | 118.2 118.8 118.8h 120.0h 120.6h 121.2h
+BEAM p2 fine tick 4564 alive 5 died 4 merged 3 | 121.2 122.4 122.4h 123.0h 123.6h
+BEAM p2 fine tick 4604 alive 6 died 5 merged 1 | 124.8 124.8h 125.4 125.4h 126.0h 127.2h
+BEAM p2 fine tick 4644 alive 7 died 3 merged 2 | 127.2 127.8 127.8h 128.4 128.4h 129.6h 130.2h
+BEAM p2 fine tick 4684 alive 6 died 3 merged 3 | 130.2 130.8 130.8h 132.0h 132.6h 133.2h
+BEAM p2 fine tick 4724 alive 5 died 4 merged 3 | 133.2 134.4 134.4h 135.0h 135.6h
+BEAM p2 fine tick 4764 alive 6 died 5 merged 1 | 136.8 136.8h 137.4 137.4h 138.0h 139.2h
+BEAM p2 fine tick 4804 alive 7 died 3 merged 2 | 139.2 139.8 139.8h 140.4 140.4h 141.6h 142.2h
+BEAM p2 fine tick 4844 alive 6 died 3 merged 3 | 142.2 142.8 142.8h 144.0h 144.6h 145.2h
+BEAM p2 fine tick 4884 alive 5 died 4 merged 3 | 145.2 146.4 146.4h 147.0h 147.6h
+BEAM p2 fine tick 4924 alive 6 died 5 merged 1 | 148.8 148.8h 149.4 149.4h 150.0h 151.2h
+BEAM p2 fine tick 4964 alive 7 died 3 merged 2 | 151.2 151.8 151.8h 152.4 152.4h 153.6h 154.2h
+BEAM p2 fine tick 5004 alive 6 died 3 merged 3 | 154.2 154.8 154.8h 156.0h 156.6h 157.2h
+BEAM p2 fine tick 5044 alive 5 died 4 merged 3 | 157.2 158.4 158.4h 159.0h 159.6h
+BEAM p2 fine tick 5084 alive 6 died 5 merged 1 | 160.8 160.8h 161.4 161.4h 162.0h 163.2h
+BEAM p2 fine tick 5124 alive 7 died 3 merged 2 | 163.2 163.8 163.8h 164.4 164.4h 165.6h 166.2h
+BEAM p2 fine tick 5164 alive 6 died 3 merged 3 | 166.2 166.8 166.8h 168.0h 168.6h 169.2h
+BEAM p2 fine tick 5204 alive 5 died 4 merged 3 | 169.2 170.4 170.4h 171.0h 171.6h
+BEAM p2 fine tick 5244 alive 6 died 5 merged 1 | 172.8 172.8h 173.4 173.4h 174.0h 175.2h
+BEAM p2 fine tick 5284 alive 7 died 3 merged 2 | 175.2 175.8 175.8h 176.4 176.4h 177.6h 178.2h
+BEAM p2 fine tick 5324 alive 6 died 3 merged 3 | 178.2 178.8 178.8h 180.0h 180.6h 181.2h
+BEAM p2 fine tick 5364 alive 5 died 4 merged 3 | 181.2 182.4 182.4h 183.0h 183.6h
+BEAM p2 fine tick 5404 alive 6 died 5 merged 1 | 184.8 184.8h 185.4 185.4h 186.0h 187.2h
+BEAM p2 fine tick 5444 alive 7 died 3 merged 2 | 187.2 187.8 187.8h 188.4 188.4h 189.6h 190.2h
+BEAM p2 fine tick 5484 alive 6 died 3 merged 3 | 190.2 190.8 190.8h 192.0h 192.6h 193.2h
+BEAM p2 fine tick 5524 alive 5 died 4 merged 3 | 193.2 194.4 194.4h 195.0h 195.6h
+BEAM p2 fine tick 5564 alive 6 died 5 merged 1 | 196.8 196.8h 197.4 197.4h 198.0h 199.2h
+BEAM p2 fine tick 5604 alive 7 died 3 merged 2 | 199.2 199.8 199.8h 200.4 200.4h 201.6h 202.2h
+BEAM p2 fine tick 5644 alive 6 died 3 merged 3 | 202.2 202.8 202.8h 204.0h 204.6h 205.2h
+BEAM p2 fine tick 5684 alive 5 died 4 merged 3 | 205.2 206.4 206.4h 207.0h 207.6h
+BEAM p2 fine tick 5724 alive 6 died 5 merged 1 | 208.8 208.8h 209.4 209.4h 210.0h 211.2h
+SWEEP player 2 got through at tick 5760
+ROUTE chunk 3 play 1920 of 5760 ticks, stopped '', total tries 280550 at 27481/s, clicks 0 12 20 32 36 44 52 64 68 76 84 96 100 108 116 128 132 140 148 160 164 172 180 228 240 248 260 264 272 280 292 296 304 312 324 328 336 344 356 360 368 376 388 392 400 408 420 424 432 440 452 456 464 472 484 488 496 504 516 520 528 536 548 552 560 568 580 584 592 600 612 616 624 632 644 648 656 664 676 680 688 696 708 712 720 728 740 744 752 760 772 776 784 792 804 808 816 824 836 840 848 856 868 872 880 888 900 904 912 920 932 936 944 952 964 968 976 984 996 1000 1008 1016 1028 1032 1040 1048 1060 1064 1072 1080 1092 1096 1104 1112 1124 1128 1136 1144 1156 1160 1168 1176 1188 1192 1200 1208 1220 1224 1232 1240 1252 1256 1264 1272 1284 1288 1296 1304 1316 1320 1328 1336 1348 1352 1360 1368 1380 1384 1392 1400 1412 1416 1424 1432 1444 1448 1456 1464 1476 1480 1488 1496 1508 1512 1520 1528 1540 1544 1552 1560 1572 1576 1584 1592 1604 1608 1616 1624 1636 1640 1648 1656 1668 1672 1680 1688 1700 1704 1712 1720 1732 1736 1744 1752 1764 1768 1776 1784 1796 1800 1808 1816 1828 1832 1840 1848 1860 1864 1872 1880 1892 1896 1904 1912
+COMMIT tick 1928 | x 709.5 y 224.4 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+CARRY len 3832 drifted 0
+SEARCH chunk 4 player 1 tps 3840 p1 x 709.5 y 224.4 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+PRUNE clicks 11 -> 1
+REJECTED on replay: 3/5760 ticks '' killer 0 x 710.0 y 223.5
+BEAM p1 coarse tick 8 alive 1 died 1 merged 0 | 226.8h
+BEAM p1 coarse tick 24 alive 0 died 2 merged 0 | last alive: 226.8h
+SWEEP player 1 ran out at tick 24 y 226.8
+BEAM p1 fine tick 4 alive 1 died 1 merged 0 | 225.6h
+BEAM p1 fine tick 44 alive 2 died 2 merged 0 | 228.0 228.0h
+BEAM p1 fine tick 84 alive 2 died 2 merged 0 | 230.4 230.4h
+BEAM p1 fine tick 124 alive 2 died 0 merged 0 | 232.8 235.2h
+BEAM p1 fine tick 164 alive 1 died 2 merged 1 | 237.6h
+BEAM p1 fine tick 204 alive 2 died 2 merged 0 | 240.0 240.0h
+BEAM p1 fine tick 244 alive 3 died 1 merged 0 | 242.4 242.4h 244.8h
+BEAM p1 fine tick 284 alive 3 died 2 merged 3 | 242.4 244.8 244.8h
+BEAM p1 fine tick 324 alive 2 died 2 merged 0 | 242.4 242.4h
+BEAM p1 fine tick 364 alive 2 died 0 merged 0 | 237.6 240.0h
+BEAM p1 fine tick 404 alive 2 died 0 merged 2 | 235.2 237.6h
+BEAM p1 fine tick 444 alive 2 died 3 merged 1 | 232.8 232.8h
+BEAM p1 fine tick 484 alive 2 died 2 merged 0 | 230.4 230.4h
+BEAM p1 fine tick 524 alive 2 died 0 merged 0 | 225.6 228.0h
+BEAM p1 fine tick 564 alive 2 died 0 merged 2 | 223.2 225.6h
+BEAM p1 fine tick 604 alive 2 died 3 merged 1 | 220.8 220.8h
+BEAM p1 fine tick 644 alive 2 died 2 merged 0 | 218.4 218.4h
+BEAM p1 fine tick 684 alive 2 died 0 merged 0 | 213.6 216.0h
+BEAM p1 fine tick 724 alive 2 died 0 merged 2 | 211.2 213.6h
+BEAM p1 fine tick 764 alive 2 died 3 merged 1 | 208.8 208.8h
+BEAM p1 fine tick 804 alive 2 died 2 merged 0 | 206.4 206.4h
+BEAM p1 fine tick 844 alive 2 died 0 merged 0 | 201.6 204.0h
+BEAM p1 fine tick 884 alive 2 died 0 merged 2 | 199.2 201.6h
+BEAM p1 fine tick 924 alive 2 died 3 merged 1 | 196.8 196.8h
+BEAM p1 fine tick 964 alive 2 died 2 merged 0 | 194.4 194.4h
+BEAM p1 fine tick 1004 alive 2 died 0 merged 0 | 189.6 192.0h
+BEAM p1 fine tick 1044 alive 2 died 0 merged 2 | 187.2 189.6h
+BEAM p1 fine tick 1084 alive 2 died 3 merged 1 | 184.8 184.8h
+BEAM p1 fine tick 1124 alive 2 died 2 merged 0 | 182.4 182.4h
+BEAM p1 fine tick 1164 alive 2 died 0 merged 0 | 177.6 180.0h
+BEAM p1 fine tick 1204 alive 2 died 0 merged 2 | 175.2 177.6h
+BEAM p1 fine tick 1244 alive 2 died 3 merged 1 | 172.8 172.8h
+BEAM p1 fine tick 1284 alive 2 died 2 merged 0 | 170.4 170.4h
+BEAM p1 fine tick 1324 alive 2 died 0 merged 0 | 165.6 168.0h
+BEAM p1 fine tick 1364 alive 2 died 0 merged 2 | 163.2 165.6h
+BEAM p1 fine tick 1404 alive 2 died 3 merged 1 | 160.8 160.8h
+BEAM p1 fine tick 1444 alive 2 died 2 merged 0 | 158.4 158.4h
+BEAM p1 fine tick 1484 alive 2 died 0 merged 0 | 153.6 156.0h
+BEAM p1 fine tick 1524 alive 2 died 0 merged 2 | 151.2 153.6h
+BEAM p1 fine tick 1564 alive 2 died 3 merged 1 | 148.8 148.8h
+BEAM p1 fine tick 1604 alive 2 died 2 merged 0 | 146.4 146.4h
+BEAM p1 fine tick 1644 alive 2 died 0 merged 0 | 141.6 144.0h
+BEAM p1 fine tick 1684 alive 2 died 0 merged 2 | 139.2 141.6h
+BEAM p1 fine tick 1724 alive 2 died 3 merged 1 | 136.8 136.8h
+BEAM p1 fine tick 1764 alive 2 died 2 merged 0 | 134.4 134.4h
+BEAM p1 fine tick 1804 alive 2 died 0 merged 0 | 129.6 132.0h
+BEAM p1 fine tick 1844 alive 2 died 0 merged 2 | 127.2 129.6h
+BEAM p1 fine tick 1884 alive 2 died 3 merged 1 | 124.8 124.8h
+BEAM p1 fine tick 1924 alive 2 died 2 merged 0 | 122.4 122.4h
+BEAM p1 fine tick 1964 alive 2 died 0 merged 0 | 117.6 120.0h
+BEAM p1 fine tick 2004 alive 2 died 0 merged 2 | 115.2 117.6h
+BEAM p1 fine tick 2044 alive 2 died 3 merged 1 | 112.8 112.8h
+BEAM p1 fine tick 2084 alive 2 died 2 merged 0 | 110.4 110.4h
+BEAM p1 fine tick 2124 alive 2 died 0 merged 0 | 105.6 108.0h
+BEAM p1 fine tick 2164 alive 2 died 0 merged 2 | 103.2 105.6h
+BEAM p1 fine tick 2204 alive 2 died 3 merged 1 | 100.8 100.8h
+BEAM p1 fine tick 2244 alive 2 died 2 merged 0 | 98.4 98.4h
+BEAM p1 fine tick 2284 alive 4 died 1 merged 3 | 96.0 97.2 97.2h 98.4h
+BEAM p1 fine tick 2324 alive 4 died 3 merged 1 | 98.4 98.4h 99.6h 100.8h
+BEAM p1 fine tick 2364 alive 4 died 2 merged 2 | 100.8 102.0 102.0h 103.2h
+BEAM p1 fine tick 2404 alive 4 died 3 merged 1 | 104.4 104.4h 105.6h 106.8h
+BEAM p1 fine tick 2444 alive 4 died 2 merged 2 | 106.8 108.0 108.0h 109.2h
+BEAM p1 fine tick 2484 alive 4 died 3 merged 1 | 110.4 110.4h 111.6h 112.8h
+BEAM p1 fine tick 2524 alive 4 died 2 merged 2 | 112.8 114.0 114.0h 115.2h
+BEAM p1 fine tick 2564 alive 4 died 3 merged 1 | 116.4 116.4h 117.6h 118.8h
+BEAM p1 fine tick 2604 alive 4 died 2 merged 2 | 118.8 120.0 120.0h 121.2h
+BEAM p1 fine tick 2644 alive 4 died 3 merged 1 | 122.4 122.4h 123.6h 124.8h
+BEAM p1 fine tick 2684 alive 4 died 2 merged 2 | 124.8 126.0 126.0h 127.2h
+BEAM p1 fine tick 2724 alive 4 died 3 merged 1 | 128.4 128.4h 129.6h 130.8h
+BEAM p1 fine tick 2764 alive 4 died 2 merged 2 | 130.8 132.0 132.0h 133.2h
+BEAM p1 fine tick 2804 alive 4 died 3 merged 1 | 134.4 134.4h 135.6h 136.8h
+BEAM p1 fine tick 2844 alive 4 died 2 merged 2 | 136.8 138.0 138.0h 139.2h
+BEAM p1 fine tick 2884 alive 4 died 3 merged 1 | 140.4 140.4h 141.6h 142.8h
+BEAM p1 fine tick 2924 alive 4 died 2 merged 2 | 142.8 144.0 144.0h 145.2h
+BEAM p1 fine tick 2964 alive 4 died 3 merged 1 | 146.4 146.4h 147.6h 148.8h
+BEAM p1 fine tick 3004 alive 4 died 2 merged 2 | 148.8 150.0 150.0h 151.2h
+BEAM p1 fine tick 3044 alive 4 died 3 merged 1 | 152.4 152.4h 153.6h 154.8h
+BEAM p1 fine tick 3084 alive 4 died 2 merged 2 | 154.8 156.0 156.0h 157.2h
+BEAM p1 fine tick 3124 alive 4 died 3 merged 1 | 158.4 158.4h 159.6h 160.8h
+BEAM p1 fine tick 3164 alive 4 died 2 merged 2 | 160.8 162.0 162.0h 163.2h
+BEAM p1 fine tick 3204 alive 4 died 3 merged 1 | 164.4 164.4h 165.6h 166.8h
+BEAM p1 fine tick 3244 alive 4 died 2 merged 2 | 166.8 168.0 168.0h 169.2h
+BEAM p1 fine tick 3284 alive 4 died 3 merged 1 | 170.4 170.4h 171.6h 172.8h
+BEAM p1 fine tick 3324 alive 4 died 2 merged 2 | 172.8 174.0 174.0h 175.2h
+BEAM p1 fine tick 3364 alive 4 died 3 merged 1 | 176.4 176.4h 177.6h 178.8h
+BEAM p1 fine tick 3404 alive 4 died 2 merged 2 | 178.8 180.0 180.0h 181.2h
+BEAM p1 fine tick 3444 alive 4 died 3 merged 1 | 182.4 182.4h 183.6h 184.8h
+BEAM p1 fine tick 3484 alive 4 died 2 merged 2 | 184.8 186.0 186.0h 187.2h
+BEAM p1 fine tick 3524 alive 4 died 3 merged 1 | 188.4 188.4h 189.6h 190.8h
+BEAM p1 fine tick 3564 alive 4 died 2 merged 2 | 190.8 192.0 192.0h 193.2h
+BEAM p1 fine tick 3604 alive 4 died 3 merged 1 | 194.4 194.4h 195.6h 196.8h
+BEAM p1 fine tick 3644 alive 4 died 2 merged 2 | 196.8 198.0 198.0h 199.2h
+BEAM p1 fine tick 3684 alive 4 died 3 merged 1 | 200.4 200.4h 201.6h 202.8h
+BEAM p1 fine tick 3724 alive 4 died 2 merged 2 | 202.8 204.0 204.0h 205.2h
+BEAM p1 fine tick 3764 alive 4 died 3 merged 1 | 206.4 206.4h 207.6h 208.8h
+BEAM p1 fine tick 3804 alive 4 died 2 merged 2 | 208.8 210.0 210.0h 211.2h
+BEAM p1 fine tick 3844 alive 4 died 3 merged 1 | 212.4 212.4h 213.6h 214.8h
+BEAM p1 fine tick 3884 alive 4 died 2 merged 2 | 214.8 216.0 216.0h 217.2h
+BEAM p1 fine tick 3924 alive 4 died 3 merged 1 | 218.4 218.4h 219.6h 220.8h
+BEAM p1 fine tick 3964 alive 4 died 2 merged 2 | 220.8 222.0 222.0h 223.2h
+BEAM p1 fine tick 4004 alive 4 died 3 merged 1 | 224.4 224.4h 225.6h 226.8h
+BEAM p1 fine tick 4044 alive 4 died 2 merged 2 | 226.8 228.0 228.0h 229.2h
+BEAM p1 fine tick 4084 alive 4 died 3 merged 1 | 230.4 230.4h 231.6h 232.8h
+BEAM p1 fine tick 4124 alive 4 died 2 merged 2 | 232.8 234.0 234.0h 235.2h
+BEAM p1 fine tick 4164 alive 4 died 3 merged 1 | 236.4 236.4h 237.6h 238.8h
+BEAM p1 fine tick 4204 alive 4 died 2 merged 2 | 238.8 240.0 240.0h 241.2h
+BEAM p1 fine tick 4244 alive 4 died 3 merged 1 | 242.4 242.4h 243.6h 244.8h
+BEAM p1 fine tick 4284 alive 6 died 3 merged 5 | 242.4 243.6 243.6h 244.8 244.8h 246.0h
+BEAM p1 fine tick 4324 alive 4 died 2 merged 2 | 241.2 242.4 242.4h 243.6h
+BEAM p1 fine tick 4364 alive 4 died 3 merged 1 | 237.6 238.8 238.8h 240.0h
+BEAM p1 fine tick 4404 alive 4 died 2 merged 2 | 235.2 236.4 236.4h 237.6h
+BEAM p1 fine tick 4444 alive 4 died 3 merged 1 | 231.6 232.8 232.8h 234.0h
+BEAM p1 fine tick 4484 alive 4 died 2 merged 2 | 229.2 230.4 230.4h 231.6h
+BEAM p1 fine tick 4524 alive 4 died 3 merged 1 | 225.6 226.8 226.8h 228.0h
+BEAM p1 fine tick 4564 alive 4 died 2 merged 2 | 223.2 224.4 224.4h 225.6h
+BEAM p1 fine tick 4604 alive 4 died 3 merged 1 | 219.6 220.8 220.8h 222.0h
+BEAM p1 fine tick 4644 alive 4 died 2 merged 2 | 217.2 218.4 218.4h 219.6h
+BEAM p1 fine tick 4684 alive 4 died 3 merged 1 | 213.6 214.8 214.8h 216.0h
+BEAM p1 fine tick 4724 alive 4 died 2 merged 2 | 211.2 212.4 212.4h 213.6h
+BEAM p1 fine tick 4764 alive 4 died 3 merged 1 | 207.6 208.8 208.8h 210.0h
+BEAM p1 fine tick 4804 alive 4 died 2 merged 2 | 205.2 206.4 206.4h 207.6h
+BEAM p1 fine tick 4844 alive 4 died 3 merged 1 | 201.6 202.8 202.8h 204.0h
+BEAM p1 fine tick 4884 alive 4 died 2 merged 2 | 199.2 200.4 200.4h 201.6h
+BEAM p1 fine tick 4924 alive 4 died 3 merged 1 | 195.6 196.8 196.8h 198.0h
+BEAM p1 fine tick 4964 alive 4 died 2 merged 2 | 193.2 194.4 194.4h 195.6h
+BEAM p1 fine tick 5004 alive 4 died 3 merged 1 | 189.6 190.8 190.8h 192.0h
+BEAM p1 fine tick 5044 alive 4 died 2 merged 2 | 187.2 188.4 188.4h 189.6h
+BEAM p1 fine tick 5084 alive 4 died 3 merged 1 | 183.6 184.8 184.8h 186.0h
+BEAM p1 fine tick 5124 alive 4 died 2 merged 2 | 181.2 182.4 182.4h 183.6h
+BEAM p1 fine tick 5164 alive 4 died 3 merged 1 | 177.6 178.8 178.8h 180.0h
+BEAM p1 fine tick 5204 alive 4 died 2 merged 2 | 175.2 176.4 176.4h 177.6h
+BEAM p1 fine tick 5244 alive 4 died 3 merged 1 | 171.6 172.8 172.8h 174.0h
+BEAM p1 fine tick 5284 alive 4 died 2 merged 2 | 169.2 170.4 170.4h 171.6h
+BEAM p1 fine tick 5324 alive 4 died 3 merged 1 | 165.6 166.8 166.8h 168.0h
+BEAM p1 fine tick 5364 alive 4 died 2 merged 2 | 163.2 164.4 164.4h 165.6h
+BEAM p1 fine tick 5404 alive 4 died 3 merged 1 | 159.6 160.8 160.8h 162.0h
+BEAM p1 fine tick 5444 alive 4 died 2 merged 2 | 157.2 158.4 158.4h 159.6h
+BEAM p1 fine tick 5484 alive 4 died 3 merged 1 | 153.6 154.8 154.8h 156.0h
+BEAM p1 fine tick 5524 alive 4 died 2 merged 2 | 151.2 152.4 152.4h 153.6h
+BEAM p1 fine tick 5564 alive 4 died 3 merged 1 | 147.6 148.8 148.8h 150.0h
+BEAM p1 fine tick 5604 alive 4 died 2 merged 2 | 145.2 146.4 146.4h 147.6h
+BEAM p1 fine tick 5644 alive 4 died 3 merged 1 | 141.6 142.8 142.8h 144.0h
+BEAM p1 fine tick 5684 alive 4 died 2 merged 2 | 139.2 140.4 140.4h 141.6h
+BEAM p1 fine tick 5724 alive 4 died 3 merged 1 | 135.6 136.8 136.8h 138.0h
+SWEEP player 1 got through at tick 5760
+ROUTE chunk 4 play 1920 of 5760 ticks, stopped '', total tries 289872 at 27144/s, clicks 0 8 16 28 32 40 48 60 64 72 80 92 96 104 112 124 128 136 144 156 160 168 176 188 192 200 208 220 224 232 240 252 260 276 292 300 312 320 332 340 352 356 364 372 384 388 396 404 416 420 428 436 448 452 460 468 480 484 492 500 512 516 524 532 544 548 556 564 576 580 588 596 608 612 620 628 640 644 652 660 672 676 684 692 704 708 716 724 736 740 748 756 768 772 780 788 800 804 812 820 832 836 844 852 864 868 876 884 896 900 908 916 928 932 940 948 960 964 972 980 992 996 1004 1012 1024 1028 1036 1044 1056 1060 1068 1076 1092 1100 1112 1120 1132 1140 1152 1156 1164 1172 1184 1188 1196 1204 1216 1220 1228 1236 1248 1252 1260 1268 1280 1284 1292 1300 1312 1316 1324 1332 1344 1348 1356 1364 1376 1380 1388 1396 1408 1412 1420 1428 1440 1444 1452 1460 1472 1476 1484 1492 1504 1508 1516 1524 1536 1540 1548 1556 1568 1572 1580 1588 1600 1604 1612 1620 1632 1636 1644 1652 1664 1668 1676 1684 1696 1700 1708 1716 1728 1732 1740 1748 1760 1764 1772 1780 1792 1796 1804 1812 1824 1828 1836 1844 1856 1860 1868 1876 1892 1900 1912
+SEARCH chunk 4 player 2 tps 3840 p1 x 709.5 y 224.4 vy -9.60 wave speed 1.6 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 3/5760 ticks '' killer 0 x 710.0 y 223.5
+BEAM p2 coarse tick 8 alive 1 died 1 merged 0 | 226.8h
+BEAM p2 coarse tick 24 alive 0 died 2 merged 0 | last alive: 226.8h
+SWEEP player 2 ran out at tick 24 y 226.8
+BEAM p2 fine tick 4 alive 1 died 1 merged 0 | 225.6h
+BEAM p2 fine tick 44 alive 2 died 2 merged 0 | 228.0 228.0h
+BEAM p2 fine tick 84 alive 2 died 2 merged 0 | 230.4 230.4h
+BEAM p2 fine tick 124 alive 2 died 0 merged 0 | 232.8 235.2h
+BEAM p2 fine tick 164 alive 1 died 2 merged 1 | 237.6h
+BEAM p2 fine tick 204 alive 2 died 2 merged 0 | 240.0 240.0h
+BEAM p2 fine tick 244 alive 3 died 1 merged 0 | 242.4 242.4h 244.8h
+BEAM p2 fine tick 284 alive 3 died 2 merged 3 | 242.4 244.8 244.8h
+BEAM p2 fine tick 324 alive 2 died 2 merged 0 | 242.4 242.4h
+BEAM p2 fine tick 364 alive 2 died 0 merged 0 | 237.6 240.0h
+BEAM p2 fine tick 404 alive 2 died 0 merged 2 | 235.2 237.6h
+BEAM p2 fine tick 444 alive 2 died 3 merged 1 | 232.8 232.8h
+BEAM p2 fine tick 484 alive 2 died 2 merged 0 | 230.4 230.4h
+BEAM p2 fine tick 524 alive 2 died 0 merged 0 | 225.6 228.0h
+BEAM p2 fine tick 564 alive 2 died 0 merged 2 | 223.2 225.6h
+BEAM p2 fine tick 604 alive 2 died 3 merged 1 | 220.8 220.8h
+BEAM p2 fine tick 644 alive 2 died 2 merged 0 | 218.4 218.4h
+BEAM p2 fine tick 684 alive 2 died 0 merged 0 | 213.6 216.0h
+BEAM p2 fine tick 724 alive 2 died 0 merged 2 | 211.2 213.6h
+BEAM p2 fine tick 764 alive 2 died 3 merged 1 | 208.8 208.8h
+BEAM p2 fine tick 804 alive 2 died 2 merged 0 | 206.4 206.4h
+BEAM p2 fine tick 844 alive 2 died 0 merged 0 | 201.6 204.0h
+BEAM p2 fine tick 884 alive 2 died 0 merged 2 | 199.2 201.6h
+BEAM p2 fine tick 924 alive 2 died 3 merged 1 | 196.8 196.8h
+BEAM p2 fine tick 964 alive 2 died 2 merged 0 | 194.4 194.4h
+BEAM p2 fine tick 1004 alive 2 died 0 merged 0 | 189.6 192.0h
+BEAM p2 fine tick 1044 alive 2 died 0 merged 2 | 187.2 189.6h
+BEAM p2 fine tick 1084 alive 2 died 3 merged 1 | 184.8 184.8h
+BEAM p2 fine tick 1124 alive 2 died 2 merged 0 | 182.4 182.4h
+BEAM p2 fine tick 1164 alive 2 died 0 merged 0 | 177.6 180.0h
+BEAM p2 fine tick 1204 alive 2 died 0 merged 2 | 175.2 177.6h
+BEAM p2 fine tick 1244 alive 2 died 3 merged 1 | 172.8 172.8h
+BEAM p2 fine tick 1284 alive 2 died 2 merged 0 | 170.4 170.4h
+BEAM p2 fine tick 1324 alive 2 died 0 merged 0 | 165.6 168.0h
+BEAM p2 fine tick 1364 alive 2 died 0 merged 2 | 163.2 165.6h
+BEAM p2 fine tick 1404 alive 2 died 3 merged 1 | 160.8 160.8h
+BEAM p2 fine tick 1444 alive 2 died 2 merged 0 | 158.4 158.4h
+BEAM p2 fine tick 1484 alive 2 died 0 merged 0 | 153.6 156.0h
+BEAM p2 fine tick 1524 alive 2 died 0 merged 2 | 151.2 153.6h
+BEAM p2 fine tick 1564 alive 2 died 3 merged 1 | 148.8 148.8h
+BEAM p2 fine tick 1604 alive 2 died 2 merged 0 | 146.4 146.4h
+BEAM p2 fine tick 1644 alive 2 died 0 merged 0 | 141.6 144.0h
+BEAM p2 fine tick 1684 alive 2 died 0 merged 2 | 139.2 141.6h
+BEAM p2 fine tick 1724 alive 2 died 3 merged 1 | 136.8 136.8h
+BEAM p2 fine tick 1764 alive 2 died 2 merged 0 | 134.4 134.4h
+BEAM p2 fine tick 1804 alive 2 died 0 merged 0 | 129.6 132.0h
+BEAM p2 fine tick 1844 alive 2 died 0 merged 2 | 127.2 129.6h
+BEAM p2 fine tick 1884 alive 2 died 3 merged 1 | 124.8 124.8h
+BEAM p2 fine tick 1924 alive 2 died 2 merged 0 | 122.4 122.4h
+BEAM p2 fine tick 1964 alive 2 died 0 merged 0 | 117.6 120.0h
+BEAM p2 fine tick 2004 alive 2 died 0 merged 2 | 115.2 117.6h
+BEAM p2 fine tick 2044 alive 2 died 3 merged 1 | 112.8 112.8h
+BEAM p2 fine tick 2084 alive 2 died 2 merged 0 | 110.4 110.4h
+BEAM p2 fine tick 2124 alive 2 died 0 merged 0 | 105.6 108.0h
+BEAM p2 fine tick 2164 alive 2 died 0 merged 2 | 103.2 105.6h
+BEAM p2 fine tick 2204 alive 2 died 3 merged 1 | 100.8 100.8h
+BEAM p2 fine tick 2244 alive 2 died 2 merged 0 | 98.4 98.4h
+BEAM p2 fine tick 2284 alive 4 died 1 merged 3 | 96.0 97.2 97.2h 98.4h
+BEAM p2 fine tick 2324 alive 4 died 3 merged 1 | 98.4 98.4h 99.6h 100.8h
+BEAM p2 fine tick 2364 alive 4 died 2 merged 2 | 100.8 102.0 102.0h 103.2h
+BEAM p2 fine tick 2404 alive 4 died 3 merged 1 | 104.4 104.4h 105.6h 106.8h
+BEAM p2 fine tick 2444 alive 4 died 2 merged 2 | 106.8 108.0 108.0h 109.2h
+BEAM p2 fine tick 2484 alive 4 died 3 merged 1 | 110.4 110.4h 111.6h 112.8h
+BEAM p2 fine tick 2524 alive 4 died 2 merged 2 | 112.8 114.0 114.0h 115.2h
+BEAM p2 fine tick 2564 alive 4 died 3 merged 1 | 116.4 116.4h 117.6h 118.8h
+BEAM p2 fine tick 2604 alive 4 died 2 merged 2 | 118.8 120.0 120.0h 121.2h
+BEAM p2 fine tick 2644 alive 4 died 3 merged 1 | 122.4 122.4h 123.6h 124.8h
+BEAM p2 fine tick 2684 alive 4 died 2 merged 2 | 124.8 126.0 126.0h 127.2h
+BEAM p2 fine tick 2724 alive 4 died 3 merged 1 | 128.4 128.4h 129.6h 130.8h
+BEAM p2 fine tick 2764 alive 4 died 2 merged 2 | 130.8 132.0 132.0h 133.2h
+BEAM p2 fine tick 2804 alive 4 died 3 merged 1 | 134.4 134.4h 135.6h 136.8h
+BEAM p2 fine tick 2844 alive 4 died 2 merged 2 | 136.8 138.0 138.0h 139.2h
+BEAM p2 fine tick 2884 alive 4 died 3 merged 1 | 140.4 140.4h 141.6h 142.8h
+BEAM p2 fine tick 2924 alive 4 died 2 merged 2 | 142.8 144.0 144.0h 145.2h
+BEAM p2 fine tick 2964 alive 4 died 3 merged 1 | 146.4 146.4h 147.6h 148.8h
+BEAM p2 fine tick 3004 alive 4 died 2 merged 2 | 148.8 150.0 150.0h 151.2h
+BEAM p2 fine tick 3044 alive 4 died 3 merged 1 | 152.4 152.4h 153.6h 154.8h
+BEAM p2 fine tick 3084 alive 4 died 2 merged 2 | 154.8 156.0 156.0h 157.2h
+BEAM p2 fine tick 3124 alive 4 died 3 merged 1 | 158.4 158.4h 159.6h 160.8h
+BEAM p2 fine tick 3164 alive 4 died 2 merged 2 | 160.8 162.0 162.0h 163.2h
+BEAM p2 fine tick 3204 alive 4 died 3 merged 1 | 164.4 164.4h 165.6h 166.8h
+BEAM p2 fine tick 3244 alive 4 died 2 merged 2 | 166.8 168.0 168.0h 169.2h
+BEAM p2 fine tick 3284 alive 4 died 3 merged 1 | 170.4 170.4h 171.6h 172.8h
+BEAM p2 fine tick 3324 alive 4 died 2 merged 2 | 172.8 174.0 174.0h 175.2h
+BEAM p2 fine tick 3364 alive 4 died 3 merged 1 | 176.4 176.4h 177.6h 178.8h
+BEAM p2 fine tick 3404 alive 4 died 2 merged 2 | 178.8 180.0 180.0h 181.2h
+BEAM p2 fine tick 3444 alive 4 died 3 merged 1 | 182.4 182.4h 183.6h 184.8h
+BEAM p2 fine tick 3484 alive 4 died 2 merged 2 | 184.8 186.0 186.0h 187.2h
+BEAM p2 fine tick 3524 alive 4 died 3 merged 1 | 188.4 188.4h 189.6h 190.8h
+BEAM p2 fine tick 3564 alive 4 died 2 merged 2 | 190.8 192.0 192.0h 193.2h
+BEAM p2 fine tick 3604 alive 4 died 3 merged 1 | 194.4 194.4h 195.6h 196.8h
+BEAM p2 fine tick 3644 alive 4 died 2 merged 2 | 196.8 198.0 198.0h 199.2h
+BEAM p2 fine tick 3684 alive 4 died 3 merged 1 | 200.4 200.4h 201.6h 202.8h
+BEAM p2 fine tick 3724 alive 4 died 2 merged 2 | 202.8 204.0 204.0h 205.2h
+BEAM p2 fine tick 3764 alive 4 died 3 merged 1 | 206.4 206.4h 207.6h 208.8h
+BEAM p2 fine tick 3804 alive 4 died 2 merged 2 | 208.8 210.0 210.0h 211.2h
+BEAM p2 fine tick 3844 alive 4 died 3 merged 1 | 212.4 212.4h 213.6h 214.8h
+BEAM p2 fine tick 3884 alive 4 died 2 merged 2 | 214.8 216.0 216.0h 217.2h
+BEAM p2 fine tick 3924 alive 4 died 3 merged 1 | 218.4 218.4h 219.6h 220.8h
+BEAM p2 fine tick 3964 alive 4 died 2 merged 2 | 220.8 222.0 222.0h 223.2h
+BEAM p2 fine tick 4004 alive 4 died 3 merged 1 | 224.4 224.4h 225.6h 226.8h
+BEAM p2 fine tick 4044 alive 4 died 2 merged 2 | 226.8 228.0 228.0h 229.2h
+BEAM p2 fine tick 4084 alive 4 died 3 merged 1 | 230.4 230.4h 231.6h 232.8h
+BEAM p2 fine tick 4124 alive 4 died 2 merged 2 | 232.8 234.0 234.0h 235.2h
+BEAM p2 fine tick 4164 alive 4 died 3 merged 1 | 236.4 236.4h 237.6h 238.8h
+BEAM p2 fine tick 4204 alive 4 died 2 merged 2 | 238.8 240.0 240.0h 241.2h
+BEAM p2 fine tick 4244 alive 4 died 3 merged 1 | 242.4 242.4h 243.6h 244.8h
+BEAM p2 fine tick 4284 alive 6 died 3 merged 5 | 242.4 243.6 243.6h 244.8 244.8h 246.0h
+BEAM p2 fine tick 4324 alive 4 died 2 merged 2 | 241.2 242.4 242.4h 243.6h
+BEAM p2 fine tick 4364 alive 4 died 3 merged 1 | 237.6 238.8 238.8h 240.0h
+BEAM p2 fine tick 4404 alive 4 died 2 merged 2 | 235.2 236.4 236.4h 237.6h
+BEAM p2 fine tick 4444 alive 4 died 3 merged 1 | 231.6 232.8 232.8h 234.0h
+BEAM p2 fine tick 4484 alive 4 died 2 merged 2 | 229.2 230.4 230.4h 231.6h
+BEAM p2 fine tick 4524 alive 4 died 3 merged 1 | 225.6 226.8 226.8h 228.0h
+BEAM p2 fine tick 4564 alive 4 died 2 merged 2 | 223.2 224.4 224.4h 225.6h
+BEAM p2 fine tick 4604 alive 4 died 3 merged 1 | 219.6 220.8 220.8h 222.0h
+BEAM p2 fine tick 4644 alive 4 died 2 merged 2 | 217.2 218.4 218.4h 219.6h
+BEAM p2 fine tick 4684 alive 4 died 3 merged 1 | 213.6 214.8 214.8h 216.0h
+BEAM p2 fine tick 4724 alive 4 died 2 merged 2 | 211.2 212.4 212.4h 213.6h
+BEAM p2 fine tick 4764 alive 4 died 3 merged 1 | 207.6 208.8 208.8h 210.0h
+BEAM p2 fine tick 4804 alive 4 died 2 merged 2 | 205.2 206.4 206.4h 207.6h
+BEAM p2 fine tick 4844 alive 4 died 3 merged 1 | 201.6 202.8 202.8h 204.0h
+CHECKPOINT missing: 0 in list, chunk 4
+COST 4 ticks per try, 0 orb tries, whole level 1
+STOP Tree: level restarted, search stopped | total tries 297362 at 27081/s over 11.0s | farthest 0 at x 0.0 y 0.0 |
