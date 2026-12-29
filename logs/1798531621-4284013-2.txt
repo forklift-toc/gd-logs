@@ -1,0 +1,444 @@
+=== TREE LOG ===
+--- every death this run ---
+chunk 30 DIED tick 231 player 1 killer id 218 | x 5523.2 y 195.4 vy -2.14 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+  before death: wave 0 ground 0 vy -2.14
+KILLER at x 5542.0 y 210.0 groups 0 moving 0
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 816 p1 x 0.8 y 105.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 4 -> 2
+ROUTE chunk 1 play 434 of 794 ticks, stopped '', total tries 0 at 0/s, clicks
+COMMIT tick 436 | x 167.2 y 105.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 358 drifted 0
+SEARCH chunk 2 player 1 tps 816 p1 x 167.2 y 105.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 6 -> 2
+REJECTED on replay: 358/1080 ticks '' killer 218 x 303.9 y 116.9
+FARTHEST chunk 2 trying 7112 ticks, playing 540
+ROUTE chunk 2 play 540 of 7112 ticks, stopped '', total tries 1826 at 1896/s, clicks 324
+COMMIT tick 541 | x 373.8 y 166.9 vy -2.49 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 6571 drifted 0
+COMMIT tick 544 | x 581.5 y 196.4 vy 2.74 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 6027 drifted 0
+COMMIT tick 540 | x 787.7 y 165.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+CARRY len 5487 drifted 0
+COMMIT tick 543 | x 995.1 y 162.0 vy 4.00 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 4944 drifted 0
+COMMIT tick 543 | x 1202.4 y 188.5 vy -10.61 cube speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 4401 drifted 0
+COMMIT tick 543 | x 1409.7 y 163.6 vy 8.47 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 3858 drifted 0
+COMMIT tick 542 | x 1616.7 y 135.1 vy 8.22 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 3316 drifted 0
+COMMIT tick 542 | x 1823.6 y 242.4 vy -7.41 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 2774 drifted 0
+COMMIT tick 543 | x 2031.0 y 292.1 vy -4.41 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 2231 drifted 0
+RESET during playback without a logged death: tick 312 dead 0 | x 2150.1 y 186.5 vy 9.16 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+SEARCH chunk 11 player 1 tps 816 p1 x 2031.0 y 292.1 vy -4.41 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 4 -> 2
+ROUTE chunk 11 play 540 of 1080 ticks, stopped '', total tries 1826 at 1847/s, clicks 291
+COMMIT tick 541 | x 2237.6 y 219.2 vy -4.57 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 539 drifted 0
+COMMIT tick 185 | x 2308.2 y 211.4 vy 6.14 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 354 drifted 0
+SEARCH chunk 13 player 1 tps 816 p1 x 2308.2 y 211.4 vy 6.14 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 18 -> 6
+ROUTE chunk 13 play 540 of 1080 ticks, stopped '', total tries 1826 at 1741/s, clicks
+COMMIT tick 543 | x 2515.5 y 249.1 vy 6.74 cube speed 0.9 ground 0 flip 1 mini 0 hold 0
+CARRY len 537 drifted 0
+COMMIT tick 178 | x 2583.5 y 229.0 vy -5.87 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 359 drifted 0
+SEARCH chunk 15 player 1 tps 816 p1 x 2583.5 y 229.0 vy -5.87 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 61 -> 29
+ROUTE chunk 15 play 540 of 1080 ticks, stopped '', total tries 1826 at 1651/s, clicks 320 323 337 507
+SPEED sim step 1.3818 at tick 337
+SPEED tick 337 x 2713.18 speed 0.9 0 hold 0 0 touch [] []
+SPEED sim step 0.3818 at tick 339
+SPEED tick 507 x 2778.09 speed 0.9 0 hold 1 0 touch [] []
+COMMIT tick 543 | x 2791.8 y 220.7 vy -2.83 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 537 drifted 0
+SPEED tick 18 x 2798.71 speed 0.9 0 hold 0 0 touch [] []
+COMMIT tick 178 | x 2859.8 y 187.7 vy 9.04 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 359 drifted 0
+SEARCH chunk 17 player 1 tps 816 p1 x 2859.8 y 187.7 vy 9.04 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 37 -> 9
+ROUTE chunk 17 play 540 of 1080 ticks, stopped '', total tries 1826 at 1575/s, clicks 306 330 333 353 517
+COMMIT tick 546 | x 3068.3 y 227.1 vy -2.43 cube speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len 534 drifted 0
+SPEED sim step 1.3818 at tick 92
+SPEED sim step 0.3818 at tick 94
+SPEED tick 175 x 3136.11 speed 0.9 0 hold 1 0 touch [] []
+COMMIT tick 176 | x 3136.5 y 195.0 vy -0.25 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 358 drifted 0
+SEARCH chunk 19 player 1 tps 816 p1 x 3136.5 y 195.0 vy -0.25 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 13 -> 3
+ROUTE chunk 19 play 540 of 1062 ticks, stopped '', total tries 1826 at 1517/s, clicks 80 121
+SPEED tick 80 x 3167.04 speed 0.9 0 hold 0 0 touch [] []
+SPEED tick 121 x 3182.69 speed 0.9 0 hold 1 0 touch [] []
+SPEED sim step 1.3818 at tick 429
+SPEED sim step 0.3818 at tick 431
+COMMIT tick 543 | x 3344.8 y 252.5 vy 4.06 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 519 drifted 0
+COMMIT tick 162 | x 3406.7 y 304.4 vy 11.19 cube speed 0.9 ground 0 flip 1 mini 0 hold 1
+CARRY len 357 drifted 0
+SEARCH chunk 21 player 1 tps 816 p1 x 3406.7 y 304.4 vy 11.19 cube speed 0.9 ground 0 flip 1 mini 0 hold 1
+PRUNE clicks 7 -> 1
+REJECTED on replay: 357/1080 ticks '' killer 0 x 3543.0 y 304.6
+FARTHEST chunk 21 trying 4613 ticks, playing 540
+ROUTE chunk 21 play 540 of 4613 ticks, stopped '', total tries 4020 at 1728/s, clicks 287 289 290
+SPEED tick 440 x 3574.69 speed 1.1 0 hold 0 0 touch [202@3615 ] []
+SPEED sim step 0.4749 at tick 441
+SPEED sim step 0.4749 at tick 442
+COMMIT tick 545 | x 3624.6 y 286.9 vy -3.94 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 4068 drifted 0
+SPEED tick 66 x 3655.89 speed 1.1 0 hold 0 0 touch [] []
+SPEED tick 119 x 3681.06 speed 1.1 0 hold 1 0 touch [] []
+SPEED tick 131 x 3686.76 speed 1.1 0 hold 0 0 touch [] []
+COMMIT tick 544 | x 3882.9 y 271.9 vy -6.40 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 3524 drifted 0
+COMMIT tick 540 | x 4139.3 y 255.6 vy 6.24 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 2984 drifted 0
+COMMIT tick 544 | x 4397.5 y 290.6 vy 0.69 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 2440 drifted 0
+COMMIT tick 542 | x 4654.7 y 221.1 vy -6.40 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 1898 drifted 0
+COMMIT tick 543 | x 4912.4 y 349.1 vy -0.56 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 1355 drifted 0
+COMMIT tick 540 | x 5168.7 y 365.3 vy -4.02 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 815 drifted 0
+COMMIT tick 456 | x 5385.1 y 218.5 vy -1.16 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 359 drifted 0
+SEARCH chunk 29 player 1 tps 816 p1 x 5385.1 y 218.5 vy -1.16 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 10 -> 8
+REJECTED on replay: 265/1080 ticks '' killer 218 x 5510.9 y 217.2
+FINER step 12 at tick 359
+FINER step 6 at tick 359
+FINER step 3 at tick 359
+FINER step 1 at tick 359
+MAP x 5316..5676 y 197..377 |
+|  ^^^^^^                 ^^^^^   ///|
+|  ^^^^^^                 ^^^^^//////|
+|  ^^^^^^                 ^^^^^////  |
+|///    ^^^^^        ^^^^^^^^^^////  |
+|///    ^^^^^        ^^^^^^ /////////|
+|///    ^^^^^        ^^^^^^ ////  ///|
+|///    ^^^^^        ^^^^^^ ////  ///|
+|///    ^^^^^        ^^^^^^//////////|
+|/^/                 ^^^^X^//  ////  |
+|///                   ..////  ////  |
+|^                    /////////////  |
+|                     ////  ////     |
+|                     ////  ////     |
+|                     //////////     |
+|                     ///////        |
+|^^                   ^//////        |
+|^^                   ///////        |
+|^^                    ^             |
+DEAD END chunk 29 step 1 tries 8000 at 1757/s | farthest 359 at x 5555.5 y 286.7 | hit1735=1261 hit667=640 survived=3778 | player box 30.0 x 30.0 mode 1 mini 0 killer 1735 | sim killer 1735 box x 5516.1 y 292.8 w 52.0 h 53.0 groups 0 moving 0
+SIM says the remembered route dies at 265 of 540 ticks
+SEARCH chunk 28 player 1 tps 816 p1 x 5168.7 y 365.3 vy -4.02 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 12 -> 6
+ROUTE chunk 28 play 216 of 576 ticks, stopped '', total tries 13092 at 1740/s, clicks 0 75 143 157
+COMMIT tick 228 | x 5276.9 y 288.9 vy -3.95 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 348 drifted 0
+SEARCH chunk 29 player 1 tps 816 p1 x 5276.9 y 288.9 vy -3.95 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 9 -> 1
+REJECTED on replay: 348/1080 ticks '' killer 667 x 5442.1 y 145.1
+FARTHEST chunk 29 trying 1043 ticks, playing 540
+ROUTE chunk 29 play 270 of 1043 ticks, stopped '', total tries 15474 at 2017/s, clicks 120 144 192
+COMMIT tick 276 | x 5407.9 y 178.0 vy -3.71 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 767 drifted 0
+COMMIT tick 408 | x 5601.5 y 191.0 vy 4.45 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 359 drifted 0
+SEARCH chunk 31 player 1 tps 816 p1 x 5601.5 y 191.0 vy 4.45 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 6 -> 4
+REJECTED on replay: 275/1080 ticks '' killer 1734 x 5732.1 y 213.6
+FINER step 12 at tick 502
+FINER step 6 at tick 502
+FARTHEST chunk 31 trying 705 ticks, playing 540
+ROUTE chunk 31 play 270 of 705 ticks, stopped '', total tries 20900 at 2643/s, clicks 0 12 36 60 66 90 120 144 150 174 204 234 258
+COMMIT tick 277 | x 5733.0 y 257.1 vy 2.74 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 428 drifted 0
+SEARCH chunk 32 player 1 tps 816 p1 x 5733.0 y 257.1 vy 2.74 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 6 -> 2
+REJECTED on replay: 231/1080 ticks '' killer 1734 x 5842.6 y 342.9
+FARTHEST chunk 32 trying 546 ticks, playing 540
+ROUTE chunk 32 play 186 of 546 ticks, stopped '', total tries 23195 at 2885/s, clicks 24 120 144
+COMMIT tick 195 | x 5825.6 y 302.5 vy 4.97 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 351 drifted 0
+SEARCH chunk 33 player 1 tps 816 p1 x 5825.6 y 302.5 vy 4.97 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 8 -> 0
+REJECTED on replay: 98/1080 ticks '' killer 1734 x 5872.1 y 342.8
+FINER step 12 at tick 351
+FINER step 6 at tick 351
+FINER step 3 at tick 351
+FINER step 1 at tick 351
+MAP x 5752..6112 y 287..467 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        ////  ////  |
+|//  ^  ^ ^^^^^  ^  ^  ^ ////^ ////^ |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^         .X///  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^                  ////////////|
+|^^^^^^               ^^^^^ ////  ///|
+|                     ^^^^^ ////  ///|
+|                     ^^^^^ /////////|
+|                     ^^^^^    //////|
+|                     ^^^^^    //////|
+|                              ////^/|
+|                                    |
+DEAD END chunk 33 step 1 tries 8000 at 3765/s | farthest 351 at x 5992.1 y 377.1 | hit1734=2321 hit667=2324 survived=3355 | player box 30.0 x 30.0 mode 1 mini 0 killer 1734 | sim killer 1734 box x 5962.8 y 309.3 w 41.0 h 41.0 groups 0 moving 0
+SIM says the remembered route dies at 98 of 540 ticks
+FINER step 12 at tick 530
+FINER step 6 at tick 530
+FINER step 3 at tick 530
+FINER step 1 at tick 530
+MAP x 5752..6112 y 287..467 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        ////  ////  |
+|//  ^  ^ ^^^^^  ^  ^  ^ ////^ ////^ |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^         .X///  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^                  ////////////|
+|^^^^^^               ^^^^^ ////  ///|
+|                     ^^^^^ ////  ///|
+|                     ^^^^^ /////////|
+|                     ^^^^^    //////|
+|                     ^^^^^    //////|
+|                              ////^/|
+|                                    |
+DEAD END chunk 32 step 1 tries 8000 at 4577/s | farthest 546 at x 5992.1 y 377.1 | hit1734=3493 hit218=416 hit667=192 survived=3899 | player box 30.0 x 30.0 mode 1 mini 0 killer 1734 | sim killer 1734 box x 5962.8 y 309.3 w 41.0 h 41.0 groups 0 moving 0
+SIM says the remembered route dies at 231 of 540 ticks
+SEARCH chunk 30 player 1 tps 816 p1 x 5407.9 y 178.0 vy -3.71 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 8 -> 6
+REJECTED on replay: 283/1080 ticks '' killer 667 x 5542.2 y 145.0
+FARTHEST chunk 30 trying 1231 ticks, playing 540
+ROUTE chunk 30 play 270 of 1231 ticks, stopped '', total tries 42039 at 4780/s, clicks 96 192 264
+REPRESS at chunk start, hold 1
+COMMIT tick 275 | x 5538.4 y 147.2 vy -0.48 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 956 drifted 0
+COMMIT tick 541 | x 5795.2 y 303.2 vy 5.84 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 415 drifted 0
+SEARCH chunk 32 player 1 tps 816 p1 x 5795.2 y 303.2 vy 5.84 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 7 -> 1
+REJECTED on replay: 89/1080 ticks '' killer 1734 x 5837.4 y 344.2
+FINER step 12 at tick 415
+FINER step 6 at tick 415
+FINER step 3 at tick 415
+FINER step 1 at tick 415
+MAP x 5752..6112 y 287..467 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        ////  ////  |
+|//  ^  ^ ^^^^^  ^  ^  ^ ////^ ////^ |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^         .X///  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^                  ////////////|
+|^^^^^^               ^^^^^ ////  ///|
+|                     ^^^^^ ////  ///|
+|                     ^^^^^ /////////|
+|                     ^^^^^    //////|
+|                     ^^^^^    //////|
+|                              ////^/|
+|                                    |
+DEAD END chunk 32 step 1 tries 8000 at 5539/s | farthest 415 at x 5992.1 y 377.1 | hit1734=4699 hit667=373 survived=2928 | player box 30.0 x 30.0 mode 1 mini 0 killer 1734 | sim killer 1734 box x 5962.8 y 309.3 w 41.0 h 41.0 groups 0 moving 0
+SIM says the remembered route dies at 89 of 540 ticks
+FARTHEST chunk 29 trying 1507 ticks, playing 540
+ROUTE chunk 29 play 270 of 1507 ticks, stopped '', total tries 52481 at 5702/s, clicks 0 72 96 240
+COMMIT tick 274 | x 5407.0 y 201.8 vy -2.47 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 1233 drifted 0
+COMMIT tick 542 | x 5664.2 y 203.9 vy 5.28 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 691 drifted 0
+COMMIT tick 337 | x 5824.1 y 304.7 vy 4.46 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 354 drifted 0
+SEARCH chunk 32 player 1 tps 816 p1 x 5824.1 y 304.7 vy 4.46 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 8 -> 0
+REJECTED on replay: 100/1080 ticks '' killer 1734 x 5871.6 y 342.6
+FINER step 12 at tick 354
+FINER step 6 at tick 354
+FINER step 3 at tick 354
+FINER step 1 at tick 354
+MAP x 5752..6112 y 287..467 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        ////  ////  |
+|//  ^  ^ ^^^^^  ^  ^  ^ ////^ ////^ |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^         .X///  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^                  ////////////|
+|^^^^^^               ^^^^^ ////  ///|
+|                     ^^^^^ ////  ///|
+|                     ^^^^^ /////////|
+|                     ^^^^^    //////|
+|                     ^^^^^    //////|
+|                              ////^/|
+|                                    |
+DEAD END chunk 32 step 1 tries 8000 at 6390/s | farthest 354 at x 5992.1 y 377.1 | hit1734=2364 hit667=2078 survived=3558 | player box 30.0 x 30.0 mode 1 mini 0 killer 1734 | sim killer 1734 box x 5962.8 y 309.3 w 41.0 h 41.0 groups 0 moving 0
+SIM says the remembered route dies at 100 of 540 ticks
+FARTHEST chunk 28 trying 1284 ticks, playing 540
+ROUTE chunk 28 play 270 of 1284 ticks, stopped '', total tries 62823 at 6519/s, clicks 48 72 216 240
+COMMIT tick 270 | x 5296.8 y 268.9 vy -6.23 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 1014 drifted 0
+COMMIT tick 545 | x 5555.5 y 166.1 vy 3.42 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 469 drifted 0
+SEARCH chunk 30 player 1 tps 816 p1 x 5555.5 y 166.1 vy 3.42 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 6 -> 2
+REJECTED on replay: 292/1080 ticks '' killer 1735 x 5694.1 y 166.6
+FINER step 12 at tick 469
+FINER step 6 at tick 491
+FINER step 3 at tick 491
+FINER step 1 at tick 491
+MAP x 5549..5909 y 257..437 |
+|                                    |
+|            ////  ////              |
+| ^  ^  ^  ^ ////^ ////^  ^  ^^^^^^^ |
+|            ////  //^^^^^^   ^^^^^  |
+|         ///////////^^^^^^   ^^^^^  |
+|  ^^^^^  ////  //// ^^^^^^   ^^^^^  |
+|  ^^^^^  ////  //// ^^^^^^   ^^^^^  |
+|  ^^^^///////////// ^^^^^^          |
+|  ^^^^////  ////    ^^^^X^          |
+|^^^^^^////  ////       .            |
+|^^ /////////////                    |
+|^^ ////  ////                       |
+|^^ ////  ////                       |
+|^^///////////                       |
+|^^//  ////                          |
+|////  ////                          |
+|//////////              ///////     |
+|/  ////                 /^/////     |
+DEAD END chunk 30 step 1 tries 8000 at 7160/s | farthest 491 at x 5788.5 y 346.6 | hit1735=3181 hit218=852 survived=3967 | player box 30.0 x 30.0 mode 1 mini 0 killer 1735 | sim killer 1735 box x 5756.1 y 352.8 w 52.0 h 53.0 groups 0 moving 0
+SIM says the remembered route dies at 292 of 540 ticks
+SEARCH chunk 26 player 1 tps 816 p1 x 4654.7 y 221.1 vy -6.40 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 13 -> 3
+ROUTE chunk 26 play 211 of 571 ticks, stopped '', total tries 70823 at 7106/s, clicks 0 159
+COMMIT tick 216 | x 4757.2 y 278.4 vy 0.00 ship speed 1.1 ground 1 flip 0 mini 0 hold 0
+CARRY len 355 drifted 0
+SEARCH chunk 27 player 1 tps 816 p1 x 4757.2 y 278.4 vy 0.00 ship speed 1.1 ground 1 flip 0 mini 0 hold 0
+PRUNE clicks 12 -> 2
+REJECTED on replay: 355/1080 ticks '' killer 667 x 4925.7 y 394.9
+FARTHEST chunk 27 trying 1613 ticks, playing 540
+ROUTE chunk 27 play 270 of 1613 ticks, stopped '', total tries 72932 at 7201/s, clicks 15 27 231
+COMMIT tick 283 | x 4891.5 y 353.9 vy 2.78 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 1330 drifted 0
+COMMIT tick 542 | x 5148.8 y 384.6 vy -2.11 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 788 drifted 0
+COMMIT tick 435 | x 5355.2 y 220.6 vy -4.73 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 353 drifted 0
+SEARCH chunk 30 player 1 tps 816 p1 x 5355.2 y 220.6 vy -4.73 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 10 -> 4
+REJECTED on replay: 217/1080 ticks '' killer 667 x 5458.2 y 145.2
+FARTHEST chunk 30 trying 1342 ticks, playing 540
+ROUTE chunk 30 play 270 of 1342 ticks, stopped '', total tries 76237 at 7387/s, clicks 48 144 216 240
+COMMIT tick 273 | x 5484.8 y 151.9 vy -2.23 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 1069 drifted 0
+COMMIT tick 541 | x 5741.6 y 264.2 vy 3.42 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 528 drifted 0
+COMMIT tick 177 | x 5825.6 y 304.6 vy 5.09 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 351 drifted 0
+SEARCH chunk 33 player 1 tps 816 p1 x 5825.6 y 304.6 vy 5.09 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 8 -> 0
+REJECTED on replay: 92/1080 ticks '' killer 1734 x 5869.2 y 342.7
+FINER step 12 at tick 351
+FINER step 6 at tick 351
+FINER step 3 at tick 351
+FINER step 1 at tick 351
+MAP x 5752..6112 y 287..467 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                        ////  ////  |
+|//  ^  ^ ^^^^^  ^  ^  ^ ////^ ////^ |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^   ^^^^^         .X///  ////  |
+|^^^^^^   ^^^^^          ////  ////  |
+|^^^^^^                  ////////////|
+|^^^^^^               ^^^^^ ////  ///|
+|                     ^^^^^ ////  ///|
+|                     ^^^^^ /////////|
+|                     ^^^^^    //////|
+|                     ^^^^^    //////|
+|                              ////^/|
+|                                    |
+DEAD END chunk 33 step 1 tries 8000 at 7967/s | farthest 351 at x 5992.1 y 377.1 | hit1734=2989 hit667=2470 survived=2541 | player box 30.0 x 30.0 mode 1 mini 0 killer 1734 | sim killer 1734 box x 5962.8 y 309.3 w 41.0 h 41.0 groups 0 moving 0
+SIM says the remembered route dies at 92 of 540 ticks
+SEARCH chunk 29 player 1 tps 816 p1 x 5148.8 y 384.6 vy -2.11 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 12 -> 2
+REJECTED on replay: 164/1080 ticks '' killer 667 x 5226.6 y 394.8
+FARTHEST chunk 29 trying 763 ticks, playing 540
+ROUTE chunk 29 play 270 of 763 ticks, stopped '', total tries 84885 at 7928/s, clicks 24 48 192 216
+COMMIT tick 279 | x 5281.2 y 284.6 vy -5.20 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 484 drifted 0
+SEARCH chunk 30 player 1 tps 816 p1 x 5281.2 y 284.6 vy -5.20 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 9 -> 1
+REJECTED on replay: 339/1080 ticks '' killer 667 x 5442.1 y 145.0
+FARTHEST chunk 30 trying 860 ticks, playing 540
+ROUTE chunk 30 play 270 of 860 ticks, stopped '', total tries 86283 at 7969/s, clicks 81 225 249
+COMMIT tick 279 | x 5413.6 y 201.9 vy -1.31 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+CARRY len 581 drifted 0
+DIED tick 231 player 1 killer id 218 | x 5523.2 y 195.4 vy -2.14 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+  before death: wave 0 ground 0 vy -2.14
+KILLER at x 5542.0 y 210.0 groups 0 moving 0
+MAP x 5283..5643 y 105..285 |
+|///^//                     ////  ///|
+|                        ////////////|
+|                        ////  ////  |
+|                        ////  ////  |
+|                        //////////  |
+|                        ///////     |
+|^^^^^                   ^//////     |
+|^^^^^                   /^/////     |
+|^^^^^        ...........X           |
+|^^^^^                   ...         |
+|^^^^^                     ...       |
+|^^^^^^^^^                   ...     |
+|    ^^^^^                     ...   |
+|    ^^^^^                       ....|
+|    ^^^^^                           |
+|    ^^^^^                           |
+|^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  ^  |
+|                                    |
+  no mismatch before death, sim checked 582 ticks
+  t 219 sim y 197.02 vy -1.90 st 0 | real y 197.02 vy -1.90 st 0 hold 0
+  t 220 sim y 196.89 vy -1.92 st 0 | real y 196.89 vy -1.92 st 0 hold 0
+  t 221 sim y 196.76 vy -1.94 st 0 | real y 196.76 vy -1.94 st 0 hold 0
+  t 222 sim y 196.63 vy -1.96 st 0 | real y 196.63 vy -1.96 st 0 hold 0
+  t 223 sim y 196.50 vy -1.98 st 0 | real y 196.50 vy -1.98 st 0 hold 0
+  t 224 sim y 196.37 vy -2.00 st 0 | real y 196.37 vy -2.00 st 0 hold 0
+  t 225 sim y 196.24 vy -2.02 st 0 | real y 196.24 vy -2.02 st 0 hold 0
+  t 226 sim y 196.10 vy -2.04 st 0 | real y 196.10 vy -2.04 st 0 hold 0
+  t 227 sim y 195.96 vy -2.06 st 0 | real y 195.96 vy -2.06 st 0 hold 0
+  t 228 sim y 195.83 vy -2.08 st 0 | real y 195.83 vy -2.08 st 0 hold 0
+  t 229 sim y 195.69 vy -2.10 st 0 | real y 195.69 vy -2.10 st 0 hold 0
+  t 230 sim y 195.55 vy -2.12 st 0 | real y 195.55 vy -2.12 st 0 hold 0
+SEARCH chunk 31 player 1 tps 816 p1 x 5413.6 y 201.9 vy -1.31 ship speed 1.1 ground 0 flip 0 mini 0 hold 1
+PRUNE clicks 8 -> 6
+REJECTED on replay: 205/1080 ticks '' killer 218 x 5510.9 y 207.9
+FARTHEST chunk 31 trying 658 ticks, playing 540
+ROUTE chunk 31 play 270 of 658 ticks, stopped '', total tries 88276 at 8072/s, clicks 24 48 72 192 216
+REPRESS at chunk start, hold 1
+COMMIT tick 275 | x 5544.1 y 173.3 vy -3.07 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+CARRY len 383 drifted 0
+SEARCH chunk 32 player 1 tps 816 p1 x 5544.1 y 173.3 vy -3.07 ship speed 1.1 ground 0 flip 0 mini 0 hold 0
+PRUNE clicks 4 -> 0
+REJECTED on replay: 103/1080 ticks '' killer 667 x 5593.0 y 145.3
