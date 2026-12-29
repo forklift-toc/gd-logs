@@ -1,0 +1,21 @@
+=== NOCLIP HITS ===
+P1 x 189.44 y 254.58 vy -6.457 dart 1 mini 1 dashing 0 box 186.4 251.6 6.0 6.0 | id 216 at 195.0 255.0 box 192.0 249.0 6.0 12.0 groups 0
+P1 x 199.88 y 233.69 vy -6.457 dart 1 mini 1 dashing 0 box 196.9 230.7 6.0 6.0 | id 216 at 195.0 225.0 box 192.0 219.0 6.0 12.0 groups 0
+P1 x 459.12 y 203.30 vy 6.457 dart 1 mini 1 dashing 0 box 456.1 200.3 6.0 6.0 | id 216 at 465.0 195.0 box 462.0 189.0 6.0 12.0 groups 0
+P1 x 465.29 y 215.64 vy 6.457 dart 1 mini 1 dashing 0 box 462.3 212.6 6.0 6.0 | id 98 at 471.0 225.0 box 458.0 212.0 26.0 26.0 groups 0
+P1 x 489.03 y 192.85 vy -6.457 dart 1 mini 1 dashing 0 box 486.0 189.9 6.0 6.0 | id 216 at 495.0 195.0 box 492.0 189.0 6.0 12.0 groups 0
+P1 x 520.84 y 186.21 vy 6.457 dart 1 mini 1 dashing 0 box 517.8 183.2 6.0 6.0 | id 216 at 525.0 195.0 box 522.0 189.0 6.0 12.0 groups 0
+P1 x 547.43 y 214.69 vy 6.457 dart 1 mini 1 dashing 0 box 544.4 211.7 6.0 6.0 | id 98 at 549.0 225.0 box 536.0 212.0 26.0 26.0 groups 0
+P1 x 565.47 y 250.78 vy 3.228 dart 0 mini 1 dashing 0 box 556.5 241.8 18.0 18.0 | id 216 at 555.0 255.0 box 552.0 249.0 6.0 12.0 groups 0
+SWITCH frame x 570.69 y 253.64 vy 4.285 dart 0
+SWITCH frame x 574.49 y 255.00 vy 0.000 dart 0
+SWITCH frame x 575.44 y 255.00 vy 0.000 dart 0
+SWITCH frame x 576.86 y 255.00 vy 0.000 dart 0
+SWITCH frame x 580.66 y 255.00 vy 0.000 dart 0
+SWITCH frame x 583.99 y 255.00 vy 0.000 dart 0
+SWITCH frame x 587.31 y 255.06 vy 0.315 dart 0
+SWITCH frame x 590.63 y 255.33 vy 0.756 dart 0
+SWITCH frame x 593.96 y 255.79 vy 1.197 dart 0
+SWITCH frame x 597.28 y 256.46 vy 1.638 dart 0
+SWITCH frame x 600.13 y 257.20 vy 2.016 dart 0
+SWITCH frame x 603.45 y 258.25 vy 2.457 dart 0
