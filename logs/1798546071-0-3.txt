@@ -1,0 +1,1204 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 72 x 119.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 61 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 62 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 63 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 64 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 65 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 66 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 67 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 68 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 69 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 70 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 71 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 72 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 73 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 60 x 106.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 49 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 50 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 51 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 52 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 53 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 54 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 55 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 56 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 57 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 58 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 59 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 60 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 61 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 48 x 94.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 37 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 38 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 39 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 40 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 41 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 42 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 43 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 44 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 45 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 46 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 47 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 48 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 49 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 81 x 128.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 70 sim y 132.70 vy -15.00 st 0 | real y 132.70 vy -15.00 st 0 hold 1
+  t 71 sim y 129.32 vy -15.00 st 0 | real y 129.32 vy -15.00 st 0 hold 1
+  t 72 sim y 125.95 vy -15.00 st 0 | real y 125.95 vy -15.00 st 0 hold 1
+  t 73 sim y 122.57 vy -15.00 st 0 | real y 122.57 vy -15.00 st 0 hold 1
+  t 74 sim y 119.20 vy -15.00 st 0 | real y 119.20 vy -15.00 st 0 hold 1
+  t 75 sim y 115.82 vy -15.00 st 0 | real y 115.82 vy -15.00 st 0 hold 1
+  t 76 sim y 112.45 vy -15.00 st 0 | real y 112.45 vy -15.00 st 0 hold 1
+  t 77 sim y 109.07 vy -15.00 st 0 | real y 109.07 vy -15.00 st 0 hold 1
+  t 78 sim y 105.70 vy -15.00 st 0 | real y 105.70 vy -15.00 st 0 hold 1
+  t 79 sim y 102.32 vy -15.00 st 0 | real y 102.32 vy -15.00 st 0 hold 1
+  t 80 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 81 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 75 x 122.4 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 64 sim y 128.00 vy -15.00 st 0 | real y 128.00 vy -15.00 st 0 hold 1
+  t 65 sim y 124.63 vy -15.00 st 0 | real y 124.63 vy -15.00 st 0 hold 1
+  t 66 sim y 121.25 vy -15.00 st 0 | real y 121.25 vy -15.00 st 0 hold 1
+  t 67 sim y 117.88 vy -15.00 st 0 | real y 117.88 vy -15.00 st 0 hold 1
+  t 68 sim y 114.50 vy -15.00 st 0 | real y 114.50 vy -15.00 st 0 hold 1
+  t 69 sim y 111.13 vy -15.00 st 0 | real y 111.13 vy -15.00 st 0 hold 1
+  t 70 sim y 107.75 vy -15.00 st 0 | real y 107.75 vy -15.00 st 0 hold 1
+  t 71 sim y 104.38 vy -15.00 st 0 | real y 104.38 vy -15.00 st 0 hold 1
+  t 72 sim y 101.00 vy -15.00 st 0 | real y 101.00 vy -15.00 st 0 hold 1
+  t 73 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 74 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 75 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 76 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 48 x 94.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 37 sim y 122.85 vy 4.06 st 0 | real y 122.85 vy 4.06 st 0 hold 0
+  t 38 sim y 123.72 vy 3.87 st 0 | real y 123.72 vy 3.87 st 0 hold 0
+  t 39 sim y 124.55 vy -15.00 st 0 | real y 124.55 vy -15.00 st 0 hold 1
+  t 40 sim y 121.13 vy -15.19 st 0 | real y 121.13 vy -15.19 st 0 hold 1
+  t 41 sim y 117.76 vy -15.00 st 0 | real y 117.76 vy -15.00 st 0 hold 1
+  t 42 sim y 114.38 vy -15.00 st 0 | real y 114.38 vy -15.00 st 0 hold 1
+  t 43 sim y 111.01 vy -15.00 st 0 | real y 111.01 vy -15.00 st 0 hold 1
+  t 44 sim y 107.63 vy -15.00 st 0 | real y 107.63 vy -15.00 st 0 hold 1
+  t 45 sim y 104.26 vy -15.00 st 0 | real y 104.26 vy -15.00 st 0 hold 1
+  t 46 sim y 100.88 vy -15.00 st 0 | real y 100.88 vy -15.00 st 0 hold 1
+  t 47 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 48 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 83 x 130.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 72 sim y 126.20 vy -15.00 st 0 | real y 126.20 vy -15.00 st 0 hold 1
+  t 73 sim y 122.82 vy -15.00 st 0 | real y 122.82 vy -15.00 st 0 hold 1
+  t 74 sim y 119.45 vy -15.00 st 0 | real y 119.45 vy -15.00 st 0 hold 1
+  t 75 sim y 116.07 vy -15.00 st 0 | real y 116.07 vy -15.00 st 0 hold 1
+  t 76 sim y 112.70 vy -15.00 st 0 | real y 112.70 vy -15.00 st 0 hold 1
+  t 77 sim y 109.32 vy -15.00 st 0 | real y 109.32 vy -15.00 st 0 hold 1
+  t 78 sim y 105.95 vy -15.00 st 0 | real y 105.95 vy -15.00 st 0 hold 1
+  t 79 sim y 102.57 vy -15.00 st 0 | real y 102.57 vy -15.00 st 0 hold 1
+  t 80 sim y 99.20 vy -15.00 st 0 | real y 99.20 vy -15.00 st 0 hold 1
+  t 81 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 83 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 84 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 83 x 130.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 72 sim y 127.88 vy -15.00 st 0 | real y 127.88 vy -15.00 st 0 hold 1
+  t 73 sim y 124.50 vy -15.00 st 0 | real y 124.50 vy -15.00 st 0 hold 1
+  t 74 sim y 121.13 vy -15.00 st 0 | real y 121.13 vy -15.00 st 0 hold 1
+  t 75 sim y 117.75 vy -15.00 st 0 | real y 117.75 vy -15.00 st 0 hold 1
+  t 76 sim y 114.38 vy -15.00 st 0 | real y 114.38 vy -15.00 st 0 hold 1
+  t 77 sim y 111.00 vy -15.00 st 0 | real y 111.00 vy -15.00 st 0 hold 1
+  t 78 sim y 107.63 vy -15.00 st 0 | real y 107.63 vy -15.00 st 0 hold 1
+  t 79 sim y 104.25 vy -15.00 st 0 | real y 104.25 vy -15.00 st 0 hold 1
+  t 80 sim y 100.88 vy -15.00 st 0 | real y 100.88 vy -15.00 st 0 hold 1
+  t 81 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 83 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 84 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 72 x 119.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 61 sim y 130.11 vy -15.00 st 0 | real y 130.11 vy -15.00 st 0 hold 1
+  t 62 sim y 126.73 vy -15.00 st 0 | real y 126.73 vy -15.00 st 0 hold 1
+  t 63 sim y 123.36 vy -15.00 st 0 | real y 123.36 vy -15.00 st 0 hold 1
+  t 64 sim y 119.98 vy -15.00 st 0 | real y 119.98 vy -15.00 st 0 hold 1
+  t 65 sim y 116.61 vy -15.00 st 0 | real y 116.61 vy -15.00 st 0 hold 1
+  t 66 sim y 113.23 vy -15.00 st 0 | real y 113.23 vy -15.00 st 0 hold 1
+  t 67 sim y 109.86 vy -15.00 st 0 | real y 109.86 vy -15.00 st 0 hold 1
+  t 68 sim y 106.48 vy -15.00 st 0 | real y 106.48 vy -15.00 st 0 hold 1
+  t 69 sim y 103.11 vy -15.00 st 0 | real y 103.11 vy -15.00 st 0 hold 1
+  t 70 sim y 99.73 vy -15.00 st 0 | real y 99.73 vy -15.00 st 0 hold 1
+  t 71 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 72 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+chunk 1 DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MISMATCH tick 80 x 127.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 69 sim y 120.70 vy -4.30 st 0 | real y 120.70 vy -4.30 st 0 hold 0
+  t 70 sim y 119.69 vy -4.49 st 0 | real y 119.69 vy -4.49 st 0 hold 0
+  t 71 sim y 118.64 vy -4.68 st 0 | real y 118.64 vy -4.68 st 0 hold 0
+  t 72 sim y 117.54 vy -15.00 st 0 | real y 117.54 vy -15.00 st 0 hold 1
+  t 73 sim y 114.17 vy -15.00 st 0 | real y 114.17 vy -15.00 st 0 hold 1
+  t 74 sim y 110.79 vy -15.00 st 0 | real y 110.79 vy -15.00 st 0 hold 1
+  t 75 sim y 107.42 vy -15.00 st 0 | real y 107.42 vy -15.00 st 0 hold 1
+  t 76 sim y 104.04 vy -15.00 st 0 | real y 104.04 vy -15.00 st 0 hold 1
+  t 77 sim y 100.67 vy -15.00 st 0 | real y 100.67 vy -15.00 st 0 hold 1
+  t 78 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 44.0 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+REJECTED on replay: 104/360 ticks '' killer 216 x 152.8 y 99.0
+ROUTE chunk 1 play 180 of 1029 ticks, stopped '', total tries 64 at 587/s, clicks 72 74 75 171
+MISMATCH tick 72 x 119.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 61 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 62 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 63 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 64 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 65 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 66 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 67 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 68 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 69 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 70 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 71 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 72 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 73 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 74 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 75 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 76 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 77 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 78 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 79 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 80 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                            ....    |
+|                           ..  ..   |
+|                          ..    ..  |
+|               OOOOOOOO  ..      .. |
+|               OOOOOOOO ..        . |
+|               OOOOOOOO..         ..|
+|               OOOOOOOO ^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^    .|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+ROUTE chunk 1 play 180 of 1017 ticks, stopped '', total tries 120 at 593/s, clicks 60 62 63 159
+MISMATCH tick 60 x 106.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 49 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 50 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 51 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 52 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 53 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 54 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 55 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 56 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 57 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 58 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 59 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 60 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 61 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 62 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 63 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 64 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 65 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 66 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 67 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 68 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                           ....     |
+|                          ..  ..    |
+|                         ..    ..   |
+|               OOOOOOOO ..      .   |
+|               OOOOOOOO.         .  |
+|               OOOOOOOO          .. |
+|               OOOOOOOO ^  ^  ^   . |
+|            ^..OOOOOOOO X  ^  ^   ..|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x2: clicks in the last 12 ticks no longer count
+PRUNE clicks 38 -> 34
+ROUTE chunk 1 play 180 of 1026 ticks, stopped '', total tries 167 at 545/s, clicks 48 50 51 119 168
+MISMATCH tick 48 x 94.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 37 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 38 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 39 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 40 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 41 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 42 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 43 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 44 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 45 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 46 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 47 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 48 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 49 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 50 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 51 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 52 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 53 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 54 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 55 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 56 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                          ....      |
+|                        ...  ..     |
+|                       ..     ..    |
+|               OOOOOOOO.       .    |
+|               OOOOOOOO        ..   |
+|               OOOOOOOO         .   |
+|               OOOOOOOO ^  ^  ^ ....|
+|            ^..OOOOOOOO X  ^  ^  .. |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x3: clicks in the last 24 ticks no longer count
+PRUNE clicks 42 -> 36
+ROUTE chunk 1 play 180 of 1036 ticks, stopped '', total tries 1045 at 1526/s, clicks 12 64 65 x2 CLICKS 161
+MISMATCH tick 81 x 128.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 70 sim y 132.70 vy -15.00 st 0 | real y 132.70 vy -15.00 st 0 hold 1
+  t 71 sim y 129.32 vy -15.00 st 0 | real y 129.32 vy -15.00 st 0 hold 1
+  t 72 sim y 125.95 vy -15.00 st 0 | real y 125.95 vy -15.00 st 0 hold 1
+  t 73 sim y 122.57 vy -15.00 st 0 | real y 122.57 vy -15.00 st 0 hold 1
+  t 74 sim y 119.20 vy -15.00 st 0 | real y 119.20 vy -15.00 st 0 hold 1
+  t 75 sim y 115.82 vy -15.00 st 0 | real y 115.82 vy -15.00 st 0 hold 1
+  t 76 sim y 112.45 vy -15.00 st 0 | real y 112.45 vy -15.00 st 0 hold 1
+  t 77 sim y 109.07 vy -15.00 st 0 | real y 109.07 vy -15.00 st 0 hold 1
+  t 78 sim y 105.70 vy -15.00 st 0 | real y 105.70 vy -15.00 st 0 hold 1
+  t 79 sim y 102.32 vy -15.00 st 0 | real y 102.32 vy -15.00 st 0 hold 1
+  t 80 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 81 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 83 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 84 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 85 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 86 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 87 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 88 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 89 sim y 107.60 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ....   |
+|                           ...  ..  |
+|                   .      ..     .. |
+|               OOOOOOOO  ..       . |
+|               OOOOOOOO ..         .|
+|               OOOOOOOO..          .|
+|               OOOOOOOO.^  ^  ^     |
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x4: clicks in the last 36 ticks no longer count
+PRUNE clicks 41 -> 35
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 42 -> 36
+PRUNE clicks 50 -> 38
+PRUNE clicks 50 -> 38
+PRUNE clicks 50 -> 38
+PRUNE clicks 50 -> 38
+PRUNE clicks 50 -> 38
+PRUNE clicks 49 -> 37
+ROUTE chunk 1 play 180 of 1029 ticks, stopped '', total tries 1272 at 734/s, clicks 12 48 60 74 75 171
+MISMATCH tick 75 x 122.4 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 64 sim y 128.00 vy -15.00 st 0 | real y 128.00 vy -15.00 st 0 hold 1
+  t 65 sim y 124.63 vy -15.00 st 0 | real y 124.63 vy -15.00 st 0 hold 1
+  t 66 sim y 121.25 vy -15.00 st 0 | real y 121.25 vy -15.00 st 0 hold 1
+  t 67 sim y 117.88 vy -15.00 st 0 | real y 117.88 vy -15.00 st 0 hold 1
+  t 68 sim y 114.50 vy -15.00 st 0 | real y 114.50 vy -15.00 st 0 hold 1
+  t 69 sim y 111.13 vy -15.00 st 0 | real y 111.13 vy -15.00 st 0 hold 1
+  t 70 sim y 107.75 vy -15.00 st 0 | real y 107.75 vy -15.00 st 0 hold 1
+  t 71 sim y 104.38 vy -15.00 st 0 | real y 104.38 vy -15.00 st 0 hold 1
+  t 72 sim y 101.00 vy -15.00 st 0 | real y 101.00 vy -15.00 st 0 hold 1
+  t 73 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 74 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 75 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 76 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 77 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 78 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 79 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 80 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 81 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 83 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                            ....    |
+|                           ..  ..   |
+|                          ..    ..  |
+|               OOOOOOOO  ..      .. |
+|               OOOOOOOO ..        . |
+|               OOOOOOOO..         ..|
+|               OOOOOOOO ^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^    .|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x5: clicks in the last 48 ticks no longer count
+PRUNE clicks 42 -> 36
+ROUTE chunk 1 play 180 of 1015 ticks, stopped '', total tries 1315 at 722/s, clicks 12 36 39 x2 CLICKS 135
+MISMATCH tick 48 x 94.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 37 sim y 122.85 vy 4.06 st 0 | real y 122.85 vy 4.06 st 0 hold 0
+  t 38 sim y 123.72 vy 3.87 st 0 | real y 123.72 vy 3.87 st 0 hold 0
+  t 39 sim y 124.55 vy -15.00 st 0 | real y 124.55 vy -15.00 st 0 hold 1
+  t 40 sim y 121.13 vy -15.19 st 0 | real y 121.13 vy -15.19 st 0 hold 1
+  t 41 sim y 117.76 vy -15.00 st 0 | real y 117.76 vy -15.00 st 0 hold 1
+  t 42 sim y 114.38 vy -15.00 st 0 | real y 114.38 vy -15.00 st 0 hold 1
+  t 43 sim y 111.01 vy -15.00 st 0 | real y 111.01 vy -15.00 st 0 hold 1
+  t 44 sim y 107.63 vy -15.00 st 0 | real y 107.63 vy -15.00 st 0 hold 1
+  t 45 sim y 104.26 vy -15.00 st 0 | real y 104.26 vy -15.00 st 0 hold 1
+  t 46 sim y 100.88 vy -15.00 st 0 | real y 100.88 vy -15.00 st 0 hold 1
+  t 47 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 48 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 49 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 50 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 51 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 52 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 53 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 54 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 55 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 56 sim y 107.60 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                         ....       |
+|                        ..   ..     |
+|                       ..     .     |
+|               OOOOOOOO.       .    |
+|               OOOOOOOO        ..   |
+|               OOOOOOOO         .   |
+|               OOOOOOOO ^  ^  ^ .. .|
+|            ^..OOOOOOOO X  ^  ^  ...|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x6: clicks in the last 60 ticks no longer count
+PRUNE clicks 44 -> 38
+ROUTE chunk 1 play 180 of 1037 ticks, stopped '', total tries 1383 at 699/s, clicks 12 44 68 82 83 179
+MISMATCH tick 83 x 130.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 72 sim y 126.20 vy -15.00 st 0 | real y 126.20 vy -15.00 st 0 hold 1
+  t 73 sim y 122.82 vy -15.00 st 0 | real y 122.82 vy -15.00 st 0 hold 1
+  t 74 sim y 119.45 vy -15.00 st 0 | real y 119.45 vy -15.00 st 0 hold 1
+  t 75 sim y 116.07 vy -15.00 st 0 | real y 116.07 vy -15.00 st 0 hold 1
+  t 76 sim y 112.70 vy -15.00 st 0 | real y 112.70 vy -15.00 st 0 hold 1
+  t 77 sim y 109.32 vy -15.00 st 0 | real y 109.32 vy -15.00 st 0 hold 1
+  t 78 sim y 105.95 vy -15.00 st 0 | real y 105.95 vy -15.00 st 0 hold 1
+  t 79 sim y 102.57 vy -15.00 st 0 | real y 102.57 vy -15.00 st 0 hold 1
+  t 80 sim y 99.20 vy -15.00 st 0 | real y 99.20 vy -15.00 st 0 hold 1
+  t 81 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 83 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 84 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 85 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 86 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 87 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 88 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 89 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 90 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 91 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ....   |
+|                            ..  ..  |
+|                           ..    .. |
+|               OOOOOOOO   ..      ..|
+|               OOOOOOOO  .         .|
+|               OOOOOOOO..          .|
+|               OOOOOOOO.^  ^  ^     |
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x7: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1037 ticks, stopped '', total tries 1443 at 697/s, clicks 12 36 72 82 83 179
+MISMATCH tick 83 x 130.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 72 sim y 127.88 vy -15.00 st 0 | real y 127.88 vy -15.00 st 0 hold 1
+  t 73 sim y 124.50 vy -15.00 st 0 | real y 124.50 vy -15.00 st 0 hold 1
+  t 74 sim y 121.13 vy -15.00 st 0 | real y 121.13 vy -15.00 st 0 hold 1
+  t 75 sim y 117.75 vy -15.00 st 0 | real y 117.75 vy -15.00 st 0 hold 1
+  t 76 sim y 114.38 vy -15.00 st 0 | real y 114.38 vy -15.00 st 0 hold 1
+  t 77 sim y 111.00 vy -15.00 st 0 | real y 111.00 vy -15.00 st 0 hold 1
+  t 78 sim y 107.63 vy -15.00 st 0 | real y 107.63 vy -15.00 st 0 hold 1
+  t 79 sim y 104.25 vy -15.00 st 0 | real y 104.25 vy -15.00 st 0 hold 1
+  t 80 sim y 100.88 vy -15.00 st 0 | real y 100.88 vy -15.00 st 0 hold 1
+  t 81 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 83 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 84 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 85 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 86 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 87 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 88 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 89 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 90 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 91 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ....   |
+|                            ..  ..  |
+|                           ..    .. |
+|               OOOOOOOO   ..      ..|
+|               OOOOOOOO  .         .|
+|               OOOOOOOO..          .|
+|               OOOOOOOO.^  ^  ^     |
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x8: clicks in the last 60 ticks no longer count
+PRUNE clicks 42 -> 36
+ROUTE chunk 1 play 180 of 1027 ticks, stopped '', total tries 1991 at 852/s, clicks 0 36 57 x2 CLICKS 153
+MISMATCH tick 72 x 119.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 61 sim y 130.11 vy -15.00 st 0 | real y 130.11 vy -15.00 st 0 hold 1
+  t 62 sim y 126.73 vy -15.00 st 0 | real y 126.73 vy -15.00 st 0 hold 1
+  t 63 sim y 123.36 vy -15.00 st 0 | real y 123.36 vy -15.00 st 0 hold 1
+  t 64 sim y 119.98 vy -15.00 st 0 | real y 119.98 vy -15.00 st 0 hold 1
+  t 65 sim y 116.61 vy -15.00 st 0 | real y 116.61 vy -15.00 st 0 hold 1
+  t 66 sim y 113.23 vy -15.00 st 0 | real y 113.23 vy -15.00 st 0 hold 1
+  t 67 sim y 109.86 vy -15.00 st 0 | real y 109.86 vy -15.00 st 0 hold 1
+  t 68 sim y 106.48 vy -15.00 st 0 | real y 106.48 vy -15.00 st 0 hold 1
+  t 69 sim y 103.11 vy -15.00 st 0 | real y 103.11 vy -15.00 st 0 hold 1
+  t 70 sim y 99.73 vy -15.00 st 0 | real y 99.73 vy -15.00 st 0 hold 1
+  t 71 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 72 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 73 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 74 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 75 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 76 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 77 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 78 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 79 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 80 sim y 107.60 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                            ....    |
+|                           ..  ..   |
+|                         ..     ..  |
+|               OOOOOOOO ..       .. |
+|               OOOOOOOO..         . |
+|               OOOOOOOO.          ..|
+|              .OOOOOOOO ^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^    .|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x9: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1034 ticks, stopped '', total tries 2058 at 843/s, clicks 0 24 72 79 80 176
+MISMATCH tick 80 x 127.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 69 sim y 120.70 vy -4.30 st 0 | real y 120.70 vy -4.30 st 0 hold 0
+  t 70 sim y 119.69 vy -4.49 st 0 | real y 119.69 vy -4.49 st 0 hold 0
+  t 71 sim y 118.64 vy -4.68 st 0 | real y 118.64 vy -4.68 st 0 hold 0
+  t 72 sim y 117.54 vy -15.00 st 0 | real y 117.54 vy -15.00 st 0 hold 1
+  t 73 sim y 114.17 vy -15.00 st 0 | real y 114.17 vy -15.00 st 0 hold 1
+  t 74 sim y 110.79 vy -15.00 st 0 | real y 110.79 vy -15.00 st 0 hold 1
+  t 75 sim y 107.42 vy -15.00 st 0 | real y 107.42 vy -15.00 st 0 hold 1
+  t 76 sim y 104.04 vy -15.00 st 0 | real y 104.04 vy -15.00 st 0 hold 1
+  t 77 sim y 100.67 vy -15.00 st 0 | real y 100.67 vy -15.00 st 0 hold 1
+  t 78 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 79 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 80 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 81 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 83 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 84 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 85 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 86 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 87 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 88 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ....   |
+|                           ...  ..  |
+|                          ..     .. |
+|               OOOOOOOO  ..       . |
+|               OOOOOOOO ..        ..|
+|               OOOOOOOO..          .|
+|              .OOOOOOOO.^  ^  ^     |
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x10: clicks in the last 60 ticks no longer count
+PRUNE clicks 44 -> 38
+ROUTE chunk 1 play 180 of 1023 ticks, stopped '', total tries 2096 at 831/s, clicks 0 24 36 47 48 116 117 x2 CLICKS
+MISMATCH tick 48 x 94.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 37 sim y 126.66 vy -15.19 st 0 | real y 126.66 vy -15.19 st 0 hold 1
+  t 38 sim y 123.28 vy -15.00 st 0 | real y 123.28 vy -15.00 st 0 hold 1
+  t 39 sim y 119.91 vy -15.00 st 0 | real y 119.91 vy -15.00 st 0 hold 1
+  t 40 sim y 116.53 vy -15.00 st 0 | real y 116.53 vy -15.00 st 0 hold 1
+  t 41 sim y 113.16 vy -15.00 st 0 | real y 113.16 vy -15.00 st 0 hold 1
+  t 42 sim y 109.78 vy -15.00 st 0 | real y 109.78 vy -15.00 st 0 hold 1
+  t 43 sim y 106.41 vy -15.00 st 0 | real y 106.41 vy -15.00 st 0 hold 1
+  t 44 sim y 103.03 vy -15.00 st 0 | real y 103.03 vy -15.00 st 0 hold 1
+  t 45 sim y 99.66 vy -15.00 st 0 | real y 99.66 vy -15.00 st 0 hold 1
+  t 46 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 47 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 48 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 49 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 50 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 51 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 52 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 53 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 54 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 55 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 56 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                         ....       |
+|                        ..  ..      |
+|                       ..     .     |
+|               OOOOOOOO.      ..    |
+|               OOOOOOOO        ..   |
+|               OOOOOOOO         .  .|
+|              .OOOOOOOO ^  ^  ^ . ..|
+|            ^..OOOOOOOO X  ^  ^  .. |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x11: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1019 ticks, stopped '', total tries 2149 at 824/s, clicks 0 12 60 64 65 161
+MISMATCH tick 65 x 112.0 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 54 sim y 112.01 vy -3.73 st 0 | real y 112.01 vy -3.73 st 0 hold 0
+  t 55 sim y 111.13 vy -3.92 st 0 | real y 111.13 vy -3.92 st 0 hold 0
+  t 56 sim y 110.20 vy -4.11 st 0 | real y 110.20 vy -4.11 st 0 hold 0
+  t 57 sim y 109.23 vy -4.30 st 0 | real y 109.23 vy -4.30 st 0 hold 0
+  t 58 sim y 108.22 vy -4.49 st 0 | real y 108.22 vy -4.49 st 0 hold 0
+  t 59 sim y 107.17 vy -4.68 st 0 | real y 107.17 vy -4.68 st 0 hold 0
+  t 60 sim y 106.07 vy -15.00 st 0 | real y 106.07 vy -15.00 st 0 hold 1
+  t 61 sim y 102.70 vy -15.00 st 0 | real y 102.70 vy -15.00 st 0 hold 1
+  t 62 sim y 99.32 vy -15.00 st 0 | real y 99.32 vy -15.00 st 0 hold 1
+  t 63 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 64 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 65 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 66 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 67 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 68 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 69 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 70 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 71 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 72 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 73 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                           ....     |
+|                          ..  ..    |
+|                         ..    ..   |
+|               OOOOOOOO ..      ..  |
+|               OOOOOOOO..        .  |
+|               OOOOOOOO.         .. |
+|              .OOOOOOOO ^  ^  ^   . |
+|            ^..OOOOOOOO X  ^  ^   ..|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x12: clicks in the last 60 ticks no longer count
+FINER step 6 at tick 178
+FINER step 3 at tick 178
+MAP x 865..1225 y 9..189 |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                      ..X           |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 3 tries 8000 at 1330/s | farthest 1015 at x 1105.1 y 99.0 | hit0=8 hit216=487 survived=837
+ENTRIES
+ROUTE chunk 1 play 180 of 1032 ticks, stopped '', total tries 11854 at 1378/s, clicks 0 35 36 37 60 156
+MISMATCH tick 3 x 47.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy 4.25 st 0 hold 1
+  t 1 sim y 99.96 vy 4.25 st 0 | real y 99.91 vy 4.06 st 0 hold 1
+  t 2 sim y 100.91 vy 4.25 st 0 | real y 100.78 vy 3.87 st 0 hold 1
+  t 3 sim y 101.87 vy 4.25 st 0 | real y 101.61 vy 3.68 st 0 hold 1
+  t 4 sim y 102.82 vy 4.25 st 0 | real y 102.40 vy 3.49 st 0 hold 1
+  t 5 sim y 103.78 vy 4.25 st 0 | real y 103.14 vy 3.30 st 0 hold 1
+  t 6 sim y 104.73 vy 4.25 st 0 | real y 103.84 vy 3.11 st 0 hold 1
+  t 7 sim y 105.69 vy 4.25 st 0 | real y 104.49 vy 2.92 st 0 hold 1
+  t 8 sim y 106.65 vy 4.25 st 0 | real y 105.11 vy 2.73 st 0 hold 1
+  t 9 sim y 107.60 vy 4.25 st 0 | real y 105.68 vy 2.54 st 0 hold 1
+  t 10 sim y 108.56 vy 4.25 st 0 | real y 106.21 vy 2.35 st 0 hold 1
+  t 11 sim y 109.51 vy 4.25 st 0 | real y 106.69 vy 2.16 st 0 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                           ...      |
+|                         ...  ..    |
+|                        ..     ..   |
+|               OOOOOOOO..       .   |
+|               OOOOOOOO.        ..  |
+|               OOOOOOOO          .  |
+|              .OOOOOOOO ^  ^  ^  .. |
+|            ^..OOOOOOOO X  ^  ^   ..|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x13: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1036 ticks, stopped '', total tries 12079 at 1375/s, clicks 0 41 65 81 82 178
+MISMATCH tick 82 x 129.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 71 sim y 128.05 vy -15.00 st 0 | real y 128.05 vy -15.00 st 0 hold 1
+  t 72 sim y 124.68 vy -15.00 st 0 | real y 124.68 vy -15.00 st 0 hold 1
+  t 73 sim y 121.30 vy -15.00 st 0 | real y 121.30 vy -15.00 st 0 hold 1
+  t 74 sim y 117.93 vy -15.00 st 0 | real y 117.93 vy -15.00 st 0 hold 1
+  t 75 sim y 114.55 vy -15.00 st 0 | real y 114.55 vy -15.00 st 0 hold 1
+  t 76 sim y 111.18 vy -15.00 st 0 | real y 111.18 vy -15.00 st 0 hold 1
+  t 77 sim y 107.80 vy -15.00 st 0 | real y 107.80 vy -15.00 st 0 hold 1
+  t 78 sim y 104.43 vy -15.00 st 0 | real y 104.43 vy -15.00 st 0 hold 1
+  t 79 sim y 101.05 vy -15.00 st 0 | real y 101.05 vy -15.00 st 0 hold 1
+  t 80 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 81 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 82 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 83 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 84 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 85 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 86 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 87 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 88 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 89 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 90 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ....   |
+|                            ..  ..  |
+|                           ..    .. |
+|               OOOOOOOO  ...      . |
+|               OOOOOOOO ..         .|
+|               OOOOOOOO..          .|
+|              .OOOOOOOO.^  ^  ^     |
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x14: clicks in the last 60 ticks no longer count
+PRUNE clicks 42 -> 36
+ROUTE chunk 1 play 180 of 1031 ticks, stopped '', total tries 12122 at 1366/s, clicks 0 29 65 x2 CLICKS 161
+MISMATCH tick 76 x 123.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 65 sim y 132.66 vy -15.00 st 0 | real y 132.66 vy -15.00 st 0 hold 1
+  t 66 sim y 129.28 vy -15.00 st 0 | real y 129.28 vy -15.00 st 0 hold 1
+  t 67 sim y 125.91 vy -15.00 st 0 | real y 125.91 vy -15.00 st 0 hold 1
+  t 68 sim y 122.53 vy -15.00 st 0 | real y 122.53 vy -15.00 st 0 hold 1
+  t 69 sim y 119.16 vy -15.00 st 0 | real y 119.16 vy -15.00 st 0 hold 1
+  t 70 sim y 115.78 vy -15.00 st 0 | real y 115.78 vy -15.00 st 0 hold 1
+  t 71 sim y 112.41 vy -15.00 st 0 | real y 112.41 vy -15.00 st 0 hold 1
+  t 72 sim y 109.03 vy -15.00 st 0 | real y 109.03 vy -15.00 st 0 hold 1
+  t 73 sim y 105.66 vy -15.00 st 0 | real y 105.66 vy -15.00 st 0 hold 1
+  t 74 sim y 102.28 vy -15.00 st 0 | real y 102.28 vy -15.00 st 0 hold 1
+  t 75 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 76 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 77 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 78 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 79 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 80 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 81 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 83 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 84 sim y 107.60 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                            ....    |
+|                           ..  ..   |
+|                          ..     .  |
+|               OOOOOOOO  ..      .. |
+|               OOOOOOOO ..        . |
+|               OOOOOOOO..          .|
+|              .OOOOOOOO ^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x15: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1008 ticks, stopped '', total tries 12160 at 1359/s, clicks 0 29 41 53 54 150
+MISMATCH tick 54 x 100.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 43 sim y 128.06 vy -15.00 st 0 | real y 128.06 vy -15.00 st 0 hold 1
+  t 44 sim y 124.69 vy -15.00 st 0 | real y 124.69 vy -15.00 st 0 hold 1
+  t 45 sim y 121.31 vy -15.00 st 0 | real y 121.31 vy -15.00 st 0 hold 1
+  t 46 sim y 117.94 vy -15.00 st 0 | real y 117.94 vy -15.00 st 0 hold 1
+  t 47 sim y 114.56 vy -15.00 st 0 | real y 114.56 vy -15.00 st 0 hold 1
+  t 48 sim y 111.19 vy -15.00 st 0 | real y 111.19 vy -15.00 st 0 hold 1
+  t 49 sim y 107.81 vy -15.00 st 0 | real y 107.81 vy -15.00 st 0 hold 1
+  t 50 sim y 104.44 vy -15.00 st 0 | real y 104.44 vy -15.00 st 0 hold 1
+  t 51 sim y 101.06 vy -15.00 st 0 | real y 101.06 vy -15.00 st 0 hold 1
+  t 52 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 53 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 54 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 55 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 56 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 57 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 58 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 59 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 60 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 61 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 62 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                          ....      |
+|                         ..  ..     |
+|                        ..    ..    |
+|               OOOOOOOO..      ..   |
+|               OOOOOOOO         .   |
+|               OOOOOOOO         ..  |
+|              .OOOOOOOO ^  ^  ^  . .|
+|            ^..OOOOOOOO X  ^  ^  ...|
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x16: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1034 ticks, stopped '', total tries 12218 at 1352/s, clicks 0 17 77 79 80 176
+MISMATCH tick 77 x 124.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 66 sim y 109.71 vy -5.06 st 0 | real y 109.71 vy -5.06 st 0 hold 0
+  t 67 sim y 108.53 vy -5.25 st 0 | real y 108.53 vy -5.25 st 0 hold 0
+  t 68 sim y 107.31 vy -5.44 st 0 | real y 107.31 vy -5.44 st 0 hold 0
+  t 69 sim y 106.04 vy -5.63 st 0 | real y 106.04 vy -5.63 st 0 hold 0
+  t 70 sim y 104.73 vy -5.82 st 0 | real y 104.73 vy -5.82 st 0 hold 0
+  t 71 sim y 103.38 vy -6.01 st 0 | real y 103.38 vy -6.01 st 0 hold 0
+  t 72 sim y 101.98 vy -6.20 st 0 | real y 101.98 vy -6.20 st 0 hold 0
+  t 73 sim y 100.54 vy -6.39 st 0 | real y 100.54 vy -6.39 st 0 hold 0
+  t 74 sim y 99.06 vy -6.58 st 0 | real y 99.06 vy -6.58 st 0 hold 0
+  t 75 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 76 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 77 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 78 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 79 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 80 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 81 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 83 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 84 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 85 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ....   |
+|                           ...  ..  |
+|                          ..     .. |
+|               OOOOOOOO  ..       . |
+|               OOOOOOOO ..        ..|
+|               OOOOOOOO..          .|
+|              .OOOOOOOO.^  ^  ^     |
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x17: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1026 ticks, stopped '', total tries 12256 at 1344/s, clicks 0 17 41 50 51 119 120 121 144 145 168
+MISMATCH tick 51 x 97.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 40 sim y 125.43 vy -0.12 st 0 | real y 125.43 vy -0.12 st 0 hold 0
+  t 41 sim y 125.36 vy -15.00 st 0 | real y 125.36 vy -15.00 st 0 hold 1
+  t 42 sim y 121.99 vy -15.00 st 0 | real y 121.99 vy -15.00 st 0 hold 1
+  t 43 sim y 118.61 vy -15.00 st 0 | real y 118.61 vy -15.00 st 0 hold 1
+  t 44 sim y 115.24 vy -15.00 st 0 | real y 115.24 vy -15.00 st 0 hold 1
+  t 45 sim y 111.86 vy -15.00 st 0 | real y 111.86 vy -15.00 st 0 hold 1
+  t 46 sim y 108.49 vy -15.00 st 0 | real y 108.49 vy -15.00 st 0 hold 1
+  t 47 sim y 105.11 vy -15.00 st 0 | real y 105.11 vy -15.00 st 0 hold 1
+  t 48 sim y 101.74 vy -15.00 st 0 | real y 101.74 vy -15.00 st 0 hold 1
+  t 49 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 50 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 51 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 52 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 53 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 54 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 55 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 56 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 57 sim y 104.73 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 58 sim y 105.69 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 59 sim y 106.65 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                          ....      |
+|                        ...  ..     |
+|                       ..     ..    |
+|               OOOOOOOO.       .    |
+|               OOOOOOOO        ..   |
+|               OOOOOOOO         .   |
+|              .OOOOOOOO ^  ^  ^ ....|
+|            ^..OOOOOOOO X  ^  ^  .. |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x18: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1031 ticks, stopped '', total tries 12627 at 1353/s, clicks 0 17 29 65 77 173
+MISMATCH tick 3 x 47.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy 4.25 st 0 hold 1
+  t 1 sim y 99.96 vy 4.25 st 0 | real y 99.91 vy 4.06 st 0 hold 1
+  t 2 sim y 100.91 vy 4.25 st 0 | real y 100.78 vy 3.87 st 0 hold 1
+  t 3 sim y 101.87 vy 4.25 st 0 | real y 101.61 vy 3.68 st 0 hold 1
+  t 4 sim y 102.82 vy 4.25 st 0 | real y 102.40 vy 3.49 st 0 hold 1
+  t 5 sim y 103.78 vy 4.25 st 0 | real y 103.14 vy 3.30 st 0 hold 1
+  t 6 sim y 104.73 vy 4.25 st 0 | real y 103.84 vy 3.11 st 0 hold 1
+  t 7 sim y 105.69 vy 4.25 st 0 | real y 104.49 vy 2.92 st 0 hold 1
+  t 8 sim y 106.65 vy 4.25 st 0 | real y 105.11 vy 2.73 st 0 hold 1
+  t 9 sim y 107.60 vy 4.25 st 0 | real y 105.68 vy 2.54 st 0 hold 1
+  t 10 sim y 108.56 vy 4.25 st 0 | real y 106.21 vy 2.35 st 0 hold 1
+  t 11 sim y 109.51 vy 4.25 st 0 | real y 106.69 vy 2.16 st 0 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                            ....    |
+|                           ..  ..   |
+|                          ..     .  |
+|               OOOOOOOO  ..      .. |
+|               OOOOOOOO ..        ..|
+|               OOOOOOOO..          .|
+|              .OOOOOOOO.^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x19: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1031 ticks, stopped '', total tries 12700 at 1347/s, clicks 0 17 29 41 77
+REPRESS at chunk start, hold 0
+MISMATCH tick 3 x 47.1 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy 4.25 st 0 hold 1
+  t 1 sim y 99.96 vy 4.25 st 0 | real y 99.91 vy 4.06 st 0 hold 1
+  t 2 sim y 100.91 vy 4.25 st 0 | real y 100.78 vy 3.87 st 0 hold 1
+  t 3 sim y 101.87 vy 4.25 st 0 | real y 101.61 vy 3.68 st 0 hold 1
+  t 4 sim y 102.82 vy 4.25 st 0 | real y 102.40 vy 3.49 st 0 hold 1
+  t 5 sim y 103.78 vy 4.25 st 0 | real y 103.14 vy 3.30 st 0 hold 1
+  t 6 sim y 104.73 vy 4.25 st 0 | real y 103.84 vy 3.11 st 0 hold 1
+  t 7 sim y 105.69 vy 4.25 st 0 | real y 104.49 vy 2.92 st 0 hold 1
+  t 8 sim y 106.65 vy 4.25 st 0 | real y 105.11 vy 2.73 st 0 hold 1
+  t 9 sim y 107.60 vy 4.25 st 0 | real y 105.68 vy 2.54 st 0 hold 0
+  t 10 sim y 108.56 vy 4.25 st 0 | real y 106.21 vy 2.35 st 0 hold 0
+  t 11 sim y 109.51 vy 4.25 st 0 | real y 106.69 vy 2.16 st 0 hold 0
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                            ....    |
+|                           ..  ..   |
+|                          ..     .  |
+|               OOOOOOOO  ..      .. |
+|               OOOOOOOO ..        ..|
+|               OOOOOOOO..          .|
+|              .OOOOOOOO.^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x20: clicks in the last 60 ticks no longer count
+ROUTE chunk 1 play 180 of 1033 ticks, stopped '', total tries 12756 at 1340/s, clicks 0 16 76 78 79 175
+MISMATCH tick 76 x 123.5 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  orb id 1330 at x 105.0 y 105.0 multi 1 moving 0
+  t 65 sim y 108.76 vy -5.06 st 0 | real y 108.76 vy -5.06 st 0 hold 0
+  t 66 sim y 107.58 vy -5.25 st 0 | real y 107.58 vy -5.25 st 0 hold 0
+  t 67 sim y 106.35 vy -5.44 st 0 | real y 106.35 vy -5.44 st 0 hold 0
+  t 68 sim y 105.08 vy -5.63 st 0 | real y 105.08 vy -5.63 st 0 hold 0
+  t 69 sim y 103.77 vy -5.82 st 0 | real y 103.77 vy -5.82 st 0 hold 0
+  t 70 sim y 102.42 vy -6.01 st 0 | real y 102.42 vy -6.01 st 0 hold 0
+  t 71 sim y 101.03 vy -6.20 st 0 | real y 101.03 vy -6.20 st 0 hold 0
+  t 72 sim y 99.59 vy -6.39 st 0 | real y 99.59 vy -6.39 st 0 hold 0
+  t 73 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 74 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 75 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 76 sim y 99.00 vy -15.00 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 77 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 1
+  t 78 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 79 sim y 99.00 vy 4.25 st 0 | real y 99.00 vy -15.00 st 1 hold 1
+  t 80 sim y 99.96 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 81 sim y 100.91 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 82 sim y 101.87 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 83 sim y 102.82 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+  t 84 sim y 103.78 vy 4.25 st 0 | real y 99.00 vy 0.00 st 1 hold 1
+DIED tick 105 player 1 killer id 216 | x 153.8 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 1
+  before death: wave 0 ground 1 vy 0.00
+KILLER at x 165.0 y 105.0 groups 0 moving 0
+MAP x -86..274 y 9..189 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                             ...    |
+|                           ...  ..  |
+|                          ..     .. |
+|               OOOOOOOO  ..       . |
+|               OOOOOOOO ..        ..|
+|               OOOOOOOO..          .|
+|              .OOOOOOOO.^  ^  ^    .|
+|            ^..OOOOOOOO X  ^  ^     |
+|            ^  OOOOOOOO             |
+|               OOOOOOOO             |
+|               OOOOOOOO             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+SAME death x21: clicks in the last 60 ticks no longer count
+GRAVITY per step real 0.190000 (482 steps) sim 0.190000 (943028 steps) dt 0.250000
+COST 76 ticks per try, 8118 orb tries, whole level 1
+STOP off | total tries 12756 at 1340/s over 9.5s | farthest 994 at x 1083.1 y 99.0 | hit0=7 hit216=271 survived=1313
