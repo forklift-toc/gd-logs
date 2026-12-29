@@ -1,0 +1,2754 @@
+=== TREE LOG ===
+--- every death this run ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 986.4 y 5949.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 27/360 ticks '' killer 0 x 1014.7 y 5949.0
+SOFT wall chunk 1 tick 170: grouped or moving, walking up to look
+SEARCH chunk 1 player 1 tps 240 p1 x 986.4 y 5949.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+ROUTE chunk 1 play 56 of 168 ticks, stopped '', total tries 981 at 2925/s, clicks 0 12
+COMMIT tick 56 | x 1045.0 y 5979.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 112 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 1045.0 y 5979.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+PRUNE clicks 8 -> 2
+REJECTED on replay: 114/360 ticks '' killer 0 x 1164.3 y 6003.9
+PRUNE clicks 10 -> 8
+ROUTE chunk 2 play 180 of 360 ticks, stopped 'moving object', total tries 1984 at 2426/s, clicks 12 24 53 57
+COMMIT tick 181 | x 1234.5 y 5949.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 1297.3 y 5979.5 vy -2.02 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+--- log ---
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 1 tries 314 at 2618/s | farthest 78 at x 2182.6 y 5853.8 | hit1736=4 survived=310
+ENTRIES
+REMEMBERED chunk 11 playing 61 ticks without the sim
+COMMIT tick 25 | x 2128.2 y 6004.9 vy -8.48 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -25 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2128.2 y 6004.9 vy -8.48 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 53/360 ticks '' killer 1736 x 2183.6 y 5850.5
+MAP x 1944..2304 y 5760..5940 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2616/s | farthest 53 at x 2183.6 y 5850.5 | hit1736=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 12 tick 53: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2128.2 y 6004.9 vy -8.48 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5760..5940 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2613/s | farthest 53 at x 2183.6 y 5850.5 | hit1736=4 survived=14 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5760..5940 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 4 tries 54 at 2612/s | farthest 53 at x 2183.6 y 5850.5 | hit1736=4 survived=50 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+PRUNE clicks 15 -> 1
+PRUNE clicks 16 -> 0
+MAP x 1943..2303 y 5764..5944 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 1 tries 214 at 2631/s | farthest 53 at x 2182.6 y 5853.8 | hit1736=4 survived=210
+ENTRIES
+PRUNE clicks 5 -> 3
+ROUTE chunk 9 play 55 of 165 ticks, stopped '', total tries 17456 at 2601/s, clicks 12 44
+COMMIT tick 55 | x 2046.6 y 6017.3 vy 2.16 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 110 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2046.6 y 6017.3 vy 2.16 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 110/360 ticks '' killer 1734 x 2161.7 y 5818.4
+MAP x 1922..2282 y 5728..5908 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2600/s | farthest 110 at x 2161.7 y 5818.4 | hit1734=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2036.6 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 10 tick 110: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2046.6 y 6017.3 vy 2.16 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+ROUTE chunk 10 play 36 of 110 ticks, stopped '', total tries 17504 at 2598/s, clicks
+COMMIT tick 36 | x 2084.2 y 6006.3 vy -4.68 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 74 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2084.2 y 6006.3 vy -4.68 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 74/360 ticks '' killer 1734 x 2161.7 y 5818.4
+MAP x 1922..2282 y 5728..5908 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2598/s | farthest 74 at x 2161.7 y 5818.4 | hit1734=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2074.3 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 11 tick 74: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2084.2 y 6006.3 vy -4.68 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1922..2282 y 5728..5908 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2591/s | farthest 74 at x 2161.7 y 5818.4 | hit1734=4 survived=22 | sim killer 1734 box x 2074.3 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1922..2282 y 5728..5908 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 74 at 2590/s | farthest 74 at x 2161.7 y 5818.4 | hit1734=4 survived=70 | sim killer 1734 box x 2074.3 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1921..2281 y 5732..5912 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                        X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 298 at 2619/s | farthest 74 at x 2160.6 y 5821.8 | hit1734=4 survived=294
+ENTRIES
+SIM says the remembered route dies at 74 of 78 ticks
+PRUNE clicks 5 -> 3
+ROUTE chunk 9 play 62 of 182 ticks, stopped '', total tries 17968 at 2573/s, clicks 8 56
+COMMIT tick 65 | x 2057.0 y 6031.5 vy 2.54 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 117 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2057.0 y 6031.5 vy 2.54 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 117/360 ticks '' killer 1734 x 2179.4 y 5816.8
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2572/s | farthest 117 at x 2179.4 y 5816.8 | hit1734=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2047.1 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 10 tick 117: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2057.0 y 6031.5 vy 2.54 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+ROUTE chunk 10 play 39 of 117 ticks, stopped '', total tries 18016 at 2570/s, clicks
+COMMIT tick 40 | x 2098.9 y 6019.3 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 77 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2098.9 y 6019.3 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 77/360 ticks '' killer 1734 x 2179.4 y 5816.8
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2569/s | farthest 77 at x 2179.4 y 5816.8 | hit1734=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2088.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 11 tick 77: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2098.9 y 6019.3 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2563/s | farthest 77 at x 2179.4 y 5816.8 | hit1734=4 survived=22 | sim killer 1734 box x 2088.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 78 at 2561/s | farthest 77 at x 2179.4 y 5816.8 | hit1734=4 survived=74 | sim killer 1734 box x 2088.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 21 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 22 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1938..2298 y 5730..5910 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 310 at 2589/s | farthest 77 at x 2178.4 y 5820.2 | hit1734=4 survived=306
+ENTRIES
+REMEMBERED chunk 11 playing 64 ticks without the sim
+COMMIT tick 24 | x 2124.0 y 5979.2 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -24 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2124.0 y 5979.2 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 53/360 ticks '' killer 1734 x 2179.4 y 5816.8
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2588/s | farthest 53 at x 2179.4 y 5816.8 | hit1734=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2114.0 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 12 tick 53: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2124.0 y 5979.2 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2583/s | farthest 53 at x 2179.4 y 5816.8 | hit1734=4 survived=14 | sim killer 1734 box x 2114.0 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1939..2299 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 4 tries 54 at 2582/s | farthest 53 at x 2179.4 y 5816.8 | hit1734=4 survived=50 | sim killer 1734 box x 2114.0 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+PRUNE clicks 15 -> 1
+PRUNE clicks 16 -> 0
+MAP x 1938..2298 y 5730..5910 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 1 tries 214 at 2599/s | farthest 53 at x 2178.4 y 5820.2 | hit1734=4 survived=210
+ENTRIES
+ROUTE chunk 9 play 65 of 185 ticks, stopped '', total tries 18771 at 2573/s, clicks 5
+COMMIT tick 66 | x 2058.1 y 6037.3 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2058.1 y 6037.3 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 0
+REJECTED on replay: 42/360 ticks '' killer 217 x 2102.0 y 6049.0
+MAP x 1943..2303 y 5763..5943 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+DEAD END chunk 10 step 12 tries 52 at 2574/s | farthest 120 at x 2182.6 y 5852.9 | hit1736=4 hit217=6 survived=42
+ENTRIES
+SOFT wall chunk 10 tick 120: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2058.1 y 6037.3 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 2
+ROUTE chunk 10 play 40 of 120 ticks, stopped '', total tries 18834 at 2572/s, clicks 0
+COMMIT tick 44 | x 2104.1 y 6037.0 vy -4.11 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 76 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2104.1 y 6037.0 vy -4.11 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 76/360 ticks '' killer 1736 x 2183.6 y 5849.5
+MAP x 1944..2304 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 12 tries 26 at 2570/s | farthest 76 at x 2183.6 y 5849.5 | hit1736=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 11 tick 76: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2104.1 y 6037.0 vy -4.11 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1944..2304 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 12 tries 26 at 2562/s | farthest 76 at x 2183.6 y 5849.5 | hit1736=4 survived=22 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 4 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 5 -> 1
+MAP x 1943..2303 y 5763..5943 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 4 tries 78 at 2559/s | farthest 76 at x 2182.6 y 5852.9 | hit1736=4 survived=74
+ENTRIES
+PRUNE clicks 20 -> 0
+PRUNE clicks 19 -> 1
+PRUNE clicks 21 -> 1
+PRUNE clicks 20 -> 0
+MAP x 1943..2303 y 5763..5943 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 1 tries 306 at 2585/s | farthest 76 at x 2182.6 y 5852.9 | hit1736=4 survived=302
+ENTRIES
+REMEMBERED chunk 11 playing 59 ticks without the sim
+COMMIT tick 26 | x 2131.3 y 5998.0 vy -9.05 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -26 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2131.3 y 5998.0 vy -9.05 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 50/360 ticks '' killer 1736 x 2183.6 y 5849.5
+MAP x 1944..2304 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2584/s | farthest 50 at x 2183.6 y 5849.5 | hit1736=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 12 tick 50: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2131.3 y 5998.0 vy -9.05 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1944..2304 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2578/s | farthest 50 at x 2183.6 y 5849.5 | hit1736=4 survived=14 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 5 -> 1
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+MAP x 1944..2304 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 4 tries 50 at 2577/s | farthest 50 at x 2183.6 y 5849.5 | hit1736=4 survived=46 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 14 -> 0
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+MAP x 1943..2303 y 5763..5943 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 1 tries 202 at 2591/s | farthest 50 at x 2182.6 y 5852.9 | hit1736=4 survived=198
+ENTRIES
+PRUNE clicks 6 -> 2
+ROUTE chunk 9 play 54 of 164 ticks, stopped '', total tries 19566 at 2565/s, clicks 11 43
+COMMIT tick 56 | x 2047.6 y 6018.1 vy 1.78 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 108 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2047.6 y 6018.1 vy 1.78 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 108/360 ticks '' killer 1734 x 2160.6 y 5818.4
+MAP x 1920..2280 y 5732..5912 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                      ..  ^^^^      |
+|                       .  ^^^^      |
+|                       .  ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2564/s | farthest 108 at x 2159.6 y 5821.8 | hit1734=4 survived=34
+ENTRIES
+SOFT wall chunk 10 tick 108: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2047.6 y 6018.1 vy 1.78 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+ROUTE chunk 10 play 36 of 108 ticks, stopped '', total tries 19614 at 2562/s, clicks
+COMMIT tick 36 | x 2085.3 y 6004.0 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 72 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2085.3 y 6004.0 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 72/360 ticks '' killer 1734 x 2160.6 y 5818.4
+MAP x 1920..2280 y 5732..5912 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                      ..  ^^^^      |
+|                       .  ^^^^      |
+|                       .  ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2562/s | farthest 72 at x 2159.6 y 5821.8 | hit1734=4 survived=22
+ENTRIES
+SOFT wall chunk 11 tick 72: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2085.3 y 6004.0 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1920..2280 y 5732..5912 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                      ..  ^^^^      |
+|                       .  ^^^^      |
+|                       .  ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2557/s | farthest 72 at x 2159.6 y 5821.8 | hit1734=4 survived=22
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 5 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1920..2280 y 5732..5912 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                       .  ^^^^      |
+|                       .X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 74 at 2558/s | farthest 72 at x 2159.6 y 5821.8 | hit1734=4 survived=70
+ENTRIES
+PRUNE clicks 18 -> 0
+PRUNE clicks 19 -> 1
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+MAP x 1920..2280 y 5732..5912 |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|                        X ^^^^      |
+|                          ^^^^      |
+|                          ^^^^      |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 290 at 2583/s | farthest 72 at x 2159.6 y 5821.8 | hit1734=4 survived=286
+ENTRIES
+SIM says the remembered route dies at 72 of 77 ticks
+PRUNE clicks 5 -> 3
+ROUTE chunk 9 play 65 of 185 ticks, stopped '', total tries 20057 at 2546/s, clicks 3
+COMMIT tick 66 | x 2058.1 y 6039.2 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2058.1 y 6039.2 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 0
+REJECTED on replay: 42/360 ticks '' killer 217 x 2102.0 y 6047.7
+MAP x 1943..2303 y 5765..5945 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+DEAD END chunk 10 step 12 tries 52 at 2548/s | farthest 120 at x 2182.6 y 5854.8 | hit1736=4 hit217=6 survived=42
+ENTRIES
+SOFT wall chunk 10 tick 120: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2058.1 y 6039.2 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+ROUTE chunk 10 play 40 of 120 ticks, stopped '', total tries 20133 at 2547/s, clicks 0
+COMMIT tick 43 | x 2103.1 y 6039.9 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 77 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2103.1 y 6039.9 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 77/360 ticks '' killer 1736 x 2183.6 y 5851.4
+MAP x 1944..2304 y 5761..5941 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 12 tries 26 at 2546/s | farthest 77 at x 2183.6 y 5851.4 | hit1736=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 11 tick 77: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2103.1 y 6039.9 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5761..5941 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 12 tries 26 at 2544/s | farthest 77 at x 2183.6 y 5851.4 | hit1736=4 survived=22 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 4 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 5 -> 1
+MAP x 1944..2304 y 5761..5941 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 4 tries 78 at 2543/s | farthest 77 at x 2183.6 y 5851.4 | hit1736=4 survived=74 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 18 -> 0
+PRUNE clicks 19 -> 1
+MAP x 1943..2303 y 5765..5945 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 1 tries 310 at 2568/s | farthest 77 at x 2182.6 y 5854.8 | hit1736=4 survived=306
+ENTRIES
+REMEMBERED chunk 11 playing 60 ticks without the sim
+COMMIT tick 30 | x 2134.4 y 5993.5 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -30 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2134.4 y 5993.5 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 47/360 ticks '' killer 1736 x 2183.6 y 5851.4
+MAP x 1944..2304 y 5761..5941 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+DEAD END chunk 12 step 12 tries 14 at 2567/s | farthest 47 at x 2183.6 y 5851.4 | hit1736=4 survived=10 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 12 tick 47: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2134.4 y 5993.5 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5761..5941 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+DEAD END chunk 12 step 12 tries 14 at 2565/s | farthest 47 at x 2183.6 y 5851.4 | hit1736=4 survived=10 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5761..5941 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+DEAD END chunk 12 step 4 tries 46 at 2567/s | farthest 47 at x 2183.6 y 5851.4 | hit1736=4 survived=42 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 12 -> 0
+PRUNE clicks 13 -> 1
+PRUNE clicks 13 -> 1
+PRUNE clicks 14 -> 0
+MAP x 1943..2303 y 5765..5945 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+|      ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ |
+DEAD END chunk 12 step 1 tries 190 at 2580/s | farthest 47 at x 2182.6 y 5854.8 | hit1736=4 survived=186
+ENTRIES
+PRUNE clicks 5 -> 3
+ROUTE chunk 9 play 66 of 186 ticks, stopped '', total tries 20857 at 2550/s, clicks 2
+COMMIT tick 66 | x 2058.1 y 6040.2 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 120 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2058.1 y 6040.2 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 0
+REJECTED on replay: 42/360 ticks '' killer 217 x 2102.0 y 6047.0
+MAP x 1943..2303 y 5766..5946 |
+|##########              #######     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+DEAD END chunk 10 step 12 tries 52 at 2550/s | farthest 120 at x 2182.6 y 5855.7 | hit1736=4 hit217=6 survived=42
+ENTRIES
+SOFT wall chunk 10 tick 120: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2058.1 y 6040.2 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 2
+ROUTE chunk 10 play 40 of 120 ticks, stopped '', total tries 20933 at 2549/s, clicks 0
+COMMIT tick 43 | x 2103.1 y 6040.8 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 77 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2103.1 y 6040.8 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 77/360 ticks '' killer 1736 x 2183.6 y 5852.4
+MAP x 1944..2304 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 12 tries 26 at 2548/s | farthest 77 at x 2183.6 y 5852.4 | hit1736=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 11 tick 77: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2103.1 y 6040.8 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 12 tries 26 at 2542/s | farthest 77 at x 2183.6 y 5852.4 | hit1736=4 survived=22 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1944..2304 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 4 tries 78 at 2540/s | farthest 77 at x 2183.6 y 5852.4 | hit1736=4 survived=74 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1943..2303 y 5766..5946 |
+|##########              #######     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 1 tries 310 at 2565/s | farthest 77 at x 2182.6 y 5855.7 | hit1736=4 survived=306
+ENTRIES
+REMEMBERED chunk 11 playing 60 ticks without the sim
+COMMIT tick 25 | x 2129.2 y 6004.9 vy -8.67 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -25 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2129.2 y 6004.9 vy -8.67 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 52/360 ticks '' killer 1736 x 2183.6 y 5852.4
+MAP x 1944..2304 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2564/s | farthest 52 at x 2183.6 y 5852.4 | hit1736=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 12 tick 52: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2129.2 y 6004.9 vy -8.67 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+MAP x 1944..2304 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2562/s | farthest 52 at x 2183.6 y 5852.4 | hit1736=4 survived=14 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 5 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1943..2303 y 5766..5946 |
+|##########              #######     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 4 tries 54 at 2562/s | farthest 52 at x 2182.6 y 5855.7 | hit1736=4 survived=50
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 12 -> 0
+PRUNE clicks 12 -> 0
+PRUNE clicks 11 -> 1
+MAP x 1943..2303 y 5766..5946 |
+|##########              #######     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 1 tries 210 at 2577/s | farthest 52 at x 2182.6 y 5855.7 | hit1736=4 survived=206
+ENTRIES
+ROUTE chunk 9 play 60 of 180 ticks, stopped '', total tries 21713 at 2539/s, clicks 6 54
+COMMIT tick 61 | x 2052.8 y 6030.4 vy 2.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2052.8 y 6030.4 vy 2.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 119/360 ticks '' killer 1734 x 2177.4 y 5816.8
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2539/s | farthest 119 at x 2177.4 y 5816.8 | hit1734=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2042.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 10 tick 119: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2052.8 y 6030.4 vy 2.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+ROUTE chunk 10 play 39 of 119 ticks, stopped '', total tries 21761 at 2537/s, clicks
+COMMIT tick 40 | x 2094.7 y 6021.6 vy -4.68 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 79 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2094.7 y 6021.6 vy -4.68 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 79/360 ticks '' killer 1734 x 2177.4 y 5816.8
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2536/s | farthest 79 at x 2177.4 y 5816.8 | hit1734=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2084.7 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 11 tick 79: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2094.7 y 6021.6 vy -4.68 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2530/s | farthest 79 at x 2177.4 y 5816.8 | hit1734=4 survived=22 | sim killer 1734 box x 2084.7 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 78 at 2529/s | farthest 79 at x 2177.4 y 5816.8 | hit1734=4 survived=74 | sim killer 1734 box x 2084.7 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1936..2296 y 5730..5910 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 318 at 2554/s | farthest 79 at x 2176.3 y 5820.2 | hit1734=4 survived=314
+ENTRIES
+REMEMBERED chunk 11 playing 68 ticks without the sim
+COMMIT tick 24 | x 2119.8 y 5983.5 vy -9.24 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -24 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2119.8 y 5983.5 vy -9.24 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 55/360 ticks '' killer 1734 x 2177.4 y 5816.8
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2553/s | farthest 55 at x 2177.4 y 5816.8 | hit1734=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 12 tick 55: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2119.8 y 5983.5 vy -9.24 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2549/s | farthest 55 at x 2177.4 y 5816.8 | hit1734=4 survived=14 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1937..2297 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 4 tries 54 at 2548/s | farthest 55 at x 2177.4 y 5816.8 | hit1734=4 survived=50 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 14 -> 0
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+MAP x 1936..2296 y 5730..5910 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 1 tries 222 at 2563/s | farthest 55 at x 2176.3 y 5820.2 | hit1734=4 survived=218
+ENTRIES
+PRUNE clicks 5 -> 3
+ROUTE chunk 9 play 59 of 178 ticks, stopped '', total tries 22559 at 2542/s, clicks 4 52
+COMMIT tick 59 | x 2050.7 y 6030.4 vy 2.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2050.7 y 6030.4 vy 2.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 119/360 ticks '' killer 1734 x 2175.3 y 5816.8
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2541/s | farthest 119 at x 2175.3 y 5816.8 | hit1734=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2040.8 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 10 tick 119: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2050.7 y 6030.4 vy 2.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+ROUTE chunk 10 play 39 of 119 ticks, stopped '', total tries 22607 at 2539/s, clicks
+COMMIT tick 41 | x 2093.6 y 6020.5 vy -4.87 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 78 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2093.6 y 6020.5 vy -4.87 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 78/360 ticks '' killer 1734 x 2175.3 y 5816.8
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2538/s | farthest 78 at x 2175.3 y 5816.8 | hit1734=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2083.7 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 11 tick 78: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2093.6 y 6020.5 vy -4.87 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2534/s | farthest 78 at x 2175.3 y 5816.8 | hit1734=4 survived=22 | sim killer 1734 box x 2083.7 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 5 -> 1
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 78 at 2534/s | farthest 78 at x 2175.3 y 5816.8 | hit1734=4 survived=74 | sim killer 1734 box x 2083.7 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+PRUNE clicks 21 -> 1
+PRUNE clicks 22 -> 0
+MAP x 1934..2294 y 5730..5910 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                        X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 314 at 2558/s | farthest 78 at x 2174.2 y 5820.2 | hit1734=4 survived=310
+ENTRIES
+REMEMBERED chunk 11 playing 69 ticks without the sim
+COMMIT tick 25 | x 2119.8 y 5979.2 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -25 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2119.8 y 5979.2 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 53/360 ticks '' killer 1734 x 2175.3 y 5816.8
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2557/s | farthest 53 at x 2175.3 y 5816.8 | hit1734=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 12 tick 53: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2119.8 y 5979.2 vy -9.62 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2553/s | farthest 53 at x 2175.3 y 5816.8 | hit1734=4 survived=14 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 5 -> 1
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+MAP x 1935..2295 y 5727..5907 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 4 tries 54 at 2552/s | farthest 53 at x 2175.3 y 5816.8 | hit1734=4 survived=50 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+PRUNE clicks 15 -> 1
+PRUNE clicks 16 -> 0
+MAP x 1934..2294 y 5730..5910 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                        X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 1 tries 214 at 2566/s | farthest 53 at x 2174.2 y 5820.2 | hit1734=4 survived=210
+ENTRIES
+PRUNE clicks 5 -> 3
+ROUTE chunk 9 play 65 of 185 ticks, stopped '', total tries 23372 at 2543/s, clicks 0 64
+COMMIT tick 68 | x 2060.2 y 6043.6 vy 3.49 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 117 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2060.2 y 6043.6 vy 3.49 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 117/360 ticks '' killer 1736 x 2182.6 y 5849.0
+MAP x 1943..2303 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+DEAD END chunk 10 step 12 tries 38 at 2541/s | farthest 117 at x 2182.6 y 5849.0 | hit1736=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 10 tick 117: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2060.2 y 6043.6 vy 3.49 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+ROUTE chunk 10 play 39 of 117 ticks, stopped '', total tries 23420 at 2539/s, clicks
+COMMIT tick 40 | x 2102.0 y 6039.9 vy -4.11 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 77 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2102.0 y 6039.9 vy -4.11 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 77/360 ticks '' killer 1736 x 2182.6 y 5849.0
+MAP x 1943..2303 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 12 tries 26 at 2538/s | farthest 77 at x 2182.6 y 5849.0 | hit1736=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 11 tick 77: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2102.0 y 6039.9 vy -4.11 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1943..2303 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 12 tries 26 at 2534/s | farthest 77 at x 2182.6 y 5849.0 | hit1736=4 survived=22 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 5 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1943..2303 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+DEAD END chunk 11 step 4 tries 78 at 2534/s | farthest 77 at x 2182.6 y 5849.0 | hit1736=4 survived=74 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1942..2302 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+DEAD END chunk 11 step 1 tries 310 at 2557/s | farthest 77 at x 2181.5 y 5852.4 | hit1736=4 survived=306
+ENTRIES
+REMEMBERED chunk 11 playing 61 ticks without the sim
+COMMIT tick 25 | x 2128.2 y 6002.9 vy -8.86 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -25 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2128.2 y 6002.9 vy -8.86 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 52/360 ticks '' killer 1736 x 2182.6 y 5849.0
+MAP x 1943..2303 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2556/s | farthest 52 at x 2182.6 y 5849.0 | hit1736=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 12 tick 52: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2128.2 y 6002.9 vy -8.86 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1943..2303 y 5759..5939 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 12 tries 18 at 2552/s | farthest 52 at x 2182.6 y 5849.0 | hit1736=4 survived=14 | sim killer 1736 box x 2185.2 y 5815.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1942..2302 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 4 tries 54 at 2551/s | farthest 52 at x 2181.5 y 5852.4 | hit1736=4 survived=50
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 14 -> 0
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+MAP x 1942..2302 y 5762..5942 |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+DEAD END chunk 12 step 1 tries 210 at 2564/s | farthest 52 at x 2181.5 y 5852.4 | hit1736=4 survived=206
+ENTRIES
+PRUNE clicks 4 -> 2
+ROUTE chunk 9 play 65 of 185 ticks, stopped '', total tries 24171 at 2542/s, clicks 1 57
+COMMIT tick 67 | x 2059.1 y 6039.7 vy 2.35 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 118 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2059.1 y 6039.7 vy 2.35 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 118/360 ticks '' killer 1736 x 2182.6 y 5817.7
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2541/s | farthest 118 at x 2182.6 y 5817.7 | hit1736=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 10 tick 118: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2059.1 y 6039.7 vy 2.35 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+ROUTE chunk 10 play 39 of 118 ticks, stopped '', total tries 24219 at 2539/s, clicks
+COMMIT tick 40 | x 2101.0 y 6025.8 vy -5.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 78 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2101.0 y 6025.8 vy -5.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 78/360 ticks '' killer 1736 x 2182.6 y 5817.7
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2539/s | farthest 78 at x 2182.6 y 5817.7 | hit1736=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 11 tick 78: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2101.0 y 6025.8 vy -5.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2535/s | farthest 78 at x 2182.6 y 5817.7 | hit1736=4 survived=22 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 4 -> 0
+PRUNE clicks 5 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 78 at 2535/s | farthest 78 at x 2182.6 y 5817.7 | hit1736=4 survived=74 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 18 -> 0
+PRUNE clicks 19 -> 1
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+MAP x 1942..2302 y 5731..5911 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 314 at 2557/s | farthest 78 at x 2181.5 y 5821.1 | hit1736=4 survived=310
+ENTRIES
+REMEMBERED chunk 11 playing 62 ticks without the sim
+COMMIT tick 25 | x 2127.1 y 5982.4 vy -10.00 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -25 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2127.1 y 5982.4 vy -10.00 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 53/360 ticks '' killer 1736 x 2182.6 y 5817.7
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2557/s | farthest 53 at x 2182.6 y 5817.7 | hit1736=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 12 tick 53: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2127.1 y 5982.4 vy -10.00 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2555/s | farthest 53 at x 2182.6 y 5817.7 | hit1736=4 survived=14 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 2 -> 0
+MAP x 1943..2303 y 5728..5908 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 4 tries 54 at 2557/s | farthest 53 at x 2182.6 y 5817.7 | hit1736=4 survived=50 | sim killer 1736 box x 2185.2 y 5785.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 14 -> 0
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+MAP x 1942..2302 y 5731..5911 |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 1 tries 214 at 2571/s | farthest 53 at x 2181.5 y 5821.1 | hit1736=4 survived=210
+ENTRIES
+PRUNE clicks 4 -> 2
+ROUTE chunk 9 play 58 of 175 ticks, stopped '', total tries 24986 at 2546/s, clicks 1 49
+COMMIT tick 58 | x 2049.7 y 6031.5 vy 2.54 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 117 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2049.7 y 6031.5 vy 2.54 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 5 -> 1
+REJECTED on replay: 117/360 ticks '' killer 1734 x 2172.1 y 5816.8
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       . ^^^^       |
+|                       . ^^^^       |
+|                       . ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^|
+|                                    |
+|                                    |
+DEAD END chunk 10 step 12 tries 38 at 2545/s | farthest 117 at x 2172.1 y 5816.8 | hit1734=4 survived=34 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2039.8 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 10 tick 117: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2049.7 y 6031.5 vy 2.54 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+ROUTE chunk 10 play 39 of 117 ticks, stopped '', total tries 25034 at 2544/s, clicks
+COMMIT tick 40 | x 2091.5 y 6019.3 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 77 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2091.5 y 6019.3 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 77/360 ticks '' killer 1734 x 2172.1 y 5816.8
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       . ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2542/s | farthest 77 at x 2172.1 y 5816.8 | hit1734=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2081.6 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 11 tick 77: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2091.5 y 6019.3 vy -5.06 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       . ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 12 tries 26 at 2536/s | farthest 77 at x 2172.1 y 5816.8 | hit1734=4 survived=22 | sim killer 1734 box x 2081.6 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|  ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 4 tries 78 at 2534/s | farthest 77 at x 2172.1 y 5816.8 | hit1734=4 survived=74 | sim killer 1734 box x 2081.6 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1931..2291 y 5730..5910 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                        X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^|
+|                                    |
+|                                    |
+DEAD END chunk 11 step 1 tries 310 at 2555/s | farthest 77 at x 2171.1 y 5820.2 | hit1734=4 survived=306
+ENTRIES
+REMEMBERED chunk 11 playing 71 ticks without the sim
+COMMIT tick 27 | x 2119.8 y 5972.4 vy -10.19 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -27 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2119.8 y 5972.4 vy -10.19 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 50/360 ticks '' killer 1734 x 2172.1 y 5816.8
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2554/s | farthest 50 at x 2172.1 y 5816.8 | hit1734=4 survived=14 | player box 18.0 x 18.0 mode 5 mini 1 killer 1734 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+SOFT wall chunk 12 tick 50: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2119.8 y 5972.4 vy -10.19 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 12 tries 18 at 2553/s | farthest 50 at x 2172.1 y 5816.8 | hit1734=4 survived=14 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 4 -> 0
+PRUNE clicks 3 -> 1
+MAP x 1932..2292 y 5727..5907 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                       .X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 4 tries 50 at 2552/s | farthest 50 at x 2172.1 y 5816.8 | hit1734=4 survived=46 | sim killer 1734 box x 2109.9 y 5754.5 w 41.0 h 41.0 groups 5 moving 1
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 14 -> 0
+PRUNE clicks 14 -> 0
+PRUNE clicks 15 -> 1
+MAP x 1931..2291 y 5730..5910 |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|                        X^^^^       |
+|                         ^^^^       |
+|                         ^^^^       |
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|     ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^ ^|
+|                                    |
+|                                    |
+DEAD END chunk 12 step 1 tries 202 at 2564/s | farthest 50 at x 2171.1 y 5820.2 | hit1734=4 survived=198
+ENTRIES
+PRUNE clicks 4 -> 2
+ROUTE chunk 9 play 66 of 186 ticks, stopped '', total tries 25871 at 2519/s, clicks 30
+COMMIT tick 67 | x 2059.1 y 6014.4 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 10 player 1 tps 240 p1 x 2059.1 y 6014.4 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 2
+REJECTED on replay: 119/360 ticks '' killer 1736 x 2183.6 y 5877.6
+MAP x 1944..2304 y 5792..5972 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|^^^ ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^|
+DEAD END chunk 10 step 12 tries 74 at 2520/s | farthest 119 at x 2183.6 y 5881.9 | hit1736=8 hit217=4 survived=62 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5845.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 10 tick 119: grouped or moving, walking up to look
+SEARCH chunk 10 player 1 tps 240 p1 x 2059.1 y 6014.4 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 4 -> 2
+ROUTE chunk 10 play 39 of 119 ticks, stopped '', total tries 25962 at 2519/s, clicks 12
+COMMIT tick 46 | x 2107.2 y 6032.9 vy -2.21 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 73 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 2107.2 y 6032.9 vy -2.21 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 73/360 ticks '' killer 1736 x 2183.6 y 5881.9
+MAP x 1944..2304 y 5792..5972 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+DEAD END chunk 11 step 12 tries 26 at 2519/s | farthest 73 at x 2183.6 y 5881.9 | hit1736=4 survived=22 | player box 18.0 x 18.0 mode 5 mini 1 killer 1736 | sim killer 1736 box x 2185.2 y 5845.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+SOFT wall chunk 11 tick 73: grouped or moving, walking up to look
+SEARCH chunk 11 player 1 tps 240 p1 x 2107.2 y 6032.9 vy -2.21 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 0
+MAP x 1944..2304 y 5792..5972 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+DEAD END chunk 11 step 12 tries 26 at 2514/s | farthest 73 at x 2183.6 y 5881.9 | hit1736=4 survived=22 | sim killer 1736 box x 2185.2 y 5845.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 6 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 7 -> 1
+MAP x 1944..2304 y 5792..5972 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|   ^^^^^ ^^^^^ ^^^^^ ^^^^^^^^^^^ ^^^|
+DEAD END chunk 11 step 4 tries 74 at 2514/s | farthest 73 at x 2183.6 y 5881.9 | hit1736=4 survived=70 | sim killer 1736 box x 2185.2 y 5845.5 w 39.0 h 39.0 groups 3 moving 0
+ENTRIES
+PRUNE clicks 19 -> 1
+PRUNE clicks 20 -> 0
+PRUNE clicks 20 -> 0
+PRUNE clicks 21 -> 1
+MAP x 1943..2303 y 5795..5975 |
+|##########          ..  #######     |
+|##########           .  #######     |
+|##########           .. #######     |
+|##########            . ^^^^###     |
+|                      . ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+DEAD END chunk 11 step 1 tries 294 at 2533/s | farthest 73 at x 2182.6 y 5885.3 | hit1736=4 survived=290
+ENTRIES
+REMEMBERED chunk 11 playing 56 ticks without the sim
+COMMIT tick 25 | x 2133.4 y 6006.5 vy -6.96 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -25 drifted 0
+SEARCH chunk 12 player 1 tps 240 p1 x 2133.4 y 6006.5 vy -6.96 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+REJECTED on replay: 48/360 ticks '' killer 1736 x 2183.6 y 5881.9
+MAP x 1943..2303 y 5795..5975 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+DEAD END chunk 12 step 12 tries 18 at 2533/s | farthest 48 at x 2182.6 y 5885.3 | hit1736=4 survived=14
+ENTRIES
+SOFT wall chunk 12 tick 48: grouped or moving, walking up to look
+SEARCH chunk 12 player 1 tps 240 p1 x 2133.4 y 6006.5 vy -6.96 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 2 -> 0
+PRUNE clicks 3 -> 1
+PRUNE clicks 2 -> 0
+MAP x 1943..2303 y 5795..5975 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                      ..^^^^        |
+|                       .^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+DEAD END chunk 12 step 12 tries 18 at 2529/s | farthest 48 at x 2182.6 y 5885.3 | hit1736=4 survived=14
+ENTRIES
+PRUNE clicks 5 -> 1
+PRUNE clicks 4 -> 0
+PRUNE clicks 6 -> 0
+PRUNE clicks 5 -> 1
+MAP x 1943..2303 y 5795..5975 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                       .^^^^        |
+|                       .X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+DEAD END chunk 12 step 4 tries 50 at 2529/s | farthest 48 at x 2182.6 y 5885.3 | hit1736=4 survived=46
+ENTRIES
+PRUNE clicks 13 -> 1
+PRUNE clicks 12 -> 0
+PRUNE clicks 12 -> 0
+PRUNE clicks 11 -> 1
+MAP x 1943..2303 y 5795..5975 |
+|##########              #######     |
+|##########              #######     |
+|##########              #######     |
+|##########              ^^^^###     |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        X^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+|                        ^^^^        |
+DEAD END chunk 12 step 1 tries 194 at 2540/s | farthest 48 at x 2182.6 y 5885.3 | hit1736=4 survived=190
+ENTRIES
+ROUTE chunk 9 play 65 of 185 ticks, stopped '', total tries 26711 at 2520/s, clicks 29
+GRAVITY per step real 0.192235 (15474 steps) sim 0.192247 (8258728 steps) dt 0.250000
+COST 8 ticks per try, 797 orb tries, whole level 1
+STOP off | total tries 26711 at 2520/s over 10.6s | farthest 185 at x 2181.5 y 5880.9 | hit1734=4 hit1736=1 hit217=9 survived=21
