@@ -1,0 +1,272 @@
+=== TREE LOG ===
+--- every death this run ---
+chunk 2 DIED tick 120 player 1 killer id 8 | x 311.6 y 114.7 vy 7.70 cube speed 0.9 ground 0 flip 1 mini 0 hold 0
+  before death: wave 0 ground 0 vy 7.70
+KILLER at x 315.0 y 135.0 groups 0 moving 0
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 41.5 y 105.0 vy 0.00 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+REJECTED on replay: 40/360 ticks '' killer 8 x 93.5 y 171.7
+MAP x -184..176 y 15..195 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 35@(285.0,86.0) 35@(255.0,86.0)
+|            ##########      ^       |
+|            ##########  OOOO        |
+|             ^ ^^ ^^    OOOO      ^ |
+|             ^     ^    OOOO      ^ |
+|                ^     ^ OOO####  ###|
+|                      ^    ####  ###|
+|                           ####^ ###|
+|                           #########|
+|                  ^   ..X  #########|
+|                __^      ^ ####    ^|
+|                ##   ___ ^ ####    ^|
+|                ##                  |
+|                ##                  |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 12 tries 2 at 440/s | farthest 11 at x 55.8 y 105.0 | hit39=2 | player box 30.0 x 30.0 mode 0 mini 0 killer 39 | sim killer 39 box x 71.1 y 93.2 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+PORTAL id 12 at 4575: 460 entries, x 4539.26..4560.11 y 216.26..230.39, best lived 100 ticks after entering at x 4553.84 y 230.39
+PORTAL id 12 at 4905: 5 entries, x 4873.19..4932.83 y 204.85..244.33, best lived 23 ticks after entering at x 4878.42 y 244.33
+PORTAL id 12 at 6525: 8 entries, x 6499.27..6541.13 y 149.98..171.05, best lived 23 ticks after entering at x 6499.27 y 152.99
+PORTAL id 12 at 9045: 5 entries, x 9022.44..9042.69 y 223.47..224.95, best lived 23 ticks after entering at x 9042.69 y 224.95
+PORTAL id 12 at 9612: 1 entries, x 9582.78..9582.78 y 375.04..375.04, best lived 6 ticks after entering at x 9582.78 y 375.04
+PORTAL id 12 at 9613: 3 entries, x 9582.78..9582.78 y 375.04..394.30, best lived 11 ticks after entering at x 9582.78 y 375.04
+PORTAL id 12 at 9616: 3 entries, x 9606.78..9616.38 y 369.47..392.27, best lived 23 ticks after entering at x 9606.78 y 392.27
+PORTAL id 12 at 11801: 7 entries, x 11777.23..11812.83 y 411.95..465.47, best lived 23 ticks after entering at x 11802.36 y 411.95
+PORTAL id 12 at 12259: 3 entries, x 12218.84..12248.15 y 311.03..312.96, best lived 23 ticks after entering at x 12226.17 y 312.96
+PORTAL id 12 at 12759: 5 entries, x 12733.25..12759.66 y 349.69..362.13, best lived 23 ticks after entering at x 12750.06 y 358.29
+PORTAL id 12 at 13875: 2 entries, x 13850.77..13867.58 y 416.56..420.64, best lived 23 ticks after entering at x 13850.77 y 416.56
+PORTAL id 12 at 14800: 4 entries, x 14773.07..14819.74 y 371.82..408.70, best lived 23 ticks after entering at x 14794.62 y 371.82
+PORTAL id 12 at 18465: 2 entries, x 18453.85..18475.46 y 501.13..518.75, best lived 23 ticks after entering at x 18475.46 y 501.13
+PORTAL id 12 at 19635: 8 entries, x 19621.92..19666.94 y 523.58..531.88, best lived 23 ticks after entering at x 19621.92 y 523.58
+PORTAL id 12 at 21600: 16 entries, x 21575.02..21611.02 y 580.71..594.03, best lived 23 ticks after entering at x 21584.62 y 588.05
+PORTAL id 12 at 22800: 11 entries, x 22799.19..22818.39 y 483.41..493.80, best lived 23 ticks after entering at x 22811.19 y 487.60
+PORTAL id 13 at 3747: 19 entries, x 3723.21..3771.34 y 229.45..242.96, best lived 23 ticks after entering at x 3729.49 y 235.28
+PORTAL id 13 at 4479: 8 entries, x 4456.73..4494.40 y 248.20..268.65, best lived 23 ticks after entering at x 4473.47 y 259.16
+PORTAL id 13 at 6033: 8 entries, x 6007.47..6048.28 y 165.33..229.04, best lived 23 ticks after entering at x 6008.52 y 202.30
+PORTAL id 13 at 7815: 24 entries, x 7783.06..7846.71 y 229.64..300.39, best lived 23 ticks after entering at x 7801.02 y 262.68
+PORTAL id 13 at 10032: 6 entries, x 10013.96..10070.46 y 463.55..484.36, best lived 23 ticks after entering at x 10013.96 y 470.75
+PORTAL id 13 at 12121: 4 entries, x 12102.59..12149.75 y 315.10..334.45, best lived 23 ticks after entering at x 12118.34 y 323.42
+PORTAL id 13 at 13035: 4 entries, x 13005.39..13005.39 y 418.45..453.26, best lived 80 ticks after entering at x 13005.39 y 439.32
+PORTAL id 13 at 17025: 2 entries, x 16994.80..17012.34 y 542.05..542.72, best lived 23 ticks after entering at x 17012.34 y 542.72
+PORTAL id 13 at 20565: 10 entries, x 20540.45..20590.86 y 566.21..567.25, best lived 23 ticks after entering at x 20550.05 y 566.76
+PORTAL id 13 at 21135: 11 entries, x 21104.54..21157.35 y 556.50..582.61, best lived 23 ticks after entering at x 21154.95 y 582.61
+PORTAL id 13 at 22140: 2 entries, x 22119.10..22143.11 y 555.42..558.68, best lived 23 ticks after entering at x 22119.10 y 555.42
+PORTAL id 47 at 3080: 12 entries, x 3054.57..3090.14 y 194.97..215.70, best lived 23 ticks after entering at x 3060.84 y 212.17
+PORTAL id 47 at 5475: 6 entries, x 5460.21..5516.71 y 224.55..286.22, best lived 23 ticks after entering at x 5466.49 y 239.16
+PORTAL id 47 at 10423: 12 entries, x 10382.01..10456.30 y 378.88..392.75, best lived 23 ticks after entering at x 10388.46 y 392.75
+PORTAL id 47 at 14315: 13 entries, x 14283.10..14340.68 y 377.00..429.79, best lived 23 ticks after entering at x 14300.90 y 416.49
+PORTAL id 47 at 16545: 6 entries, x 16550.84..16571.82 y 537.94..559.06, best lived 23 ticks after entering at x 16571.82 y 559.06
+PORTAL id 47 at 16845: 7 entries, x 16825.22..16883.70 y 562.68..597.36, best lived 23 ticks after entering at x 16858.36 y 585.54
+PORTAL id 47 at 19920: 15 entries, x 19888.66..19951.06 y 523.35..594.43, best lived 23 ticks after entering at x 19888.66 y 555.08
+PORTAL id 111 at 9241: 15 entries, x 9210.71..9282.73 y 350.64..386.58, best lived 23 ticks after entering at x 9215.52 y 355.86
+PORTAL id 111 at 11164: 7 entries, x 11143.13..11210.93 y 345.09..369.66, best lived 23 ticks after entering at x 11170.57 y 345.09
+PORTAL id 111 at 14517: 11 entries, x 14485.02..14547.43 y 436.72..473.10, best lived 23 ticks after entering at x 14513.82 y 442.34
+PORTAL id 111 at 14685: 3 entries, x 14653.05..14672.25 y 428.53..433.70, best lived 23 ticks after entering at x 14672.25 y 428.53
+PORTAL id 111 at 17475: 2 entries, x 17447.02..17464.56 y 562.86..563.13, best lived 23 ticks after entering at x 17464.56 y 562.86
+PORTAL id 111 at 17625: 5 entries, x 17595.16..17653.64 y 569.05..586.99, best lived 23 ticks after entering at x 17601.01 y 571.52
+PORTAL id 111 at 18015: 10 entries, x 17983.38..18040.98 y 607.56..639.38, best lived 23 ticks after entering at x 18016.98 y 612.36
+PORTAL id 111 at 20805: 6 entries, x 20773.29..20830.90 y 571.25..581.05, best lived 22 ticks after entering at x 20773.29 y 575.23
+PORTAL id 660 at 22365: 3 entries, x 22334.16..22371.26 y 517.01..554.53, best lived 23 ticks after entering at x 22371.26 y 517.01
+PORTAL id 745 at 10717: 5 entries, x 10695.98..10713.74 y 410.88..422.61, best lived 23 ticks after entering at x 10713.74 y 411.93
+PORTAL id 1331 at 3973: 4 entries, x 3949.23..3995.27 y 209.47..272.53, best lived 23 ticks after entering at x 3961.78 y 209.47
+PORTAL id 1331 at 8071: 3 entries, x 8040.17..8077.82 y 243.42..251.94, best lived 23 ticks after entering at x 8045.36 y 251.94
+PORTAL id 1331 at 12505: 3 entries, x 12457.21..12507.62 y 343.47..357.89, best lived 23 ticks after entering at x 12507.62 y 343.47
+PORTAL id 1331 at 21870: 8 entries, x 21839.06..21884.67 y 576.41..596.71, best lived 23 ticks after entering at x 21879.87 y 579.04
+FINER step 2 at tick 207
+FARTHEST chunk 1 trying 207 ticks, playing 180
+PRUNE clicks 12 -> 10
+ROUTE chunk 1 play 87 of 207 ticks, stopped '', total tries 2574 at 2591/s, clicks 8 36 40 44 68
+SPEED tick 0 x 41.54 speed 0.9 0 hold 0 0 touch [] []
+SPEED tick 8 x 51.93 speed 0.9 0 hold 1 0 touch [] []
+SPEED tick 36 x 88.28 speed 0.9 0 hold 0 0 touch [] []
+SPEED tick 40 x 93.47 speed 0.9 0 hold 1 0 touch [] []
+SPEED tick 44 x 98.67 speed 0.9 0 hold 0 0 touch [] []
+SPEED tick 68 x 129.82 speed 0.9 0 hold 1 0 touch [] []
+COMMIT tick 88 | x 155.8 y 200.6 vy 1.39 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 155.8 y 200.6 vy 1.39 cube speed 0.9 ground 0 flip 0 mini 0 hold 1
+FINER step 6 at tick 36
+FINER step 3 at tick 39
+FINER step 1 at tick 39
+MAP x -23..337 y 71..251 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 67@(435.0,138.0) 84@(465.0,165.0)
+|######   ^### ##########     ####  #|
+|######  ##### ##########  ###^###  #|
+|  ####^^####     ^^  ^    ^##^^    #|
+|  ####  #######   ^  ^ ###^   ^  ^  |
+|######  #######        #^##     ####|
+|######      ^           ^       ####|
+|######      ^           ^       ####|
+|######  OOOO          .OOOO     ####|
+|   ^    OOOO      ^    OXOO  ^^^####|
+|^  ^  ^ OOOO      ^    OOOO   ^ ####|
+|^     ^ OOO####  ####  OOOO     ####|
+|           ####  ####^^  ^       ^ ^|
+|           ####^ ####    ^       ^  |
+|           ##########   ####     OO^|
+|__^        ##########   ####     OOO|
+|##^      ^ ####    ^    ####     OOO|
+|##   ___ ^ ####    ^    ##______ OOO|
+|##                      ####        |
+DEAD END chunk 2 step 1 tries 13537 at 2891/s | farthest 47 at x 216.8 y 160.5 | hit0=3 hit8=167 survived=319 | player box 30.0 x 30.0 mode 0 mini 0 killer 0
+ENTRIES
+PROBE chunk 2 playing 119 ticks
+REPRESS at chunk start, hold 1
+DIED tick 120 player 1 killer id 8 | x 311.6 y 114.7 vy 7.70 cube speed 0.9 ground 0 flip 1 mini 0 hold 0
+  before death: wave 0 ground 0 vy 7.70
+KILLER at x 315.0 y 135.0 groups 0 moving 0
+  near 67 at x 330.0 y 93.0 rot 0.0 box 317.50 90.00 25.00 6.00 player 296.58 99.66 30.00 30.00
+    pad: sim tick 113: given to the game
+  near 35 at x 285.0 y 86.0 rot 0.0 box 272.50 84.00 25.00 4.00 player 296.58 99.66 30.00 30.00
+  near 35 at x 255.0 y 86.0 rot 0.0 box 242.50 84.00 25.00 4.00 player 296.58 99.66 30.00 30.00
+MAP x 72..432 y 25..205 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 67@(435.0,138.0) 84@(465.0,165.0)
+|^  ^    ....   ^      ####  #### ^  |
+|   ^       ..  ^      ####  #### ^  |
+|OO          .OOOO     ####  ####    |
+|OO       ^   OOOO.   ^####  ####  ^ |
+|OO       ^   OOOO.. ^^############^ |
+|O####  ####  OOOO .   ############# |
+| ####  ####     ^  .    ^^ ^^ ^^ ^ _|
+| #### ^####^^   ^  ..   ^  ^  ^  ^  |
+| ##########   ####  .   X^OO^  ^    |
+| ##########   ####  ....OOOO        |
+| ####     ^   #####     OOOO        |
+| ####     ^   #####     OOOO        |
+|               ##______             |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+  no mismatch before death, sim checked 120 ticks
+  t 108 sim y 105.00 vy 0.00 st 1 | real y 105.00 vy 0.00 st 1 hold 0
+  t 109 sim y 105.00 vy 0.00 st 1 | real y 105.00 vy 0.00 st 1 hold 0
+  t 110 sim y 105.00 vy 0.00 st 1 | real y 105.00 vy 0.00 st 1 hold 0
+  t 111 sim y 105.00 vy 0.00 st 1 | real y 105.00 vy 0.00 st 1 hold 0
+  t 112 sim y 105.00 vy 0.00 st 1 | real y 105.00 vy 0.00 st 1 hold 0
+  t 113 sim y 105.00 vy 0.00 st 1 | real y 105.00 vy 0.00 st 1 hold 0
+  t 114 sim y 105.00 vy 6.40 st 2 | real y 105.00 vy 6.40 st 2 hold 0
+  t 115 sim y 106.49 vy 6.62 st 2 | real y 106.49 vy 6.62 st 2 hold 0
+  t 116 sim y 108.03 vy 6.83 st 2 | real y 108.03 vy 6.83 st 2 hold 0
+  t 117 sim y 109.61 vy 7.05 st 2 | real y 109.61 vy 7.05 st 2 hold 0
+  t 118 sim y 111.25 vy 7.26 st 2 | real y 111.25 vy 7.26 st 2 hold 0
+  t 119 sim y 112.93 vy 7.48 st 2 | real y 112.93 vy 7.48 st 2 hold 0
+DEAD END chunk 2 step 1 tries 13537 at 2890/s | farthest 0 at x 216.8 y 160.5 |
+ENTRIES
+MAP x -8..352 y 67..247 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 67@(435.0,138.0) 84@(465.0,165.0)
+|####  #^##############     ^###  ###|
+|####  ####   ^ ^^  ^    #######  ###|
+|####^^#######   ^  ^ ###^##^^    ###|
+|####  #######        ###^   ^ #^##  |
+|####   ^  ^           ^       ####  |
+|####^     ^           ^       ####  |
+|####                          ####  |
+|^^    OOOO      ^    OOOO     ####  |
+| ^    OOOO      ^    OOOX   ^^######|
+|    ^ OOO####        OOOO   ^ ######|
+|    ^ OOO####  ####  OOO^      ^ ^^ |
+|         ####  ####^^   ^      ^  ^ |
+|         ####^ ####              ^  |
+|^        ##########   ####     OOOO |
+|^        ##########   ####     OOOO |
+|#      ^ ####     ^   #####    OOOO |
+|#   ___^               ##______OOOO |
+|#                                   |
+DEAD END chunk 1 step 2 tries 594 at 2695/s | farthest 147 at x 232.4 y 157.0 | hit8=4 survived=6 | player box 30.0 x 30.0 mode 0 mini 0 killer 8 | sim killer 8 box x 233.0 y 129.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 9..369 y 68..248 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 67@(435.0,138.0) 84@(465.0,165.0)
+|###  #^### ##^#######    ^####  ####|
+|###  ####   ^^ ^  ^    #######  ####|
+|###^ #######   ^  ^ ##^##^#^    ####|
+|###  #######        ##^#   ^ #^##  #|
+|###   ^  ^           ^       ####  #|
+|###      ^           ^       ####  #|
+|###                          ####  #|
+|^   OOOO       ^   OOOO      ####  #|
+|^   OOOO       ^   OOOO X ^^ #######|
+|   ^OOOO####       OOOO    ^ #######|
+|   ^OOOO####  #### OOO^       ^^ ^^ |
+|        ####  ###^^   ^       ^  ^  |
+|        ####^ ####             ^  ^ |
+|        ##########  #####     OOOO  |
+|        ##########  #####     OOOO  |
+|      ^ ####    ^   #####     OOOO  |
+|  ___ ^         ^    ##______ OOOO  |
+|                                    |
+DEAD END chunk 1 step 1 tries 32000 at 2566/s | farthest 161 at x 249.3 y 157.6 | hit0=94 hit39=44 hit8=2100 survived=13897
+ENTRIES
+BEST player 1 held 0 lived 161 limits 90.0 to 90.0 clicks 7 8 13 14 38 40 64 68 113 114 115 SWIFT 134 135 148 150 151 158 159
+  t 0 x 41.54 y 105.00 vy 0.00 st 1
+  t 4 x 46.74 y 105.00 vy 0.00 st 1
+  t 8 x 51.93 y 107.47 vy 10.96 st 0
+  t 12 x 57.12 y 116.85 vy 10.10 st 0
+  t 16 x 62.32 y 125.45 vy 9.24 st 0
+  t 20 x 67.51 y 133.28 vy 8.37 st 0
+  t 24 x 72.70 y 139.73 vy 7.05 st 2
+  t 28 x 77.90 y 146.55 vy 7.91 st 2
+  t 32 x 83.09 y 154.16 vy 8.78 st 2
+  t 36 x 88.28 y 162.55 vy 9.64 st 2
+  t 40 x 93.47 y 165.00 vy 0.00 st 1
+  t 44 x 98.67 y 165.00 vy 0.00 st 1
+  t 48 x 103.86 y 165.00 vy 0.00 st 1
+  t 52 x 109.05 y 165.00 vy 0.00 st 1
+  t 56 x 114.25 y 165.00 vy 0.00 st 1
+  t 60 x 119.44 y 165.00 vy 0.00 st 1
+  t 64 x 124.63 y 165.00 vy 11.18 st 0
+  t 68 x 129.82 y 174.58 vy 10.32 st 0
+  t 72 x 135.02 y 183.37 vy 9.45 st 0
+  t 76 x 140.21 y 191.40 vy 8.59 st 0
+  t 80 x 145.40 y 198.64 vy 3.86 st 2
+  t 84 x 150.60 y 200.64 vy 1.39 st 0
+  t 88 x 155.79 y 201.41 vy 0.53 st 0
+  t 92 x 160.98 y 201.39 vy -0.34 st 0
+  t 96 x 166.18 y 200.61 vy -1.20 st 0
+  t 100 x 171.37 y 199.04 vy -2.07 st 0
+  t 104 x 176.56 y 196.69 vy -2.93 st 0
+  t 108 x 181.75 y 193.57 vy -3.79 st 0
+  t 112 x 186.95 y 189.67 vy -4.66 st 0
+  t 116 x 192.14 y 185.00 vy -5.52 st 0
+  t 120 x 197.33 y 179.54 vy -6.39 st 0
+  t 124 x 202.53 y 173.31 vy -7.25 st 0
+  t 128 x 207.72 y 166.30 vy -8.11 st 0
+  t 132 x 212.91 y 158.51 vy -8.98 st 0
+  t 136 x 218.11 y 156.48 vy 4.90 st 2
+  t 140 x 223.30 y 161.38 vy 5.77 st 2
+  t 144 x 228.49 y 167.06 vy 6.63 st 2
+  t 148 x 233.68 y 173.51 vy -4.47 st 0
+  t 152 x 238.88 y 169.00 vy -5.34 st 0
+  t 156 x 244.07 y 163.72 vy -6.20 st 0
+  t 160 x 249.26 y 157.65 vy -7.06 st 0
+OBJECTS around x 249.3 y 157.6
+  id 8 type 2 pos 165.00 165.00 box 162.00 159.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 84 type 13 pos 225.00 165.00 box 207.00 147.00 36.00 36.00 rot 0.0 scale 1.05 1.05 flip 0 0 groups 0 notouch 0 off 0
+    orb 84 multi activate 0
+  id 84 type 13 pos 225.00 165.00 box 207.00 147.00 36.00 36.00 rot 0.0 scale 1.05 1.05 flip 0 0 groups 0 notouch 0 off 0
+    orb 84 multi activate 0
+  id 8 type 2 pos 225.00 195.00 box 222.00 189.00 6.00 12.00 rot 180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 236.00 135.00 box 233.00 129.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 278.90 163.70 box 276.10 160.70 5.60 6.00 rot 270.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 225.00 204.00 box 222.00 201.20 6.00 5.60 rot -180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 236.00 113.00 box 221.00 106.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 234.00 109.00 box 219.00 102.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 232.00 105.00 box 217.00 98.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 234.00 101.00 box 219.00 94.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 236.00 97.00 box 221.00 90.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 238.00 93.00 box 223.00 86.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 240.00 89.00 box 225.00 82.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 238.00 85.00 box 223.00 78.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1715 type 2 pos 180.00 92.50 box 175.50 87.10 9.00 10.80 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos 165.00 143.00 box 150.00 136.00 30.00 14.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 2 type 0 pos 165.00 120.00 box 150.00 105.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 165.00 163.00 box 162.00 160.20 6.00 5.60 rot 180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 35 type 8 pos 285.00 86.00 box 272.50 84.00 25.00 4.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 35 type 8 pos 255.00 86.00 box 242.50 84.00 25.00 4.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 46 type 15 pos 285.00 75.00 box 239.00 53.00 92.00 44.00 rot -90.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 195.00 135.00 box 189.00 132.00 12.00 6.00 rot 90.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 196.00 136.00 box 193.20 133.00 5.60 6.00 rot 270.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+GRAVITY per step real 0.159485 (27548 steps) sim 0.169357 (5165307 steps) dt 0.250000
+COST 46 ticks per try, 30996 orb tries, whole level 1
+STOP Tree: no route found. Try starting a bit earlier | total tries 49208 at 2566/s over 19.1s | farthest 0 at x 249.3 y 157.6 |
