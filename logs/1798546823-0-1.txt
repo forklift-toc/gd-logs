@@ -1,0 +1,112 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 56.5 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+PRUNE clicks 2 -> 0
+REJECTED on replay: 92/360 ticks '' killer 216 x 152.8 y 99.0
+FINER step 6 at tick 132
+FINER step 3 at tick 132
+MAP x -39..321 y 32..212 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|          OOOOOOOO     .            |
+|          OOOOOOOO     .X           |
+|          OOOOOOOO                  |
+|   ^      OOOOOOOO  ^  ^  ^         |
+|   ^      OOOOOOOO  ^  ^  ^         |
+|          OOOOOOOO                  |
+|          OOOOOOOO                  |
+|          OOOOOOOO                  |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 3 tries 8000 at 2188/s | farthest 138 at x 200.9 y 121.6 | hit216=70 survived=142 | player box 18.0 x 18.0 mode 5 mini 1 killer 216 | sim killer 216 box x 192.0 y 99.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x -40..320 y 34..214 | 1330@(105.0,105.0) 1330@(105.0,105.0)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|          OOOOOOOO                  |
+|          OOOOOOOO      X           |
+|          OOOOOOOO                  |
+|   ^      OOOOOOOO  ^  ^  ^         |
+|   ^      OOOOOOOO  ^  ^  ^         |
+|          OOOOOOOO                  |
+|          OOOOOOOO                  |
+|          OOOOOOOO                  |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 1 tries 8000 at 2508/s | farthest 138 at x 199.9 y 123.7 | hit216=118 survived=3884
+ENTRIES
+SIM says the remembered route dies at 92 of 151 ticks
+BEST player 1 held 0 lived 138 limits 90.0 to 90.0 clicks 0
+  t 0 x 56.51 y 99.00 vy 4.25 st 0
+  t 3 x 59.65 y 101.87 vy 4.25 st 0
+  t 6 x 62.79 y 104.73 vy 4.25 st 0
+  t 9 x 65.93 y 107.60 vy 4.25 st 0
+  t 12 x 69.07 y 110.47 vy 4.25 st 0
+  t 15 x 72.21 y 113.34 vy 4.25 st 0
+  t 18 x 75.35 y 116.20 vy 4.25 st 0
+  t 21 x 78.49 y 119.07 vy 4.25 st 0
+  t 24 x 81.63 y 121.94 vy 4.25 st 0
+  t 27 x 84.77 y 124.81 vy 4.25 st 0
+  t 30 x 87.91 y 127.67 vy 4.25 st 0
+  t 33 x 91.05 y 130.54 vy 4.25 st 0
+  t 36 x 94.19 y 133.41 vy 4.25 st 0
+  t 39 x 97.32 y 136.28 vy 4.25 st 0
+  t 42 x 100.46 y 139.14 vy 4.25 st 0
+  t 45 x 103.60 y 142.01 vy 4.25 st 0
+  t 48 x 106.74 y 144.88 vy 4.25 st 0
+  t 51 x 109.88 y 147.75 vy 4.25 st 0
+  t 54 x 113.02 y 150.61 vy 4.25 st 0
+  t 57 x 116.16 y 153.48 vy 4.25 st 0
+  t 60 x 119.30 y 156.35 vy 4.25 st 0
+  t 63 x 122.44 y 159.22 vy 4.25 st 0
+  t 66 x 125.58 y 162.08 vy 4.25 st 0
+  t 69 x 128.72 y 164.82 vy 3.87 st 0
+  t 72 x 131.86 y 167.18 vy 3.30 st 0
+  t 75 x 135.00 y 169.15 vy 2.73 st 0
+  t 78 x 138.14 y 170.73 vy 2.16 st 0
+  t 81 x 141.28 y 171.93 vy 1.59 st 0
+  t 84 x 144.42 y 172.75 vy 1.02 st 0
+  t 87 x 147.56 y 173.18 vy 0.45 st 0
+  t 90 x 150.70 y 173.22 vy -0.12 st 0
+  t 93 x 153.84 y 172.88 vy -0.69 st 0
+  t 96 x 156.97 y 172.16 vy -1.26 st 0
+  t 99 x 160.11 y 171.05 vy -1.83 st 0
+  t 102 x 163.25 y 169.56 vy -2.40 st 0
+  t 105 x 166.39 y 167.68 vy -2.97 st 0
+  t 108 x 169.53 y 165.42 vy -3.54 st 0
+  t 111 x 172.67 y 162.77 vy -4.11 st 0
+  t 114 x 175.81 y 159.74 vy -4.68 st 0
+  t 117 x 178.95 y 156.32 vy -5.25 st 0
+  t 120 x 182.09 y 152.52 vy -5.82 st 0
+  t 123 x 185.23 y 148.33 vy -6.39 st 0
+  t 126 x 188.37 y 143.76 vy -6.96 st 0
+  t 129 x 191.51 y 138.81 vy -7.53 st 0
+  t 132 x 194.65 y 133.47 vy -8.10 st 0
+  t 135 x 197.79 y 127.74 vy -8.67 st 0
+  t 138 x 200.93 y 121.63 vy -9.24 st 0
+OBJECTS around x 199.9 y 123.7
+  id 216 type 2 pos 165.00 105.00 box 162.00 99.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 216 type 2 pos 195.00 105.00 box 192.00 99.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 216 type 2 pos 225.00 105.00 box 222.00 99.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1330 type 32 pos 105.00 105.00 box 69.00 69.00 72.00 72.00 rot 0.0 scale 0.80 0.80 flip 0 0 groups 0 notouch 0 off 0
+    orb 1330 multi activate 1
+  id 1330 type 32 pos 105.00 105.00 box 69.00 69.00 72.00 72.00 rot 0.0 scale 0.80 0.80 flip 0 0 groups 0 notouch 0 off 0
+    orb 1330 multi activate 1
+GRAVITY per step real 0.190000 (17 steps) sim 0.190000 (269841 steps) dt 0.250000
+COST 61 ticks per try, 11786 orb tries, whole level 1
+STOP Tree: no route found. Try starting a bit earlier | total tries 16917 at 2507/s over 6.7s | farthest 0 at x 199.9 y 123.7 |
