@@ -1,0 +1,63 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 106 x 740.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 95 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 96 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 97 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 98 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 99 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 100 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 101 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 102 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 103 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 104 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 105 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 106 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 4.25 st 0 hold 1
+  t 107 sim y 99.00 vy 0.00 st 1 | real y 99.96 vy 4.25 st 0 hold 1
+  t 108 sim y 99.00 vy 0.00 st 1 | real y 100.91 vy 4.25 st 0 hold 1
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 2.1 y 104.9 vy -0.38 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+LOCKED chunk 1 replaying 180 ticks
+COMMIT tick 180 | x 190.5 y 162.1 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -180 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 190.5 y 162.1 vy 4.25 robot speed 0.7 ground 0 flip 0 mini 1 hold 1
+ROUTE chunk 2 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 30 84 88 138 142
+COMMIT tick 180 | x 378.8 y 107.5 vy -2.97 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 180 drifted 0
+COMMIT tick 60 | x 441.6 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 4 player 1 tps 240 p1 x 441.6 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+ROUTE chunk 4 play 180 of 636 ticks, stopped '', total tries 48 at 580/s, clicks
+COMMIT tick 180 | x 630.0 y 99.0 vy 0.00 robot speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 456 drifted 0
+MISMATCH tick 106 x 740.9 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  t 95 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 96 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 97 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 98 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 99 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 100 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 101 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 102 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 103 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 104 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 105 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 0.00 st 1 hold 0
+  t 106 sim y 99.00 vy 0.00 st 1 | real y 99.00 vy 4.25 st 0 hold 1
+  t 107 sim y 99.00 vy 0.00 st 1 | real y 99.96 vy 4.25 st 0 hold 1
+  t 108 sim y 99.00 vy 0.00 st 1 | real y 100.91 vy 4.25 st 0 hold 1
+  t 109 sim y 99.00 vy 0.00 st 1 | real y 101.87 vy 4.25 st 0 hold 1
+  t 110 sim y 99.00 vy 0.00 st 1 | real y 102.82 vy 4.25 st 0 hold 1
+  t 111 sim y 99.00 vy 0.00 st 1 | real y 103.78 vy 4.25 st 0 hold 1
+  t 112 sim y 99.00 vy 0.00 st 1 | real y 104.73 vy 4.25 st 0 hold 1
+  t 113 sim y 99.00 vy 0.00 st 1 | real y 105.69 vy 4.25 st 0 hold 1
+  t 114 sim y 99.00 vy 0.00 st 1 | real y 106.65 vy 4.25 st 0 hold 1
+COMMIT tick 180 | x 798.7 y 112.3 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len -180 drifted 1
+SEARCH chunk 6 player 1 tps 240 p1 x 798.7 y 112.3 vy -3.92 robot speed 0.7 ground 0 flip 0 mini 1 hold 0
+DRIFT resumed at 1536: lived 1548 vs 1548 y 112.28 vs 112.65 vy -3.92 vs -3.92 flags 20 vs 20
+GRAVITY per step real 0.191612 (842 steps) sim 0.190058 (23379 steps) dt 0.250000
+COST 2935 ticks per try, 0 orb tries, whole level 1
+STOP off | total tries 607 at 164/s over 3.7s | farthest 6708 at x 873.1 y 234.7 | survived=559
