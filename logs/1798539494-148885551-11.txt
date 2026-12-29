@@ -1,0 +1,321 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 1 x 2.1 dashing 1
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 670.00 vy -0.21 st 0 | real y 670.00 vy -0.21 st 0 hold 1
+  t 1 sim y 670.51 vy 0.00 st 0 | real y 669.90 vy -0.42 st 0 hold 1
+  t 2 sim y 671.02 vy 0.00 st 0 | real y 670.42 vy 0.00 st 0 hold 1
+  t 3 sim y 671.53 vy 0.00 st 0 | real y 670.93 vy 0.00 st 0 hold 1
+  t 4 sim y 672.04 vy 0.00 st 0 | real y 671.44 vy 0.00 st 0 hold 1
+  t 5 sim y 672.55 vy 0.00 st 0 | real y 671.95 vy 0.00 st 0 hold 1
+  t 6 sim y 673.06 vy 0.00 st 0 | real y 672.46 vy 0.00 st 0 hold 1
+  t 7 sim y 673.57 vy 0.00 st 0 | real y 672.97 vy 0.00 st 0 hold 1
+  t 8 sim y 674.08 vy 0.00 st 0 | real y 673.48 vy 0.00 st 0 hold 1
+  t 9 sim y 674.59 vy 0.00 st 0 | real y 673.99 vy 0.00 st 0 hold 1
+COMMIT tick 181 | x 190.5 y 729.0 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 253.3 y 725.1 vy -15.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 119 drifted 0
+MISMATCH tick 133 x 681.2 dashing 0
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  near 67 at x 630.0 y 777.0 rot -180.0 box 617.50 774.00 25.00 6.00 player 672.15 773.23 18.00 18.00
+    pad: sim tick 77: given to the game
+  near 67 at x 645.0 y 753.0 rot 0.0 box 632.50 750.00 25.00 6.00 player 672.15 773.23 18.00 18.00
+    pad: sim tick 88: given to the game
+  near 10 at x 690.0 y 795.0 rot -45.0 box 681.16 786.16 17.68 17.68 player 672.15 773.23 18.00 18.00
+  t 122 sim y 773.67 vy 2.16 st 2 | real y 773.67 vy 2.16 st 2 hold 0
+  t 123 sim y 774.21 vy 2.38 st 2 | real y 774.21 vy 2.38 st 2 hold 0
+  t 124 sim y 774.79 vy 2.59 st 2 | real y 774.79 vy 2.59 st 2 hold 0
+  t 125 sim y 775.42 vy 2.81 st 2 | real y 775.42 vy 2.81 st 2 hold 0
+  t 126 sim y 776.10 vy 3.02 st 2 | real y 776.10 vy 3.02 st 2 hold 0
+  t 127 sim y 776.83 vy 3.24 st 2 | real y 776.83 vy 3.24 st 2 hold 0
+  t 128 sim y 777.61 vy 3.46 st 2 | real y 777.61 vy 3.46 st 2 hold 0
+  t 129 sim y 778.44 vy 3.67 st 2 | real y 778.44 vy 3.67 st 2 hold 0
+  t 130 sim y 779.31 vy 3.89 st 2 | real y 779.31 vy 3.89 st 2 hold 0
+MISMATCH tick 129 x 892.1 dashing 1
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  orb id 1704 at x 870.0 y 832.5 multi 1 moving 0
+  near 11 at x 855.0 y 825.0 rot -90.0 box 845.62 821.88 18.75 6.25 player 883.10 825.68 18.00 18.00
+  near 10 at x 900.0 y 847.5 rot -26.0 box 893.08 837.70 13.84 19.59 player 883.10 825.68 18.00 18.00
+  t 118 sim y 829.06 vy 0.00 st 2 | real y 829.06 vy 0.00 st 2 hold 1
+  t 119 sim y 829.57 vy 0.00 st 2 | real y 829.57 vy 0.00 st 2 hold 1
+  t 120 sim y 830.08 vy 0.00 st 2 | real y 830.08 vy 0.00 st 2 hold 1
+  t 121 sim y 830.59 vy 0.00 st 2 | real y 830.59 vy 0.00 st 2 hold 1
+  t 122 sim y 831.11 vy 0.00 st 2 | real y 831.11 vy 0.00 st 2 hold 1
+  t 123 sim y 831.62 vy 0.00 st 2 | real y 831.62 vy 0.00 st 2 hold 1
+  t 124 sim y 832.13 vy 0.00 st 2 | real y 832.13 vy 0.00 st 2 hold 1
+  t 125 sim y 832.64 vy 0.00 st 2 | real y 832.64 vy 0.00 st 2 hold 1
+  t 126 sim y 833.15 vy 0.00 st 2 | real y 833.15 vy 0.00 st 2 hold 1
+  t 127 sim y 833.66 vy 0.00 st 2 | real y 833.66 vy 0.00 st 2 hold 1
+  t 128 sim y 834.17 vy 0.00 st 2 | real y 834.17 vy 0.00 st 2 hold 1
+MISMATCH tick 12 x 1891.0 dashing 1
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  near 1829 at x 1875.0 y 1005.0 rot 0.0 box 1860.00 990.00 30.00 30.00 player 1882.03 1015.26 18.00 18.00
+  t 1 sim y 1012.24 vy 6.78 st 2 | real y 1012.24 vy 6.78 st 2 hold 1
+  t 2 sim y 1013.82 vy 7.00 st 2 | real y 1013.82 vy 7.00 st 2 hold 1
+  t 3 sim y 1015.44 vy 7.21 st 2 | real y 1015.44 vy 7.21 st 2 hold 1
+  t 4 sim y 1017.11 vy 7.42 st 2 | real y 1017.11 vy 7.42 st 2 hold 1
+  t 5 sim y 1018.82 vy 7.63 st 2 | real y 1018.82 vy 7.63 st 2 hold 1
+  t 6 sim y 1020.59 vy 7.84 st 2 | real y 1020.59 vy 7.84 st 2 hold 1
+  t 7 sim y 1022.40 vy 8.06 st 2 | real y 1022.40 vy 8.06 st 2 hold 1
+  t 8 sim y 1024.26 vy 4.13 st 0 | real y 1024.26 vy 4.13 st 0 hold 1
+  t 9 sim y 1024.26 vy 0.00 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 10 sim y 1024.21 vy -0.21 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 11 sim y 1024.12 vy -0.42 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 12 sim y 1023.98 vy -0.64 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 13 sim y 1023.79 vy -0.85 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+MISMATCH tick 60 x 1991.5 dashing 0
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  near 1829 at x 1995.0 y 1035.0 rot 0.0 box 1980.00 1020.00 30.00 30.00 player 1982.49 976.91 18.00 18.00
+  t 49 sim y 995.48 vy -4.45 st 0 | real y 995.48 vy -4.45 st 0 hold 1
+  t 50 sim y 994.43 vy -4.66 st 0 | real y 994.43 vy -4.66 st 0 hold 1
+  t 51 sim y 993.33 vy -4.88 st 0 | real y 993.33 vy -4.88 st 0 hold 1
+  t 52 sim y 992.19 vy -5.09 st 0 | real y 992.19 vy -5.09 st 0 hold 1
+  t 53 sim y 991.00 vy -5.30 st 0 | real y 991.00 vy -5.30 st 0 hold 1
+  t 54 sim y 989.76 vy -5.51 st 0 | real y 989.76 vy -5.51 st 0 hold 1
+  t 55 sim y 988.47 vy -5.72 st 0 | real y 988.47 vy -5.72 st 0 hold 1
+  t 56 sim y 987.13 vy -5.94 st 0 | real y 987.13 vy -5.94 st 0 hold 1
+  t 57 sim y 985.75 vy -6.15 st 0 | real y 985.75 vy -6.15 st 0 hold 1
+  t 58 sim y 984.32 vy -6.36 st 0 | real y 984.32 vy -6.36 st 0 hold 1
+  t 59 sim y 983.48 vy 0.00 st 1 | real y 984.00 vy 0.00 st 1 hold 1
+  t 60 sim y 985.39 vy 8.50 st 0 | real y 985.91 vy 8.50 st 0 hold 1
+  t 61 sim y 987.26 vy 8.28 st 0 | real y 987.78 vy 8.28 st 0 hold 0
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 1.0 y 670.0 vy -0.21 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+ROUTE chunk 1 play 180 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 0 131
+MISMATCH tick 1 x 2.1 dashing 1
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  t 0 sim y 670.00 vy -0.21 st 0 | real y 670.00 vy -0.21 st 0 hold 1
+  t 1 sim y 670.51 vy 0.00 st 0 | real y 669.90 vy -0.42 st 0 hold 1
+  t 2 sim y 671.02 vy 0.00 st 0 | real y 670.42 vy 0.00 st 0 hold 1
+  t 3 sim y 671.53 vy 0.00 st 0 | real y 670.93 vy 0.00 st 0 hold 1
+  t 4 sim y 672.04 vy 0.00 st 0 | real y 671.44 vy 0.00 st 0 hold 1
+  t 5 sim y 672.55 vy 0.00 st 0 | real y 671.95 vy 0.00 st 0 hold 1
+  t 6 sim y 673.06 vy 0.00 st 0 | real y 672.46 vy 0.00 st 0 hold 1
+  t 7 sim y 673.57 vy 0.00 st 0 | real y 672.97 vy 0.00 st 0 hold 1
+  t 8 sim y 674.08 vy 0.00 st 0 | real y 673.48 vy 0.00 st 0 hold 1
+  t 9 sim y 674.59 vy 0.00 st 0 | real y 673.99 vy 0.00 st 0 hold 1
+COMMIT tick 181 | x 190.5 y 729.0 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 253.3 y 725.1 vy -15.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 3 player 1 tps 240 p1 x 253.3 y 725.1 vy -15.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 7 -> 5
+ORB CUT chunk 3 orb at tick 183: play 175 instead of 180
+ROUTE chunk 3 play 175 of 360 ticks, stopped '', total tries 0 at 0/s, clicks 23 111 147 165
+COMMIT tick 175 | x 436.4 y 735.7 vy 4.65 cube speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 185 drifted 0
+SPEED tick 54 x 492.90 speed 0.9 0 hold 0 0 touch [201@510 201@510 ] []
+SPEED sim step 1.2982 at tick 55
+SPEED sim step 1.2982 at tick 56
+COMMIT tick 66 | x 508.5 y 803.4 vy 10.22 cube speed 0.9 ground 0 flip 1 mini 1 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 5 player 1 tps 240 p1 x 508.5 y 803.4 vy 10.22 cube speed 0.9 ground 0 flip 1 mini 1 hold 0
+PRUNE clicks 4 -> 2
+ROUTE chunk 5 play 180 of 333 ticks, stopped '', total tries 0 at 0/s, clicks 155
+SPEED tick 0 x 508.48 speed 0.9 0 hold 0 0 touch [201@510 ] []
+SPEED tick 9 x 520.17 speed 0.9 0 hold 0 0 touch [201@510 201@510 ] []
+SPEED tick 15 x 527.96 speed 0.9 0 hold 0 0 touch [] []
+MISMATCH tick 133 x 681.2 dashing 0
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  near 67 at x 630.0 y 777.0 rot -180.0 box 617.50 774.00 25.00 6.00 player 672.15 773.23 18.00 18.00
+    pad: sim tick 77: given to the game
+  near 67 at x 645.0 y 753.0 rot 0.0 box 632.50 750.00 25.00 6.00 player 672.15 773.23 18.00 18.00
+    pad: sim tick 88: given to the game
+  near 10 at x 690.0 y 795.0 rot -45.0 box 681.16 786.16 17.68 17.68 player 672.15 773.23 18.00 18.00
+  t 122 sim y 773.67 vy 2.16 st 2 | real y 773.67 vy 2.16 st 2 hold 0
+  t 123 sim y 774.21 vy 2.38 st 2 | real y 774.21 vy 2.38 st 2 hold 0
+  t 124 sim y 774.79 vy 2.59 st 2 | real y 774.79 vy 2.59 st 2 hold 0
+  t 125 sim y 775.42 vy 2.81 st 2 | real y 775.42 vy 2.81 st 2 hold 0
+  t 126 sim y 776.10 vy 3.02 st 2 | real y 776.10 vy 3.02 st 2 hold 0
+  t 127 sim y 776.83 vy 3.24 st 2 | real y 776.83 vy 3.24 st 2 hold 0
+  t 128 sim y 777.61 vy 3.46 st 2 | real y 777.61 vy 3.46 st 2 hold 0
+  t 129 sim y 778.44 vy 3.67 st 2 | real y 778.44 vy 3.67 st 2 hold 0
+  t 130 sim y 779.31 vy 3.89 st 2 | real y 779.31 vy 3.89 st 2 hold 0
+  t 131 sim y 780.23 vy 4.10 st 2 | real y 780.23 vy 4.10 st 2 hold 0
+  t 132 sim y 781.21 vy 4.32 st 2 | real y 781.21 vy 4.32 st 2 hold 0
+  t 133 sim y 782.23 vy 2.27 st 0 | real y 782.23 vy 4.54 st 2 hold 0
+LEARNED late portal at x 681.2
+  t 134 sim y 782.69 vy 2.05 st 0 | real y 783.30 vy 4.75 st 2 hold 0
+  t 135 sim y 783.10 vy 1.84 st 0 | real y 784.41 vy 2.48 st 0 hold 0
+LEARNED portal is 1 steps later
+SEARCH chunk 5 player 1 tps 240 p1 x 508.5 y 803.4 vy 10.22 cube speed 0.9 ground 0 flip 1 mini 1 hold 0
+ROUTE chunk 5 play 180 of 333 ticks, stopped '', total tries 0 at 0/s, clicks 155
+COMMIT tick 182 | x 744.8 y 791.3 vy 3.54 ball speed 0.9 ground 0 flip 1 mini 1 hold 1
+CARRY len 151 drifted 0
+SEARCH chunk 6 player 1 tps 240 p1 x 744.8 y 791.3 vy 3.54 ball speed 0.9 ground 0 flip 1 mini 1 hold 1
+PRUNE clicks 6 -> 0
+REJECTED on replay: 153/360 ticks '' killer 39 x 917.2 y 828.5
+FINER step 2 at tick 78
+MAP x 615..975 y 725..905 | 67@(585.0,753.0) 67@(630.0,777.0) 67@(645.0,753.0) 67@(600.0,777.0) 67@(615.0,753.0) 67@(570.0,753.0) 67@(585.0,777.0) 1704@(870.0,832.5)
+|######^^^^^^^/###########////      ^|
+|######^^^^^^^####^^#######   ^      |
+|######^^^^^^^^###  #######   ^      |
+|######^^^^^^^####  #######          |
+|######^^^^^^^####  #######          |
+|######^^^^^^^^###  #######OOO       |
+|######       ####  #######OOO       |
+|###          ///# ^  OOOOOOOO       |
+|###          ///^ ^  OOOXOOOO       |
+|###        ^ ///#    OOOO####^##### |
+|###        ^ ///#  ....//########## |
+|###         .///# ..   //########## |
+|###       ///#//#//#   //########## |
+|___       ///# .///#               ^|
+|          ///#  ///#               ^|
+|####////  ///#^ ///#  #######      ^|
+|####////  ///#^ ///#  #######      ^|
+|####////  ///#  ///#  #######      ^|
+DEAD END chunk 6 step 2 tries 8000 at 461/s | farthest 78 at x 855.5 y 815.2 | hit0=112 survived=430 | player box 18.0 x 18.0 mode 3 mini 1 killer 0
+ENTRIES
+PORTAL id 12 at 855: 7337 entries, x 859.66..868.04 y 819.25..820.06, best lived 220 ticks after entering at x 859.66 y 819.88
+PORTAL id 12 at 1087: 856 entries, x 1058.06..1059.10 y 838.55..840.01, best lived 54 ticks after entering at x 1058.06 y 839.87
+PORTAL id 13 at 855: 7318 entries, x 835.59..852.34 y 765.97..778.09, best lived 243 ticks after entering at x 835.59 y 765.97
+PORTAL id 47 at 720: 11 entries, x 712.31..714.91 y 779.89..783.25, best lived 177 ticks after entering at x 712.31 y 779.89
+PORTAL id 47 at 12959: 362 entries, x 12942.84..12942.84 y 291.76..291.76, best lived 181 ticks after entering at x 12942.84 y 291.76
+FARTHEST chunk 6 trying 443 ticks, playing 180
+ROUTE chunk 6 play 180 of 443 ticks, stopped '', total tries 8936 at 478/s, clicks 66 67
+SPEED tick 49 x 808.38 speed 0.7 0 hold 1 0 touch [200@825 200@825 ] []
+SPEED sim step 1.0465 at tick 50
+SPEED sim step 1.0465 at tick 51
+SPEED tick 52 x 811.52 speed 0.7 0.7 hold 1 0 touch [200@825 200@825 ] [200@825 200@825 ]
+SPEED tick 66 x 826.17 speed 0.7 0.7 hold 0 0 touch [200@825 200@825 ] [200@825 200@825 ]
+SPEED tick 67 x 827.22 speed 0.7 0.7 hold 1 1 touch [200@825 200@825 ] [200@825 200@825 ]
+SPEED tick 81 x 841.87 speed 0.7 0.7 hold 1 1 touch [200@825 200@825 ] [200@825 ]
+SPEED tick 82 x 842.92 speed 0.7 0.7 hold 1 1 touch [] []
+MISMATCH tick 129 x 892.1 dashing 1
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  orb id 1704 at x 870.0 y 832.5 multi 1 moving 0
+  near 11 at x 855.0 y 825.0 rot -90.0 box 845.62 821.88 18.75 6.25 player 883.10 825.68 18.00 18.00
+  near 10 at x 900.0 y 847.5 rot -26.0 box 893.08 837.70 13.84 19.59 player 883.10 825.68 18.00 18.00
+  t 118 sim y 829.06 vy 0.00 st 2 | real y 829.06 vy 0.00 st 2 hold 1
+  t 119 sim y 829.57 vy 0.00 st 2 | real y 829.57 vy 0.00 st 2 hold 1
+  t 120 sim y 830.08 vy 0.00 st 2 | real y 830.08 vy 0.00 st 2 hold 1
+  t 121 sim y 830.59 vy 0.00 st 2 | real y 830.59 vy 0.00 st 2 hold 1
+  t 122 sim y 831.11 vy 0.00 st 2 | real y 831.11 vy 0.00 st 2 hold 1
+  t 123 sim y 831.62 vy 0.00 st 2 | real y 831.62 vy 0.00 st 2 hold 1
+  t 124 sim y 832.13 vy 0.00 st 2 | real y 832.13 vy 0.00 st 2 hold 1
+  t 125 sim y 832.64 vy 0.00 st 2 | real y 832.64 vy 0.00 st 2 hold 1
+  t 126 sim y 833.15 vy 0.00 st 2 | real y 833.15 vy 0.00 st 2 hold 1
+  t 127 sim y 833.66 vy 0.00 st 2 | real y 833.66 vy 0.00 st 2 hold 1
+  t 128 sim y 834.17 vy 0.00 st 2 | real y 834.17 vy 0.00 st 2 hold 1
+  t 129 sim y 834.68 vy 0.00 st 0 | real y 834.68 vy 0.00 st 2 hold 1
+LEARNED late portal at x 892.1
+  t 130 sim y 835.19 vy 0.00 st 0 | real y 835.19 vy 0.00 st 0 hold 1
+LEARNED portal is 0 steps later
+  t 131 sim y 835.70 vy 0.00 st 0 | real y 835.70 vy 0.00 st 0 hold 1
+  t 132 sim y 836.21 vy 0.00 st 0 | real y 836.21 vy 0.00 st 0 hold 1
+  t 133 sim y 836.72 vy 0.00 st 0 | real y 836.72 vy 0.00 st 0 hold 1
+  t 134 sim y 837.23 vy 0.00 st 0 | real y 837.23 vy 0.00 st 0 hold 1
+  t 135 sim y 837.74 vy 0.00 st 0 | real y 837.74 vy 0.00 st 0 hold 1
+  t 136 sim y 838.25 vy 0.00 st 0 | real y 838.25 vy 0.00 st 0 hold 1
+  t 137 sim y 838.76 vy 0.00 st 0 | real y 838.76 vy 0.00 st 0 hold 1
+SPEED tick 161 x 925.59 speed 0.7 0 hold 1 0 touch [] []
+SPEED tick 164 x 928.73 speed 0.9 0 hold 1 0 touch [201@945 201@945 ] []
+SPEED sim step 1.2983 at tick 165
+SPEED sim step 1.2983 at tick 166
+COMMIT tick 181 | x 950.8 y 853.1 vy -2.38 cube speed 0.9 ground 0 flip 0 mini 1 hold 1
+CARRY len -181 drifted 1
+SEARCH chunk 7 player 1 tps 240 p1 x 950.8 y 853.1 vy -2.38 cube speed 0.9 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 7 -> 5
+ROUTE chunk 7 play 180 of 360 ticks, stopped '', total tries 8936 at 478/s, clicks 67 107 147 175
+SPEED tick 9 x 962.49 speed 0.9 0 hold 1 0 touch [] []
+SPEED tick 81 x 1055.96 speed 0.7 0 hold 0 0 touch [200@1072 200@1072 ] []
+SPEED sim step 1.0465 at tick 82
+SPEED sim step 1.0465 at tick 83
+SPEED tick 107 x 1083.17 speed 0.7 0 hold 1 0 touch [200@1072 200@1072 ] []
+SPEED tick 112 x 1088.40 speed 0.7 0 hold 1 0 touch [200@1072 ] []
+SPEED tick 114 x 1090.50 speed 0.7 0 hold 1 0 touch [] []
+SPEED tick 147 x 1125.03 speed 0.7 0 hold 0 0 touch [] []
+COMMIT tick 181 | x 1160.6 y 891.9 vy -7.22 cube speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 1223.4 y 881.7 vy 5.50 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 119 drifted 0
+SEARCH chunk 9 player 1 tps 240 p1 x 1223.4 y 881.7 vy 5.50 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+ORB CUT chunk 9 orb at tick 181: play 173 instead of 180
+ROUTE chunk 9 play 173 of 360 ticks, stopped '', total tries 8936 at 477/s, clicks 145
+COMMIT tick 174 | x 1405.5 y 999.0 vy 0.00 cube speed 0.7 ground 1 flip 0 mini 1 hold 0
+CARRY len 186 drifted 0
+COMMIT tick 66 | x 1474.6 y 1033.5 vy -1.04 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 120 drifted 0
+SEARCH chunk 11 player 1 tps 240 p1 x 1474.6 y 1033.5 vy -1.04 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+ROUTE chunk 11 play 180 of 360 ticks, stopped '', total tries 8936 at 476/s, clicks 6 38 64 112 155
+SPEED sim step 2.0465 at tick 10
+SPEED tick 10 x 1486.03 speed 0.7 0 hold 1 0 touch [] []
+SPEED sim step 1.0465 at tick 12
+SPEED tick 38 x 1515.33 speed 0.7 0 hold 0 0 touch [] []
+SPEED tick 64 x 1542.54 speed 0.7 0 hold 1 0 touch [] []
+COMMIT tick 181 | x 1665.0 y 1041.2 vy 2.98 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 179 drifted 0
+COMMIT tick 60 | x 1727.8 y 1030.1 vy 0.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len 119 drifted 0
+SEARCH chunk 13 player 1 tps 240 p1 x 1727.8 y 1030.1 vy 0.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+PRUNE clicks 8 -> 6
+ORB CUT chunk 13 orb at tick 151: play 143 instead of 180
+ROUTE chunk 13 play 143 of 312 ticks, stopped '', total tries 8936 at 474/s, clicks 23 65 113 135
+COMMIT tick 144 | x 1878.5 y 1010.7 vy 6.57 cube speed 0.7 ground 0 flip 1 mini 1 hold 1
+CARRY len 168 drifted 0
+MISMATCH tick 12 x 1891.0 dashing 1
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  near 1829 at x 1875.0 y 1005.0 rot 0.0 box 1860.00 990.00 30.00 30.00 player 1882.03 1015.26 18.00 18.00
+  t 1 sim y 1012.24 vy 6.78 st 2 | real y 1012.24 vy 6.78 st 2 hold 1
+  t 2 sim y 1013.82 vy 7.00 st 2 | real y 1013.82 vy 7.00 st 2 hold 1
+  t 3 sim y 1015.44 vy 7.21 st 2 | real y 1015.44 vy 7.21 st 2 hold 1
+  t 4 sim y 1017.11 vy 7.42 st 2 | real y 1017.11 vy 7.42 st 2 hold 1
+  t 5 sim y 1018.82 vy 7.63 st 2 | real y 1018.82 vy 7.63 st 2 hold 1
+  t 6 sim y 1020.59 vy 7.84 st 2 | real y 1020.59 vy 7.84 st 2 hold 1
+  t 7 sim y 1022.40 vy 8.06 st 2 | real y 1022.40 vy 8.06 st 2 hold 1
+  t 8 sim y 1024.26 vy 4.13 st 0 | real y 1024.26 vy 4.13 st 0 hold 1
+  t 9 sim y 1024.26 vy 0.00 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 10 sim y 1024.21 vy -0.21 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 11 sim y 1024.12 vy -0.42 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 12 sim y 1023.98 vy -0.64 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 13 sim y 1023.79 vy -0.85 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 14 sim y 1023.55 vy -1.06 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 15 sim y 1023.26 vy -1.27 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 16 sim y 1022.93 vy -1.48 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 17 sim y 1022.55 vy -1.70 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 18 sim y 1022.12 vy -1.91 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 19 sim y 1021.64 vy -2.12 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+  t 20 sim y 1021.11 vy -2.33 st 0 | real y 1024.26 vy 0.00 st 0 hold 1
+COMMIT tick 48 | x 1928.7 y 1024.3 vy 0.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+CARRY len -48 drifted 1
+SEARCH chunk 15 player 1 tps 240 p1 x 1928.7 y 1024.3 vy 0.00 cube speed 0.7 ground 0 flip 0 mini 1 hold 1
+ORB CUT chunk 15 orb at tick 129: play 121 instead of 125
+ROUTE chunk 15 play 121 of 245 ticks, stopped '', total tries 8936 at 473/s, clicks 0 35 61
+MISMATCH tick 60 x 1991.5 dashing 0
+  slope on 0 was 0 angle 1.1 slopeVel 0.00 curYVel 0.00
+  near 1829 at x 1995.0 y 1035.0 rot 0.0 box 1980.00 1020.00 30.00 30.00 player 1982.49 976.91 18.00 18.00
+  t 49 sim y 995.48 vy -4.45 st 0 | real y 995.48 vy -4.45 st 0 hold 1
+  t 50 sim y 994.43 vy -4.66 st 0 | real y 994.43 vy -4.66 st 0 hold 1
+  t 51 sim y 993.33 vy -4.88 st 0 | real y 993.33 vy -4.88 st 0 hold 1
+  t 52 sim y 992.19 vy -5.09 st 0 | real y 992.19 vy -5.09 st 0 hold 1
+  t 53 sim y 991.00 vy -5.30 st 0 | real y 991.00 vy -5.30 st 0 hold 1
+  t 54 sim y 989.76 vy -5.51 st 0 | real y 989.76 vy -5.51 st 0 hold 1
+  t 55 sim y 988.47 vy -5.72 st 0 | real y 988.47 vy -5.72 st 0 hold 1
+  t 56 sim y 987.13 vy -5.94 st 0 | real y 987.13 vy -5.94 st 0 hold 1
+  t 57 sim y 985.75 vy -6.15 st 0 | real y 985.75 vy -6.15 st 0 hold 1
+  t 58 sim y 984.32 vy -6.36 st 0 | real y 984.32 vy -6.36 st 0 hold 1
+  t 59 sim y 983.48 vy 0.00 st 1 | real y 984.00 vy 0.00 st 1 hold 1
+  t 60 sim y 985.39 vy 8.50 st 0 | real y 985.91 vy 8.50 st 0 hold 1
+  t 61 sim y 987.26 vy 8.28 st 0 | real y 987.78 vy 8.28 st 0 hold 0
+  t 62 sim y 989.08 vy 8.07 st 0 | real y 989.59 vy 8.07 st 0 hold 0
+  t 63 sim y 990.84 vy 7.86 st 0 | real y 991.36 vy 7.86 st 0 hold 0
+  t 64 sim y 992.56 vy 7.65 st 0 | real y 993.08 vy 7.65 st 0 hold 0
+  t 65 sim y 994.24 vy 7.44 st 0 | real y 994.75 vy 7.44 st 0 hold 0
+  t 66 sim y 995.86 vy 7.22 st 0 | real y 996.38 vy 7.22 st 0 hold 0
+  t 67 sim y 997.44 vy 7.01 st 0 | real y 997.96 vy 7.01 st 0 hold 0
+  t 68 sim y 998.97 vy 6.80 st 0 | real y 999.49 vy 6.80 st 0 hold 0
+COMMIT tick 122 | x 2056.4 y 1011.3 vy -4.65 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len 123 drifted 0
+SEARCH chunk 16 player 1 tps 240 p1 x 2056.4 y 1011.3 vy -4.65 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+PRUNE clicks 3 -> 1
+REJECTED on replay: 121/360 ticks '' killer 1706 x 2183.0 y 946.5
+PRUNE clicks 6 -> 2
+ROUTE chunk 16 play 180 of 360 ticks, stopped 'moving object', total tries 9001 at 474/s, clicks 8 81
+LEARNED late size portal at x 2068.9
+RESET during playback without a logged death: tick 30 dead 0 | x 2087.8 y 1001.2 vy 0.00 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+TRIMMED 1 extra checkpoints after chunk 16
+SOFT wall chunk 16 tick 896: grouped or moving, walking up to look
+SEARCH chunk 16 player 1 tps 240 p1 x 2056.4 y 1011.3 vy -4.65 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
