@@ -1,0 +1,171 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 816 p1 x 2.8 y 99.3 vy -6.46 wave speed 1.1 ground 0 flip 0 mini 1 hold 0
+REJECTED on replay: 351/1080 ticks '' killer 0 x 169.5 y 278.8
+FARTHEST chunk 1 trying 1185 ticks, playing 540
+PRUNE clicks 336 -> 208
+ROUTE chunk 1 play 270 of 1184 ticks, stopped '', total tries 1024 at 851/s, clicks 10 202
+STEP dt 0.07353 (was 0.02000) tick 0
+COMMIT tick 272 | x 132.0 y 211.8 vy -6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 0
+CARRY len 912 drifted 0
+COMMIT tick 544 | x 390.3 y 228.9 vy 6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 1
+CARRY len 368 drifted 0
+SEARCH chunk 3 player 1 tps 816 p1 x 390.3 y 228.9 vy 6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 1
+FINER step 3 at tick 369
+FINER step 1 at tick 369
+MAP x 325..685 y 168..348 | 84@(585.0,225.0) 84@(585.0,195.0) 84@(585.0,255.0) 84@(675.0,135.0) 84@(675.0,195.0) 84@(675.0,165.0) 84@(645.0,135.0) 84@(615.0,225.0)
+|################     ###############|
+|################     ###############|
+|################     ###############|
+|################     ###############|
+|####################################|
+|####################################|
+|####################################|
+|////####################///////#####|
+|////##///////^  ^  ^  ^.X//////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////           ////////////|
+|////^        ^^^^^^^^^^^OOOOOOOOOO//|
+|////         ^^^^^^^^^^^OOOOOOOOOO//|
+|////##///////^^^^^^^^^^^OOOOOOOOOO//|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+DEAD END chunk 3 step 1 tries 5515 at 978/s | farthest 369 at x 565.5 y 258.4 | hit0=122 hit216=416 hit98=259 survived=1894 | player box 30.0 x 30.0 mode 0 mini 0 killer 216 | sim killer 216 box x 552.0 y 249.0 w 6.0 h 12.0 groups 0 moving 0
+SEARCH chunk 2 player 1 tps 816 p1 x 132.0 y 211.8 vy -6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 0
+REJECTED on replay: 31/1080 ticks '' killer 0 x 146.7 y 182.4
+FARTHEST chunk 2 trying 913 ticks, playing 540
+PRUNE clicks 151 -> 149
+ROUTE chunk 2 play 270 of 912 ticks, stopped '', total tries 7952 at 1085/s, clicks 6 36 60 66 72 90 102 126 132 138 144 150 153 157 160 163 166 169 172 178 184 190 196 202 208 214 220 223 226 229 232 235 241 247 253 259 265
+COMMIT tick 274 | x 262.1 y 238.4 vy -6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 0
+CARRY len 638 drifted 0
+COMMIT tick 279 | x 394.5 y 218.5 vy 6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 1
+CARRY len 359 drifted 0
+SEARCH chunk 4 player 1 tps 816 p1 x 394.5 y 218.5 vy 6.46 wave speed 1.1 ground 1 flip 0 mini 1 hold 1
+FINER step 3 at tick 360
+FINER step 1 at tick 360
+MAP x 325..685 y 113..293 | 84@(585.0,225.0) 84@(585.0,195.0) 84@(585.0,255.0) 84@(675.0,135.0) 84@(675.0,195.0) 84@(675.0,165.0) 84@(645.0,135.0) 84@(615.0,225.0)
+|####################################|
+|###############################  ###|
+|////####################///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////           ///OOOOOOO//|
+|////         ^^^^^^^^^^^OOOOOOOOOO//|
+|////         ^^^^^^^^^^^OOOOOOOOOO//|
+|////##///////^^^^^^^^^^^XOOOOOOOOO//|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOO//|
+|################     #########//////|
+|################     #########//////|
+|################     #########//////|
+DEAD END chunk 4 step 1 tries 5623 at 1051/s | farthest 360 at x 565.5 y 203.3 | hit0=68 hit216=359 hit98=400 survived=1910 | player box 30.0 x 30.0 mode 0 mini 0 killer 98 | sim killer 98 box x 536.0 y 212.0 w 26.0 h 26.0 groups 0 moving 0
+MAP x 25..385 y 147..327 |
+|            ////###     ############|
+|            ////###     ############|
+|            ////####################|
+|            ////####################|
+|            ////####################|
+|            ////###########///////##|
+|                ^  ^  ^  ^ ///////##|
+|                ^  ^  ^  ^ ///////##|
+|                  ^  ^  X  ///////##|
+|                ^ ^^ ^^.^^ ///////^ |
+|                ^  ^  ^  ^ ///////  |
+|            ////##############////##|
+|            ////####################|
+|            ////####################|
+|         ///////####################|
+|         ////######     ############|
+|         ////######     ############|
+|         ////######     ############|
+DEAD END chunk 2 step 6 tries 883 at 1068/s | farthest 280 at x 264.9 y 236.5 | hit0=131 hit216=53 hit218=222 hit98=3 survived=419 | player box 6.0 x 6.0 mode 4 mini 1 killer 218 | sim killer 218 box x 268.0 y 227.2 w 4.0 h 7.6 groups 0 moving 0
+FINER step 1 at tick 913
+MAP x 325..685 y 159..339 | 84@(585.0,225.0) 84@(585.0,195.0) 84@(585.0,255.0) 84@(675.0,135.0) 84@(675.0,195.0) 84@(675.0,165.0) 84@(645.0,135.0) 84@(615.0,225.0)
+|################     ###############|
+|################     ###############|
+|################     ###############|
+|####################################|
+|####################################|
+|####################################|
+|////####################///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////^  ^  ^  ^ X//////#####|
+|////##///////          .////////////|
+|////^        ^^^^^^^^^^^OOOOOOOOOO//|
+|////         ^^^^^^^^^^^OOOOOOOOOO//|
+|////##///////^^^^^^^^^^^OOOOOOOOOO//|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+DEAD END chunk 2 step 1 tries 4711 at 832/s | farthest 913 at x 565.5 y 248.9 | hit0=80 hit216=232 hit218=33 hit365=3 hit98=105 survived=2041 | player box 30.0 x 30.0 mode 0 mini 0 killer 216 | sim killer 216 box x 552.0 y 249.0 w 6.0 h 12.0 groups 0 moving 0
+FINER step 3 at tick 1185
+FINER step 1 at tick 1185
+MAP x 325..685 y 123..303 | 84@(585.0,225.0) 84@(585.0,195.0) 84@(585.0,255.0) 84@(675.0,135.0) 84@(675.0,195.0) 84@(675.0,165.0) 84@(645.0,135.0) 84@(615.0,225.0)
+|####################################|
+|####################################|
+|###############################  ###|
+|////####################///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////           ///OOOOOOO//|
+|////         ^^^^^^^^^^^OOOOOOOOOO//|
+|////         ^^^^^^^^^^^XOOOOOOOOO//|
+|////##///////^^^^^^^^^^^OOOOOOOOOO//|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOO//|
+|################     #########//////|
+|################     #########//////|
+DEAD END chunk 1 step 1 tries 8000 at 589/s | farthest 1185 at x 565.5 y 212.8 | hit0=253 hit216=463 hit218=32 hit365=5 hit9=22 hit98=206 survived=3226 | player box 30.0 x 30.0 mode 0 mini 0 killer 98 | sim killer 98 box x 536.0 y 212.0 w 26.0 h 26.0 groups 0 moving 0
+REMEMBERED chunk 1 playing 311 ticks without the sim
+COMMIT tick 181 | x 88.8 y 271.2 vy 6.46 wave speed 1.1 ground 0 flip 0 mini 1 hold 1
+CARRY len -181 drifted 0
+SEARCH chunk 2 player 1 tps 816 p1 x 88.8 y 271.2 vy 6.46 wave speed 1.1 ground 0 flip 0 mini 1 hold 1
+REJECTED on replay: 170/1080 ticks '' killer 0 x 169.5 y 278.8
+FARTHEST chunk 2 trying 1004 ticks, playing 540
+PRUNE clicks 276 -> 158
+ROUTE chunk 2 play 270 of 1003 ticks, stopped '', total tries 28437 at 599/s, clicks 12 42 66 96 126 150 168 180 186 216 222 228 234 240 244 247 250 253 256 259 262 268
+COMMIT tick 274 | x 218.9 y 240.8 vy 6.46 wave speed 1.1 ground 0 flip 0 mini 1 hold 1
+CARRY len 729 drifted 0
+COMMIT tick 378 | x 398.3 y 218.0 vy 6.46 wave speed 1.1 ground 0 flip 0 mini 1 hold 1
+CARRY len 351 drifted 0
+SEARCH chunk 4 player 1 tps 816 p1 x 398.3 y 218.0 vy 6.46 wave speed 1.1 ground 0 flip 0 mini 1 hold 1
+FINER step 3 at tick 352
+FINER step 1 at tick 352
+MAP x 325..685 y 98..278 | 84@(585.0,225.0) 84@(585.0,195.0) 84@(585.0,255.0) 84@(675.0,135.0) 84@(675.0,195.0) 84@(675.0,165.0) 84@(645.0,135.0) 84@(615.0,225.0)
+|////####################///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////^  ^  ^  ^ ///////#####|
+|////##///////           ////////////|
+|////^        ^^^^^^^^^^^OOOOOOOOOO//|
+|////         ^^^^^^^^^^^OOOOOOOOOO//|
+|////##///////^^^^^^^^^^^OOOOOOOOOO//|
+|######///////^  ^  ^  ^ OOOOOOOOOOOO|
+|######///////^  ^  ^  ^.XOOOOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOOOO|
+|########################///OOOOOOO//|
+|################     ######OOOOOOO//|
+|################     #########//////|
+|################     #########//////|
+|################     ###############|
+|################     ###############|
+DEAD END chunk 4 step 1 tries 5509 at 642/s | farthest 352 at x 565.5 y 187.6 | hit0=75 hit216=476 hit98=221 survived=1900 | player box 30.0 x 30.0 mode 0 mini 0 killer 216 | sim killer 216 box x 552.0 y 189.0 w 6.0 h 12.0 groups 0 moving 0
+GRAVITY per step real 0.002000 (601108 steps) sim 0.002790 (435613 steps) dt 0.073529
+COST 203 ticks per try, 15188 orb tries, whole level 1
+STOP off | total tries 35770 at 638/s over 56.0s | farthest 1185 at x 565.0 y 213.2 | hit0=38 hit216=57 hit218=25 hit365=7 hit98=59 survived=1467
