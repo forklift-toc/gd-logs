@@ -1,0 +1,16 @@
+=== NOCLIP HITS ===
+P1 x 498.77 y 105.00 vy 0.000 dart 0 mini 0 dashing 0 box 483.8 90.0 30.0 30.0 | id 8 at 494.9 117.9 box 491.9 111.9 6.0 12.0 groups 0
+P1 x 567.10 y 131.95 vy 8.588 dart 0 mini 0 dashing 0 box 552.1 116.9 30.0 30.0 | id 8 at 585.0 113.2 box 582.0 107.2 6.0 12.0 groups 0
+P1 x 576.44 y 144.57 vy 7.052 dart 0 mini 0 dashing 0 box 561.4 129.6 30.0 30.0 | id 39 at 594.0 128.6 box 591.2 125.6 5.6 6.0 groups 0
+P1 x 579.07 y 147.67 vy 6.620 dart 0 mini 0 dashing 0 box 564.1 132.7 30.0 30.0 | id 39 at 597.0 131.6 box 594.0 128.8 6.0 5.6 groups 0
+P1 x 619.37 y 170.61 vy -0.004 dart 0 mini 0 dashing 0 box 604.4 155.6 30.0 30.0 | id 1719 at 638.6 157.3 box 634.1 153.7 9.0 7.2 groups 0
+P1 x 651.48 y 155.76 vy -5.284 dart 0 mini 0 dashing 0 box 636.5 140.8 30.0 30.0 | id 8 at 645.0 135.0 box 642.0 129.0 6.0 12.0 groups 0
+P1 x 663.16 y 143.07 vy -7.204 dart 0 mini 0 dashing 0 box 648.2 128.1 30.0 30.0 | id 39 at 666.0 127.0 box 663.2 124.0 5.6 6.0 groups 0
+P1 x 725.94 y 151.44 vy 14.992 dart 0 mini 0 dashing 0 box 710.9 136.4 30.0 30.0 | id 1715 at 720.1 171.2 box 715.6 165.8 9.0 10.8 groups 0
+P1 x 754.85 y 214.53 vy 10.240 dart 0 mini 0 dashing 0 box 739.8 199.5 30.0 30.0 | id 39 at 765.0 232.0 box 762.0 229.2 6.0 5.6 groups 0
+P1 x 779.96 y 250.01 vy 6.112 dart 0 mini 0 dashing 0 box 765.0 235.0 30.0 30.0 | id 8 at 767.0 257.0 box 764.0 251.0 6.0 12.0 groups 0
+P1 x 812.96 y 297.11 vy 15.856 dart 0 mini 0 dashing 0 box 798.0 282.1 30.0 30.0 | id 8 at 821.0 315.0 box 815.0 312.0 12.0 6.0 groups 0
+P1 x 817.34 y 308.86 vy 15.136 dart 0 mini 0 dashing 0 box 802.3 293.9 30.0 30.0 | id 1715 at 837.5 315.0 box 832.1 310.5 10.8 9.0 groups 0
+P1 x 824.05 y 326.00 vy 15.904 dart 0 mini 0 dashing 0 box 809.1 311.0 30.0 30.0 | id 1715 at 837.5 345.0 box 832.1 340.5 10.8 9.0 groups 0
+P1 x 835.73 y 356.48 vy 15.856 dart 0 mini 0 dashing 0 box 820.7 341.5 30.0 30.0 | id 1715 at 855.0 362.5 box 850.5 357.1 9.0 10.8 groups 0
+P1 x 845.95 y 383.04 vy 14.176 dart 0 mini 0 dashing 0 box 831.0 368.0 30.0 30.0 | id 8 at 855.0 379.0 box 852.0 373.0 6.0 12.0 groups 0
