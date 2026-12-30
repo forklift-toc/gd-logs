@@ -1,0 +1,178 @@
+=== TREE LOG ===
+--- every death this run ---
+chunk 1 DIED tick 10 player 1 killer id 8 | x 807.3 y 242.2 vy -9.41 cube speed 0.7 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy -9.41
+KILLER at x 825.0 y 255.0 groups 0 moving 0
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 420 p1 x 801.3 y 255.0 vy 0.00 cube speed 0.7 ground 1 flip 1 mini 0 hold 0
+STUDY chunk 1 playing 121 watched ticks
+STEP dt 0.14286 (was 0.00000) tick 0
+TRACE t 0 x 801.3289 mode cube mini 0 | sim y 255.0000 vy -10.6200 st 2 | real y 255.0000 vy -10.6200 st 2 hold 1
+TRACE t 1 x 801.9269 mode cube mini 0 | sim y 253.6501 vy -10.4990 st 2 | real y 253.6501 vy -10.4990 st 2 hold 1
+TRACE t 2 x 802.5249 mode cube mini 0 | sim y 252.3158 vy -10.3780 st 2 | real y 252.3158 vy -10.3780 st 2 hold 1
+TRACE t 3 x 803.1229 mode cube mini 0 | sim y 250.9971 vy -10.2570 st 2 | real y 250.9971 vy -10.2570 st 2 hold 1
+TRACE t 4 x 803.7209 mode cube mini 0 | sim y 249.6938 vy -10.1360 st 2 | real y 249.6938 vy -10.1360 st 2 hold 1
+TRACE t 5 x 804.3190 mode cube mini 0 | sim y 248.4062 vy -10.0150 st 2 | real y 248.4062 vy -10.0150 st 2 hold 1
+TRACE t 6 x 804.9170 mode cube mini 0 | sim y 247.1341 vy -9.8940 st 2 | real y 247.1341 vy -9.8940 st 2 hold 1
+TRACE t 7 x 805.5150 mode cube mini 0 | sim y 245.8776 vy -9.7730 st 2 | real y 245.8776 vy -9.7730 st 2 hold 1
+TRACE t 8 x 806.1130 mode cube mini 0 | sim y 244.6366 vy -9.6520 st 2 | real y 244.6366 vy -9.6520 st 2 hold 1
+TRACE t 9 x 806.7111 mode cube mini 0 | sim y 243.4112 vy -9.5310 st 2 | real y 243.4112 vy -9.5310 st 2 hold 1
+DIED tick 10 player 1 killer id 8 | x 807.3 y 242.2 vy -9.41 cube speed 0.7 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy -9.41
+KILLER at x 825.0 y 255.0 groups 0 moving 0
+MAP x 567..927 y 152..332 | 84@(765.0,255.0) 1333@(735.0,315.0) 1333@(795.0,315.0) 1751@(885.0,225.0)
+|   ####     ##OOOO# OOOO####  ######|
+|   ####     ##OOOO  OOOO####^^^^^^^ |
+|   ####     ##OO^O ^OO^O####^^^^^^^ |
+|   ####     ##OO^O#^OO^O####^^^^^^^ |
+|   ####     ################^^^^^^^ |
+| ^ ####     ################^^^^^^^ |
+|#^#####     ################^^^^^^^ |
+|#######          OOOO  . ^  ^^^^^^^ |
+|#######          OOOO  .X^          |
+|#######          OOOO        OOOO   |
+| ^                           OOOO   |
+| ^                           OOOO   |
+|                             OOOO   |
+|                ^  ^  ^             |
+|             ^  ^  ^  ^             |
+|            ################        |
+|            ################^^^^^^^ |
+|            ################^^^^^^^ |
+  no mismatch before death, sim checked 10 ticks
+  t 0 sim y 255.00 vy -10.62 st 2 | real y 255.00 vy -10.62 st 2 hold 1
+  t 1 sim y 253.65 vy -10.50 st 2 | real y 253.65 vy -10.50 st 2 hold 1
+  t 2 sim y 252.32 vy -10.38 st 2 | real y 252.32 vy -10.38 st 2 hold 1
+  t 3 sim y 251.00 vy -10.26 st 2 | real y 251.00 vy -10.26 st 2 hold 1
+  t 4 sim y 249.69 vy -10.14 st 2 | real y 249.69 vy -10.14 st 2 hold 1
+  t 5 sim y 248.41 vy -10.02 st 2 | real y 248.41 vy -10.02 st 2 hold 1
+  t 6 sim y 247.13 vy -9.89 st 2 | real y 247.13 vy -9.89 st 2 hold 1
+  t 7 sim y 245.88 vy -9.77 st 2 | real y 245.88 vy -9.77 st 2 hold 1
+  t 8 sim y 244.64 vy -9.65 st 2 | real y 244.64 vy -9.65 st 2 hold 1
+  t 9 sim y 243.41 vy -9.53 st 2 | real y 243.41 vy -9.53 st 2 hold 1
+MAP x 567..927 y 165..345 | 84@(765.0,255.0) 1333@(735.0,315.0) 1333@(795.0,315.0) 1751@(885.0,225.0)
+|   ####     #######  #######  ######|
+|   ####     ###OOOO  OOO####  ######|
+|   ####     ###OOOO  OOO####        |
+|   ####     ###O^OO^ O^O####^^^^^^^ |
+|   ####     ###O^OO^#O^O####^^^^^^^ |
+|   ####     ################^^^^^^^ |
+| ^ ####     ################^^^^^^^ |
+|#^#####     ################^^^^^^^ |
+|#######           OOOO .X^  ^^^^^^^ |
+|#######           OOOO   ^          |
+|#######           OOOO        OOOO  |
+| ^                            OOOO  |
+| ^                            OOOO  |
+|                              OOOO  |
+|                ^  ^  ^             |
+|             ^  ^  ^  ^             |
+|            ################        |
+|            ################        |
+DEAD END chunk 1 step 24 tries 2 at 2254/s | farthest 9 at x 806.7 y 255.0 | hit8=2 | player box 30.0 x 30.0 mode 0 mini 0 killer 8 | sim killer 8 box x 822.0 y 249.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 567..927 y 165..345 | 84@(765.0,255.0) 1333@(735.0,315.0) 1333@(795.0,315.0) 1751@(885.0,225.0)
+|   ####     #######  #######  ######|
+|   ####     ###OOOO  OOO####  ######|
+|   ####     ###OOOO  OOO####        |
+|   ####     ###O^OO^ O^O####^^^^^^^ |
+|   ####     ###O^OO^#O^O####^^^^^^^ |
+|   ####     ################^^^^^^^ |
+| ^ ####     ################^^^^^^^ |
+|#^#####     ################^^^^^^^ |
+|#######           OOOO .X^  ^^^^^^^ |
+|#######           OOOO   ^          |
+|#######           OOOO        OOOO  |
+| ^                            OOOO  |
+| ^                            OOOO  |
+|                              OOOO  |
+|                ^  ^  ^             |
+|             ^  ^  ^  ^             |
+|            ################        |
+|            ################        |
+DEAD END chunk 1 step 8 tries 6 at 1805/s | farthest 9 at x 806.7 y 255.0 | hit8=4 survived=2 | player box 30.0 x 30.0 mode 0 mini 0 killer 8 | sim killer 8 box x 822.0 y 249.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 567..927 y 165..345 | 84@(765.0,255.0) 1333@(735.0,315.0) 1333@(795.0,315.0) 1751@(885.0,225.0)
+|   ####     #######  #######  ######|
+|   ####     ###OOOO  OOO####  ######|
+|   ####     ###OOOO  OOO####        |
+|   ####     ###O^OO^ O^O####^^^^^^^ |
+|   ####     ###O^OO^#O^O####^^^^^^^ |
+|   ####     ################^^^^^^^ |
+| ^ ####     ################^^^^^^^ |
+|#^#####     ################^^^^^^^ |
+|#######           OOOO .X^  ^^^^^^^ |
+|#######           OOOO   ^          |
+|#######           OOOO        OOOO  |
+| ^                            OOOO  |
+| ^                            OOOO  |
+|                              OOOO  |
+|                ^  ^  ^             |
+|             ^  ^  ^  ^             |
+|            ################        |
+|            ################        |
+DEAD END chunk 1 step 2 tries 36 at 4392/s | farthest 9 at x 806.7 y 255.0 | hit8=13 survived=23 | player box 30.0 x 30.0 mode 0 mini 0 killer 8 | sim killer 8 box x 822.0 y 249.0 w 6.0 h 12.0 groups 0 moving 0
+ENTRIES
+MAP x 566..926 y 165..345 | 84@(765.0,255.0) 1333@(735.0,315.0) 1333@(795.0,315.0) 1751@(885.0,225.0)
+|   ####     #######  #######  ######|
+|   ####     ###OOOO  OOO####  ######|
+|   ####     ###OOOO  OOO####        |
+|   ####     ###O^OO^ O^O####^^^^^^^ |
+|   ####     ###O^OO^#O^O####^^^^^^^ |
+|   ####     ################^^^^^^^ |
+| ^ ####     ################^^^^^^^ |
+|#^#####     ################^^^^^^^ |
+|#######           OOOO  X^  ^^^^^^^ |
+|#######           OOOO   ^          |
+|#######           OOOO        OOOO  |
+| ^                            OOOO  |
+| ^                            OOOO  |
+|                              OOOO  |
+|                ^  ^  ^             |
+|             ^  ^  ^  ^             |
+|            ################        |
+|            ################        |
+DEAD END chunk 1 step 1 tries 160 at 9885/s | farthest 9 at x 806.1 y 255.0 | hit8=28 survived=118
+ENTRIES
+BEST player 1 held 0 lived 9 limits 90.0 to 90.0 clicks
+  t 0 x 801.33 y 255.00 vy 0.00 st 3
+  t 1 x 801.93 y 255.00 vy 0.00 st 3
+  t 2 x 802.52 y 255.00 vy 0.00 st 3
+  t 3 x 803.12 y 255.00 vy 0.00 st 3
+  t 4 x 803.72 y 255.00 vy 0.00 st 3
+  t 5 x 804.32 y 255.00 vy 0.00 st 3
+  t 6 x 804.92 y 255.00 vy 0.00 st 3
+  t 7 x 805.52 y 255.00 vy 0.00 st 3
+  t 8 x 806.11 y 255.00 vy 0.00 st 3
+  t 9 x 806.71 y 255.00 vy 0.00 st 3
+OBJECTS around x 806.1 y 255.0
+  id 84 type 13 pos 765.00 255.00 box 747.00 237.00 36.00 36.00 rot 0.0 scale 0.48 0.48 flip 0 0 groups 1 notouch 0 off 0
+    orb 84 multi activate 0
+  id 8 type 2 pos 795.00 195.00 box 792.00 189.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 735.00 195.00 box 732.00 189.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 765.00 195.00 box 762.00 189.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1 type 0 pos 705.00 285.00 box 690.00 270.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1 type 0 pos 735.00 285.00 box 720.00 270.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1 type 0 pos 765.00 285.00 box 750.00 270.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1 type 0 pos 795.00 285.00 box 780.00 270.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1 type 0 pos 705.00 315.00 box 690.00 300.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 103 type 2 pos 735.00 189.00 box 733.00 185.20 4.00 7.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 103 type 2 pos 765.00 189.00 box 763.00 185.20 4.00 7.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 103 type 2 pos 795.00 189.00 box 793.00 185.20 4.00 7.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1333 type 35 pos 735.00 315.00 box 717.00 297.00 36.00 36.00 rot 0.0 scale 0.48 0.48 flip 0 0 groups 1 notouch 0 off 0
+    orb 1333 multi activate 0
+  id 1333 type 35 pos 795.00 315.00 box 777.00 297.00 36.00 36.00 rot 0.0 scale 0.48 0.48 flip 0 0 groups 1 notouch 0 off 0
+    orb 1333 multi activate 0
+  id 1715 type 2 pos 765.00 302.50 box 760.50 297.10 9.00 10.80 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1715 type 2 pos 735.00 302.50 box 730.50 297.10 9.00 10.80 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1715 type 2 pos 795.00 302.50 box 790.50 297.10 9.00 10.80 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 825.00 255.00 box 822.00 249.00 6.00 12.00 rot 0.0 scale 1.00 -1.00 flip 0 1 groups 0 notouch 0 off 0
+  id 1 type 0 pos 825.00 285.00 box 810.00 270.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1 type 0 pos 825.00 315.00 box 810.00 300.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 103 type 2 pos 825.00 261.00 box 823.00 257.20 4.00 7.60 rot 0.0 scale 1.00 -1.00 flip 0 1 groups 0 notouch 0 off 0
+GRAVITY per step, dt 0.142857
+  cube mini 0 flip 0: real 0.121000 (1133 steps) sim 0.121071 (1280 steps)
+  cube mini 0 flip 1: real 0.121000 (651 steps) sim 0.121000 (1041 steps)
+COST 1 ticks per try, 14 orb tries, whole level 1
+STOP Tree: no route found. Try starting a bit earlier | total tries 204 at 9380/s over 0.0s | farthest 0 at x 806.1 y 255.0 |
