@@ -1,0 +1,146 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 1067 p1 x 3.8 y 117.1 vy 0.41 cube speed 0.9 ground 1 flip 1 mini 0 hold 0
+REMEMBERED chunk 1 checking an old route
+PRUNE clicks 15 -> 1
+REJECTED on replay: 90/1440 ticks '' killer 39 x 30.0 y 125.3
+MAP x -182..178 y 36..216 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 35@(285.0,86.0) 35@(255.0,86.0)
+|           ###########  #######     |
+|           ###########   ^  ^       |
+|           ###########      ^       |
+|           ########### OOOO         |
+|             ^^ ^^ ^   OOOO       ^ |
+|             ^     ^   OOOO       ^ |
+|                ^     ^OOOO####  ###|
+|                      ^    ####  ###|
+|                        X  ####  ###|
+|                       .   ####^####|
+|                 ^    ..   #########|
+|                _^_   .  ^ ####  ###|
+|                ##   ___ ^ ####    ^|
+|                ##                  |
+|                ##                  |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 48 tries 87 at 1602/s | farthest 187 at x 58.4 y 125.6 | hit39=31 survived=4 | player box 30.0 x 30.0 mode 0 mini 0 killer 39 | sim killer 39 box x 42.4 y 140.6 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+MAP x -177..183 y 36..216 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 35@(285.0,86.0) 35@(255.0,86.0)
+|           ##########  #######      |
+|           ##########^  ^  ^        |
+|           ##########      ^        |
+|           ##########  OOOO         |
+|            ^ ^^ ^^    OOOO      ^  |
+|            ^     ^    OOOO      ^  |
+|               ^^    ^ OOO####  ####|
+|                     ^    ####  ####|
+|                        X ####  ####|
+|                       .  ####^#####|
+|                 ^        ##########|
+|               __^      ^ ####  ####|
+|                ##  ___ ^ ####     ^|
+|                ##                  |
+|                ##                  |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 16 tries 720 at 2835/s | farthest 203 at x 63.0 y 125.6 | hit39=160 survived=300 | player box 30.0 x 30.0 mode 0 mini 0 killer 39 | sim killer 39 box x 42.4 y 140.6 w 6.0 h 5.6 groups 0 moving 0
+ENTRIES
+FINER step 2 at tick 187
+FINER step 1 at tick 187
+MAP x -177..183 y 35..215 | 67@(75.0,153.0) 84@(75.0,165.0) 84@(225.0,165.0) 84@(225.0,165.0) 67@(330.0,93.0) 84@(330.0,105.0) 35@(285.0,86.0) 35@(255.0,86.0)
+|           ##########  #######      |
+|           ##########^  ^  ^        |
+|           ##########      ^        |
+|           ##########  OOOO         |
+|            ^ ^^ ^^    OOOO      ^  |
+|            ^     ^    OOOO      ^  |
+|               ^^    ^ OOO####  ####|
+|                     ^    ####  ####|
+|                        X ####^ ####|
+|                          ##########|
+|                 ^        ##########|
+|               __^      ^ ####  ####|
+|                ##  ___ ^ ####     ^|
+|                ##                  |
+|                ##                  |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 1 step 1 tries 20587 at 6038/s | farthest 203 at x 62.8 y 125.2 | hit39=652 survived=18549
+ENTRIES
+SIM says the remembered route dies at 90 of 720 ticks
+BEST player 1 held 0 lived 203 limits 90.0 to 90.0 clicks 0 2 49 SWIFT 163 SWIFT
+  t 0 x 3.76 y 117.12 vy -11.18 st 2
+  t 5 x 5.22 y 114.32 vy -10.94 st 2
+  t 10 x 6.68 y 111.59 vy -10.70 st 2
+  t 15 x 8.14 y 108.92 vy -10.46 st 2
+  t 20 x 9.60 y 106.31 vy -10.22 st 2
+  t 25 x 11.06 y 105.01 vy 0.10 st 2
+  t 30 x 12.53 y 105.07 vy 0.34 st 2
+  t 35 x 13.99 y 105.19 vy 0.58 st 2
+  t 40 x 15.45 y 105.37 vy 0.82 st 2
+  t 45 x 16.91 y 105.61 vy 1.06 st 2
+  t 50 x 18.37 y 105.13 vy -6.50 st 0
+  t 55 x 19.83 y 105.00 vy 0.00 st 1
+  t 60 x 21.29 y 105.00 vy 0.00 st 1
+  t 65 x 22.75 y 105.00 vy 0.00 st 1
+  t 70 x 24.21 y 105.00 vy 0.00 st 1
+  t 75 x 25.67 y 105.00 vy 0.00 st 1
+  t 80 x 27.13 y 105.00 vy 0.00 st 1
+  t 85 x 28.59 y 105.00 vy 0.00 st 1
+  t 90 x 30.05 y 105.00 vy 0.00 st 1
+  t 95 x 31.51 y 105.00 vy 0.00 st 1
+  t 100 x 32.97 y 105.00 vy 0.00 st 1
+  t 105 x 34.43 y 105.00 vy 0.00 st 1
+  t 110 x 35.89 y 105.00 vy 0.00 st 1
+  t 115 x 37.35 y 105.00 vy 0.00 st 1
+  t 120 x 38.81 y 105.00 vy 0.00 st 1
+  t 125 x 40.27 y 105.00 vy 0.00 st 1
+  t 130 x 41.73 y 105.00 vy 0.00 st 1
+  t 135 x 43.19 y 105.00 vy 0.00 st 1
+  t 140 x 44.65 y 105.00 vy 0.00 st 1
+  t 145 x 46.11 y 105.00 vy 0.00 st 1
+  t 150 x 47.57 y 105.00 vy 0.00 st 1
+  t 155 x 49.03 y 105.00 vy 0.00 st 1
+  t 160 x 50.49 y 105.00 vy 0.00 st 1
+  t 165 x 51.95 y 106.12 vy 11.08 st 0
+  t 170 x 53.41 y 108.89 vy 10.84 st 0
+  t 175 x 54.87 y 111.60 vy 10.60 st 0
+  t 180 x 56.33 y 114.25 vy 10.36 st 0
+  t 185 x 57.79 y 116.83 vy 10.12 st 0
+  t 190 x 59.25 y 119.36 vy 9.88 st 0
+  t 195 x 60.71 y 121.82 vy 9.64 st 0
+  t 200 x 62.17 y 124.23 vy 9.40 st 0
+OBJECTS around x 62.8 y 125.2
+  id 39 type 2 pos 74.10 96.00 box 71.10 93.20 6.00 5.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 67 type 10 pos 75.00 153.00 box 62.50 150.00 25.00 6.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 84 type 13 pos 75.00 165.00 box 57.00 147.00 36.00 36.00 rot 0.0 scale 0.40 0.40 flip 0 0 groups 0 notouch 0 off 0
+    orb 84 multi activate 0
+  id 6 type 0 pos 105.00 135.00 box 90.00 120.00 30.00 30.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos -30.00 174.00 box -33.00 171.20 6.00 5.60 rot 180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 0.00 174.00 box -3.00 171.20 6.00 5.60 rot 180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos -15.00 174.00 box -18.00 171.20 6.00 5.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 15.00 165.00 box 12.00 159.00 6.00 12.00 rot -180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos -15.00 151.00 box -18.00 148.20 6.00 5.60 rot 180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos -15.00 155.00 box -18.00 152.20 6.00 5.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos -13.00 153.00 box -15.80 150.00 5.60 6.00 rot 90.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos -17.00 153.00 box -19.80 150.00 5.60 6.00 rot -90.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 2 type 0 pos 105.00 105.00 box 90.00 90.00 30.00 30.00 rot 90.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 74.10 93.00 box 71.10 87.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 45 type 14 pos 15.00 49.00 box -7.00 3.00 44.00 92.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 46 type 15 pos 23.00 49.00 box 1.00 3.00 44.00 92.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 1903 type 0 pos -9.00 87.00 box -16.00 72.00 14.00 30.00 rot -270.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 67 type 10 pos -9.00 105.00 box -21.50 102.00 25.00 6.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 67 type 10 pos 45.00 89.00 box 32.50 86.00 25.00 6.00 rot -180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 45.37 155.44 box 42.37 152.64 6.00 5.60 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 39 type 2 pos 45.37 143.44 box 42.37 140.64 6.00 5.60 rot 180.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+  id 8 type 2 pos 0.00 105.00 box -3.00 99.00 6.00 12.00 rot 0.0 scale 1.00 1.00 flip 0 0 groups 0 notouch 0 off 0
+GRAVITY per step, dt 0.056232
+  cube mini 0 flip 0: real 0.000000 (0 steps) sim 0.048000 (117328 steps)
+  cube mini 0 flip 1: real 0.000000 (0 steps) sim 0.048000 (146966 steps)
+COST 23 ticks per try, 1698 orb tries, whole level 1
+STOP Tree: no route found. Try starting a bit earlier | total tries 23010 at 6033/s over 3.8s | farthest 0 at x 62.8 y 125.2 |
