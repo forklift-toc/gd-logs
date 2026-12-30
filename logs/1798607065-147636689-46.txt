@@ -1,0 +1,8 @@
+=== NOCLIP HITS ===
+P1 x 498.77 y 105.00 vy 0.000 dart 0 mini 0 dashing 0 box 483.8 90.0 30.0 30.0 | id 8 at 494.9 117.9 box 491.9 111.9 6.0 12.0 groups 0
+P1 x 531.77 y 148.67 vy 6.476 dart 0 mini 0 dashing 0 box 516.8 133.7 30.0 30.0 | id 39 at 525.1 166.4 box 522.1 163.6 6.0 5.6 groups 0
+P1 x 537.32 y 154.43 vy 5.564 dart 0 mini 0 dashing 0 box 522.3 139.4 30.0 30.0 | id 8 at 555.1 163.5 box 552.1 157.5 6.0 12.0 groups 0
+P1 x 609.73 y 149.26 vy -6.340 dart 0 mini 0 dashing 0 box 594.7 134.3 30.0 30.0 | id 39 at 597.0 131.6 box 594.0 128.8 6.0 5.6 groups 0
+P1 x 615.28 y 142.70 vy -7.252 dart 0 mini 0 dashing 0 box 600.3 127.7 30.0 30.0 | id 39 at 600.0 128.6 box 597.2 125.6 5.6 6.0 groups 0
+P1 x 627.25 y 125.56 vy -9.220 dart 0 mini 0 dashing 0 box 612.2 110.6 30.0 30.0 | id 8 at 645.0 135.0 box 642.0 129.0 6.0 12.0 groups 0
+P1 x 663.16 y 119.00 vy 0.000 dart 0 mini 0 dashing 0 box 648.2 104.0 30.0 30.0 | id 39 at 666.0 127.0 box 663.2 124.0 5.6 6.0 groups 0
