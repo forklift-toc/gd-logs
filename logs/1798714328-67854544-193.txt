@@ -1,0 +1,1625 @@
+=== TREE LOG ===
+--- every death this run ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 420 p1 x 3849.2 y 224.7 vy -2.37 cube speed 1.1 ground 0 flip 1 mini 0 hold 0
+STUDY chunk 1 playing 442 watched ticks
+TRACE t 0 x 3849.1738 mode cube mini 0 | sim y 224.6702 vy -2.3670 st 2 | real y 224.6702 vy -2.3670 st 2 hold 0
+TRACE t 1 x 3850.0962 mode cube mini 0 | sim y 224.3817 vy -2.2440 st 2 | real y 224.3817 vy -2.2440 st 2 hold 0
+TRACE t 2 x 3851.0186 mode cube mini 0 | sim y 224.1090 vy -2.1210 st 2 | real y 224.1090 vy -2.1210 st 2 hold 0
+TRACE t 3 x 3851.9409 mode cube mini 0 | sim y 223.8521 vy -1.9980 st 2 | real y 223.8521 vy -1.9980 st 2 hold 0
+TRACE t 4 x 3852.8633 mode cube mini 0 | sim y 223.6110 vy -1.8750 st 2 | real y 223.6110 vy -1.8750 st 2 hold 0
+TRACE t 5 x 3853.7856 mode cube mini 0 | sim y 223.3858 vy -1.7520 st 2 | real y 223.3858 vy -1.7520 st 2 hold 0
+TRACE t 6 x 3854.7080 mode cube mini 0 | sim y 223.1763 vy -1.6290 st 2 | real y 223.1763 vy -1.6290 st 2 hold 0
+TRACE t 7 x 3855.6304 mode cube mini 0 | sim y 222.9827 vy -1.5060 st 2 | real y 222.9827 vy -1.5060 st 2 hold 0
+TRACE t 8 x 3856.5527 mode cube mini 0 | sim y 222.8049 vy -1.3830 st 2 | real y 222.8049 vy -1.3830 st 2 hold 0
+TRACE t 9 x 3857.4751 mode cube mini 0 | sim y 222.6429 vy -1.2600 st 2 | real y 222.6429 vy -1.2600 st 2 hold 0
+TRACE t 10 x 3858.3975 mode cube mini 0 | sim y 222.4967 vy -1.1370 st 2 | real y 222.4967 vy -1.1370 st 2 hold 0
+TRACE t 11 x 3859.3198 mode cube mini 0 | sim y 222.3663 vy -1.0140 st 2 | real y 222.3663 vy -1.0140 st 2 hold 0
+TRACE t 12 x 3860.2422 mode cube mini 0 | sim y 222.2518 vy -0.8910 st 2 | real y 222.2518 vy -0.8910 st 2 hold 0
+chunk 1 DIED tick 108 player 2 killer id 0 | x 3974.4 y 173.6 vy -9.60 wave speed 1.6 ground 0 flip 0 mini 0 hold 0
+  before death: wave 1 ground 0 vy -9.60
+P2 MISMATCH tick 148 x 4118.4
+  near 10 at x 4095.0 y 241.0 rot -45.0 box 4077.32 223.32 35.36 35.36 player 4113.38 254.99 10.00 10.00
+  near 11 at x 4065.0 y 211.0 rot -45.0 box 4047.32 193.32 35.36 35.36 player 4113.38 254.99 10.00 10.00
+  near 11 at x 4125.0 y 271.0 rot -45.0 box 4107.32 253.32 35.36 35.36 player 4113.38 254.99 10.00 10.00
+  LEARNDBG p2 split 1 p2At 147 p2Tick 146 offset 0 rebase 0 real flip 0 sim states 145:0 146:0 147:2 148:2 149:2 150:2
+  LEARNDBG p2 tick 148 | 17 kept portals: [t124 id10 x4095 slow-1 early-1 skip0] [t146 id11 x4125 slow1 early-1 skip0]
+  p2 t 137 sim y 247.65 vy 9.60 | real x 4103.3 y 247.65 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 138 sim y 249.02 vy 9.60 | real x 4104.7 y 249.02 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 139 sim y 250.39 vy 9.60 | real x 4106.0 y 250.39 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 140 sim y 251.77 vy 9.60 | real x 4107.4 y 251.77 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 141 sim y 253.14 vy 9.60 | real x 4108.8 y 253.14 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 142 sim y 254.51 vy 9.60 | real x 4110.1 y 254.51 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 143 sim y 255.88 vy 9.60 | real x 4111.5 y 255.88 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 144 sim y 257.25 vy 9.60 | real x 4112.9 y 257.25 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 145 sim y 258.62 vy 9.60 | real x 4114.3 y 258.62 vy 9.60 flip 0 ground 0 hold 1
+  p2 t 146 sim y 259.99 vy 9.60 | real x 4115.6 y 259.99 vy 9.60 flip 0 ground 0 hold 1
+chunk 2 DIED while measuring a portal at x 4119.7, searching again
+MISMATCH tick 212 x 4206.2 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 11 at x 4245.0 y 181.0 rot 45.0 box 4227.32 163.32 35.36 35.36 player 4201.16 215.27 10.00 10.00
+  near 10 at x 4215.0 y 211.0 rot 45.0 box 4197.32 193.32 35.36 35.36 player 4201.16 215.27 10.00 10.00
+  LEARNDBG p1 tick 212 | 17 kept portals: [t211 id10 x4215 slow-1 early-1 skip0] [t233 id11 x4245 slow-1 early-1 skip0]
+  route clicks near: 212
+  t 201 sim y 235.36 vy -9.60 st 2 | real y 235.36 vy -9.60 st 2 hold 1
+  t 202 sim y 233.98 vy -9.60 st 2 | real y 233.98 vy -9.60 st 2 hold 1
+  t 203 sim y 232.61 vy -9.60 st 2 | real y 232.61 vy -9.60 st 2 hold 1
+  t 204 sim y 231.24 vy -9.60 st 2 | real y 231.24 vy -9.60 st 2 hold 1
+  t 205 sim y 229.87 vy -9.60 st 2 | real y 229.87 vy -9.60 st 2 hold 1
+  t 206 sim y 228.50 vy -9.60 st 2 | real y 228.50 vy -9.60 st 2 hold 1
+  t 207 sim y 227.13 vy -9.60 st 2 | real y 227.13 vy -9.60 st 2 hold 1
+  t 208 sim y 225.76 vy -9.60 st 2 | real y 225.76 vy -9.60 st 2 hold 1
+  t 209 sim y 224.38 vy -9.60 st 2 | real y 224.38 vy -9.60 st 2 hold 1
+  t 210 sim y 223.01 vy -9.60 st 2 | real y 223.01 vy -9.60 st 2 hold 1
+chunk 2 DIED tick 213 player 1 killer id 0 | x 4207.5 y 221.6 vy 9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 0
+  before death: wave 1 ground 0 vy 9.60
+MISMATCH tick 234 x 4236.3 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 11 at x 4245.0 y 181.0 rot 45.0 box 4227.32 163.32 35.36 35.36 player 4231.33 185.10 10.00 10.00
+  near 10 at x 4215.0 y 211.0 rot 45.0 box 4197.32 193.32 35.36 35.36 player 4231.33 185.10 10.00 10.00
+  LEARNDBG p1 tick 234 | 17 kept portals: [t212 id10 x4215 slow1 early-1 skip0] [t233 id11 x4245 slow-1 early-1 skip0]
+  route clicks near: 213 234
+  t 223 sim y 205.18 vy -9.60 st 0 | real y 205.18 vy -9.60 st 0 hold 0
+  t 224 sim y 203.81 vy -9.60 st 0 | real y 203.81 vy -9.60 st 0 hold 0
+  t 225 sim y 202.44 vy -9.60 st 0 | real y 202.44 vy -9.60 st 0 hold 0
+  t 226 sim y 201.07 vy -9.60 st 0 | real y 201.07 vy -9.60 st 0 hold 0
+  t 227 sim y 199.70 vy -9.60 st 0 | real y 199.70 vy -9.60 st 0 hold 0
+  t 228 sim y 198.33 vy -9.60 st 0 | real y 198.33 vy -9.60 st 0 hold 0
+  t 229 sim y 196.96 vy -9.60 st 0 | real y 196.96 vy -9.60 st 0 hold 0
+  t 230 sim y 195.58 vy -9.60 st 0 | real y 195.58 vy -9.60 st 0 hold 0
+  t 231 sim y 194.21 vy -9.60 st 0 | real y 194.21 vy -9.60 st 0 hold 0
+  t 232 sim y 192.84 vy -9.60 st 0 | real y 192.84 vy -9.60 st 0 hold 0
+chunk 2 DIED tick 235 player 1 killer id 0 | x 4237.7 y 191.5 vy 9.60 wave speed 1.6 ground 0 flip 0 mini 0 hold 1
+  before death: wave 1 ground 0 vy 9.60
+MISMATCH tick 9 x 3927.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 10 at x 3945.0 y 225.0 rot 0.0 box 3932.50 187.50 25.00 75.00 player 3922.76 246.81 10.00 10.00
+  LEARNDBG p1 tick 9 | 17 kept portals: [t0 id1334 x3945 slow-1 early-1 skip0] [t5 id660 x3945 slow-1 early-1 skip0] [t9 id10 x3945 slow1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 239.47 vy 9.60 st 2 | real y 239.47 vy 9.60 st 2 hold 0
+  t 1 sim y 240.84 vy 9.60 st 2 | real y 240.84 vy 9.60 st 2 hold 0
+  t 2 sim y 242.21 vy 9.60 st 2 | real y 242.21 vy 9.60 st 2 hold 0
+  t 3 sim y 243.58 vy 9.60 st 2 | real y 243.58 vy 9.60 st 2 hold 0
+  t 4 sim y 244.96 vy 9.60 st 2 | real y 244.96 vy 9.60 st 2 hold 0
+  t 5 sim y 246.33 vy 9.60 st 2 | real y 246.33 vy 9.60 st 2 hold 0
+  t 6 sim y 247.70 vy 9.60 st 2 | real y 247.70 vy 9.60 st 2 hold 0
+  t 7 sim y 249.07 vy 9.60 st 2 | real y 249.07 vy 9.60 st 2 hold 0
+  t 8 sim y 250.44 vy 9.60 st 2 | real y 250.44 vy 9.60 st 2 hold 0
+  t 9 sim y 251.81 vy 9.60 st 2 | real y 251.81 vy 4.80 st 0 hold 0
+LEARNED early portal at x 3927.8
+MISMATCH tick 103 x 4056.7 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 10 at x 4095.0 y 241.0 rot -45.0 box 4077.32 223.32 35.36 35.36 player 4051.66 197.44 10.00 10.00
+  near 11 at x 4065.0 y 211.0 rot -45.0 box 4047.32 193.32 35.36 35.36 player 4051.66 197.44 10.00 10.00
+  LEARNDBG p1 tick 103 | 17 kept portals: [t103 id11 x4065 slow1 early-1 skip0] [t125 id10 x4095 slow1 early-1 skip0]
+  route clicks near: 98 104
+  t 92 sim y 203.81 vy -9.60 st 0 | real y 203.81 vy -9.60 st 0 hold 0
+  t 93 sim y 202.44 vy -9.60 st 0 | real y 202.44 vy -9.60 st 0 hold 0
+  t 94 sim y 201.07 vy -9.60 st 0 | real y 201.07 vy -9.60 st 0 hold 0
+  t 95 sim y 199.70 vy -9.60 st 0 | real y 199.70 vy -9.60 st 0 hold 0
+  t 96 sim y 198.33 vy -9.60 st 0 | real y 198.33 vy -9.60 st 0 hold 0
+  t 97 sim y 196.96 vy -9.60 st 0 | real y 196.96 vy -9.60 st 0 hold 0
+  t 98 sim y 195.58 vy -9.60 st 0 | real y 195.58 vy -9.60 st 0 hold 1
+  t 99 sim y 196.96 vy 9.60 st 0 | real y 196.96 vy 9.60 st 0 hold 1
+  t 100 sim y 198.33 vy 9.60 st 0 | real y 198.33 vy 9.60 st 0 hold 1
+  t 101 sim y 199.70 vy 9.60 st 0 | real y 199.70 vy 9.60 st 0 hold 1
+MISMATCH tick 125 x 4086.8 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 10 at x 4095.0 y 241.0 rot -45.0 box 4077.32 223.32 35.36 35.36 player 4081.83 227.61 10.00 10.00
+  near 11 at x 4065.0 y 211.0 rot -45.0 box 4047.32 193.32 35.36 35.36 player 4081.83 227.61 10.00 10.00
+  near 11 at x 4125.0 y 271.0 rot -45.0 box 4107.32 253.32 35.36 35.36 player 4081.83 227.61 10.00 10.00
+  LEARNDBG p1 tick 125 | 17 kept portals: [t102 id11 x4065 slow0 early-1 skip0] [t125 id10 x4095 slow1 early-1 skip0] [t147 id11 x4125 slow1 early-1 skip0]
+  route clicks near: 103 126
+  t 114 sim y 217.53 vy 9.60 st 2 | real y 217.53 vy 9.60 st 2 hold 0
+  t 115 sim y 218.90 vy 9.60 st 2 | real y 218.90 vy 9.60 st 2 hold 0
+  t 116 sim y 220.27 vy 9.60 st 2 | real y 220.27 vy 9.60 st 2 hold 0
+  t 117 sim y 221.64 vy 9.60 st 2 | real y 221.64 vy 9.60 st 2 hold 0
+  t 118 sim y 223.01 vy 9.60 st 2 | real y 223.01 vy 9.60 st 2 hold 0
+  t 119 sim y 224.38 vy 9.60 st 2 | real y 224.38 vy 9.60 st 2 hold 0
+  t 120 sim y 225.76 vy 9.60 st 2 | real y 225.76 vy 9.60 st 2 hold 0
+  t 121 sim y 227.13 vy 9.60 st 2 | real y 227.13 vy 9.60 st 2 hold 0
+  t 122 sim y 228.50 vy 9.60 st 2 | real y 228.50 vy 9.60 st 2 hold 0
+MISMATCH tick 147 x 4117.0 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 10 at x 4095.0 y 241.0 rot -45.0 box 4077.32 223.32 35.36 35.36 player 4112.00 257.78 10.00 10.00
+  near 11 at x 4065.0 y 211.0 rot -45.0 box 4047.32 193.32 35.36 35.36 player 4112.00 257.78 10.00 10.00
+  near 11 at x 4125.0 y 271.0 rot -45.0 box 4107.32 253.32 35.36 35.36 player 4112.00 257.78 10.00 10.00
+  LEARNDBG p1 tick 147 | 17 kept portals: [t124 id10 x4095 slow0 early-1 skip0] [t147 id11 x4125 slow1 early-1 skip0]
+  route clicks near: 125 148
+  t 136 sim y 247.70 vy 9.60 st 0 | real y 247.70 vy 9.60 st 0 hold 1
+  t 137 sim y 249.07 vy 9.60 st 0 | real y 249.07 vy 9.60 st 0 hold 1
+  t 138 sim y 250.44 vy 9.60 st 0 | real y 250.44 vy 9.60 st 0 hold 1
+  t 139 sim y 251.81 vy 9.60 st 0 | real y 251.81 vy 9.60 st 0 hold 1
+  t 140 sim y 253.18 vy 9.60 st 0 | real y 253.18 vy 9.60 st 0 hold 1
+  t 141 sim y 254.56 vy 9.60 st 0 | real y 254.56 vy 9.60 st 0 hold 1
+  t 142 sim y 255.93 vy 9.60 st 0 | real y 255.93 vy 9.60 st 0 hold 1
+  t 143 sim y 257.30 vy 9.60 st 0 | real y 257.30 vy 9.60 st 0 hold 1
+  t 144 sim y 258.67 vy 9.60 st 0 | real y 258.67 vy 9.60 st 0 hold 1
+chunk 3 DIED tick 23 player 2 killer id 103 | x 4277.5 y 180.5 vy 9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 0
+  before death: wave 1 ground 0 vy 9.60
+KILLER at x 4284.0 y 172.5 groups 0 moving 0
+MISMATCH tick 81 x 4357.0 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 10 at x 4365.0 y 181.0 rot 45.0 box 4347.32 163.32 35.36 35.36 player 4352.03 185.10 10.00 10.00
+  LEARNDBG p1 tick 81 | 13 kept portals: [t81 id10 x4365 slow1 early-1 skip0]
+  route clicks near: 77 82
+  t 70 sim y 185.98 vy 9.60 st 2 | real y 185.98 vy 9.60 st 2 hold 0
+  t 71 sim y 187.36 vy 9.60 st 2 | real y 187.36 vy 9.60 st 2 hold 0
+  t 72 sim y 188.73 vy 9.60 st 2 | real y 188.73 vy 9.60 st 2 hold 0
+  t 73 sim y 190.10 vy 9.60 st 2 | real y 190.10 vy 9.60 st 2 hold 0
+  t 74 sim y 191.47 vy 9.60 st 2 | real y 191.47 vy 9.60 st 2 hold 0
+  t 75 sim y 192.84 vy 9.60 st 2 | real y 192.84 vy 9.60 st 2 hold 0
+  t 76 sim y 194.21 vy 9.60 st 2 | real y 194.21 vy 9.60 st 2 hold 0
+  t 77 sim y 195.58 vy 9.60 st 2 | real y 195.58 vy 9.60 st 2 hold 1
+  t 78 sim y 194.21 vy -9.60 st 2 | real y 194.21 vy -9.60 st 2 hold 1
+  t 79 sim y 192.84 vy -9.60 st 2 | real y 192.84 vy -9.60 st 2 hold 1
+  t 80 sim y 191.47 vy -9.60 st 2 | real y 191.47 vy -9.60 st 2 hold 1
+chunk 3 DIED tick 82 player 1 killer id 0 | x 4358.4 y 191.5 vy 9.60 wave speed 1.6 ground 0 flip 0 mini 0 hold 1
+--- log ---
+BEAM p2 coarse tick 361 alive 8 died 0 merged 6 | 334.1h 336.8 336.8h 339.5 339.5h 342.3 342.3h 345.0
+BEAM p2 coarse tick 366 alive 6 died 3 merged 5 | 335.4 335.4h 338.2 338.2h 340.9 340.9h
+BEAM p2 coarse tick 371 alive 3 died 2 merged 1 | 331.3h 334.1 334.1h
+BEAM p2 coarse tick 376 alive 3 died 1 merged 0 | 324.5h 327.2 327.2h
+BEAM p2 coarse tick 381 alive 3 died 2 merged 1 | 317.6h 320.3 320.3h
+BEAM p2 coarse tick 386 alive 3 died 2 merged 1 | 310.7h 313.5 313.5h
+BEAM p2 coarse tick 391 alive 3 died 2 merged 1 | 303.9h 306.6 306.6h
+BEAM p2 coarse tick 396 alive 2 died 0 merged 0 | 297.0h 299.8
+BEAM p2 coarse tick 401 alive 3 died 2 merged 1 | 290.2h 292.9 292.9h
+BEAM p2 coarse tick 406 alive 3 died 2 merged 1 | 283.3h 286.1 286.1h
+BEAM p2 coarse tick 411 alive 3 died 1 merged 0 | 276.5 279.2 279.2h
+BEAM p2 coarse tick 416 alive 1 died 5 merged 0 | 269.6
+BEAM p2 coarse tick 421 alive 3 died 2 merged 1 | 262.7 265.5 265.5h
+BEAM p2 coarse tick 426 alive 7 died 1 merged 4 | 255.9 258.6 258.6h 261.4 261.4h 264.1 264.1h
+BEAM p2 coarse tick 431 alive 4 died 2 merged 4 | 260.0 260.0h 262.7h 265.5
+BEAM p2 coarse tick 436 alive 3 died 2 merged 1 | 266.9 266.9h 269.6
+BEAM p2 coarse tick 441 alive 3 died 2 merged 1 | 273.7 273.7h 276.5
+BEAM p2 coarse tick 446 alive 3 died 2 merged 1 | 280.6 280.6h 283.3
+BEAM p2 coarse tick 451 alive 3 died 2 merged 1 | 287.4 287.4h 290.2
+BEAM p2 coarse tick 456 alive 3 died 2 merged 1 | 294.3 294.3h 297.0
+BEAM p2 coarse tick 461 alive 2 died 0 merged 0 | 301.1h 303.9
+BEAM p2 coarse tick 466 alive 4 died 0 merged 2 | 305.3h 308.0 308.0h 310.7
+BEAM p2 coarse tick 471 alive 8 died 2 merged 6 | 306.6 306.6h 309.4 309.4h 312.1 312.1h 314.9 314.9h
+BEAM p2 coarse tick 476 alive 3 died 1 merged 2 | 305.3 308.0 308.0h
+BEAM p2 coarse tick 481 alive 1 died 1 merged 0 | 301.1
+BEAM p2 coarse tick 486 alive 1 died 1 merged 0 | 294.3
+BEAM p2 coarse tick 491 alive 1 died 1 merged 0 | 287.4
+BEAM p2 coarse tick 496 alive 1 died 1 merged 0 | 280.6
+BEAM p2 coarse tick 501 alive 1 died 1 merged 0 | 273.7h
+BEAM p2 coarse tick 506 alive 1 died 1 merged 0 | 266.9h
+BEAM p2 coarse tick 511 alive 1 died 1 merged 0 | 260.0h
+BEAM p2 coarse tick 516 alive 1 died 1 merged 0 | 253.1h
+BEAM p2 coarse tick 521 alive 1 died 1 merged 0 | 246.3h
+BEAM p2 coarse tick 526 alive 1 died 1 merged 0 | 239.4h
+BEAM p2 coarse tick 531 alive 2 died 0 merged 0 | 232.6h 235.3
+BEAM p2 coarse tick 536 alive 7 died 1 merged 4 | 225.7h 228.5 228.5h 231.2 231.2h 233.9 233.9h
+BEAM p2 coarse tick 541 alive 5 died 2 merged 5 | 229.8 229.8h 232.6 232.6h 235.3
+BEAM p2 coarse tick 546 alive 3 died 2 merged 3 | 236.7 236.7h 239.4
+BEAM p2 coarse tick 551 alive 3 died 1 merged 0 | 243.5 243.5h 246.3
+BEAM p2 coarse tick 556 alive 6 died 0 merged 4 | 244.9h 247.7 247.7h 250.4 250.4h 253.1
+BEAM p2 coarse tick 561 alive 6 died 3 merged 5 | 246.3 246.3h 249.0 249.0h 251.8 251.8h
+BEAM p2 coarse tick 566 alive 3 died 2 merged 1 | 242.2h 244.9 244.9h
+BEAM p2 coarse tick 571 alive 1 died 1 merged 0 | 238.1h
+BEAM p2 coarse tick 576 alive 1 died 3 merged 0 | 231.2h
+BEAM p2 coarse tick 581 alive 1 died 1 merged 0 | 224.3h
+BEAM p2 coarse tick 586 alive 1 died 1 merged 0 | 217.5
+BEAM p2 coarse tick 591 alive 1 died 1 merged 0 | 210.6
+BEAM p2 coarse tick 596 alive 1 died 1 merged 0 | 203.8
+BEAM p2 coarse tick 601 alive 1 died 1 merged 0 | 196.9
+BEAM p2 coarse tick 606 alive 1 died 1 merged 0 | 190.1
+BEAM p2 coarse tick 611 alive 1 died 1 merged 0 | 183.2
+BEAM p2 coarse tick 616 alive 1 died 1 merged 0 | 176.3
+BEAM p2 coarse tick 621 alive 4 died 0 merged 2 | 169.5 172.2 172.2h 175.0h
+BEAM p2 coarse tick 626 alive 6 died 3 merged 5 | 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 631 alive 3 died 2 merged 1 | 175.0 175.0h 177.7h
+BEAM p2 coarse tick 636 alive 2 died 0 merged 0 | 181.8 184.6h
+BEAM p2 coarse tick 641 alive 3 died 4 merged 1 | 188.7 188.7h 191.4h
+BEAM p2 coarse tick 646 alive 3 died 2 merged 1 | 195.5 195.5h 198.3h
+BEAM p2 coarse tick 651 alive 3 died 1 merged 0 | 202.4 202.4h 205.1
+BEAM p2 coarse tick 656 alive 1 died 5 merged 0 | 212.0
+BEAM p2 coarse tick 661 alive 3 died 2 merged 1 | 216.1 216.1h 218.9
+BEAM p2 coarse tick 666 alive 3 died 2 merged 1 | 223.0 223.0h 225.7
+BEAM p2 coarse tick 671 alive 3 died 2 merged 1 | 229.8 229.8h 232.6
+BEAM p2 coarse tick 676 alive 3 died 2 merged 1 | 236.7 236.7h 239.4
+BEAM p2 coarse tick 681 alive 3 died 1 merged 0 | 243.5 243.5h 246.3
+BEAM p2 coarse tick 686 alive 6 died 0 merged 4 | 244.9h 247.7 247.7h 250.4 250.4h 253.1
+BEAM p2 coarse tick 691 alive 7 died 3 merged 8 | 246.3h 249.0 249.0h 251.8 251.8h 254.5 254.5h
+BEAM p2 coarse tick 696 alive 5 died 2 merged 3 | 242.2 244.9 244.9h 247.7 247.7h
+BEAM p2 coarse tick 701 alive 1 died 1 merged 0 | 238.1
+BEAM p2 coarse tick 706 alive 3 died 2 merged 1 | 231.2 233.9 233.9h
+BEAM p2 coarse tick 711 alive 8 died 0 merged 6 | 224.3 227.1 227.1h 229.8 229.8h 232.6 232.6h 235.3h
+BEAM p2 coarse tick 716 alive 4 died 3 merged 3 | 231.2 231.2h 233.9 233.9h
+SWEEP player 2 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 117623 at 13612/s, clicks 10 32 54 76 81 98 120 142 164 168 186 212 230
+REPRESS at chunk start, hold 1
+TRACE t 0 x 4245.9321 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 2 | real y 180.4985 vy -9.6000 st 2 hold 1
+TRACE t 1 x 4247.3037 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 2 | real y 179.1271 vy -9.6000 st 2 hold 1
+TRACE t 2 x 4248.6753 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 2 | real y 177.7557 vy -9.6000 st 2 hold 1
+TRACE t 3 x 4250.0469 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 2 | real y 176.3842 vy -9.6000 st 2 hold 1
+TRACE t 4 x 4251.4185 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 2 | real y 175.0128 vy -9.6000 st 2 hold 1
+TRACE t 5 x 4252.7900 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 2 | real y 173.6414 vy -9.6000 st 2 hold 1
+TRACE t 6 x 4254.1616 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 2 | real y 172.2700 vy -9.6000 st 2 hold 1
+TRACE t 7 x 4255.5332 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 2 | real y 170.8985 vy -9.6000 st 2 hold 1
+TRACE t 8 x 4256.9048 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 2 | real y 169.5271 vy -9.6000 st 2 hold 1
+TRACE t 9 x 4258.2764 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 2 | real y 168.1557 vy -9.6000 st 2 hold 1
+TRACE t 10 x 4259.6479 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 2 | real y 166.7842 vy -9.6000 st 2 hold 1
+TRACE t 11 x 4261.0195 mode wave mini 0 | sim y 165.4128 vy -9.6000 st 2 | real y 165.4128 vy -9.6000 st 2 hold 0
+TRACE t 12 x 4262.3911 mode wave mini 0 | sim y 166.7842 vy 9.6000 st 2 | real y 166.7842 vy 9.6000 st 2 hold 0
+TRACE t 13 x 4263.7627 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 2 | real y 168.1557 vy 9.6000 st 2 hold 0
+TRACE t 14 x 4265.1343 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 2 | real y 169.5271 vy 9.6000 st 2 hold 0
+TRACE t 15 x 4266.5059 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 2 | real y 170.8985 vy 9.6000 st 2 hold 0
+TRACE t 16 x 4267.8774 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 2 | real y 172.2700 vy 9.6000 st 2 hold 0
+TRACE t 17 x 4269.2490 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 2 | real y 173.6414 vy 9.6000 st 2 hold 0
+TRACE t 18 x 4270.6206 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 2 | real y 175.0128 vy 9.6000 st 2 hold 0
+TRACE t 19 x 4271.9922 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 2 | real y 176.3842 vy 9.6000 st 2 hold 0
+TRACE t 20 x 4273.3638 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 2 | real y 177.7557 vy 9.6000 st 2 hold 0
+TRACE t 21 x 4274.7354 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 2 | real y 179.1271 vy 9.6000 st 2 hold 0
+TRACE t 22 x 4276.1069 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 2 | real y 180.4985 vy 9.6000 st 2 hold 0
+TRACE t 23 x 4277.4785 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 2 | real y 181.8700 vy 9.6000 st 2 hold 0
+TRACE t 24 x 4278.8501 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 2 | real y 183.2414 vy 9.6000 st 2 hold 0
+TRACE t 25 x 4280.2217 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 2 | real y 184.6128 vy 9.6000 st 2 hold 0
+TRACE t 26 x 4281.5933 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 2 | real y 185.9843 vy 9.6000 st 2 hold 0
+TRACE t 27 x 4282.9648 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 2 | real y 187.3557 vy 9.6000 st 2 hold 0
+TRACE t 28 x 4284.3364 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 2 | real y 188.7271 vy 9.6000 st 2 hold 0
+TRACE t 29 x 4285.7080 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 0
+TRACE t 30 x 4287.0796 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 2 | real y 191.4700 vy 9.6000 st 2 hold 0
+TRACE t 31 x 4288.4512 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 2 | real y 192.8414 vy 9.6000 st 2 hold 0
+TRACE t 32 x 4289.8228 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 2 | real y 194.2128 vy 9.6000 st 2 hold 0
+TRACE t 33 x 4291.1943 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 2 | real y 195.5843 vy 9.6000 st 2 hold 1
+TRACE t 34 x 4292.5659 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 2 | real y 194.2128 vy -9.6000 st 2 hold 1
+TRACE t 35 x 4293.9375 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 2 | real y 192.8414 vy -9.6000 st 2 hold 1
+TRACE t 36 x 4295.3091 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 2 | real y 191.4700 vy -9.6000 st 2 hold 1
+TRACE t 37 x 4296.6807 mode wave mini 0 | sim y 190.0985 vy -9.6000 st 2 | real y 190.0985 vy -9.6000 st 2 hold 1
+TRACE t 38 x 4298.0522 mode wave mini 0 | sim y 188.7271 vy -9.6000 st 2 | real y 188.7271 vy -9.6000 st 2 hold 1
+TRACE t 39 x 4299.4238 mode wave mini 0 | sim y 187.3557 vy -9.6000 st 2 | real y 187.3557 vy -9.6000 st 2 hold 1
+TRACE t 40 x 4300.7954 mode wave mini 0 | sim y 185.9843 vy -9.6000 st 2 | real y 185.9843 vy -9.6000 st 2 hold 1
+TRACE t 41 x 4302.1670 mode wave mini 0 | sim y 184.6128 vy -9.6000 st 2 | real y 184.6128 vy -9.6000 st 2 hold 1
+TRACE t 42 x 4303.5386 mode wave mini 0 | sim y 183.2414 vy -9.6000 st 2 | real y 183.2414 vy -9.6000 st 2 hold 1
+TRACE t 43 x 4304.9102 mode wave mini 0 | sim y 181.8700 vy -9.6000 st 2 | real y 181.8700 vy -9.6000 st 2 hold 1
+TRACE t 44 x 4306.2817 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 2 | real y 180.4985 vy -9.6000 st 2 hold 1
+TRACE t 45 x 4307.6533 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 2 | real y 179.1271 vy -9.6000 st 2 hold 1
+TRACE t 46 x 4309.0249 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 2 | real y 177.7557 vy -9.6000 st 2 hold 1
+TRACE t 47 x 4310.3965 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 2 | real y 176.3842 vy -9.6000 st 2 hold 1
+TRACE t 48 x 4311.7681 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 2 | real y 175.0128 vy -9.6000 st 2 hold 1
+TRACE t 49 x 4313.1396 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 2 | real y 173.6414 vy -9.6000 st 2 hold 1
+TRACE t 50 x 4314.5112 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 2 | real y 172.2700 vy -9.6000 st 2 hold 1
+TRACE t 51 x 4315.8828 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 2 | real y 170.8985 vy -9.6000 st 2 hold 1
+TRACE t 52 x 4317.2544 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 2 | real y 169.5271 vy -9.6000 st 2 hold 1
+TRACE t 53 x 4318.6260 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 2 | real y 168.1557 vy -9.6000 st 2 hold 1
+TRACE t 54 x 4319.9976 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 2 | real y 166.7842 vy -9.6000 st 2 hold 1
+TRACE t 55 x 4321.3691 mode wave mini 0 | sim y 165.4128 vy -9.6000 st 2 | real y 165.4128 vy -9.6000 st 2 hold 0
+TRACE t 56 x 4322.7407 mode wave mini 0 | sim y 166.7842 vy 9.6000 st 2 | real y 166.7842 vy 9.6000 st 2 hold 0
+TRACE t 57 x 4324.1123 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 2 | real y 168.1557 vy 9.6000 st 2 hold 0
+TRACE t 58 x 4325.4839 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 2 | real y 169.5271 vy 9.6000 st 2 hold 0
+TRACE t 59 x 4326.8555 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 2 | real y 170.8985 vy 9.6000 st 2 hold 0
+TRACE t 60 x 4328.2271 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 2 | real y 172.2700 vy 9.6000 st 2 hold 0
+TRACE t 61 x 4329.5986 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 2 | real y 173.6414 vy 9.6000 st 2 hold 0
+TRACE t 62 x 4330.9702 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 2 | real y 175.0128 vy 9.6000 st 2 hold 0
+TRACE t 63 x 4332.3418 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 2 | real y 176.3842 vy 9.6000 st 2 hold 0
+TRACE t 64 x 4333.7134 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 2 | real y 177.7557 vy 9.6000 st 2 hold 0
+TRACE t 65 x 4335.0850 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 2 | real y 179.1271 vy 9.6000 st 2 hold 0
+TRACE t 66 x 4336.4565 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 2 | real y 180.4985 vy 9.6000 st 2 hold 0
+TRACE t 67 x 4337.8281 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 2 | real y 181.8700 vy 9.6000 st 2 hold 0
+TRACE t 68 x 4339.1997 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 2 | real y 183.2414 vy 9.6000 st 2 hold 0
+TRACE t 69 x 4340.5713 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 2 | real y 184.6128 vy 9.6000 st 2 hold 0
+TRACE t 70 x 4341.9429 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 2 | real y 185.9843 vy 9.6000 st 2 hold 0
+TRACE t 71 x 4343.3145 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 2 | real y 187.3557 vy 9.6000 st 2 hold 0
+TRACE t 72 x 4344.6860 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 2 | real y 188.7271 vy 9.6000 st 2 hold 0
+TRACE t 73 x 4346.0576 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 0
+TRACE t 74 x 4347.4292 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 2 | real y 191.4700 vy 9.6000 st 2 hold 0
+TRACE t 75 x 4348.8008 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 2 | real y 192.8414 vy 9.6000 st 2 hold 0
+TRACE t 76 x 4350.1724 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 2 | real y 194.2128 vy 9.6000 st 2 hold 0
+TRACE t 77 x 4351.5439 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 2 | real y 195.5843 vy 9.6000 st 2 hold 1
+TRACE t 78 x 4352.9155 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 2 | real y 194.2128 vy -9.6000 st 2 hold 1
+TRACE t 79 x 4354.2871 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 2 | real y 192.8414 vy -9.6000 st 2 hold 1
+TRACE t 80 x 4355.6587 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 2 | real y 191.4700 vy -9.6000 st 2 hold 1
+LEARNED early portal for player 2 at x 4355.7
+TRIMMED 2 extra checkpoints after chunk 3
+SEARCH chunk 3 player 1 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p1 coarse tick 1 alive 1 died 1 merged 0 | 179.1h
+BEAM p1 coarse tick 6 alive 2 died 0 merged 0 | 172.3h 175.0
+BEAM p1 coarse tick 11 alive 7 died 1 merged 4 | 165.4h 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 16 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 21 alive 5 died 2 merged 3 | 176.4 176.4h 179.1 179.1h 181.9
+BEAM p1 coarse tick 26 alive 5 died 1 merged 2 | 183.2 183.2h 186.0 186.0h 188.7
+BEAM p1 coarse tick 31 alive 8 died 0 merged 6 | 184.6h 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6
+BEAM p1 coarse tick 36 alive 6 died 3 merged 5 | 186.0 186.0h 188.7 188.7h 191.5 191.5h
+BEAM p1 coarse tick 41 alive 3 died 2 merged 1 | 181.9h 184.6 184.6h
+BEAM p1 coarse tick 46 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 51 alive 3 died 1 merged 0 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 56 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 61 alive 5 died 2 merged 3 | 170.9 170.9h 173.6 173.6h 176.4
+BEAM p1 coarse tick 66 alive 1 died 5 merged 0 | 180.5
+BEAM p1 coarse tick 71 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 76 alive 7 died 1 merged 4 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2
+BEAM p1 coarse tick 81 alive 6 died 2 merged 6 | 184.6 187.4 187.4h 190.1 190.1h 190.1h
+BEAM p1 coarse tick 86 alive 2 died 3 merged 1 | 183.2 183.2h
+BEAM p1 coarse tick 91 alive 1 died 1 merged 0 | 176.4
+BEAM p1 coarse tick 96 alive 4 died 0 merged 2 | 169.5 172.3 172.3h 175.0h
+BEAM p1 coarse tick 101 alive 6 died 3 merged 5 | 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 106 alive 3 died 2 merged 1 | 175.0 175.0h 177.8h
+BEAM p1 coarse tick 111 alive 2 died 0 merged 0 | 181.9 184.6h
+BEAM p1 coarse tick 116 alive 5 died 1 merged 2 | 186.0 186.0h 188.7 188.7h 191.5h
+BEAM p1 coarse tick 121 alive 9 died 1 merged 8 | 184.6 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6 195.6h
+BEAM p1 coarse tick 126 alive 4 died 3 merged 3 | 186.0 186.0h 188.7 188.7h
+BEAM p1 coarse tick 131 alive 1 died 2 merged 1 | 181.9
+BEAM p1 coarse tick 136 alive 1 died 1 merged 0 | 175.0
+BEAM p1 coarse tick 141 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 146 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 151 alive 3 died 2 merged 1 | 176.4 176.4h 179.1h
+BEAM p1 coarse tick 156 alive 3 died 1 merged 0 | 183.2 183.2h 186.0h
+BEAM p1 coarse tick 161 alive 6 died 0 merged 4 | 184.6 187.4 187.4h 190.1 190.1h 192.8h
+BEAM p1 coarse tick 166 alive 8 died 3 merged 7 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2 194.2h
+BEAM p1 coarse tick 171 alive 5 died 2 merged 3 | 181.9h 184.6 184.6h 187.4 187.4h
+BEAM p1 coarse tick 176 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 181 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 186 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 191 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 196 alive 3 died 2 merged 1 | 177.8 177.8h 180.5
+BEAM p1 coarse tick 201 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 206 alive 3 died 2 merged 1 | 191.5 191.5h 194.2
+BEAM p1 coarse tick 211 alive 3 died 2 merged 1 | 198.3 198.3h 201.1
+BEAM p1 coarse tick 216 alive 3 died 2 merged 1 | 205.2 205.2h 207.9h
+BEAM p1 coarse tick 221 alive 2 died 0 merged 0 | 212.0 214.8h
+BEAM p1 coarse tick 226 alive 5 died 1 merged 2 | 216.2 216.2h 218.9 218.9h 221.6h
+BEAM p1 coarse tick 231 alive 9 died 1 merged 8 | 214.8 217.5 217.5h 220.3 220.3h 223.0 223.0h 225.8 225.8h
+BEAM p1 coarse tick 236 alive 5 died 2 merged 3 | 213.4 216.2 216.2h 218.9 218.9h
+BEAM p1 coarse tick 241 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 246 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 251 alive 7 died 1 merged 4 | 195.6 198.3 198.3h 201.1 201.1h 203.8 203.8h
+BEAM p1 coarse tick 256 alive 5 died 2 merged 5 | 199.7 199.7h 202.4 202.4h 205.2h
+BEAM p1 coarse tick 261 alive 3 died 2 merged 1 | 206.6 206.6h 209.3h
+BEAM p1 coarse tick 266 alive 3 died 1 merged 0 | 213.4 213.4h 216.2h
+BEAM p1 coarse tick 271 alive 3 died 2 merged 1 | 220.3 220.3h 223.0h
+BEAM p1 coarse tick 276 alive 3 died 2 merged 1 | 227.1 227.1h 229.9h
+BEAM p1 coarse tick 281 alive 3 died 2 merged 1 | 234.0 234.0h 236.7
+BEAM p1 coarse tick 286 alive 1 died 1 merged 0 | 243.6
+BEAM p1 coarse tick 291 alive 3 died 2 merged 1 | 247.7 247.7h 250.4
+BEAM p1 coarse tick 296 alive 3 died 2 merged 1 | 254.6 254.6h 257.3
+BEAM p1 coarse tick 301 alive 3 died 2 merged 1 | 261.4 261.4h 264.2
+BEAM p1 coarse tick 306 alive 1 died 5 merged 0 | 271.0h
+BEAM p1 coarse tick 311 alive 3 died 2 merged 1 | 275.1 275.1h 277.9h
+BEAM p1 coarse tick 316 alive 3 died 2 merged 1 | 282.0 282.0h 284.7h
+BEAM p1 coarse tick 321 alive 3 died 2 merged 1 | 288.8 288.8h 291.6h
+BEAM p1 coarse tick 326 alive 3 died 2 merged 1 | 295.7 295.7h 298.4h
+BEAM p1 coarse tick 331 alive 3 died 1 merged 0 | 302.6 302.6h 305.3h
+BEAM p1 coarse tick 336 alive 3 died 2 merged 1 | 309.4 309.4h 312.2h
+BEAM p1 coarse tick 341 alive 3 died 2 merged 1 | 316.3 316.3h 319.0h
+BEAM p1 coarse tick 346 alive 3 died 2 merged 1 | 323.1 323.1h 325.9
+BEAM p1 coarse tick 351 alive 1 died 1 merged 0 | 332.7
+BEAM p1 coarse tick 356 alive 4 died 0 merged 2 | 334.1h 336.8 336.8h 339.6
+BEAM p1 coarse tick 361 alive 9 died 1 merged 6 | 335.5 335.5h 338.2 338.2h 341.0 341.0h 343.7 343.7h 346.4
+BEAM p1 coarse tick 366 alive 5 died 2 merged 5 | 334.1h 336.8 336.8h 339.6 339.6h
+BEAM p1 coarse tick 371 alive 3 died 2 merged 1 | 330.0h 332.7 332.7h
+BEAM p1 coarse tick 376 alive 3 died 2 merged 1 | 323.1h 325.9 325.9h
+BEAM p1 coarse tick 381 alive 3 died 2 merged 1 | 316.3h 319.0 319.0h
+BEAM p1 coarse tick 386 alive 3 died 2 merged 1 | 309.4h 312.2 312.2h
+BEAM p1 coarse tick 391 alive 3 died 2 merged 1 | 302.6h 305.3 305.3h
+BEAM p1 coarse tick 396 alive 3 died 2 merged 1 | 295.7h 298.4 298.4h
+BEAM p1 coarse tick 401 alive 3 died 4 merged 1 | 288.8h 291.6 291.6h
+BEAM p1 coarse tick 406 alive 3 died 2 merged 1 | 282.0h 284.7 284.7h
+BEAM p1 coarse tick 411 alive 3 died 2 merged 1 | 275.1 277.9 277.9h
+BEAM p1 coarse tick 416 alive 3 died 2 merged 1 | 268.3 271.0 271.0h
+BEAM p1 coarse tick 421 alive 3 died 2 merged 1 | 261.4 264.2 264.2h
+BEAM p1 coarse tick 426 alive 8 died 0 merged 6 | 254.6 257.3 257.3h 260.0 260.0h 262.8 262.8h 265.5h
+BEAM p1 coarse tick 431 alive 7 died 4 merged 7 | 258.7 258.7h 261.4 261.4h 261.4h 264.2 264.2h
+BEAM p1 coarse tick 436 alive 4 died 3 merged 3 | 265.5 265.5h 268.3 268.3h
+BEAM p1 coarse tick 441 alive 2 died 0 merged 0 | 272.4h 275.1
+BEAM p1 coarse tick 446 alive 3 died 2 merged 1 | 279.2 279.2h 282.0
+BEAM p1 coarse tick 451 alive 3 died 2 merged 1 | 286.1 286.1h 288.8
+BEAM p1 coarse tick 456 alive 3 died 2 merged 1 | 293.0 293.0h 295.7
+BEAM p1 coarse tick 461 alive 1 died 1 merged 0 | 302.6
+BEAM p1 coarse tick 466 alive 3 died 2 merged 1 | 306.7 306.7h 309.4
+BEAM p1 coarse tick 471 alive 8 died 0 merged 6 | 305.3h 308.0 308.0h 310.8 310.8h 313.5 313.5h 316.3
+BEAM p1 coarse tick 476 alive 5 died 3 merged 4 | 303.9 306.7 306.7h 309.4 309.4h
+BEAM p1 coarse tick 481 alive 3 died 2 merged 1 | 299.8 302.6 302.6h
+BEAM p1 coarse tick 486 alive 3 died 2 merged 1 | 293.0 295.7 295.7h
+BEAM p1 coarse tick 491 alive 3 died 2 merged 1 | 286.1 288.8 288.8h
+BEAM p1 coarse tick 496 alive 3 died 2 merged 1 | 279.2 282.0 282.0h
+BEAM p1 coarse tick 501 alive 3 died 2 merged 1 | 272.4h 275.1 275.1h
+BEAM p1 coarse tick 506 alive 3 died 1 merged 0 | 265.5h 268.3 268.3h
+BEAM p1 coarse tick 511 alive 3 died 2 merged 1 | 258.7h 261.4 261.4h
+BEAM p1 coarse tick 516 alive 3 died 2 merged 1 | 251.8h 254.6 254.6h
+BEAM p1 coarse tick 521 alive 3 died 2 merged 1 | 245.0h 247.7 247.7h
+BEAM p1 coarse tick 526 alive 1 died 1 merged 0 | 238.1h
+BEAM p1 coarse tick 531 alive 3 died 2 merged 1 | 231.2h 234.0 234.0h
+BEAM p1 coarse tick 536 alive 8 died 0 merged 6 | 224.4h 227.1 227.1h 229.9 229.9h 232.6 232.6h 235.4
+BEAM p1 coarse tick 541 alive 4 died 3 merged 3 | 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 546 alive 3 died 2 merged 1 | 238.1 238.1h 240.8
+BEAM p1 coarse tick 551 alive 3 died 2 merged 1 | 245.0 245.0h 247.7
+BEAM p1 coarse tick 556 alive 7 died 1 merged 4 | 246.3 246.3h 249.1 249.1h 251.8 251.8h 254.6
+BEAM p1 coarse tick 561 alive 7 died 2 merged 7 | 245.0h 247.7 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 566 alive 4 died 3 merged 3 | 243.6 243.6h 246.3 246.3h
+BEAM p1 coarse tick 571 alive 2 died 0 merged 0 | 236.7h 239.5
+BEAM p1 coarse tick 576 alive 3 died 2 merged 1 | 229.9h 232.6 232.6h
+BEAM p1 coarse tick 581 alive 3 died 2 merged 1 | 223.0h 225.8 225.8h
+BEAM p1 coarse tick 586 alive 3 died 1 merged 0 | 216.2 218.9 218.9h
+BEAM p1 coarse tick 591 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 596 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 601 alive 3 died 2 merged 1 | 195.6 198.3 198.3h
+BEAM p1 coarse tick 606 alive 3 died 2 merged 1 | 188.7 191.5 191.5h
+BEAM p1 coarse tick 611 alive 3 died 2 merged 1 | 181.9 184.6 184.6h
+BEAM p1 coarse tick 616 alive 3 died 1 merged 0 | 175.0 177.8 177.8h
+BEAM p1 coarse tick 621 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 626 alive 7 died 2 merged 7 | 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 631 alive 5 died 2 merged 3 | 173.6 173.6h 176.4 176.4h 179.1h
+BEAM p1 coarse tick 636 alive 1 died 1 merged 0 | 183.2h
+BEAM p1 coarse tick 641 alive 3 died 2 merged 1 | 187.4 187.4h 190.1h
+BEAM p1 coarse tick 646 alive 3 died 2 merged 1 | 194.2 194.2h 197.0h
+BEAM p1 coarse tick 651 alive 2 died 2 merged 2 | 201.1h 203.8
+BEAM p1 coarse tick 656 alive 1 died 5 merged 0 | 210.7
+BEAM p1 coarse tick 661 alive 3 died 2 merged 1 | 214.8 214.8h 217.5
+BEAM p1 coarse tick 666 alive 3 died 2 merged 1 | 221.6 221.6h 224.4
+BEAM p1 coarse tick 671 alive 3 died 2 merged 1 | 228.5 228.5h 231.2
+BEAM p1 coarse tick 676 alive 3 died 2 merged 1 | 235.4 235.4h 238.1
+BEAM p1 coarse tick 681 alive 2 died 0 merged 0 | 242.2h 245.0
+BEAM p1 coarse tick 686 alive 5 died 1 merged 2 | 246.3 246.3h 249.1 249.1h 251.8
+BEAM p1 coarse tick 691 alive 6 died 2 merged 6 | 245.0 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 696 alive 3 died 2 merged 1 | 243.6 246.3 246.3h
+BEAM p1 coarse tick 701 alive 1 died 1 merged 0 | 239.5
+BEAM p1 coarse tick 706 alive 2 died 0 merged 0 | 232.6 235.4h
+BEAM p1 coarse tick 711 alive 7 died 1 merged 4 | 225.8 228.5 228.5h 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 716 alive 5 died 2 merged 5 | 229.9 229.9h 232.6 232.6h 235.4h
+SWEEP player 1 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 122913 at 13502/s, clicks 11 33 55 77 82 98 120 142 163 169 185 213 229
+SEARCH chunk 3 player 2 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p2 coarse tick 1 alive 2 died 0 merged 0 | 177.7h 180.5
+BEAM p2 coarse tick 6 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p2 coarse tick 11 alive 8 died 0 merged 6 | 164.0h 166.7 166.7h 169.5 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 16 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 21 alive 3 died 2 merged 1 | 177.7 177.7h 180.5
+BEAM p2 coarse tick 26 alive 3 died 2 merged 1 | 184.6 184.6h 187.3
+BEAM p2 coarse tick 31 alive 7 died 1 merged 4 | 185.9 185.9h 188.7 188.7h 191.4 191.4h 194.2
+BEAM p2 coarse tick 36 alive 7 died 2 merged 7 | 184.6h 187.3 187.3h 190.1 190.1h 192.8 192.8h
+BEAM p2 coarse tick 41 alive 4 died 3 merged 3 | 183.2 183.2h 185.9 185.9h
+BEAM p2 coarse tick 46 alive 3 died 1 merged 0 | 176.3h 179.1 179.1h
+BEAM p2 coarse tick 51 alive 4 died 0 merged 2 | 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 56 alive 8 died 2 merged 6 | 165.4 165.4h 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 61 alive 3 died 2 merged 3 | 172.2 172.2h 175.0
+BEAM p2 coarse tick 66 alive 1 died 5 merged 0 | 181.8
+BEAM p2 coarse tick 71 alive 3 died 2 merged 1 | 185.9 185.9h 188.7
+BEAM p2 coarse tick 76 alive 8 died 0 merged 6 | 184.6h 187.3 187.3h 190.1 190.1h 192.8 192.8h 195.5
+BEAM p2 coarse tick 81 alive 5 died 3 merged 4 | 185.9 185.9h 188.7 188.7h 191.4h
+BEAM p2 coarse tick 86 alive 3 died 2 merged 3 | 181.8 184.6 184.6h
+BEAM p2 coarse tick 91 alive 3 died 1 merged 0 | 175.0 177.7 177.7h
+BEAM p2 coarse tick 96 alive 5 died 1 merged 2 | 168.1 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 101 alive 7 died 2 merged 7 | 166.7 166.7h 169.5 169.5h 172.2 172.2h 175.0h
+BEAM p2 coarse tick 106 alive 5 died 2 merged 3 | 173.6 173.6h 176.3 176.3h 179.1h
+BEAM p2 coarse tick 111 alive 1 died 1 merged 0 | 183.2h
+BEAM p2 coarse tick 116 alive 4 died 0 merged 2 | 184.6 187.3 187.3h 190.1h
+BEAM p2 coarse tick 121 alive 9 died 1 merged 6 | 185.9 185.9h 188.7 188.7h 191.4 191.4h 194.2 194.2h 196.9h
+BEAM p2 coarse tick 126 alive 5 died 2 merged 5 | 184.6 187.3 187.3h 190.1 190.1h
+BEAM p2 coarse tick 131 alive 1 died 5 merged 0 | 180.5
+BEAM p2 coarse tick 136 alive 3 died 2 merged 1 | 173.6 176.3 176.3h
+BEAM p2 coarse tick 141 alive 6 died 0 merged 4 | 166.7 169.5 169.5h 172.2 172.2h 175.0h
+BEAM p2 coarse tick 146 alive 6 died 3 merged 5 | 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 151 alive 4 died 3 merged 3 | 175.0 175.0h 177.7 177.7h
+BEAM p2 coarse tick 156 alive 2 died 0 merged 0 | 181.8 184.6h
+BEAM p2 coarse tick 161 alive 5 died 1 merged 2 | 185.9 185.9h 188.7 188.7h 191.4h
+BEAM p2 coarse tick 166 alive 6 died 2 merged 6 | 184.6h 187.3 190.1 190.1h 192.8 192.8h
+BEAM p2 coarse tick 171 alive 3 died 2 merged 1 | 183.2h 185.9 185.9h
+BEAM p2 coarse tick 176 alive 1 died 1 merged 0 | 179.1h
+BEAM p2 coarse tick 181 alive 2 died 0 merged 0 | 172.2h 175.0
+BEAM p2 coarse tick 186 alive 7 died 1 merged 4 | 165.4h 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 191 alive 5 died 2 merged 5 | 169.5 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 196 alive 3 died 2 merged 3 | 176.3 176.3h 179.1
+BEAM p2 coarse tick 201 alive 3 died 1 merged 0 | 183.2 183.2h 185.9
+BEAM p2 coarse tick 206 alive 3 died 2 merged 1 | 190.1 190.1h 192.8
+BEAM p2 coarse tick 211 alive 3 died 2 merged 1 | 196.9 196.9h 199.7
+BEAM p2 coarse tick 216 alive 3 died 2 merged 1 | 203.8 203.8h 206.5h
+BEAM p2 coarse tick 221 alive 1 died 1 merged 0 | 213.4h
+BEAM p2 coarse tick 226 alive 4 died 0 merged 2 | 214.7 217.5 217.5h 220.2h
+BEAM p2 coarse tick 231 alive 8 died 2 merged 6 | 216.1 216.1h 218.9 218.9h 221.6 221.6h 224.3 224.3h
+BEAM p2 coarse tick 236 alive 3 died 2 merged 3 | 214.7 217.5 217.5h
+BEAM p2 coarse tick 241 alive 1 died 1 merged 0 | 210.6
+BEAM p2 coarse tick 246 alive 1 died 1 merged 0 | 203.8
+BEAM p2 coarse tick 251 alive 6 died 0 merged 4 | 196.9 199.7 199.7h 202.4 202.4h 205.1h
+BEAM p2 coarse tick 256 alive 6 died 3 merged 5 | 198.3 198.3h 201.0 201.0h 203.8 203.8h
+BEAM p2 coarse tick 261 alive 4 died 3 merged 3 | 205.1 205.1h 207.9 207.9h
+BEAM p2 coarse tick 266 alive 2 died 0 merged 0 | 212.0 214.7h
+BEAM p2 coarse tick 271 alive 3 died 2 merged 1 | 218.9 218.9h 221.6h
+BEAM p2 coarse tick 276 alive 3 died 2 merged 1 | 225.7 225.7h 228.5h
+BEAM p2 coarse tick 281 alive 3 died 2 merged 1 | 232.6 232.6h 235.3
+BEAM p2 coarse tick 286 alive 1 died 1 merged 0 | 242.2
+BEAM p2 coarse tick 291 alive 3 died 2 merged 1 | 246.3 246.3h 249.0
+BEAM p2 coarse tick 296 alive 3 died 2 merged 1 | 253.1 253.1h 255.9
+BEAM p2 coarse tick 301 alive 2 died 2 merged 2 | 260.0 262.7h
+BEAM p2 coarse tick 306 alive 1 died 5 merged 0 | 269.6h
+BEAM p2 coarse tick 311 alive 3 died 1 merged 0 | 273.7 273.7h 276.5h
+BEAM p2 coarse tick 316 alive 3 died 2 merged 1 | 280.6 280.6h 283.3h
+BEAM p2 coarse tick 321 alive 3 died 2 merged 1 | 287.4 287.4h 290.2h
+BEAM p2 coarse tick 326 alive 3 died 2 merged 1 | 294.3 294.3h 297.0h
+BEAM p2 coarse tick 331 alive 2 died 0 merged 0 | 301.1 303.9h
+BEAM p2 coarse tick 336 alive 3 died 2 merged 1 | 308.0 308.0h 310.7h
+BEAM p2 coarse tick 341 alive 3 died 2 merged 1 | 314.9 314.9h 317.6h
+BEAM p2 coarse tick 346 alive 3 died 1 merged 0 | 321.7 321.7h 324.5
+BEAM p2 coarse tick 351 alive 1 died 1 merged 0 | 331.3
+BEAM p2 coarse tick 356 alive 3 died 2 merged 1 | 335.4 335.4h 338.2
+BEAM p2 coarse tick 361 alive 8 died 0 merged 6 | 334.1h 336.8 336.8h 339.5 339.5h 342.3 342.3h 345.0
+BEAM p2 coarse tick 366 alive 6 died 3 merged 5 | 335.4 335.4h 338.2 338.2h 340.9 340.9h
+BEAM p2 coarse tick 371 alive 3 died 2 merged 1 | 331.3h 334.1 334.1h
+BEAM p2 coarse tick 376 alive 3 died 1 merged 0 | 324.5h 327.2 327.2h
+BEAM p2 coarse tick 381 alive 3 died 2 merged 1 | 317.6h 320.3 320.3h
+BEAM p2 coarse tick 386 alive 3 died 2 merged 1 | 310.7h 313.5 313.5h
+BEAM p2 coarse tick 391 alive 3 died 2 merged 1 | 303.9h 306.6 306.6h
+BEAM p2 coarse tick 396 alive 2 died 0 merged 0 | 297.0h 299.8
+BEAM p2 coarse tick 401 alive 3 died 2 merged 1 | 290.2h 292.9 292.9h
+BEAM p2 coarse tick 406 alive 3 died 2 merged 1 | 283.3h 286.1 286.1h
+BEAM p2 coarse tick 411 alive 3 died 1 merged 0 | 276.5 279.2 279.2h
+BEAM p2 coarse tick 416 alive 1 died 5 merged 0 | 269.6
+BEAM p2 coarse tick 421 alive 3 died 2 merged 1 | 262.7 265.5 265.5h
+BEAM p2 coarse tick 426 alive 7 died 1 merged 4 | 255.9 258.6 258.6h 261.4 261.4h 264.1 264.1h
+BEAM p2 coarse tick 431 alive 4 died 2 merged 4 | 260.0 260.0h 262.7h 265.5
+BEAM p2 coarse tick 436 alive 3 died 2 merged 1 | 266.9 266.9h 269.6
+BEAM p2 coarse tick 441 alive 3 died 2 merged 1 | 273.7 273.7h 276.5
+BEAM p2 coarse tick 446 alive 3 died 2 merged 1 | 280.6 280.6h 283.3
+BEAM p2 coarse tick 451 alive 3 died 2 merged 1 | 287.4 287.4h 290.2
+BEAM p2 coarse tick 456 alive 3 died 2 merged 1 | 294.3 294.3h 297.0
+BEAM p2 coarse tick 461 alive 2 died 0 merged 0 | 301.1h 303.9
+BEAM p2 coarse tick 466 alive 4 died 0 merged 2 | 305.3h 308.0 308.0h 310.7
+BEAM p2 coarse tick 471 alive 8 died 2 merged 6 | 306.6 306.6h 309.4 309.4h 312.1 312.1h 314.9 314.9h
+BEAM p2 coarse tick 476 alive 3 died 1 merged 2 | 305.3 308.0 308.0h
+BEAM p2 coarse tick 481 alive 1 died 1 merged 0 | 301.1
+BEAM p2 coarse tick 486 alive 1 died 1 merged 0 | 294.3
+BEAM p2 coarse tick 491 alive 1 died 1 merged 0 | 287.4
+BEAM p2 coarse tick 496 alive 1 died 1 merged 0 | 280.6
+BEAM p2 coarse tick 501 alive 1 died 1 merged 0 | 273.7h
+BEAM p2 coarse tick 506 alive 1 died 1 merged 0 | 266.9h
+BEAM p2 coarse tick 511 alive 1 died 1 merged 0 | 260.0h
+BEAM p2 coarse tick 516 alive 1 died 1 merged 0 | 253.1h
+BEAM p2 coarse tick 521 alive 1 died 1 merged 0 | 246.3h
+BEAM p2 coarse tick 526 alive 1 died 1 merged 0 | 239.4h
+BEAM p2 coarse tick 531 alive 2 died 0 merged 0 | 232.6h 235.3
+BEAM p2 coarse tick 536 alive 7 died 1 merged 4 | 225.7h 228.5 228.5h 231.2 231.2h 233.9 233.9h
+BEAM p2 coarse tick 541 alive 5 died 2 merged 5 | 229.8 229.8h 232.6 232.6h 235.3
+BEAM p2 coarse tick 546 alive 3 died 2 merged 3 | 236.7 236.7h 239.4
+BEAM p2 coarse tick 551 alive 3 died 1 merged 0 | 243.5 243.5h 246.3
+BEAM p2 coarse tick 556 alive 6 died 0 merged 4 | 244.9h 247.7 247.7h 250.4 250.4h 253.1
+BEAM p2 coarse tick 561 alive 6 died 3 merged 5 | 246.3 246.3h 249.0 249.0h 251.8 251.8h
+BEAM p2 coarse tick 566 alive 3 died 2 merged 1 | 242.2h 244.9 244.9h
+BEAM p2 coarse tick 571 alive 1 died 1 merged 0 | 238.1h
+BEAM p2 coarse tick 576 alive 1 died 3 merged 0 | 231.2h
+BEAM p2 coarse tick 581 alive 1 died 1 merged 0 | 224.3h
+BEAM p2 coarse tick 586 alive 1 died 1 merged 0 | 217.5
+BEAM p2 coarse tick 591 alive 1 died 1 merged 0 | 210.6
+BEAM p2 coarse tick 596 alive 1 died 1 merged 0 | 203.8
+BEAM p2 coarse tick 601 alive 1 died 1 merged 0 | 196.9
+BEAM p2 coarse tick 606 alive 1 died 1 merged 0 | 190.1
+BEAM p2 coarse tick 611 alive 1 died 1 merged 0 | 183.2
+BEAM p2 coarse tick 616 alive 1 died 1 merged 0 | 176.3
+BEAM p2 coarse tick 621 alive 4 died 0 merged 2 | 169.5 172.2 172.2h 175.0h
+BEAM p2 coarse tick 626 alive 6 died 3 merged 5 | 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 631 alive 3 died 2 merged 1 | 175.0 175.0h 177.7h
+BEAM p2 coarse tick 636 alive 2 died 0 merged 0 | 181.8 184.6h
+BEAM p2 coarse tick 641 alive 3 died 4 merged 1 | 188.7 188.7h 191.4h
+BEAM p2 coarse tick 646 alive 3 died 2 merged 1 | 195.5 195.5h 198.3h
+BEAM p2 coarse tick 651 alive 3 died 1 merged 0 | 202.4 202.4h 205.1
+BEAM p2 coarse tick 656 alive 1 died 5 merged 0 | 212.0
+BEAM p2 coarse tick 661 alive 3 died 2 merged 1 | 216.1 216.1h 218.9
+BEAM p2 coarse tick 666 alive 3 died 2 merged 1 | 223.0 223.0h 225.7
+BEAM p2 coarse tick 671 alive 3 died 2 merged 1 | 229.8 229.8h 232.6
+BEAM p2 coarse tick 676 alive 3 died 2 merged 1 | 236.7 236.7h 239.4
+BEAM p2 coarse tick 681 alive 3 died 1 merged 0 | 243.5 243.5h 246.3
+BEAM p2 coarse tick 686 alive 6 died 0 merged 4 | 244.9h 247.7 247.7h 250.4 250.4h 253.1
+BEAM p2 coarse tick 691 alive 7 died 3 merged 8 | 246.3h 249.0 249.0h 251.8 251.8h 254.5 254.5h
+BEAM p2 coarse tick 696 alive 5 died 2 merged 3 | 242.2 244.9 244.9h 247.7 247.7h
+BEAM p2 coarse tick 701 alive 1 died 1 merged 0 | 238.1
+BEAM p2 coarse tick 706 alive 3 died 2 merged 1 | 231.2 233.9 233.9h
+BEAM p2 coarse tick 711 alive 8 died 0 merged 6 | 224.3 227.1 227.1h 229.8 229.8h 232.6 232.6h 235.3h
+BEAM p2 coarse tick 716 alive 4 died 3 merged 3 | 231.2 231.2h 233.9 233.9h
+SWEEP player 2 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 127749 at 13359/s, clicks 10 32 54 76 80 98 120 142 164 168 186 212 230
+REPRESS at chunk start, hold 1
+TRACE t 0 x 4245.9321 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 2 | real y 180.4985 vy -9.6000 st 2 hold 1
+TRACE t 1 x 4247.3037 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 2 | real y 179.1271 vy -9.6000 st 2 hold 1
+TRACE t 2 x 4248.6753 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 2 | real y 177.7557 vy -9.6000 st 2 hold 1
+TRACE t 3 x 4250.0469 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 2 | real y 176.3842 vy -9.6000 st 2 hold 1
+TRACE t 4 x 4251.4185 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 2 | real y 175.0128 vy -9.6000 st 2 hold 1
+TRACE t 5 x 4252.7900 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 2 | real y 173.6414 vy -9.6000 st 2 hold 1
+TRACE t 6 x 4254.1616 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 2 | real y 172.2700 vy -9.6000 st 2 hold 1
+TRACE t 7 x 4255.5332 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 2 | real y 170.8985 vy -9.6000 st 2 hold 1
+TRACE t 8 x 4256.9048 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 2 | real y 169.5271 vy -9.6000 st 2 hold 1
+TRACE t 9 x 4258.2764 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 2 | real y 168.1557 vy -9.6000 st 2 hold 1
+TRACE t 10 x 4259.6479 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 2 | real y 166.7842 vy -9.6000 st 2 hold 1
+TRACE t 11 x 4261.0195 mode wave mini 0 | sim y 165.4128 vy -9.6000 st 2 | real y 165.4128 vy -9.6000 st 2 hold 0
+TRACE t 12 x 4262.3911 mode wave mini 0 | sim y 166.7842 vy 9.6000 st 2 | real y 166.7842 vy 9.6000 st 2 hold 0
+TRACE t 13 x 4263.7627 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 2 | real y 168.1557 vy 9.6000 st 2 hold 0
+TRACE t 14 x 4265.1343 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 2 | real y 169.5271 vy 9.6000 st 2 hold 0
+TRACE t 15 x 4266.5059 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 2 | real y 170.8985 vy 9.6000 st 2 hold 0
+TRACE t 16 x 4267.8774 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 2 | real y 172.2700 vy 9.6000 st 2 hold 0
+TRACE t 17 x 4269.2490 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 2 | real y 173.6414 vy 9.6000 st 2 hold 0
+TRACE t 18 x 4270.6206 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 2 | real y 175.0128 vy 9.6000 st 2 hold 0
+TRACE t 19 x 4271.9922 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 2 | real y 176.3842 vy 9.6000 st 2 hold 0
+TRACE t 20 x 4273.3638 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 2 | real y 177.7557 vy 9.6000 st 2 hold 0
+TRACE t 21 x 4274.7354 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 2 | real y 179.1271 vy 9.6000 st 2 hold 0
+TRACE t 22 x 4276.1069 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 2 | real y 180.4985 vy 9.6000 st 2 hold 0
+TRACE t 23 x 4277.4785 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 2 | real y 181.8700 vy 9.6000 st 2 hold 0
+TRACE t 24 x 4278.8501 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 2 | real y 183.2414 vy 9.6000 st 2 hold 0
+TRACE t 25 x 4280.2217 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 2 | real y 184.6128 vy 9.6000 st 2 hold 0
+TRACE t 26 x 4281.5933 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 2 | real y 185.9843 vy 9.6000 st 2 hold 0
+TRACE t 27 x 4282.9648 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 2 | real y 187.3557 vy 9.6000 st 2 hold 0
+TRACE t 28 x 4284.3364 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 2 | real y 188.7271 vy 9.6000 st 2 hold 0
+TRACE t 29 x 4285.7080 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 0
+TRACE t 30 x 4287.0796 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 2 | real y 191.4700 vy 9.6000 st 2 hold 0
+TRACE t 31 x 4288.4512 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 2 | real y 192.8414 vy 9.6000 st 2 hold 0
+TRACE t 32 x 4289.8228 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 2 | real y 194.2128 vy 9.6000 st 2 hold 0
+TRACE t 33 x 4291.1943 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 2 | real y 195.5843 vy 9.6000 st 2 hold 1
+TRACE t 34 x 4292.5659 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 2 | real y 194.2128 vy -9.6000 st 2 hold 1
+TRACE t 35 x 4293.9375 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 2 | real y 192.8414 vy -9.6000 st 2 hold 1
+TRACE t 36 x 4295.3091 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 2 | real y 191.4700 vy -9.6000 st 2 hold 1
+TRACE t 37 x 4296.6807 mode wave mini 0 | sim y 190.0985 vy -9.6000 st 2 | real y 190.0985 vy -9.6000 st 2 hold 1
+TRACE t 38 x 4298.0522 mode wave mini 0 | sim y 188.7271 vy -9.6000 st 2 | real y 188.7271 vy -9.6000 st 2 hold 1
+TRACE t 39 x 4299.4238 mode wave mini 0 | sim y 187.3557 vy -9.6000 st 2 | real y 187.3557 vy -9.6000 st 2 hold 1
+TRACE t 40 x 4300.7954 mode wave mini 0 | sim y 185.9843 vy -9.6000 st 2 | real y 185.9843 vy -9.6000 st 2 hold 1
+TRACE t 41 x 4302.1670 mode wave mini 0 | sim y 184.6128 vy -9.6000 st 2 | real y 184.6128 vy -9.6000 st 2 hold 1
+TRACE t 42 x 4303.5386 mode wave mini 0 | sim y 183.2414 vy -9.6000 st 2 | real y 183.2414 vy -9.6000 st 2 hold 1
+TRACE t 43 x 4304.9102 mode wave mini 0 | sim y 181.8700 vy -9.6000 st 2 | real y 181.8700 vy -9.6000 st 2 hold 1
+TRACE t 44 x 4306.2817 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 2 | real y 180.4985 vy -9.6000 st 2 hold 1
+TRACE t 45 x 4307.6533 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 2 | real y 179.1271 vy -9.6000 st 2 hold 1
+TRACE t 46 x 4309.0249 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 2 | real y 177.7557 vy -9.6000 st 2 hold 1
+TRACE t 47 x 4310.3965 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 2 | real y 176.3842 vy -9.6000 st 2 hold 1
+TRACE t 48 x 4311.7681 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 2 | real y 175.0128 vy -9.6000 st 2 hold 1
+TRACE t 49 x 4313.1396 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 2 | real y 173.6414 vy -9.6000 st 2 hold 1
+TRACE t 50 x 4314.5112 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 2 | real y 172.2700 vy -9.6000 st 2 hold 1
+TRACE t 51 x 4315.8828 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 2 | real y 170.8985 vy -9.6000 st 2 hold 1
+TRACE t 52 x 4317.2544 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 2 | real y 169.5271 vy -9.6000 st 2 hold 1
+TRACE t 53 x 4318.6260 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 2 | real y 168.1557 vy -9.6000 st 2 hold 1
+TRACE t 54 x 4319.9976 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 2 | real y 166.7842 vy -9.6000 st 2 hold 1
+TRACE t 55 x 4321.3691 mode wave mini 0 | sim y 165.4128 vy -9.6000 st 2 | real y 165.4128 vy -9.6000 st 2 hold 0
+TRACE t 56 x 4322.7407 mode wave mini 0 | sim y 166.7842 vy 9.6000 st 2 | real y 166.7842 vy 9.6000 st 2 hold 0
+TRACE t 57 x 4324.1123 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 2 | real y 168.1557 vy 9.6000 st 2 hold 0
+TRACE t 58 x 4325.4839 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 2 | real y 169.5271 vy 9.6000 st 2 hold 0
+TRACE t 59 x 4326.8555 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 2 | real y 170.8985 vy 9.6000 st 2 hold 0
+TRACE t 60 x 4328.2271 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 2 | real y 172.2700 vy 9.6000 st 2 hold 0
+TRACE t 61 x 4329.5986 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 2 | real y 173.6414 vy 9.6000 st 2 hold 0
+TRACE t 62 x 4330.9702 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 2 | real y 175.0128 vy 9.6000 st 2 hold 0
+TRACE t 63 x 4332.3418 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 2 | real y 176.3842 vy 9.6000 st 2 hold 0
+TRACE t 64 x 4333.7134 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 2 | real y 177.7557 vy 9.6000 st 2 hold 0
+TRACE t 65 x 4335.0850 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 2 | real y 179.1271 vy 9.6000 st 2 hold 0
+TRACE t 66 x 4336.4565 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 2 | real y 180.4985 vy 9.6000 st 2 hold 0
+TRACE t 67 x 4337.8281 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 2 | real y 181.8700 vy 9.6000 st 2 hold 0
+TRACE t 68 x 4339.1997 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 2 | real y 183.2414 vy 9.6000 st 2 hold 0
+TRACE t 69 x 4340.5713 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 2 | real y 184.6128 vy 9.6000 st 2 hold 0
+TRACE t 70 x 4341.9429 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 2 | real y 185.9843 vy 9.6000 st 2 hold 0
+TRACE t 71 x 4343.3145 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 2 | real y 187.3557 vy 9.6000 st 2 hold 0
+TRACE t 72 x 4344.6860 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 2 | real y 188.7271 vy 9.6000 st 2 hold 0
+TRACE t 73 x 4346.0576 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 0
+TRACE t 74 x 4347.4292 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 2 | real y 191.4700 vy 9.6000 st 2 hold 0
+TRACE t 75 x 4348.8008 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 2 | real y 192.8414 vy 9.6000 st 2 hold 0
+TRACE t 76 x 4350.1724 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 2 | real y 194.2128 vy 9.6000 st 2 hold 0
+TRACE t 77 x 4351.5439 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 2 | real y 195.5843 vy 9.6000 st 2 hold 1
+TRACE t 78 x 4352.9155 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 2 | real y 194.2128 vy -9.6000 st 2 hold 1
+TRACE t 79 x 4354.2871 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 2 | real y 192.8414 vy -9.6000 st 2 hold 1
+TRACE t 80 x 4355.6587 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 2 | real y 191.4700 vy -9.6000 st 2 hold 1
+TRACE t 81 x 4357.0303 mode wave mini 0 | sim y 190.0985 vy -9.6000 st 2 | real y 190.0985 vy -4.8000 st 0 hold 1
+MISMATCH tick 81 x 4357.0 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 10 at x 4365.0 y 181.0 rot 45.0 box 4347.32 163.32 35.36 35.36 player 4352.03 185.10 10.00 10.00
+  LEARNDBG p1 tick 81 | 13 kept portals: [t81 id10 x4365 slow1 early-1 skip0]
+  route clicks near: 77 82
+  t 70 sim y 185.98 vy 9.60 st 2 | real y 185.98 vy 9.60 st 2 hold 0
+  t 71 sim y 187.36 vy 9.60 st 2 | real y 187.36 vy 9.60 st 2 hold 0
+  t 72 sim y 188.73 vy 9.60 st 2 | real y 188.73 vy 9.60 st 2 hold 0
+  t 73 sim y 190.10 vy 9.60 st 2 | real y 190.10 vy 9.60 st 2 hold 0
+  t 74 sim y 191.47 vy 9.60 st 2 | real y 191.47 vy 9.60 st 2 hold 0
+  t 75 sim y 192.84 vy 9.60 st 2 | real y 192.84 vy 9.60 st 2 hold 0
+  t 76 sim y 194.21 vy 9.60 st 2 | real y 194.21 vy 9.60 st 2 hold 0
+  t 77 sim y 195.58 vy 9.60 st 2 | real y 195.58 vy 9.60 st 2 hold 1
+  t 78 sim y 194.21 vy -9.60 st 2 | real y 194.21 vy -9.60 st 2 hold 1
+  t 79 sim y 192.84 vy -9.60 st 2 | real y 192.84 vy -9.60 st 2 hold 1
+  t 80 sim y 191.47 vy -9.60 st 2 | real y 191.47 vy -9.60 st 2 hold 1
+  t 81 sim y 190.10 vy -9.60 st 2 | real y 190.10 vy -4.80 st 0 hold 1
+LEARNED early portal at x 4357.0
+DIED tick 82 player 1 killer id 0 | x 4358.4 y 191.5 vy 9.60 wave speed 1.6 ground 0 flip 0 mini 0 hold 1
+  before death: wave 1 ground 0 vy 9.60
+DUAL limits 90 to 390 | p2 y 188.7 died 0
+  near 10 at x 4365.0 y 181.0 rot 45.0 box 4347.32 163.32 35.36 35.36 player 4353.40 186.47 10.00 10.00
+  LEARNDBG p1 tick 82 | 13 kept portals: [t81 id10 x4365 slow0 early-1 skip0]
+  NOKILLER p1 ground y 191.5 portal limits 90.0 to 390.0
+    obj id 211 type 7 at 4370.7 165.0 rot 0.0 box 4340.7 135.0 60.0 60.0 off 0 notouch 0
+    obj id 211 type 7 at 4370.7 225.0 rot 0.0 box 4340.7 195.0 60.0 60.0 off 0 notouch 0
+    obj id 1011 type 7 at 4386.0 180.0 rot 0.0 box 4326.0 120.0 120.0 120.0 off 0 notouch 0
+    obj id 1011 type 7 at 4386.0 210.0 rot 0.0 box 4326.0 150.0 120.0 120.0 off 0 notouch 0
+    obj id 1011 type 7 at 4386.0 150.0 rot 0.0 box 4326.0 90.0 120.0 120.0 off 0 notouch 0
+    obj id 1743 type 25 at 4335.0 165.0 rot 0.0 box 4320.0 150.0 30.0 30.0 off 0 notouch 0
+    obj id 1743 type 25 at 4335.0 195.0 rot -180.0 box 4320.0 180.0 30.0 30.0 off 0 notouch 0
+    obj id 1717 type 25 at 4335.0 165.0 rot -90.0 box 4320.0 150.0 30.0 30.0 off 0 notouch 0
+    obj id 1717 type 25 at 4335.0 195.0 rot -270.0 box 4320.0 180.0 30.0 30.0 off 0 notouch 0
+    obj id 1743 type 25 at 4365.0 195.0 rot 0.0 box 4350.0 180.0 30.0 30.0 off 0 notouch 0
+    obj id 1743 type 25 at 4365.0 165.0 rot -180.0 box 4350.0 150.0 30.0 30.0 off 0 notouch 0
+    obj id 1717 type 25 at 4365.0 195.0 rot -90.0 box 4350.0 180.0 30.0 30.0 off 0 notouch 0
+    obj id 1717 type 25 at 4365.0 165.0 rot -270.0 box 4350.0 150.0 30.0 30.0 off 0 notouch 0
+    obj id 1743 type 25 at 4395.0 165.0 rot 0.0 box 4380.0 150.0 30.0 30.0 off 0 notouch 0
+    obj id 1743 type 25 at 4395.0 195.0 rot -180.0 box 4380.0 180.0 30.0 30.0 off 0 notouch 0
+    obj id 1717 type 25 at 4395.0 165.0 rot -90.0 box 4380.0 150.0 30.0 30.0 off 0 notouch 0
+    obj id 1717 type 25 at 4395.0 195.0 rot -270.0 box 4380.0 180.0 30.0 30.0 off 0 notouch 0
+    obj id 1012 type 7 at 4386.2 192.1 rot 96.0 box 4356.7 162.6 59.1 59.1 off 0 notouch 0
+    obj id 1 type 0 at 4335.0 225.0 rot 0.0 box 4320.0 210.0 30.0 30.0 off 0 notouch 0
+    obj id 1 type 0 at 4365.0 225.0 rot 0.0 box 4350.0 210.0 30.0 30.0 off 0 notouch 0
+    obj id 1 type 0 at 4395.0 225.0 rot 0.0 box 4380.0 210.0 30.0 30.0 off 0 notouch 0
+    obj id 1011 type 7 at 4385.5 201.4 rot -87.0 box 4356.0 171.9 59.1 59.1 off 0 notouch 0
+    obj id 1012 type 7 at 4350.8 207.3 rot 100.0 box 4321.2 177.8 59.1 59.1 off 0 notouch 0
+    obj id 10 type 4 at 4365.0 181.0 rot 45.0 box 4347.3 163.3 35.4 35.4 off 0 notouch 0
+    obj id 38 type 7 at 4365.0 181.0 rot 45.0 box 4359.5 161.6 11.0 38.8 off 0 notouch 0
+MAP x 4118..4478 y 101..281 |
+|////^#######                        |
+|/////##########                     |
+|/^^/////#######                     |
+|///////^#######                     |
+|######//############################|
+|#####^/////#########################|
+|######////^#########################|
+|########///#########################|
+|########^///////////////X///////////|
+|########/////^^////^^////^^////^^///|
+|############////////////////////////|
+|^^^^^^^^###^////^/////^^////^^////^^|
+|^^^^^^^^####////////////////////////|
+|^^^^^^^^############################|
+|^^^^^^^^############################|
+|^^^^^^^^############################|
+|^^^^^^^^############################|
+|^^^^^^^^^^^^^                       |
+TRIMMED 1 extra checkpoints after chunk 3
+SEARCH chunk 3 player 1 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p1 coarse tick 1 alive 1 died 1 merged 0 | 179.1h
+BEAM p1 coarse tick 6 alive 2 died 0 merged 0 | 172.3h 175.0
+BEAM p1 coarse tick 11 alive 7 died 1 merged 4 | 165.4h 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 16 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 21 alive 5 died 2 merged 3 | 176.4 176.4h 179.1 179.1h 181.9
+BEAM p1 coarse tick 26 alive 5 died 1 merged 2 | 183.2 183.2h 186.0 186.0h 188.7
+BEAM p1 coarse tick 31 alive 8 died 0 merged 6 | 184.6h 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6
+BEAM p1 coarse tick 36 alive 6 died 3 merged 5 | 186.0 186.0h 188.7 188.7h 191.5 191.5h
+BEAM p1 coarse tick 41 alive 3 died 2 merged 1 | 181.9h 184.6 184.6h
+BEAM p1 coarse tick 46 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 51 alive 3 died 1 merged 0 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 56 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 61 alive 5 died 2 merged 3 | 170.9 170.9h 173.6 173.6h 176.4
+BEAM p1 coarse tick 66 alive 1 died 5 merged 0 | 180.5
+BEAM p1 coarse tick 71 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 76 alive 7 died 1 merged 4 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2
+BEAM p1 coarse tick 81 alive 4 died 2 merged 4 | 184.6 187.4 187.4h 190.1h
+BEAM p1 coarse tick 86 alive 2 died 3 merged 1 | 183.2 183.2h
+BEAM p1 coarse tick 91 alive 1 died 1 merged 0 | 176.4
+BEAM p1 coarse tick 96 alive 4 died 0 merged 2 | 169.5 172.3 172.3h 175.0h
+BEAM p1 coarse tick 101 alive 6 died 3 merged 5 | 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 106 alive 3 died 2 merged 1 | 175.0 175.0h 177.8h
+BEAM p1 coarse tick 111 alive 2 died 0 merged 0 | 181.9 184.6h
+BEAM p1 coarse tick 116 alive 5 died 1 merged 2 | 186.0 186.0h 188.7 188.7h 191.5h
+BEAM p1 coarse tick 121 alive 9 died 1 merged 8 | 184.6 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6 195.6h
+BEAM p1 coarse tick 126 alive 4 died 3 merged 3 | 186.0 186.0h 188.7 188.7h
+BEAM p1 coarse tick 131 alive 1 died 2 merged 1 | 181.9
+BEAM p1 coarse tick 136 alive 1 died 1 merged 0 | 175.0
+BEAM p1 coarse tick 141 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 146 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 151 alive 3 died 2 merged 1 | 176.4 176.4h 179.1h
+BEAM p1 coarse tick 156 alive 3 died 1 merged 0 | 183.2 183.2h 186.0h
+BEAM p1 coarse tick 161 alive 6 died 0 merged 4 | 184.6 187.4 187.4h 190.1 190.1h 192.8h
+BEAM p1 coarse tick 166 alive 8 died 3 merged 7 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2 194.2h
+BEAM p1 coarse tick 171 alive 5 died 2 merged 3 | 181.9h 184.6 184.6h 187.4 187.4h
+BEAM p1 coarse tick 176 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 181 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 186 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 191 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 196 alive 3 died 2 merged 1 | 177.8 177.8h 180.5
+BEAM p1 coarse tick 201 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 206 alive 3 died 2 merged 1 | 191.5 191.5h 194.2
+BEAM p1 coarse tick 211 alive 3 died 2 merged 1 | 198.3 198.3h 201.1
+BEAM p1 coarse tick 216 alive 3 died 2 merged 1 | 205.2 205.2h 207.9h
+BEAM p1 coarse tick 221 alive 2 died 0 merged 0 | 212.0 214.8h
+BEAM p1 coarse tick 226 alive 5 died 1 merged 2 | 216.2 216.2h 218.9 218.9h 221.6h
+BEAM p1 coarse tick 231 alive 9 died 1 merged 8 | 214.8 217.5 217.5h 220.3 220.3h 223.0 223.0h 225.8 225.8h
+BEAM p1 coarse tick 236 alive 5 died 2 merged 3 | 213.4 216.2 216.2h 218.9 218.9h
+BEAM p1 coarse tick 241 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 246 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 251 alive 7 died 1 merged 4 | 195.6 198.3 198.3h 201.1 201.1h 203.8 203.8h
+BEAM p1 coarse tick 256 alive 5 died 2 merged 5 | 199.7 199.7h 202.4 202.4h 205.2h
+BEAM p1 coarse tick 261 alive 3 died 2 merged 1 | 206.6 206.6h 209.3h
+BEAM p1 coarse tick 266 alive 3 died 1 merged 0 | 213.4 213.4h 216.2h
+BEAM p1 coarse tick 271 alive 3 died 2 merged 1 | 220.3 220.3h 223.0h
+BEAM p1 coarse tick 276 alive 3 died 2 merged 1 | 227.1 227.1h 229.9h
+BEAM p1 coarse tick 281 alive 3 died 2 merged 1 | 234.0 234.0h 236.7
+BEAM p1 coarse tick 286 alive 1 died 1 merged 0 | 243.6
+BEAM p1 coarse tick 291 alive 3 died 2 merged 1 | 247.7 247.7h 250.4
+BEAM p1 coarse tick 296 alive 3 died 2 merged 1 | 254.6 254.6h 257.3
+BEAM p1 coarse tick 301 alive 3 died 2 merged 1 | 261.4 261.4h 264.2
+BEAM p1 coarse tick 306 alive 1 died 5 merged 0 | 271.0h
+BEAM p1 coarse tick 311 alive 3 died 2 merged 1 | 275.1 275.1h 277.9h
+BEAM p1 coarse tick 316 alive 3 died 2 merged 1 | 282.0 282.0h 284.7h
+BEAM p1 coarse tick 321 alive 3 died 2 merged 1 | 288.8 288.8h 291.6h
+BEAM p1 coarse tick 326 alive 3 died 2 merged 1 | 295.7 295.7h 298.4h
+BEAM p1 coarse tick 331 alive 3 died 1 merged 0 | 302.6 302.6h 305.3h
+BEAM p1 coarse tick 336 alive 3 died 2 merged 1 | 309.4 309.4h 312.2h
+BEAM p1 coarse tick 341 alive 3 died 2 merged 1 | 316.3 316.3h 319.0h
+BEAM p1 coarse tick 346 alive 3 died 2 merged 1 | 323.1 323.1h 325.9
+BEAM p1 coarse tick 351 alive 1 died 1 merged 0 | 332.7
+BEAM p1 coarse tick 356 alive 4 died 0 merged 2 | 334.1h 336.8 336.8h 339.6
+BEAM p1 coarse tick 361 alive 9 died 1 merged 6 | 335.5 335.5h 338.2 338.2h 341.0 341.0h 343.7 343.7h 346.4
+BEAM p1 coarse tick 366 alive 5 died 2 merged 5 | 334.1h 336.8 336.8h 339.6 339.6h
+BEAM p1 coarse tick 371 alive 3 died 2 merged 1 | 330.0h 332.7 332.7h
+BEAM p1 coarse tick 376 alive 3 died 2 merged 1 | 323.1h 325.9 325.9h
+BEAM p1 coarse tick 381 alive 3 died 2 merged 1 | 316.3h 319.0 319.0h
+BEAM p1 coarse tick 386 alive 3 died 2 merged 1 | 309.4h 312.2 312.2h
+BEAM p1 coarse tick 391 alive 3 died 2 merged 1 | 302.6h 305.3 305.3h
+BEAM p1 coarse tick 396 alive 3 died 2 merged 1 | 295.7h 298.4 298.4h
+BEAM p1 coarse tick 401 alive 3 died 4 merged 1 | 288.8h 291.6 291.6h
+BEAM p1 coarse tick 406 alive 3 died 2 merged 1 | 282.0h 284.7 284.7h
+BEAM p1 coarse tick 411 alive 3 died 2 merged 1 | 275.1 277.9 277.9h
+BEAM p1 coarse tick 416 alive 3 died 2 merged 1 | 268.3 271.0 271.0h
+BEAM p1 coarse tick 421 alive 3 died 2 merged 1 | 261.4 264.2 264.2h
+BEAM p1 coarse tick 426 alive 8 died 0 merged 6 | 254.6 257.3 257.3h 260.0 260.0h 262.8 262.8h 265.5h
+BEAM p1 coarse tick 431 alive 7 died 4 merged 7 | 258.7 258.7h 261.4 261.4h 261.4h 264.2 264.2h
+BEAM p1 coarse tick 436 alive 4 died 3 merged 3 | 265.5 265.5h 268.3 268.3h
+BEAM p1 coarse tick 441 alive 2 died 0 merged 0 | 272.4h 275.1
+BEAM p1 coarse tick 446 alive 3 died 2 merged 1 | 279.2 279.2h 282.0
+BEAM p1 coarse tick 451 alive 3 died 2 merged 1 | 286.1 286.1h 288.8
+BEAM p1 coarse tick 456 alive 3 died 2 merged 1 | 293.0 293.0h 295.7
+BEAM p1 coarse tick 461 alive 1 died 1 merged 0 | 302.6
+BEAM p1 coarse tick 466 alive 3 died 2 merged 1 | 306.7 306.7h 309.4
+BEAM p1 coarse tick 471 alive 8 died 0 merged 6 | 305.3h 308.0 308.0h 310.8 310.8h 313.5 313.5h 316.3
+BEAM p1 coarse tick 476 alive 5 died 3 merged 4 | 303.9 306.7 306.7h 309.4 309.4h
+BEAM p1 coarse tick 481 alive 3 died 2 merged 1 | 299.8 302.6 302.6h
+BEAM p1 coarse tick 486 alive 3 died 2 merged 1 | 293.0 295.7 295.7h
+BEAM p1 coarse tick 491 alive 3 died 2 merged 1 | 286.1 288.8 288.8h
+BEAM p1 coarse tick 496 alive 3 died 2 merged 1 | 279.2 282.0 282.0h
+BEAM p1 coarse tick 501 alive 3 died 2 merged 1 | 272.4h 275.1 275.1h
+BEAM p1 coarse tick 506 alive 3 died 1 merged 0 | 265.5h 268.3 268.3h
+BEAM p1 coarse tick 511 alive 3 died 2 merged 1 | 258.7h 261.4 261.4h
+BEAM p1 coarse tick 516 alive 3 died 2 merged 1 | 251.8h 254.6 254.6h
+BEAM p1 coarse tick 521 alive 3 died 2 merged 1 | 245.0h 247.7 247.7h
+BEAM p1 coarse tick 526 alive 1 died 1 merged 0 | 238.1h
+BEAM p1 coarse tick 531 alive 3 died 2 merged 1 | 231.2h 234.0 234.0h
+BEAM p1 coarse tick 536 alive 8 died 0 merged 6 | 224.4h 227.1 227.1h 229.9 229.9h 232.6 232.6h 235.4
+BEAM p1 coarse tick 541 alive 4 died 3 merged 3 | 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 546 alive 3 died 2 merged 1 | 238.1 238.1h 240.8
+BEAM p1 coarse tick 551 alive 3 died 2 merged 1 | 245.0 245.0h 247.7
+BEAM p1 coarse tick 556 alive 7 died 1 merged 4 | 246.3 246.3h 249.1 249.1h 251.8 251.8h 254.6
+BEAM p1 coarse tick 561 alive 7 died 2 merged 7 | 245.0h 247.7 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 566 alive 4 died 3 merged 3 | 243.6 243.6h 246.3 246.3h
+BEAM p1 coarse tick 571 alive 2 died 0 merged 0 | 236.7h 239.5
+BEAM p1 coarse tick 576 alive 3 died 2 merged 1 | 229.9h 232.6 232.6h
+BEAM p1 coarse tick 581 alive 3 died 2 merged 1 | 223.0h 225.8 225.8h
+BEAM p1 coarse tick 586 alive 3 died 1 merged 0 | 216.2 218.9 218.9h
+BEAM p1 coarse tick 591 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 596 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 601 alive 3 died 2 merged 1 | 195.6 198.3 198.3h
+BEAM p1 coarse tick 606 alive 3 died 2 merged 1 | 188.7 191.5 191.5h
+BEAM p1 coarse tick 611 alive 3 died 2 merged 1 | 181.9 184.6 184.6h
+BEAM p1 coarse tick 616 alive 3 died 1 merged 0 | 175.0 177.8 177.8h
+BEAM p1 coarse tick 621 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 626 alive 7 died 2 merged 7 | 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 631 alive 5 died 2 merged 3 | 173.6 173.6h 176.4 176.4h 179.1h
+BEAM p1 coarse tick 636 alive 1 died 1 merged 0 | 183.2h
+BEAM p1 coarse tick 641 alive 3 died 2 merged 1 | 187.4 187.4h 190.1h
+BEAM p1 coarse tick 646 alive 3 died 2 merged 1 | 194.2 194.2h 197.0h
+BEAM p1 coarse tick 651 alive 2 died 2 merged 2 | 201.1h 203.8
+BEAM p1 coarse tick 656 alive 1 died 5 merged 0 | 210.7
+BEAM p1 coarse tick 661 alive 3 died 2 merged 1 | 214.8 214.8h 217.5
+BEAM p1 coarse tick 666 alive 3 died 2 merged 1 | 221.6 221.6h 224.4
+BEAM p1 coarse tick 671 alive 3 died 2 merged 1 | 228.5 228.5h 231.2
+BEAM p1 coarse tick 676 alive 3 died 2 merged 1 | 235.4 235.4h 238.1
+BEAM p1 coarse tick 681 alive 2 died 0 merged 0 | 242.2h 245.0
+BEAM p1 coarse tick 686 alive 5 died 1 merged 2 | 246.3 246.3h 249.1 249.1h 251.8
+BEAM p1 coarse tick 691 alive 6 died 2 merged 6 | 245.0 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 696 alive 3 died 2 merged 1 | 243.6 246.3 246.3h
+BEAM p1 coarse tick 701 alive 1 died 1 merged 0 | 239.5
+BEAM p1 coarse tick 706 alive 2 died 0 merged 0 | 232.6 235.4h
+BEAM p1 coarse tick 711 alive 7 died 1 merged 4 | 225.8 228.5 228.5h 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 716 alive 5 died 2 merged 5 | 229.9 229.9h 232.6 232.6h 235.4h
+SWEEP player 1 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 133023 at 13238/s, clicks 11 33 55 77 81 98 120 142 163 169 185 213 229
+SEARCH chunk 3 player 1 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p1 coarse tick 1 alive 1 died 1 merged 0 | 179.1h
+BEAM p1 coarse tick 6 alive 2 died 0 merged 0 | 172.3h 175.0
+BEAM p1 coarse tick 11 alive 7 died 1 merged 4 | 165.4h 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 16 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 21 alive 5 died 2 merged 3 | 176.4 176.4h 179.1 179.1h 181.9
+BEAM p1 coarse tick 26 alive 5 died 1 merged 2 | 183.2 183.2h 186.0 186.0h 188.7
+BEAM p1 coarse tick 31 alive 8 died 0 merged 6 | 184.6h 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6
+BEAM p1 coarse tick 36 alive 6 died 3 merged 5 | 186.0 186.0h 188.7 188.7h 191.5 191.5h
+BEAM p1 coarse tick 41 alive 3 died 2 merged 1 | 181.9h 184.6 184.6h
+BEAM p1 coarse tick 46 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 51 alive 3 died 1 merged 0 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 56 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 61 alive 5 died 2 merged 3 | 170.9 170.9h 173.6 173.6h 176.4
+BEAM p1 coarse tick 66 alive 1 died 5 merged 0 | 180.5
+BEAM p1 coarse tick 71 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 76 alive 7 died 1 merged 4 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2
+BEAM p1 coarse tick 81 alive 4 died 2 merged 4 | 184.6 187.4 187.4h 190.1h
+BEAM p1 coarse tick 86 alive 2 died 3 merged 1 | 183.2 183.2h
+BEAM p1 coarse tick 91 alive 1 died 1 merged 0 | 176.4
+BEAM p1 coarse tick 96 alive 4 died 0 merged 2 | 169.5 172.3 172.3h 175.0h
+BEAM p1 coarse tick 101 alive 6 died 3 merged 5 | 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 106 alive 3 died 2 merged 1 | 175.0 175.0h 177.8h
+BEAM p1 coarse tick 111 alive 2 died 0 merged 0 | 181.9 184.6h
+BEAM p1 coarse tick 116 alive 5 died 1 merged 2 | 186.0 186.0h 188.7 188.7h 191.5h
+BEAM p1 coarse tick 121 alive 9 died 1 merged 8 | 184.6 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6 195.6h
+BEAM p1 coarse tick 126 alive 4 died 3 merged 3 | 186.0 186.0h 188.7 188.7h
+BEAM p1 coarse tick 131 alive 1 died 2 merged 1 | 181.9
+BEAM p1 coarse tick 136 alive 1 died 1 merged 0 | 175.0
+BEAM p1 coarse tick 141 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 146 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 151 alive 3 died 2 merged 1 | 176.4 176.4h 179.1h
+BEAM p1 coarse tick 156 alive 3 died 1 merged 0 | 183.2 183.2h 186.0h
+BEAM p1 coarse tick 161 alive 6 died 0 merged 4 | 184.6 187.4 187.4h 190.1 190.1h 192.8h
+BEAM p1 coarse tick 166 alive 8 died 3 merged 7 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2 194.2h
+BEAM p1 coarse tick 171 alive 5 died 2 merged 3 | 181.9h 184.6 184.6h 187.4 187.4h
+BEAM p1 coarse tick 176 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 181 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 186 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 191 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 196 alive 3 died 2 merged 1 | 177.8 177.8h 180.5
+BEAM p1 coarse tick 201 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 206 alive 3 died 2 merged 1 | 191.5 191.5h 194.2
+BEAM p1 coarse tick 211 alive 3 died 2 merged 1 | 198.3 198.3h 201.1
+BEAM p1 coarse tick 216 alive 3 died 2 merged 1 | 205.2 205.2h 207.9h
+BEAM p1 coarse tick 221 alive 2 died 0 merged 0 | 212.0 214.8h
+BEAM p1 coarse tick 226 alive 5 died 1 merged 2 | 216.2 216.2h 218.9 218.9h 221.6h
+BEAM p1 coarse tick 231 alive 9 died 1 merged 8 | 214.8 217.5 217.5h 220.3 220.3h 223.0 223.0h 225.8 225.8h
+BEAM p1 coarse tick 236 alive 5 died 2 merged 3 | 213.4 216.2 216.2h 218.9 218.9h
+BEAM p1 coarse tick 241 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 246 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 251 alive 7 died 1 merged 4 | 195.6 198.3 198.3h 201.1 201.1h 203.8 203.8h
+BEAM p1 coarse tick 256 alive 5 died 2 merged 5 | 199.7 199.7h 202.4 202.4h 205.2h
+BEAM p1 coarse tick 261 alive 3 died 2 merged 1 | 206.6 206.6h 209.3h
+BEAM p1 coarse tick 266 alive 3 died 1 merged 0 | 213.4 213.4h 216.2h
+BEAM p1 coarse tick 271 alive 3 died 2 merged 1 | 220.3 220.3h 223.0h
+BEAM p1 coarse tick 276 alive 3 died 2 merged 1 | 227.1 227.1h 229.9h
+BEAM p1 coarse tick 281 alive 3 died 2 merged 1 | 234.0 234.0h 236.7
+BEAM p1 coarse tick 286 alive 1 died 1 merged 0 | 243.6
+BEAM p1 coarse tick 291 alive 3 died 2 merged 1 | 247.7 247.7h 250.4
+BEAM p1 coarse tick 296 alive 3 died 2 merged 1 | 254.6 254.6h 257.3
+BEAM p1 coarse tick 301 alive 3 died 2 merged 1 | 261.4 261.4h 264.2
+BEAM p1 coarse tick 306 alive 1 died 5 merged 0 | 271.0h
+BEAM p1 coarse tick 311 alive 3 died 2 merged 1 | 275.1 275.1h 277.9h
+BEAM p1 coarse tick 316 alive 3 died 2 merged 1 | 282.0 282.0h 284.7h
+BEAM p1 coarse tick 321 alive 3 died 2 merged 1 | 288.8 288.8h 291.6h
+BEAM p1 coarse tick 326 alive 3 died 2 merged 1 | 295.7 295.7h 298.4h
+BEAM p1 coarse tick 331 alive 3 died 1 merged 0 | 302.6 302.6h 305.3h
+BEAM p1 coarse tick 336 alive 3 died 2 merged 1 | 309.4 309.4h 312.2h
+BEAM p1 coarse tick 341 alive 3 died 2 merged 1 | 316.3 316.3h 319.0h
+BEAM p1 coarse tick 346 alive 3 died 2 merged 1 | 323.1 323.1h 325.9
+BEAM p1 coarse tick 351 alive 1 died 1 merged 0 | 332.7
+BEAM p1 coarse tick 356 alive 4 died 0 merged 2 | 334.1h 336.8 336.8h 339.6
+BEAM p1 coarse tick 361 alive 9 died 1 merged 6 | 335.5 335.5h 338.2 338.2h 341.0 341.0h 343.7 343.7h 346.4
+BEAM p1 coarse tick 366 alive 5 died 2 merged 5 | 334.1h 336.8 336.8h 339.6 339.6h
+BEAM p1 coarse tick 371 alive 3 died 2 merged 1 | 330.0h 332.7 332.7h
+BEAM p1 coarse tick 376 alive 3 died 2 merged 1 | 323.1h 325.9 325.9h
+BEAM p1 coarse tick 381 alive 3 died 2 merged 1 | 316.3h 319.0 319.0h
+BEAM p1 coarse tick 386 alive 3 died 2 merged 1 | 309.4h 312.2 312.2h
+BEAM p1 coarse tick 391 alive 3 died 2 merged 1 | 302.6h 305.3 305.3h
+BEAM p1 coarse tick 396 alive 3 died 2 merged 1 | 295.7h 298.4 298.4h
+BEAM p1 coarse tick 401 alive 3 died 4 merged 1 | 288.8h 291.6 291.6h
+BEAM p1 coarse tick 406 alive 3 died 2 merged 1 | 282.0h 284.7 284.7h
+BEAM p1 coarse tick 411 alive 3 died 2 merged 1 | 275.1 277.9 277.9h
+BEAM p1 coarse tick 416 alive 3 died 2 merged 1 | 268.3 271.0 271.0h
+BEAM p1 coarse tick 421 alive 3 died 2 merged 1 | 261.4 264.2 264.2h
+BEAM p1 coarse tick 426 alive 8 died 0 merged 6 | 254.6 257.3 257.3h 260.0 260.0h 262.8 262.8h 265.5h
+BEAM p1 coarse tick 431 alive 7 died 4 merged 7 | 258.7 258.7h 261.4 261.4h 261.4h 264.2 264.2h
+BEAM p1 coarse tick 436 alive 4 died 3 merged 3 | 265.5 265.5h 268.3 268.3h
+BEAM p1 coarse tick 441 alive 2 died 0 merged 0 | 272.4h 275.1
+BEAM p1 coarse tick 446 alive 3 died 2 merged 1 | 279.2 279.2h 282.0
+BEAM p1 coarse tick 451 alive 3 died 2 merged 1 | 286.1 286.1h 288.8
+BEAM p1 coarse tick 456 alive 3 died 2 merged 1 | 293.0 293.0h 295.7
+BEAM p1 coarse tick 461 alive 1 died 1 merged 0 | 302.6
+BEAM p1 coarse tick 466 alive 3 died 2 merged 1 | 306.7 306.7h 309.4
+BEAM p1 coarse tick 471 alive 8 died 0 merged 6 | 305.3h 308.0 308.0h 310.8 310.8h 313.5 313.5h 316.3
+BEAM p1 coarse tick 476 alive 5 died 3 merged 4 | 303.9 306.7 306.7h 309.4 309.4h
+BEAM p1 coarse tick 481 alive 3 died 2 merged 1 | 299.8 302.6 302.6h
+BEAM p1 coarse tick 486 alive 3 died 2 merged 1 | 293.0 295.7 295.7h
+BEAM p1 coarse tick 491 alive 3 died 2 merged 1 | 286.1 288.8 288.8h
+BEAM p1 coarse tick 496 alive 3 died 2 merged 1 | 279.2 282.0 282.0h
+BEAM p1 coarse tick 501 alive 3 died 2 merged 1 | 272.4h 275.1 275.1h
+BEAM p1 coarse tick 506 alive 3 died 1 merged 0 | 265.5h 268.3 268.3h
+BEAM p1 coarse tick 511 alive 3 died 2 merged 1 | 258.7h 261.4 261.4h
+BEAM p1 coarse tick 516 alive 3 died 2 merged 1 | 251.8h 254.6 254.6h
+BEAM p1 coarse tick 521 alive 3 died 2 merged 1 | 245.0h 247.7 247.7h
+BEAM p1 coarse tick 526 alive 1 died 1 merged 0 | 238.1h
+BEAM p1 coarse tick 531 alive 3 died 2 merged 1 | 231.2h 234.0 234.0h
+BEAM p1 coarse tick 536 alive 8 died 0 merged 6 | 224.4h 227.1 227.1h 229.9 229.9h 232.6 232.6h 235.4
+BEAM p1 coarse tick 541 alive 4 died 3 merged 3 | 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 546 alive 3 died 2 merged 1 | 238.1 238.1h 240.8
+BEAM p1 coarse tick 551 alive 3 died 2 merged 1 | 245.0 245.0h 247.7
+BEAM p1 coarse tick 556 alive 7 died 1 merged 4 | 246.3 246.3h 249.1 249.1h 251.8 251.8h 254.6
+BEAM p1 coarse tick 561 alive 7 died 2 merged 7 | 245.0h 247.7 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 566 alive 4 died 3 merged 3 | 243.6 243.6h 246.3 246.3h
+BEAM p1 coarse tick 571 alive 2 died 0 merged 0 | 236.7h 239.5
+BEAM p1 coarse tick 576 alive 3 died 2 merged 1 | 229.9h 232.6 232.6h
+BEAM p1 coarse tick 581 alive 3 died 2 merged 1 | 223.0h 225.8 225.8h
+BEAM p1 coarse tick 586 alive 3 died 1 merged 0 | 216.2 218.9 218.9h
+BEAM p1 coarse tick 591 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 596 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 601 alive 3 died 2 merged 1 | 195.6 198.3 198.3h
+BEAM p1 coarse tick 606 alive 3 died 2 merged 1 | 188.7 191.5 191.5h
+BEAM p1 coarse tick 611 alive 3 died 2 merged 1 | 181.9 184.6 184.6h
+BEAM p1 coarse tick 616 alive 3 died 1 merged 0 | 175.0 177.8 177.8h
+BEAM p1 coarse tick 621 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 626 alive 7 died 2 merged 7 | 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 631 alive 5 died 2 merged 3 | 173.6 173.6h 176.4 176.4h 179.1h
+BEAM p1 coarse tick 636 alive 1 died 1 merged 0 | 183.2h
+BEAM p1 coarse tick 641 alive 3 died 2 merged 1 | 187.4 187.4h 190.1h
+BEAM p1 coarse tick 646 alive 3 died 2 merged 1 | 194.2 194.2h 197.0h
+BEAM p1 coarse tick 651 alive 2 died 2 merged 2 | 201.1h 203.8
+BEAM p1 coarse tick 656 alive 1 died 5 merged 0 | 210.7
+BEAM p1 coarse tick 661 alive 3 died 2 merged 1 | 214.8 214.8h 217.5
+BEAM p1 coarse tick 666 alive 3 died 2 merged 1 | 221.6 221.6h 224.4
+BEAM p1 coarse tick 671 alive 3 died 2 merged 1 | 228.5 228.5h 231.2
+BEAM p1 coarse tick 676 alive 3 died 2 merged 1 | 235.4 235.4h 238.1
+BEAM p1 coarse tick 681 alive 2 died 0 merged 0 | 242.2h 245.0
+BEAM p1 coarse tick 686 alive 5 died 1 merged 2 | 246.3 246.3h 249.1 249.1h 251.8
+BEAM p1 coarse tick 691 alive 6 died 2 merged 6 | 245.0 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 696 alive 3 died 2 merged 1 | 243.6 246.3 246.3h
+BEAM p1 coarse tick 701 alive 1 died 1 merged 0 | 239.5
+BEAM p1 coarse tick 706 alive 2 died 0 merged 0 | 232.6 235.4h
+BEAM p1 coarse tick 711 alive 7 died 1 merged 4 | 225.8 228.5 228.5h 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 716 alive 5 died 2 merged 5 | 229.9 229.9h 232.6 232.6h 235.4h
+SWEEP player 1 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 138297 at 13153/s, clicks 11 33 55 77 81 98 120 142 163 169 185 213 229
+SEARCH chunk 3 player 2 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p2 coarse tick 1 alive 2 died 0 merged 0 | 177.7h 180.5
+BEAM p2 coarse tick 6 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p2 coarse tick 11 alive 8 died 0 merged 6 | 164.0h 166.7 166.7h 169.5 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 16 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 21 alive 3 died 2 merged 1 | 177.7 177.7h 180.5
+BEAM p2 coarse tick 26 alive 3 died 2 merged 1 | 184.6 184.6h 187.3
+BEAM p2 coarse tick 31 alive 7 died 1 merged 4 | 185.9 185.9h 188.7 188.7h 191.4 191.4h 194.2
+BEAM p2 coarse tick 36 alive 7 died 2 merged 7 | 184.6h 187.3 187.3h 190.1 190.1h 192.8 192.8h
+BEAM p2 coarse tick 41 alive 4 died 3 merged 3 | 183.2 183.2h 185.9 185.9h
+BEAM p2 coarse tick 46 alive 3 died 1 merged 0 | 176.3h 179.1 179.1h
+BEAM p2 coarse tick 51 alive 4 died 0 merged 2 | 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 56 alive 8 died 2 merged 6 | 165.4 165.4h 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 61 alive 3 died 2 merged 3 | 172.2 172.2h 175.0
+BEAM p2 coarse tick 66 alive 1 died 5 merged 0 | 181.8
+BEAM p2 coarse tick 71 alive 3 died 2 merged 1 | 185.9 185.9h 188.7
+BEAM p2 coarse tick 76 alive 8 died 0 merged 6 | 184.6h 187.3 187.3h 190.1 190.1h 192.8 192.8h 195.5
+BEAM p2 coarse tick 81 alive 5 died 3 merged 4 | 185.9 185.9h 188.7 188.7h 191.4h
+BEAM p2 coarse tick 86 alive 3 died 2 merged 3 | 181.8 184.6 184.6h
+BEAM p2 coarse tick 91 alive 3 died 1 merged 0 | 175.0 177.7 177.7h
+BEAM p2 coarse tick 96 alive 5 died 1 merged 2 | 168.1 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 101 alive 7 died 2 merged 7 | 166.7 166.7h 169.5 169.5h 172.2 172.2h 175.0h
+BEAM p2 coarse tick 106 alive 5 died 2 merged 3 | 173.6 173.6h 176.3 176.3h 179.1h
+BEAM p2 coarse tick 111 alive 1 died 1 merged 0 | 183.2h
+BEAM p2 coarse tick 116 alive 4 died 0 merged 2 | 184.6 187.3 187.3h 190.1h
+BEAM p2 coarse tick 121 alive 9 died 1 merged 6 | 185.9 185.9h 188.7 188.7h 191.4 191.4h 194.2 194.2h 196.9h
+BEAM p2 coarse tick 126 alive 5 died 2 merged 5 | 184.6 187.3 187.3h 190.1 190.1h
+BEAM p2 coarse tick 131 alive 1 died 5 merged 0 | 180.5
+BEAM p2 coarse tick 136 alive 3 died 2 merged 1 | 173.6 176.3 176.3h
+BEAM p2 coarse tick 141 alive 6 died 0 merged 4 | 166.7 169.5 169.5h 172.2 172.2h 175.0h
+BEAM p2 coarse tick 146 alive 6 died 3 merged 5 | 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 151 alive 4 died 3 merged 3 | 175.0 175.0h 177.7 177.7h
+BEAM p2 coarse tick 156 alive 2 died 0 merged 0 | 181.8 184.6h
+BEAM p2 coarse tick 161 alive 5 died 1 merged 2 | 185.9 185.9h 188.7 188.7h 191.4h
+BEAM p2 coarse tick 166 alive 6 died 2 merged 6 | 184.6h 187.3 190.1 190.1h 192.8 192.8h
+BEAM p2 coarse tick 171 alive 3 died 2 merged 1 | 183.2h 185.9 185.9h
+BEAM p2 coarse tick 176 alive 1 died 1 merged 0 | 179.1h
+BEAM p2 coarse tick 181 alive 2 died 0 merged 0 | 172.2h 175.0
+BEAM p2 coarse tick 186 alive 7 died 1 merged 4 | 165.4h 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 191 alive 5 died 2 merged 5 | 169.5 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 196 alive 3 died 2 merged 3 | 176.3 176.3h 179.1
+BEAM p2 coarse tick 201 alive 3 died 1 merged 0 | 183.2 183.2h 185.9
+BEAM p2 coarse tick 206 alive 3 died 2 merged 1 | 190.1 190.1h 192.8
+BEAM p2 coarse tick 211 alive 3 died 2 merged 1 | 196.9 196.9h 199.7
+BEAM p2 coarse tick 216 alive 3 died 2 merged 1 | 203.8 203.8h 206.5h
+BEAM p2 coarse tick 221 alive 1 died 1 merged 0 | 213.4h
+BEAM p2 coarse tick 226 alive 4 died 0 merged 2 | 214.7 217.5 217.5h 220.2h
+BEAM p2 coarse tick 231 alive 8 died 2 merged 6 | 216.1 216.1h 218.9 218.9h 221.6 221.6h 224.3 224.3h
+BEAM p2 coarse tick 236 alive 3 died 2 merged 3 | 214.7 217.5 217.5h
+BEAM p2 coarse tick 241 alive 1 died 1 merged 0 | 210.6
+BEAM p2 coarse tick 246 alive 1 died 1 merged 0 | 203.8
+BEAM p2 coarse tick 251 alive 6 died 0 merged 4 | 196.9 199.7 199.7h 202.4 202.4h 205.1h
+BEAM p2 coarse tick 256 alive 6 died 3 merged 5 | 198.3 198.3h 201.0 201.0h 203.8 203.8h
+BEAM p2 coarse tick 261 alive 4 died 3 merged 3 | 205.1 205.1h 207.9 207.9h
+BEAM p2 coarse tick 266 alive 2 died 0 merged 0 | 212.0 214.7h
+BEAM p2 coarse tick 271 alive 3 died 2 merged 1 | 218.9 218.9h 221.6h
+BEAM p2 coarse tick 276 alive 3 died 2 merged 1 | 225.7 225.7h 228.5h
+BEAM p2 coarse tick 281 alive 3 died 2 merged 1 | 232.6 232.6h 235.3
+BEAM p2 coarse tick 286 alive 1 died 1 merged 0 | 242.2
+BEAM p2 coarse tick 291 alive 3 died 2 merged 1 | 246.3 246.3h 249.0
+BEAM p2 coarse tick 296 alive 3 died 2 merged 1 | 253.1 253.1h 255.9
+BEAM p2 coarse tick 301 alive 2 died 2 merged 2 | 260.0 262.7h
+BEAM p2 coarse tick 306 alive 1 died 5 merged 0 | 269.6h
+BEAM p2 coarse tick 311 alive 3 died 1 merged 0 | 273.7 273.7h 276.5h
+BEAM p2 coarse tick 316 alive 3 died 2 merged 1 | 280.6 280.6h 283.3h
+BEAM p2 coarse tick 321 alive 3 died 2 merged 1 | 287.4 287.4h 290.2h
+BEAM p2 coarse tick 326 alive 3 died 2 merged 1 | 294.3 294.3h 297.0h
+BEAM p2 coarse tick 331 alive 2 died 0 merged 0 | 301.1 303.9h
+BEAM p2 coarse tick 336 alive 3 died 2 merged 1 | 308.0 308.0h 310.7h
+BEAM p2 coarse tick 341 alive 3 died 2 merged 1 | 314.9 314.9h 317.6h
+BEAM p2 coarse tick 346 alive 3 died 1 merged 0 | 321.7 321.7h 324.5
+BEAM p2 coarse tick 351 alive 1 died 1 merged 0 | 331.3
+BEAM p2 coarse tick 356 alive 3 died 2 merged 1 | 335.4 335.4h 338.2
+BEAM p2 coarse tick 361 alive 8 died 0 merged 6 | 334.1h 336.8 336.8h 339.5 339.5h 342.3 342.3h 345.0
+BEAM p2 coarse tick 366 alive 6 died 3 merged 5 | 335.4 335.4h 338.2 338.2h 340.9 340.9h
+BEAM p2 coarse tick 371 alive 3 died 2 merged 1 | 331.3h 334.1 334.1h
+BEAM p2 coarse tick 376 alive 3 died 1 merged 0 | 324.5h 327.2 327.2h
+BEAM p2 coarse tick 381 alive 3 died 2 merged 1 | 317.6h 320.3 320.3h
+BEAM p2 coarse tick 386 alive 3 died 2 merged 1 | 310.7h 313.5 313.5h
+BEAM p2 coarse tick 391 alive 3 died 2 merged 1 | 303.9h 306.6 306.6h
+BEAM p2 coarse tick 396 alive 2 died 0 merged 0 | 297.0h 299.8
+BEAM p2 coarse tick 401 alive 3 died 2 merged 1 | 290.2h 292.9 292.9h
+BEAM p2 coarse tick 406 alive 3 died 2 merged 1 | 283.3h 286.1 286.1h
+BEAM p2 coarse tick 411 alive 3 died 1 merged 0 | 276.5 279.2 279.2h
+BEAM p2 coarse tick 416 alive 1 died 5 merged 0 | 269.6
+BEAM p2 coarse tick 421 alive 3 died 2 merged 1 | 262.7 265.5 265.5h
+BEAM p2 coarse tick 426 alive 7 died 1 merged 4 | 255.9 258.6 258.6h 261.4 261.4h 264.1 264.1h
+BEAM p2 coarse tick 431 alive 4 died 2 merged 4 | 260.0 260.0h 262.7h 265.5
+BEAM p2 coarse tick 436 alive 3 died 2 merged 1 | 266.9 266.9h 269.6
+BEAM p2 coarse tick 441 alive 3 died 2 merged 1 | 273.7 273.7h 276.5
+BEAM p2 coarse tick 446 alive 3 died 2 merged 1 | 280.6 280.6h 283.3
+BEAM p2 coarse tick 451 alive 3 died 2 merged 1 | 287.4 287.4h 290.2
+BEAM p2 coarse tick 456 alive 3 died 2 merged 1 | 294.3 294.3h 297.0
+BEAM p2 coarse tick 461 alive 2 died 0 merged 0 | 301.1h 303.9
+BEAM p2 coarse tick 466 alive 4 died 0 merged 2 | 305.3h 308.0 308.0h 310.7
+BEAM p2 coarse tick 471 alive 8 died 2 merged 6 | 306.6 306.6h 309.4 309.4h 312.1 312.1h 314.9 314.9h
+BEAM p2 coarse tick 476 alive 3 died 1 merged 2 | 305.3 308.0 308.0h
+BEAM p2 coarse tick 481 alive 1 died 1 merged 0 | 301.1
+BEAM p2 coarse tick 486 alive 1 died 1 merged 0 | 294.3
+BEAM p2 coarse tick 491 alive 1 died 1 merged 0 | 287.4
+BEAM p2 coarse tick 496 alive 1 died 1 merged 0 | 280.6
+BEAM p2 coarse tick 501 alive 1 died 1 merged 0 | 273.7h
+BEAM p2 coarse tick 506 alive 1 died 1 merged 0 | 266.9h
+BEAM p2 coarse tick 511 alive 1 died 1 merged 0 | 260.0h
+BEAM p2 coarse tick 516 alive 1 died 1 merged 0 | 253.1h
+BEAM p2 coarse tick 521 alive 1 died 1 merged 0 | 246.3h
+BEAM p2 coarse tick 526 alive 1 died 1 merged 0 | 239.4h
+BEAM p2 coarse tick 531 alive 2 died 0 merged 0 | 232.6h 235.3
+BEAM p2 coarse tick 536 alive 7 died 1 merged 4 | 225.7h 228.5 228.5h 231.2 231.2h 233.9 233.9h
+BEAM p2 coarse tick 541 alive 5 died 2 merged 5 | 229.8 229.8h 232.6 232.6h 235.3
+BEAM p2 coarse tick 546 alive 3 died 2 merged 3 | 236.7 236.7h 239.4
+BEAM p2 coarse tick 551 alive 3 died 1 merged 0 | 243.5 243.5h 246.3
+BEAM p2 coarse tick 556 alive 6 died 0 merged 4 | 244.9h 247.7 247.7h 250.4 250.4h 253.1
+BEAM p2 coarse tick 561 alive 6 died 3 merged 5 | 246.3 246.3h 249.0 249.0h 251.8 251.8h
+BEAM p2 coarse tick 566 alive 3 died 2 merged 1 | 242.2h 244.9 244.9h
+BEAM p2 coarse tick 571 alive 1 died 1 merged 0 | 238.1h
+BEAM p2 coarse tick 576 alive 1 died 3 merged 0 | 231.2h
+BEAM p2 coarse tick 581 alive 1 died 1 merged 0 | 224.3h
+BEAM p2 coarse tick 586 alive 1 died 1 merged 0 | 217.5
+BEAM p2 coarse tick 591 alive 1 died 1 merged 0 | 210.6
+BEAM p2 coarse tick 596 alive 1 died 1 merged 0 | 203.8
+BEAM p2 coarse tick 601 alive 1 died 1 merged 0 | 196.9
+BEAM p2 coarse tick 606 alive 1 died 1 merged 0 | 190.1
+BEAM p2 coarse tick 611 alive 1 died 1 merged 0 | 183.2
+BEAM p2 coarse tick 616 alive 1 died 1 merged 0 | 176.3
+BEAM p2 coarse tick 621 alive 4 died 0 merged 2 | 169.5 172.2 172.2h 175.0h
+BEAM p2 coarse tick 626 alive 6 died 3 merged 5 | 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 631 alive 3 died 2 merged 1 | 175.0 175.0h 177.7h
+BEAM p2 coarse tick 636 alive 2 died 0 merged 0 | 181.8 184.6h
+BEAM p2 coarse tick 641 alive 3 died 4 merged 1 | 188.7 188.7h 191.4h
+BEAM p2 coarse tick 646 alive 3 died 2 merged 1 | 195.5 195.5h 198.3h
+BEAM p2 coarse tick 651 alive 3 died 1 merged 0 | 202.4 202.4h 205.1
+BEAM p2 coarse tick 656 alive 1 died 5 merged 0 | 212.0
+BEAM p2 coarse tick 661 alive 3 died 2 merged 1 | 216.1 216.1h 218.9
+BEAM p2 coarse tick 666 alive 3 died 2 merged 1 | 223.0 223.0h 225.7
+BEAM p2 coarse tick 671 alive 3 died 2 merged 1 | 229.8 229.8h 232.6
+BEAM p2 coarse tick 676 alive 3 died 2 merged 1 | 236.7 236.7h 239.4
+BEAM p2 coarse tick 681 alive 3 died 1 merged 0 | 243.5 243.5h 246.3
+BEAM p2 coarse tick 686 alive 6 died 0 merged 4 | 244.9h 247.7 247.7h 250.4 250.4h 253.1
+BEAM p2 coarse tick 691 alive 7 died 3 merged 8 | 246.3h 249.0 249.0h 251.8 251.8h 254.5 254.5h
+BEAM p2 coarse tick 696 alive 5 died 2 merged 3 | 242.2 244.9 244.9h 247.7 247.7h
+BEAM p2 coarse tick 701 alive 1 died 1 merged 0 | 238.1
+BEAM p2 coarse tick 706 alive 3 died 2 merged 1 | 231.2 233.9 233.9h
+BEAM p2 coarse tick 711 alive 8 died 0 merged 6 | 224.3 227.1 227.1h 229.8 229.8h 232.6 232.6h 235.3h
+BEAM p2 coarse tick 716 alive 4 died 3 merged 3 | 231.2 231.2h 233.9 233.9h
+SWEEP player 2 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 143133 at 13125/s, clicks 10 32 54 76 80 98 120 142 164 168 186 212 230
+REPRESS at chunk start, hold 1
+TRACE t 0 x 4245.9321 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 2 | real y 180.4985 vy -9.6000 st 2 hold 1
+TRACE t 1 x 4247.3037 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 2 | real y 179.1271 vy -9.6000 st 2 hold 1
+TRACE t 2 x 4248.6753 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 2 | real y 177.7557 vy -9.6000 st 2 hold 1
+TRACE t 3 x 4250.0469 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 2 | real y 176.3842 vy -9.6000 st 2 hold 1
+TRACE t 4 x 4251.4185 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 2 | real y 175.0128 vy -9.6000 st 2 hold 1
+TRACE t 5 x 4252.7900 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 2 | real y 173.6414 vy -9.6000 st 2 hold 1
+TRACE t 6 x 4254.1616 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 2 | real y 172.2700 vy -9.6000 st 2 hold 1
+TRACE t 7 x 4255.5332 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 2 | real y 170.8985 vy -9.6000 st 2 hold 1
+TRACE t 8 x 4256.9048 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 2 | real y 169.5271 vy -9.6000 st 2 hold 1
+TRACE t 9 x 4258.2764 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 2 | real y 168.1557 vy -9.6000 st 2 hold 1
+TRACE t 10 x 4259.6479 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 2 | real y 166.7842 vy -9.6000 st 2 hold 1
+TRACE t 11 x 4261.0195 mode wave mini 0 | sim y 165.4128 vy -9.6000 st 2 | real y 165.4128 vy -9.6000 st 2 hold 0
+TRACE t 12 x 4262.3911 mode wave mini 0 | sim y 166.7842 vy 9.6000 st 2 | real y 166.7842 vy 9.6000 st 2 hold 0
+TRACE t 13 x 4263.7627 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 2 | real y 168.1557 vy 9.6000 st 2 hold 0
+TRACE t 14 x 4265.1343 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 2 | real y 169.5271 vy 9.6000 st 2 hold 0
+TRACE t 15 x 4266.5059 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 2 | real y 170.8985 vy 9.6000 st 2 hold 0
+TRACE t 16 x 4267.8774 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 2 | real y 172.2700 vy 9.6000 st 2 hold 0
+TRACE t 17 x 4269.2490 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 2 | real y 173.6414 vy 9.6000 st 2 hold 0
+TRACE t 18 x 4270.6206 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 2 | real y 175.0128 vy 9.6000 st 2 hold 0
+TRACE t 19 x 4271.9922 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 2 | real y 176.3842 vy 9.6000 st 2 hold 0
+TRACE t 20 x 4273.3638 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 2 | real y 177.7557 vy 9.6000 st 2 hold 0
+TRACE t 21 x 4274.7354 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 2 | real y 179.1271 vy 9.6000 st 2 hold 0
+TRACE t 22 x 4276.1069 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 2 | real y 180.4985 vy 9.6000 st 2 hold 0
+TRACE t 23 x 4277.4785 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 2 | real y 181.8700 vy 9.6000 st 2 hold 0
+TRACE t 24 x 4278.8501 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 2 | real y 183.2414 vy 9.6000 st 2 hold 0
+TRACE t 25 x 4280.2217 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 2 | real y 184.6128 vy 9.6000 st 2 hold 0
+TRACE t 26 x 4281.5933 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 2 | real y 185.9843 vy 9.6000 st 2 hold 0
+TRACE t 27 x 4282.9648 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 2 | real y 187.3557 vy 9.6000 st 2 hold 0
+TRACE t 28 x 4284.3364 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 2 | real y 188.7271 vy 9.6000 st 2 hold 0
+TRACE t 29 x 4285.7080 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 0
+TRACE t 30 x 4287.0796 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 2 | real y 191.4700 vy 9.6000 st 2 hold 0
+TRACE t 31 x 4288.4512 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 2 | real y 192.8414 vy 9.6000 st 2 hold 0
+TRACE t 32 x 4289.8228 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 2 | real y 194.2128 vy 9.6000 st 2 hold 0
+TRACE t 33 x 4291.1943 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 2 | real y 195.5843 vy 9.6000 st 2 hold 1
+TRACE t 34 x 4292.5659 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 2 | real y 194.2128 vy -9.6000 st 2 hold 1
+TRACE t 35 x 4293.9375 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 2 | real y 192.8414 vy -9.6000 st 2 hold 1
+TRACE t 36 x 4295.3091 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 2 | real y 191.4700 vy -9.6000 st 2 hold 1
+TRACE t 37 x 4296.6807 mode wave mini 0 | sim y 190.0985 vy -9.6000 st 2 | real y 190.0985 vy -9.6000 st 2 hold 1
+TRACE t 38 x 4298.0522 mode wave mini 0 | sim y 188.7271 vy -9.6000 st 2 | real y 188.7271 vy -9.6000 st 2 hold 1
+TRACE t 39 x 4299.4238 mode wave mini 0 | sim y 187.3557 vy -9.6000 st 2 | real y 187.3557 vy -9.6000 st 2 hold 1
+TRACE t 40 x 4300.7954 mode wave mini 0 | sim y 185.9843 vy -9.6000 st 2 | real y 185.9843 vy -9.6000 st 2 hold 1
+TRACE t 41 x 4302.1670 mode wave mini 0 | sim y 184.6128 vy -9.6000 st 2 | real y 184.6128 vy -9.6000 st 2 hold 1
+TRACE t 42 x 4303.5386 mode wave mini 0 | sim y 183.2414 vy -9.6000 st 2 | real y 183.2414 vy -9.6000 st 2 hold 1
+TRACE t 43 x 4304.9102 mode wave mini 0 | sim y 181.8700 vy -9.6000 st 2 | real y 181.8700 vy -9.6000 st 2 hold 1
+TRACE t 44 x 4306.2817 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 2 | real y 180.4985 vy -9.6000 st 2 hold 1
+TRACE t 45 x 4307.6533 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 2 | real y 179.1271 vy -9.6000 st 2 hold 1
+TRACE t 46 x 4309.0249 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 2 | real y 177.7557 vy -9.6000 st 2 hold 1
+TRACE t 47 x 4310.3965 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 2 | real y 176.3842 vy -9.6000 st 2 hold 1
+TRACE t 48 x 4311.7681 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 2 | real y 175.0128 vy -9.6000 st 2 hold 1
+TRACE t 49 x 4313.1396 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 2 | real y 173.6414 vy -9.6000 st 2 hold 1
+TRACE t 50 x 4314.5112 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 2 | real y 172.2700 vy -9.6000 st 2 hold 1
+TRACE t 51 x 4315.8828 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 2 | real y 170.8985 vy -9.6000 st 2 hold 1
+TRACE t 52 x 4317.2544 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 2 | real y 169.5271 vy -9.6000 st 2 hold 1
+TRACE t 53 x 4318.6260 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 2 | real y 168.1557 vy -9.6000 st 2 hold 1
+TRACE t 54 x 4319.9976 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 2 | real y 166.7842 vy -9.6000 st 2 hold 1
+TRACE t 55 x 4321.3691 mode wave mini 0 | sim y 165.4128 vy -9.6000 st 2 | real y 165.4128 vy -9.6000 st 2 hold 0
+TRACE t 56 x 4322.7407 mode wave mini 0 | sim y 166.7842 vy 9.6000 st 2 | real y 166.7842 vy 9.6000 st 2 hold 0
+TRACE t 57 x 4324.1123 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 2 | real y 168.1557 vy 9.6000 st 2 hold 0
+TRACE t 58 x 4325.4839 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 2 | real y 169.5271 vy 9.6000 st 2 hold 0
+TRACE t 59 x 4326.8555 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 2 | real y 170.8985 vy 9.6000 st 2 hold 0
+TRACE t 60 x 4328.2271 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 2 | real y 172.2700 vy 9.6000 st 2 hold 0
+TRACE t 61 x 4329.5986 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 2 | real y 173.6414 vy 9.6000 st 2 hold 0
+TRACE t 62 x 4330.9702 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 2 | real y 175.0128 vy 9.6000 st 2 hold 0
+TRACE t 63 x 4332.3418 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 2 | real y 176.3842 vy 9.6000 st 2 hold 0
+TRACE t 64 x 4333.7134 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 2 | real y 177.7557 vy 9.6000 st 2 hold 0
+TRACE t 65 x 4335.0850 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 2 | real y 179.1271 vy 9.6000 st 2 hold 0
+TRACE t 66 x 4336.4565 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 2 | real y 180.4985 vy 9.6000 st 2 hold 0
+TRACE t 67 x 4337.8281 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 2 | real y 181.8700 vy 9.6000 st 2 hold 0
+TRACE t 68 x 4339.1997 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 2 | real y 183.2414 vy 9.6000 st 2 hold 0
+TRACE t 69 x 4340.5713 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 2 | real y 184.6128 vy 9.6000 st 2 hold 0
+TRACE t 70 x 4341.9429 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 2 | real y 185.9843 vy 9.6000 st 2 hold 0
+TRACE t 71 x 4343.3145 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 2 | real y 187.3557 vy 9.6000 st 2 hold 0
+TRACE t 72 x 4344.6860 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 2 | real y 188.7271 vy 9.6000 st 2 hold 0
+TRACE t 73 x 4346.0576 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 0
+TRACE t 74 x 4347.4292 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 2 | real y 191.4700 vy 9.6000 st 2 hold 0
+TRACE t 75 x 4348.8008 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 2 | real y 192.8414 vy 9.6000 st 2 hold 0
+TRACE t 76 x 4350.1724 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 2 | real y 194.2128 vy 9.6000 st 2 hold 0
+TRACE t 77 x 4351.5439 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 2 | real y 195.5843 vy 9.6000 st 2 hold 1
+TRACE t 78 x 4352.9155 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 2 | real y 194.2128 vy -9.6000 st 2 hold 1
+TRACE t 79 x 4354.2871 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 2 | real y 192.8414 vy -9.6000 st 2 hold 1
+TRACE t 80 x 4355.6587 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 2 | real y 191.4700 vy -9.6000 st 2 hold 1
+TRACE t 81 x 4357.0303 mode wave mini 0 | sim y 190.0985 vy -4.8000 st 0 | real y 190.0985 vy -4.8000 st 0 hold 0
+TRACE t 82 x 4358.4019 mode wave mini 0 | sim y 188.7271 vy -9.6000 st 0 | real y 188.7271 vy -9.6000 st 0 hold 0
+TRACE t 83 x 4359.7734 mode wave mini 0 | sim y 187.3557 vy -9.6000 st 0 | real y 187.3557 vy -9.6000 st 0 hold 0
+TRACE t 84 x 4361.1450 mode wave mini 0 | sim y 185.9843 vy -9.6000 st 0 | real y 185.9843 vy -9.6000 st 0 hold 0
+TRACE t 85 x 4362.5166 mode wave mini 0 | sim y 184.6128 vy -9.6000 st 0 | real y 184.6128 vy -9.6000 st 0 hold 0
+TRACE t 86 x 4363.8882 mode wave mini 0 | sim y 183.2414 vy -9.6000 st 0 | real y 183.2414 vy -9.6000 st 0 hold 0
+TRACE t 87 x 4365.2598 mode wave mini 0 | sim y 181.8700 vy -9.6000 st 0 | real y 181.8700 vy -9.6000 st 0 hold 0
+TRACE t 88 x 4366.6313 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 0 | real y 180.4985 vy -9.6000 st 0 hold 0
+TRACE t 89 x 4368.0029 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 0 | real y 179.1271 vy -9.6000 st 0 hold 0
+TRACE t 90 x 4369.3745 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 0 | real y 177.7557 vy -9.6000 st 0 hold 0
+TRACE t 91 x 4370.7461 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 0 | real y 176.3842 vy -9.6000 st 0 hold 0
+TRACE t 92 x 4372.1177 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 0 | real y 175.0128 vy -9.6000 st 0 hold 0
+TRACE t 93 x 4373.4893 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 0 | real y 173.6414 vy -9.6000 st 0 hold 0
+TRACE t 94 x 4374.8608 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 0 | real y 172.2700 vy -9.6000 st 0 hold 0
+TRACE t 95 x 4376.2324 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 0 | real y 170.8985 vy -9.6000 st 0 hold 0
+TRACE t 96 x 4377.6040 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 0 | real y 169.5271 vy -9.6000 st 0 hold 0
+TRACE t 97 x 4378.9756 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 0 | real y 168.1557 vy -9.6000 st 0 hold 0
+TRACE t 98 x 4380.3472 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 0 | real y 166.7842 vy -9.6000 st 0 hold 1
+TRACE t 99 x 4381.7188 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 0 | real y 168.1557 vy 9.6000 st 0 hold 1
+TRACE t 100 x 4383.0903 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 0 | real y 169.5271 vy 9.6000 st 0 hold 1
+TRACE t 101 x 4384.4619 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 0 | real y 170.8985 vy 9.6000 st 0 hold 1
+TRACE t 102 x 4385.8335 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 0 | real y 172.2700 vy 9.6000 st 0 hold 1
+TRACE t 103 x 4387.2051 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 0 | real y 173.6414 vy 9.6000 st 0 hold 1
+TRACE t 104 x 4388.5767 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 0 | real y 175.0128 vy 9.6000 st 0 hold 1
+TRACE t 105 x 4389.9482 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 0 | real y 176.3842 vy 9.6000 st 0 hold 1
+TRACE t 106 x 4391.3198 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 0 | real y 177.7557 vy 9.6000 st 0 hold 1
+TRACE t 107 x 4392.6914 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 0 | real y 179.1271 vy 9.6000 st 0 hold 1
+TRACE t 108 x 4394.0630 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 0 | real y 180.4985 vy 9.6000 st 0 hold 1
+TRACE t 109 x 4395.4346 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 0 | real y 181.8700 vy 9.6000 st 0 hold 1
+TRACE t 110 x 4396.8062 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 0 | real y 183.2414 vy 9.6000 st 0 hold 1
+TRACE t 111 x 4398.1777 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 0 | real y 184.6128 vy 9.6000 st 0 hold 1
+TRACE t 112 x 4399.5493 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 0 | real y 185.9843 vy 9.6000 st 0 hold 1
+TRACE t 113 x 4400.9209 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 0 | real y 187.3557 vy 9.6000 st 0 hold 1
+TRACE t 114 x 4402.2925 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 0 | real y 188.7271 vy 9.6000 st 0 hold 1
+TRACE t 115 x 4403.6641 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 0 | real y 190.0985 vy 9.6000 st 0 hold 1
+TRACE t 116 x 4405.0356 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 0 | real y 191.4700 vy 9.6000 st 0 hold 1
+TRACE t 117 x 4406.4072 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 0 | real y 192.8414 vy 9.6000 st 0 hold 1
+TRACE t 118 x 4407.7788 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 0 | real y 194.2128 vy 9.6000 st 0 hold 1
+TRACE t 119 x 4409.1504 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 0 | real y 195.5843 vy 9.6000 st 0 hold 1
+TRACE t 120 x 4410.5220 mode wave mini 0 | sim y 196.9557 vy 9.6000 st 0 | real y 196.9557 vy 9.6000 st 0 hold 0
+TRACE t 121 x 4411.8936 mode wave mini 0 | sim y 195.5843 vy -9.6000 st 0 | real y 195.5843 vy -9.6000 st 0 hold 0
+TRACE t 122 x 4413.2651 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 0 | real y 194.2128 vy -9.6000 st 0 hold 0
+TRACE t 123 x 4414.6367 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 0 | real y 192.8414 vy -9.6000 st 0 hold 0
+TRACE t 124 x 4416.0083 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 0 | real y 191.4700 vy -9.6000 st 0 hold 0
+TRACE t 125 x 4417.3799 mode wave mini 0 | sim y 190.0985 vy -9.6000 st 0 | real y 190.0985 vy -9.6000 st 0 hold 0
+TRACE t 126 x 4418.7515 mode wave mini 0 | sim y 188.7271 vy -9.6000 st 0 | real y 188.7271 vy -9.6000 st 0 hold 0
+TRACE t 127 x 4420.1230 mode wave mini 0 | sim y 187.3557 vy -9.6000 st 0 | real y 187.3557 vy -9.6000 st 0 hold 0
+TRACE t 128 x 4421.4946 mode wave mini 0 | sim y 185.9843 vy -9.6000 st 0 | real y 185.9843 vy -9.6000 st 0 hold 0
+TRACE t 129 x 4422.8662 mode wave mini 0 | sim y 184.6128 vy -9.6000 st 0 | real y 184.6128 vy -9.6000 st 0 hold 0
+TRACE t 130 x 4424.2378 mode wave mini 0 | sim y 183.2414 vy -9.6000 st 0 | real y 183.2414 vy -9.6000 st 0 hold 0
+TRACE t 131 x 4425.6094 mode wave mini 0 | sim y 181.8700 vy -9.6000 st 0 | real y 181.8700 vy -9.6000 st 0 hold 0
+TRACE t 132 x 4426.9810 mode wave mini 0 | sim y 180.4985 vy -9.6000 st 0 | real y 180.4985 vy -9.6000 st 0 hold 0
+TRACE t 133 x 4428.3525 mode wave mini 0 | sim y 179.1271 vy -9.6000 st 0 | real y 179.1271 vy -9.6000 st 0 hold 0
+TRACE t 134 x 4429.7241 mode wave mini 0 | sim y 177.7557 vy -9.6000 st 0 | real y 177.7557 vy -9.6000 st 0 hold 0
+TRACE t 135 x 4431.0957 mode wave mini 0 | sim y 176.3842 vy -9.6000 st 0 | real y 176.3842 vy -9.6000 st 0 hold 0
+TRACE t 136 x 4432.4673 mode wave mini 0 | sim y 175.0128 vy -9.6000 st 0 | real y 175.0128 vy -9.6000 st 0 hold 0
+TRACE t 137 x 4433.8389 mode wave mini 0 | sim y 173.6414 vy -9.6000 st 0 | real y 173.6414 vy -9.6000 st 0 hold 0
+TRACE t 138 x 4435.2104 mode wave mini 0 | sim y 172.2700 vy -9.6000 st 0 | real y 172.2700 vy -9.6000 st 0 hold 0
+TRACE t 139 x 4436.5820 mode wave mini 0 | sim y 170.8985 vy -9.6000 st 0 | real y 170.8985 vy -9.6000 st 0 hold 0
+TRACE t 140 x 4437.9536 mode wave mini 0 | sim y 169.5271 vy -9.6000 st 0 | real y 169.5271 vy -9.6000 st 0 hold 0
+TRACE t 141 x 4439.3252 mode wave mini 0 | sim y 168.1557 vy -9.6000 st 0 | real y 168.1557 vy -9.6000 st 0 hold 0
+TRACE t 142 x 4440.6968 mode wave mini 0 | sim y 166.7842 vy -9.6000 st 0 | real y 166.7842 vy -9.6000 st 0 hold 1
+TRACE t 143 x 4442.0684 mode wave mini 0 | sim y 168.1557 vy 9.6000 st 0 | real y 168.1557 vy 9.6000 st 0 hold 1
+TRACE t 144 x 4443.4399 mode wave mini 0 | sim y 169.5271 vy 9.6000 st 0 | real y 169.5271 vy 9.6000 st 0 hold 1
+TRACE t 145 x 4444.8115 mode wave mini 0 | sim y 170.8985 vy 9.6000 st 0 | real y 170.8985 vy 9.6000 st 0 hold 1
+TRACE t 146 x 4446.1831 mode wave mini 0 | sim y 172.2700 vy 9.6000 st 0 | real y 172.2700 vy 9.6000 st 0 hold 1
+TRACE t 147 x 4447.5547 mode wave mini 0 | sim y 173.6414 vy 9.6000 st 0 | real y 173.6414 vy 9.6000 st 0 hold 1
+TRACE t 148 x 4448.9263 mode wave mini 0 | sim y 175.0128 vy 9.6000 st 0 | real y 175.0128 vy 9.6000 st 0 hold 1
+TRACE t 149 x 4450.2979 mode wave mini 0 | sim y 176.3842 vy 9.6000 st 0 | real y 176.3842 vy 9.6000 st 0 hold 1
+TRACE t 150 x 4451.6694 mode wave mini 0 | sim y 177.7557 vy 9.6000 st 0 | real y 177.7557 vy 9.6000 st 0 hold 1
+TRACE t 151 x 4453.0410 mode wave mini 0 | sim y 179.1271 vy 9.6000 st 0 | real y 179.1271 vy 9.6000 st 0 hold 1
+TRACE t 152 x 4454.4126 mode wave mini 0 | sim y 180.4985 vy 9.6000 st 0 | real y 180.4985 vy 9.6000 st 0 hold 1
+TRACE t 153 x 4455.7842 mode wave mini 0 | sim y 181.8700 vy 9.6000 st 0 | real y 181.8700 vy 9.6000 st 0 hold 1
+TRACE t 154 x 4457.1558 mode wave mini 0 | sim y 183.2414 vy 9.6000 st 0 | real y 183.2414 vy 9.6000 st 0 hold 1
+TRACE t 155 x 4458.5273 mode wave mini 0 | sim y 184.6128 vy 9.6000 st 0 | real y 184.6128 vy 9.6000 st 0 hold 1
+TRACE t 156 x 4459.8989 mode wave mini 0 | sim y 185.9843 vy 9.6000 st 0 | real y 185.9843 vy 9.6000 st 0 hold 1
+TRACE t 157 x 4461.2705 mode wave mini 0 | sim y 187.3557 vy 9.6000 st 0 | real y 187.3557 vy 9.6000 st 0 hold 1
+TRACE t 158 x 4462.6421 mode wave mini 0 | sim y 188.7271 vy 9.6000 st 0 | real y 188.7271 vy 9.6000 st 0 hold 1
+TRACE t 159 x 4464.0137 mode wave mini 0 | sim y 190.0985 vy 9.6000 st 0 | real y 190.0985 vy 9.6000 st 0 hold 1
+TRACE t 160 x 4465.3853 mode wave mini 0 | sim y 191.4700 vy 9.6000 st 0 | real y 191.4700 vy 9.6000 st 0 hold 1
+TRACE t 161 x 4466.7568 mode wave mini 0 | sim y 192.8414 vy 9.6000 st 0 | real y 192.8414 vy 9.6000 st 0 hold 1
+TRACE t 162 x 4468.1284 mode wave mini 0 | sim y 194.2128 vy 9.6000 st 0 | real y 194.2128 vy 9.6000 st 0 hold 1
+TRACE t 163 x 4469.5000 mode wave mini 0 | sim y 195.5843 vy 9.6000 st 0 | real y 195.5843 vy 9.6000 st 0 hold 0
+TRACE t 164 x 4470.8716 mode wave mini 0 | sim y 194.2128 vy -9.6000 st 0 | real y 194.2128 vy -9.6000 st 0 hold 0
+TRACE t 165 x 4472.2432 mode wave mini 0 | sim y 192.8414 vy -9.6000 st 0 | real y 192.8414 vy -9.6000 st 0 hold 0
+TRACE t 166 x 4473.6147 mode wave mini 0 | sim y 191.4700 vy -9.6000 st 0 | real y 191.4700 vy -9.6000 st 0 hold 0
+TRACE t 167 x 4474.9863 mode wave mini 0 | sim y 190.0985 vy -9.6000 st 0 | real y 190.0985 vy -9.6000 st 0 hold 0
+TRACE t 168 x 4476.3579 mode wave mini 0 | sim y 188.7271 vy -9.6000 st 0 | real y 188.7271 vy -4.8000 st 2 hold 0
+MISMATCH tick 168 x 4476.4 dashing 0
+  slope on 0 was 0 angle 0.0 slopeVel 0.00 curYVel 0.00
+  near 11 at x 4485.0 y 181.0 rot 45.0 box 4467.32 163.32 35.36 35.36 player 4471.36 183.73 10.00 10.00
+  LEARNDBG p1 tick 168 | 13 kept portals: [t168 id11 x4485 slow1 early-1 skip0]
+  route clicks near: 163 169
+  t 157 sim y 187.36 vy 9.60 st 0 | real y 187.36 vy 9.60 st 0 hold 1
+  t 158 sim y 188.73 vy 9.60 st 0 | real y 188.73 vy 9.60 st 0 hold 1
+  t 159 sim y 190.10 vy 9.60 st 0 | real y 190.10 vy 9.60 st 0 hold 1
+  t 160 sim y 191.47 vy 9.60 st 0 | real y 191.47 vy 9.60 st 0 hold 1
+  t 161 sim y 192.84 vy 9.60 st 0 | real y 192.84 vy 9.60 st 0 hold 1
+  t 162 sim y 194.21 vy 9.60 st 0 | real y 194.21 vy 9.60 st 0 hold 1
+  t 163 sim y 195.58 vy 9.60 st 0 | real y 195.58 vy 9.60 st 0 hold 0
+  t 164 sim y 194.21 vy -9.60 st 0 | real y 194.21 vy -9.60 st 0 hold 0
+  t 165 sim y 192.84 vy -9.60 st 0 | real y 192.84 vy -9.60 st 0 hold 0
+  t 166 sim y 191.47 vy -9.60 st 0 | real y 191.47 vy -9.60 st 0 hold 0
+  t 167 sim y 190.10 vy -9.60 st 0 | real y 190.10 vy -9.60 st 0 hold 0
+  t 168 sim y 188.73 vy -9.60 st 0 | real y 188.73 vy -4.80 st 2 hold 0
+LEARNED early portal at x 4476.4
+TRACE t 169 x 4477.7295 mode wave mini 0 | sim y 187.3557 vy -4.8000 st 2 | real y 190.0985 vy 9.6000 st 2 hold 1
+  t 169 sim y 187.36 vy -4.80 st 2 | real y 190.10 vy 9.60 st 2 hold 1
+TRACE t 170 x 4479.1011 mode wave mini 0 | sim y 185.9843 vy -9.6000 st 2 | real y 188.7271 vy -9.6000 st 2 hold 1
+  t 170 sim y 185.98 vy -9.60 st 2 | real y 188.73 vy -9.60 st 2 hold 1
+TRACE t 171 x 4480.4727 mode wave mini 0 | sim y 184.6128 vy -9.6000 st 2 | real y 187.3557 vy -9.6000 st 2 hold 1
+  t 171 sim y 184.61 vy -9.60 st 2 | real y 187.36 vy -9.60 st 2 hold 1
+TRIMMED 2 extra checkpoints after chunk 3
+SEARCH chunk 3 player 1 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p1 coarse tick 1 alive 1 died 1 merged 0 | 179.1h
+BEAM p1 coarse tick 6 alive 2 died 0 merged 0 | 172.3h 175.0
+BEAM p1 coarse tick 11 alive 7 died 1 merged 4 | 165.4h 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 16 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 21 alive 5 died 2 merged 3 | 176.4 176.4h 179.1 179.1h 181.9
+BEAM p1 coarse tick 26 alive 5 died 1 merged 2 | 183.2 183.2h 186.0 186.0h 188.7
+BEAM p1 coarse tick 31 alive 8 died 0 merged 6 | 184.6h 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6
+BEAM p1 coarse tick 36 alive 6 died 3 merged 5 | 186.0 186.0h 188.7 188.7h 191.5 191.5h
+BEAM p1 coarse tick 41 alive 3 died 2 merged 1 | 181.9h 184.6 184.6h
+BEAM p1 coarse tick 46 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 51 alive 3 died 1 merged 0 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 56 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 61 alive 5 died 2 merged 3 | 170.9 170.9h 173.6 173.6h 176.4
+BEAM p1 coarse tick 66 alive 1 died 5 merged 0 | 180.5
+BEAM p1 coarse tick 71 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 76 alive 7 died 1 merged 4 | 186.0 186.0h 188.7 188.7h 191.5 191.5h 194.2
+BEAM p1 coarse tick 81 alive 4 died 2 merged 4 | 184.6 187.4 187.4h 190.1h
+BEAM p1 coarse tick 86 alive 2 died 3 merged 1 | 183.2 183.2h
+BEAM p1 coarse tick 91 alive 1 died 1 merged 0 | 176.4
+BEAM p1 coarse tick 96 alive 4 died 0 merged 2 | 169.5 172.3 172.3h 175.0h
+BEAM p1 coarse tick 101 alive 6 died 3 merged 5 | 168.2 168.2h 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 106 alive 3 died 2 merged 1 | 175.0 175.0h 177.8h
+BEAM p1 coarse tick 111 alive 2 died 0 merged 0 | 181.9 184.6h
+BEAM p1 coarse tick 116 alive 5 died 1 merged 2 | 186.0 186.0h 188.7 188.7h 191.5h
+BEAM p1 coarse tick 121 alive 9 died 1 merged 8 | 184.6 187.4 187.4h 190.1 190.1h 192.8 192.8h 195.6 195.6h
+BEAM p1 coarse tick 126 alive 4 died 3 merged 3 | 186.0 186.0h 188.7 188.7h
+BEAM p1 coarse tick 131 alive 1 died 2 merged 1 | 181.9
+BEAM p1 coarse tick 136 alive 1 died 1 merged 0 | 175.0
+BEAM p1 coarse tick 141 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 146 alive 5 died 2 merged 5 | 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 151 alive 3 died 2 merged 1 | 176.4 176.4h 179.1h
+BEAM p1 coarse tick 156 alive 3 died 1 merged 0 | 183.2 183.2h 186.0h
+BEAM p1 coarse tick 161 alive 6 died 0 merged 4 | 184.6 187.4 187.4h 190.1 190.1h 192.8h
+BEAM p1 coarse tick 166 alive 7 died 3 merged 8 | 186.0 188.7 188.7h 191.5 191.5h 194.2 194.2h
+BEAM p1 coarse tick 171 alive 5 died 2 merged 3 | 181.9h 184.6 184.6h 187.4 187.4h
+BEAM p1 coarse tick 176 alive 1 died 1 merged 0 | 177.8h
+BEAM p1 coarse tick 181 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p1 coarse tick 186 alive 8 died 0 merged 6 | 164.0h 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0
+BEAM p1 coarse tick 191 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 196 alive 3 died 2 merged 1 | 177.8 177.8h 180.5
+BEAM p1 coarse tick 201 alive 3 died 2 merged 1 | 184.6 184.6h 187.4
+BEAM p1 coarse tick 206 alive 3 died 2 merged 1 | 191.5 191.5h 194.2
+BEAM p1 coarse tick 211 alive 3 died 2 merged 1 | 198.3 198.3h 201.1
+BEAM p1 coarse tick 216 alive 3 died 2 merged 1 | 205.2 205.2h 207.9h
+BEAM p1 coarse tick 221 alive 2 died 0 merged 0 | 212.0 214.8h
+BEAM p1 coarse tick 226 alive 5 died 1 merged 2 | 216.2 216.2h 218.9 218.9h 221.6h
+BEAM p1 coarse tick 231 alive 9 died 1 merged 8 | 214.8 217.5 217.5h 220.3 220.3h 223.0 223.0h 225.8 225.8h
+BEAM p1 coarse tick 236 alive 5 died 2 merged 3 | 213.4 216.2 216.2h 218.9 218.9h
+BEAM p1 coarse tick 241 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 246 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 251 alive 7 died 1 merged 4 | 195.6 198.3 198.3h 201.1 201.1h 203.8 203.8h
+BEAM p1 coarse tick 256 alive 5 died 2 merged 5 | 199.7 199.7h 202.4 202.4h 205.2h
+BEAM p1 coarse tick 261 alive 3 died 2 merged 1 | 206.6 206.6h 209.3h
+BEAM p1 coarse tick 266 alive 3 died 1 merged 0 | 213.4 213.4h 216.2h
+BEAM p1 coarse tick 271 alive 3 died 2 merged 1 | 220.3 220.3h 223.0h
+BEAM p1 coarse tick 276 alive 3 died 2 merged 1 | 227.1 227.1h 229.9h
+BEAM p1 coarse tick 281 alive 3 died 2 merged 1 | 234.0 234.0h 236.7
+BEAM p1 coarse tick 286 alive 1 died 1 merged 0 | 243.6
+BEAM p1 coarse tick 291 alive 3 died 2 merged 1 | 247.7 247.7h 250.4
+BEAM p1 coarse tick 296 alive 3 died 2 merged 1 | 254.6 254.6h 257.3
+BEAM p1 coarse tick 301 alive 3 died 2 merged 1 | 261.4 261.4h 264.2
+BEAM p1 coarse tick 306 alive 1 died 5 merged 0 | 271.0h
+BEAM p1 coarse tick 311 alive 3 died 2 merged 1 | 275.1 275.1h 277.9h
+BEAM p1 coarse tick 316 alive 3 died 2 merged 1 | 282.0 282.0h 284.7h
+BEAM p1 coarse tick 321 alive 3 died 2 merged 1 | 288.8 288.8h 291.6h
+BEAM p1 coarse tick 326 alive 3 died 2 merged 1 | 295.7 295.7h 298.4h
+BEAM p1 coarse tick 331 alive 3 died 1 merged 0 | 302.6 302.6h 305.3h
+BEAM p1 coarse tick 336 alive 3 died 2 merged 1 | 309.4 309.4h 312.2h
+BEAM p1 coarse tick 341 alive 3 died 2 merged 1 | 316.3 316.3h 319.0h
+BEAM p1 coarse tick 346 alive 3 died 2 merged 1 | 323.1 323.1h 325.9
+BEAM p1 coarse tick 351 alive 1 died 1 merged 0 | 332.7
+BEAM p1 coarse tick 356 alive 4 died 0 merged 2 | 334.1h 336.8 336.8h 339.6
+BEAM p1 coarse tick 361 alive 9 died 1 merged 6 | 335.5 335.5h 338.2 338.2h 341.0 341.0h 343.7 343.7h 346.4
+BEAM p1 coarse tick 366 alive 5 died 2 merged 5 | 334.1h 336.8 336.8h 339.6 339.6h
+BEAM p1 coarse tick 371 alive 3 died 2 merged 1 | 330.0h 332.7 332.7h
+BEAM p1 coarse tick 376 alive 3 died 2 merged 1 | 323.1h 325.9 325.9h
+BEAM p1 coarse tick 381 alive 3 died 2 merged 1 | 316.3h 319.0 319.0h
+BEAM p1 coarse tick 386 alive 3 died 2 merged 1 | 309.4h 312.2 312.2h
+BEAM p1 coarse tick 391 alive 3 died 2 merged 1 | 302.6h 305.3 305.3h
+BEAM p1 coarse tick 396 alive 3 died 2 merged 1 | 295.7h 298.4 298.4h
+BEAM p1 coarse tick 401 alive 3 died 4 merged 1 | 288.8h 291.6 291.6h
+BEAM p1 coarse tick 406 alive 3 died 2 merged 1 | 282.0h 284.7 284.7h
+BEAM p1 coarse tick 411 alive 3 died 2 merged 1 | 275.1 277.9 277.9h
+BEAM p1 coarse tick 416 alive 3 died 2 merged 1 | 268.3 271.0 271.0h
+BEAM p1 coarse tick 421 alive 3 died 2 merged 1 | 261.4 264.2 264.2h
+BEAM p1 coarse tick 426 alive 8 died 0 merged 6 | 254.6 257.3 257.3h 260.0 260.0h 262.8 262.8h 265.5h
+BEAM p1 coarse tick 431 alive 7 died 4 merged 7 | 258.7 258.7h 261.4 261.4h 261.4h 264.2 264.2h
+BEAM p1 coarse tick 436 alive 4 died 3 merged 3 | 265.5 265.5h 268.3 268.3h
+BEAM p1 coarse tick 441 alive 2 died 0 merged 0 | 272.4h 275.1
+BEAM p1 coarse tick 446 alive 3 died 2 merged 1 | 279.2 279.2h 282.0
+BEAM p1 coarse tick 451 alive 3 died 2 merged 1 | 286.1 286.1h 288.8
+BEAM p1 coarse tick 456 alive 3 died 2 merged 1 | 293.0 293.0h 295.7
+BEAM p1 coarse tick 461 alive 1 died 1 merged 0 | 302.6
+BEAM p1 coarse tick 466 alive 3 died 2 merged 1 | 306.7 306.7h 309.4
+BEAM p1 coarse tick 471 alive 8 died 0 merged 6 | 305.3h 308.0 308.0h 310.8 310.8h 313.5 313.5h 316.3
+BEAM p1 coarse tick 476 alive 5 died 3 merged 4 | 303.9 306.7 306.7h 309.4 309.4h
+BEAM p1 coarse tick 481 alive 3 died 2 merged 1 | 299.8 302.6 302.6h
+BEAM p1 coarse tick 486 alive 3 died 2 merged 1 | 293.0 295.7 295.7h
+BEAM p1 coarse tick 491 alive 3 died 2 merged 1 | 286.1 288.8 288.8h
+BEAM p1 coarse tick 496 alive 3 died 2 merged 1 | 279.2 282.0 282.0h
+BEAM p1 coarse tick 501 alive 3 died 2 merged 1 | 272.4h 275.1 275.1h
+BEAM p1 coarse tick 506 alive 3 died 1 merged 0 | 265.5h 268.3 268.3h
+BEAM p1 coarse tick 511 alive 3 died 2 merged 1 | 258.7h 261.4 261.4h
+BEAM p1 coarse tick 516 alive 3 died 2 merged 1 | 251.8h 254.6 254.6h
+BEAM p1 coarse tick 521 alive 3 died 2 merged 1 | 245.0h 247.7 247.7h
+BEAM p1 coarse tick 526 alive 1 died 1 merged 0 | 238.1h
+BEAM p1 coarse tick 531 alive 3 died 2 merged 1 | 231.2h 234.0 234.0h
+BEAM p1 coarse tick 536 alive 8 died 0 merged 6 | 224.4h 227.1 227.1h 229.9 229.9h 232.6 232.6h 235.4
+BEAM p1 coarse tick 541 alive 4 died 3 merged 3 | 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 546 alive 3 died 2 merged 1 | 238.1 238.1h 240.8
+BEAM p1 coarse tick 551 alive 3 died 2 merged 1 | 245.0 245.0h 247.7
+BEAM p1 coarse tick 556 alive 7 died 1 merged 4 | 246.3 246.3h 249.1 249.1h 251.8 251.8h 254.6
+BEAM p1 coarse tick 561 alive 7 died 2 merged 7 | 245.0h 247.7 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 566 alive 4 died 3 merged 3 | 243.6 243.6h 246.3 246.3h
+BEAM p1 coarse tick 571 alive 2 died 0 merged 0 | 236.7h 239.5
+BEAM p1 coarse tick 576 alive 3 died 2 merged 1 | 229.9h 232.6 232.6h
+BEAM p1 coarse tick 581 alive 3 died 2 merged 1 | 223.0h 225.8 225.8h
+BEAM p1 coarse tick 586 alive 3 died 1 merged 0 | 216.2 218.9 218.9h
+BEAM p1 coarse tick 591 alive 1 died 5 merged 0 | 209.3
+BEAM p1 coarse tick 596 alive 3 died 2 merged 1 | 202.4 205.2 205.2h
+BEAM p1 coarse tick 601 alive 3 died 2 merged 1 | 195.6 198.3 198.3h
+BEAM p1 coarse tick 606 alive 3 died 2 merged 1 | 188.7 191.5 191.5h
+BEAM p1 coarse tick 611 alive 3 died 2 merged 1 | 181.9 184.6 184.6h
+BEAM p1 coarse tick 616 alive 3 died 1 merged 0 | 175.0 177.8 177.8h
+BEAM p1 coarse tick 621 alive 5 died 1 merged 2 | 168.2 170.9 170.9h 173.6 173.6h
+BEAM p1 coarse tick 626 alive 7 died 2 merged 7 | 166.8 166.8h 169.5 169.5h 172.3 172.3h 175.0h
+BEAM p1 coarse tick 631 alive 5 died 2 merged 3 | 173.6 173.6h 176.4 176.4h 179.1h
+BEAM p1 coarse tick 636 alive 1 died 1 merged 0 | 183.2h
+BEAM p1 coarse tick 641 alive 3 died 2 merged 1 | 187.4 187.4h 190.1h
+BEAM p1 coarse tick 646 alive 3 died 2 merged 1 | 194.2 194.2h 197.0h
+BEAM p1 coarse tick 651 alive 2 died 2 merged 2 | 201.1h 203.8
+BEAM p1 coarse tick 656 alive 1 died 5 merged 0 | 210.7
+BEAM p1 coarse tick 661 alive 3 died 2 merged 1 | 214.8 214.8h 217.5
+BEAM p1 coarse tick 666 alive 3 died 2 merged 1 | 221.6 221.6h 224.4
+BEAM p1 coarse tick 671 alive 3 died 2 merged 1 | 228.5 228.5h 231.2
+BEAM p1 coarse tick 676 alive 3 died 2 merged 1 | 235.4 235.4h 238.1
+BEAM p1 coarse tick 681 alive 2 died 0 merged 0 | 242.2h 245.0
+BEAM p1 coarse tick 686 alive 5 died 1 merged 2 | 246.3 246.3h 249.1 249.1h 251.8
+BEAM p1 coarse tick 691 alive 6 died 2 merged 6 | 245.0 247.7h 250.4 250.4h 253.2 253.2h
+BEAM p1 coarse tick 696 alive 3 died 2 merged 1 | 243.6 246.3 246.3h
+BEAM p1 coarse tick 701 alive 1 died 1 merged 0 | 239.5
+BEAM p1 coarse tick 706 alive 2 died 0 merged 0 | 232.6 235.4h
+BEAM p1 coarse tick 711 alive 7 died 1 merged 4 | 225.8 228.5 228.5h 231.2 231.2h 234.0 234.0h
+BEAM p1 coarse tick 716 alive 5 died 2 merged 5 | 229.9 229.9h 232.6 232.6h 235.4h
+SWEEP player 1 got through at tick 720
+ROUTE chunk 3 play 240 of 720 ticks, stopped '', total tries 148391 at 13135/s, clicks 11 33 55 77 81 98 120 142 163 168 185 213 229
+SEARCH chunk 3 player 2 tps 420 p1 x 4245.9 y 180.5 vy -9.60 wave speed 1.6 ground 0 flip 1 mini 0 hold 1
+BEAM p2 coarse tick 1 alive 2 died 0 merged 0 | 177.7h 180.5
+BEAM p2 coarse tick 6 alive 3 died 2 merged 1 | 170.9h 173.6 173.6h
+BEAM p2 coarse tick 11 alive 8 died 0 merged 6 | 164.0h 166.7 166.7h 169.5 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 16 alive 4 died 3 merged 3 | 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 21 alive 3 died 2 merged 1 | 177.7 177.7h 180.5
+BEAM p2 coarse tick 26 alive 3 died 2 merged 1 | 184.6 184.6h 187.3
+BEAM p2 coarse tick 31 alive 7 died 1 merged 4 | 185.9 185.9h 188.7 188.7h 191.4 191.4h 194.2
+BEAM p2 coarse tick 36 alive 7 died 2 merged 7 | 184.6h 187.3 187.3h 190.1 190.1h 192.8 192.8h
+BEAM p2 coarse tick 41 alive 4 died 3 merged 3 | 183.2 183.2h 185.9 185.9h
+BEAM p2 coarse tick 46 alive 3 died 1 merged 0 | 176.3h 179.1 179.1h
+BEAM p2 coarse tick 51 alive 4 died 0 merged 2 | 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 56 alive 8 died 2 merged 6 | 165.4 165.4h 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 61 alive 3 died 2 merged 3 | 172.2 172.2h 175.0
+BEAM p2 coarse tick 66 alive 1 died 5 merged 0 | 181.8
+BEAM p2 coarse tick 71 alive 3 died 2 merged 1 | 185.9 185.9h 188.7
+BEAM p2 coarse tick 76 alive 8 died 0 merged 6 | 184.6h 187.3 187.3h 190.1 190.1h 192.8 192.8h 195.5
+BEAM p2 coarse tick 81 alive 5 died 3 merged 4 | 185.9 185.9h 188.7 188.7h 191.4h
+BEAM p2 coarse tick 86 alive 3 died 2 merged 3 | 181.8 184.6 184.6h
+BEAM p2 coarse tick 91 alive 3 died 1 merged 0 | 175.0 177.7 177.7h
+BEAM p2 coarse tick 96 alive 5 died 1 merged 2 | 168.1 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 101 alive 7 died 2 merged 7 | 166.7 166.7h 169.5 169.5h 172.2 172.2h 175.0h
+BEAM p2 coarse tick 106 alive 5 died 2 merged 3 | 173.6 173.6h 176.3 176.3h 179.1h
+BEAM p2 coarse tick 111 alive 1 died 1 merged 0 | 183.2h
+BEAM p2 coarse tick 116 alive 4 died 0 merged 2 | 184.6 187.3 187.3h 190.1h
+BEAM p2 coarse tick 121 alive 9 died 1 merged 6 | 185.9 185.9h 188.7 188.7h 191.4 191.4h 194.2 194.2h 196.9h
+BEAM p2 coarse tick 126 alive 5 died 2 merged 5 | 184.6 187.3 187.3h 190.1 190.1h
+BEAM p2 coarse tick 131 alive 1 died 5 merged 0 | 180.5
+BEAM p2 coarse tick 136 alive 3 died 2 merged 1 | 173.6 176.3 176.3h
+BEAM p2 coarse tick 141 alive 6 died 0 merged 4 | 166.7 169.5 169.5h 172.2 172.2h 175.0h
+BEAM p2 coarse tick 146 alive 6 died 3 merged 5 | 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 151 alive 4 died 3 merged 3 | 175.0 175.0h 177.7 177.7h
+BEAM p2 coarse tick 156 alive 2 died 0 merged 0 | 181.8 184.6h
+BEAM p2 coarse tick 161 alive 5 died 1 merged 2 | 185.9 185.9h 188.7 188.7h 191.4h
+BEAM p2 coarse tick 166 alive 6 died 2 merged 6 | 184.6h 187.3 190.1 190.1h 192.8 192.8h
+BEAM p2 coarse tick 171 alive 3 died 2 merged 1 | 183.2h 185.9 185.9h
+BEAM p2 coarse tick 176 alive 1 died 1 merged 0 | 179.1h
+BEAM p2 coarse tick 181 alive 2 died 0 merged 0 | 172.2h 175.0
+BEAM p2 coarse tick 186 alive 7 died 1 merged 4 | 165.4h 168.1 168.1h 170.9 170.9h 173.6 173.6h
+BEAM p2 coarse tick 191 alive 5 died 2 merged 5 | 169.5 169.5h 172.2 172.2h 175.0
+BEAM p2 coarse tick 196 alive 3 died 2 merged 3 | 176.3 176.3h 179.1
+BEAM p2 coarse tick 201 alive 3 died 1 merged 0 | 183.2 183.2h 185.9
+BEAM p2 coarse tick 206 alive 3 died 2 merged 1 | 190.1 190.1h 192.8
+BEAM p2 coarse tick 211 alive 3 died 2 merged 1 | 196.9 196.9h 199.7
+BEAM p2 coarse tick 216 alive 3 died 2 merged 1 | 203.8 203.8h 206.5h
+BEAM p2 coarse tick 221 alive 1 died 1 merged 0 | 213.4h
+BEAM p2 coarse tick 226 alive 4 died 0 merged 2 | 214.7 217.5 217.5h 220.2h
+BEAM p2 coarse tick 231 alive 8 died 2 merged 6 | 216.1 216.1h 218.9 218.9h 221.6 221.6h 224.3 224.3h
+BEAM p2 coarse tick 236 alive 3 died 2 merged 3 | 214.7 217.5 217.5h
+BEAM p2 coarse tick 241 alive 1 died 1 merged 0 | 210.6
+BEAM p2 coarse tick 246 alive 1 died 1 merged 0 | 203.8
+BEAM p2 coarse tick 251 alive 6 died 0 merged 4 | 196.9 199.7 199.7h 202.4 202.4h 205.1h
+BEAM p2 coarse tick 256 alive 6 died 3 merged 5 | 198.3 198.3h 201.0 201.0h 203.8 203.8h
+BEAM p2 coarse tick 261 alive 4 died 3 merged 3 | 205.1 205.1h 207.9 207.9h
+BEAM p2 coarse tick 266 alive 2 died 0 merged 0 | 212.0 214.7h
+BEAM p2 coarse tick 271 alive 3 died 2 merged 1 | 218.9 218.9h 221.6h
+BEAM p2 coarse tick 276 alive 3 died 2 merged 1 | 225.7 225.7h 228.5h
+BEAM p2 coarse tick 281 alive 3 died 2 merged 1 | 232.6 232.6h 235.3
+BEAM p2 coarse tick 286 alive 1 died 1 merged 0 | 242.2
+BEAM p2 coarse tick 291 alive 3 died 2 merged 1 | 246.3 246.3h 249.0
+BEAM p2 coarse tick 296 alive 3 died 2 merged 1 | 253.1 253.1h 255.9
+BEAM p2 coarse tick 301 alive 2 died 2 merged 2 | 260.0 262.7h
+BEAM p2 coarse tick 306 alive 1 died 5 merged 0 | 269.6h
+BEAM p2 coarse tick 311 alive 3 died 1 merged 0 | 273.7 273.7h 276.5h
+BEAM p2 coarse tick 316 alive 3 died 2 merged 1 | 280.6 280.6h 283.3h
+BEAM p2 coarse tick 321 alive 3 died 2 merged 1 | 287.4 287.4h 290.2h
+BEAM p2 coarse tick 326 alive 3 died 2 merged 1 | 294.3 294.3h 297.0h
+BEAM p2 coarse tick 331 alive 2 died 0 merged 0 | 301.1 303.9h
+BEAM p2 coarse tick 336 alive 3 died 2 merged 1 | 308.0 308.0h 310.7h
+BEAM p2 coarse tick 341 alive 3 died 2 merged 1 | 314.9 314.9h 317.6h
+BEAM p2 coarse tick 346 alive 3 died 1 merged 0 | 321.7 321.7h 324.5
+BEAM p2 coarse tick 351 alive 1 died 1 merged 0 | 331.3
+BEAM p2 coarse tick 356 alive 3 died 2 merged 1 | 335.4 335.4h 338.2
+BEAM p2 coarse tick 361 alive 8 died 0 merged 6 | 334.1h 336.8 336.8h 339.5 339.5h 342.3 342.3h 345.0
+BEAM p2 coarse tick 366 alive 6 died 3 merged 5 | 335.4 335.4h 338.2 338.2h 340.9 340.9h
+BEAM p2 coarse tick 371 alive 3 died 2 merged 1 | 331.3h 334.1 334.1h
+BEAM p2 coarse tick 376 alive 3 died 1 merged 0 | 324.5h 327.2 327.2h
+BEAM p2 coarse tick 381 alive 3 died 2 merged 1 | 317.6h 320.3 320.3h
+BEAM p2 coarse tick 386 alive 3 died 2 merged 1 | 310.7h 313.5 313.5h
+BEAM p2 coarse tick 391 alive 3 died 2 merged 1 | 303.9h 306.6 306.6h
