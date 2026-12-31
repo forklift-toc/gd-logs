@@ -1,0 +1,13 @@
+=== HAND CLICKS ===
+RELEASE before t 3.0571 x 767.84 y 554.95 vy -0.98 ground 0 ringjump 0 buffered 0
+  after t 3.0571 x 767.84 y 554.95 vy -0.98 ground 0 ringjump 0 buffered 0
+PRESS before t 3.0571 x 767.84 y 554.95 vy -0.98 ground 0 ringjump 0 buffered 0
+  after t 3.0571 x 767.84 y 554.95 vy -0.98 ground 0 ringjump 1 buffered 1
+  step t 3.0571 x 768.44 y 554.81 vy -1.09 ground 0 ringjump 1 buffered 1
+  step t 3.0595 x 769.04 y 554.66 vy -1.20 ground 0 ringjump 1 buffered 1
+  step t 3.0619 x 769.63 y 554.49 vy -1.31 ground 0 ringjump 1 buffered 1
+  step t 3.0643 x 770.23 y 554.30 vy -1.42 ground 0 ringjump 1 buffered 1
+  step t 3.0667 x 770.83 y 554.11 vy -1.53 ground 0 ringjump 1 buffered 1
+  step t 3.0690 x 771.43 y 553.90 vy -1.64 ground 0 ringjump 1 buffered 1
+  step t 3.0714 x 772.03 y 553.67 vy -1.75 ground 0 ringjump 1 buffered 1
+  step t 3.0738 x 772.62 y 553.43 vy -1.86 ground 0 ringjump 1 buffered 1
