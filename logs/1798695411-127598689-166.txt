@@ -1,0 +1,32 @@
+=== HAND CLICKS ===
+RELEASE before t 13.7738 x 3459.25 y 297.61 vy 4.25 ground 0 ringjump 0 buffered 0
+  after t 13.7738 x 3459.25 y 297.61 vy 4.25 ground 0 ringjump 0 buffered 0
+  step t 13.7738 x 3459.85 y 298.14 vy 4.14 ground 0 ringjump 0 buffered 0
+  step t 13.7762 x 3460.45 y 298.66 vy 4.03 ground 0 ringjump 0 buffered 0
+  step t 13.7786 x 3461.04 y 299.16 vy 3.92 ground 0 ringjump 0 buffered 0
+  step t 13.7810 x 3461.64 y 299.65 vy 3.81 ground 0 ringjump 0 buffered 0
+  step t 13.7833 x 3462.24 y 300.13 vy 3.70 ground 0 ringjump 0 buffered 0
+  step t 13.7857 x 3462.84 y 300.59 vy 3.59 ground 0 ringjump 0 buffered 0
+  step t 13.7881 x 3463.44 y 301.04 vy 3.48 ground 0 ringjump 0 buffered 0
+  step t 13.7905 x 3464.03 y 301.47 vy 3.38 ground 0 ringjump 0 buffered 0
+PRESS before t 14.1167 x 3545.35 y 229.95 vy -11.45 ground 0 ringjump 0 buffered 0
+  orb fired t 14.1167 x 3545.35 y 229.95 vy 7.65 ground 0 ringjump 0 buffered 1
+  after t 14.1167 x 3545.35 y 229.95 vy 7.65 ground 0 ringjump 0 buffered 1
+  step t 14.1167 x 3545.95 y 230.92 vy 7.54 ground 0 ringjump 0 buffered 1
+  step t 14.1190 x 3546.54 y 231.87 vy 7.43 ground 0 ringjump 0 buffered 1
+  step t 14.1214 x 3547.14 y 232.81 vy 7.32 ground 0 ringjump 0 buffered 1
+  step t 14.1238 x 3547.74 y 233.74 vy 7.21 ground 0 ringjump 0 buffered 1
+  step t 14.1262 x 3548.34 y 234.65 vy 7.10 ground 0 ringjump 0 buffered 1
+  step t 14.1286 x 3548.94 y 235.55 vy 6.99 ground 0 ringjump 0 buffered 1
+  step t 14.1310 x 3549.53 y 236.44 vy 6.88 ground 0 ringjump 0 buffered 1
+  step t 14.1333 x 3550.13 y 237.31 vy 6.77 ground 0 ringjump 0 buffered 1
+RELEASE before t 14.2595 x 3581.22 y 263.29 vy 1.11 ground 0 ringjump 0 buffered 1
+  after t 14.2595 x 3581.22 y 263.29 vy 1.11 ground 0 ringjump 0 buffered 0
+  step t 14.2595 x 3581.82 y 263.41 vy 1.00 ground 0 ringjump 0 buffered 0
+  step t 14.2619 x 3582.42 y 263.53 vy 0.89 ground 0 ringjump 0 buffered 0
+  step t 14.2643 x 3583.02 y 263.63 vy 0.78 ground 0 ringjump 0 buffered 0
+  step t 14.2667 x 3583.61 y 263.71 vy 0.67 ground 0 ringjump 0 buffered 0
+  step t 14.2690 x 3584.21 y 263.79 vy 0.56 ground 0 ringjump 0 buffered 0
+  step t 14.2714 x 3584.81 y 263.85 vy 0.45 ground 0 ringjump 0 buffered 0
+  step t 14.2738 x 3585.41 y 263.89 vy 0.34 ground 0 ringjump 0 buffered 0
+  step t 14.2762 x 3586.01 y 263.92 vy 0.23 ground 0 ringjump 0 buffered 0
