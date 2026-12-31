@@ -1,0 +1,11 @@
+=== HAND CLICKS ===
+RELEASE before t 6.6929 x 1681.02 y 497.50 vy -2.62 ground 0 ringjump 0 buffered 0
+  after t 6.6929 x 1681.02 y 497.50 vy -2.62 ground 0 ringjump 0 buffered 0
+  step t 6.6929 x 1681.62 y 497.15 vy -2.73 ground 0 ringjump 0 buffered 0
+  step t 6.6952 x 1682.22 y 496.79 vy -2.84 ground 0 ringjump 0 buffered 0
+  step t 6.6976 x 1682.81 y 496.41 vy -2.95 ground 0 ringjump 0 buffered 0
+  step t 6.7000 x 1683.41 y 496.02 vy -3.06 ground 0 ringjump 0 buffered 0
+  step t 6.7024 x 1684.01 y 495.61 vy -3.17 ground 0 ringjump 0 buffered 0
+  step t 6.7048 x 1684.61 y 495.19 vy -3.28 ground 0 ringjump 0 buffered 0
+  step t 6.7071 x 1685.21 y 494.75 vy -3.38 ground 0 ringjump 0 buffered 0
+  step t 6.7095 x 1685.80 y 494.30 vy -3.49 ground 0 ringjump 0 buffered 0
