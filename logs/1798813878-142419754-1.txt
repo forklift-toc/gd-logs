@@ -1,0 +1,140 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+OBJ458 pos 187.50000 302.25000 box 186.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 112.50000 302.25000 box 111.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 97.50000 302.25000 box 96.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 127.50000 302.25000 box 126.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 142.50000 302.25000 box 141.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 157.50000 302.25000 box 156.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 172.50000 302.25000 box 171.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos -11.50000 -15.25000 box -12.80000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 18.50000 -15.25000 box 17.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 33.50000 -15.25000 box 32.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 48.50000 -15.25000 box 47.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 63.50000 -15.25000 box 62.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 3.50000 -15.25000 box 2.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 78.50000 -15.25000 box 77.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 108.50000 -15.25000 box 107.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 93.50000 -15.25000 box 92.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 123.50000 -15.25000 box 122.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 153.50000 -15.25000 box 152.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 168.50000 -15.25000 box 167.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 183.50000 -15.25000 box 182.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 138.50000 -15.25000 box 137.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 198.50000 -15.25000 box 197.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos -11.50000 335.25000 box -12.80000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 3.50000 335.25000 box 2.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 18.50000 335.25000 box 17.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 33.50000 335.25000 box 32.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 48.50000 335.25000 box 47.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 63.50000 335.25000 box 62.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 78.50000 335.25000 box 77.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 93.50000 335.25000 box 92.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 108.50000 335.25000 box 107.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 123.50000 335.25000 box 122.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 138.50000 335.25000 box 137.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 153.50000 335.25000 box 152.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 168.50000 335.25000 box 167.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 183.50000 335.25000 box 182.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 198.50000 335.25000 box 197.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 1 player 1 tps 240 p1 x 1.29825 y 343.00000 vy 0.00000 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+NOCLICK 0/360 ticks stopped 1 'dual portal' killer 0 last x 1.29825 y 343.00000
+REMEMBERED chunk 1 checking an old route
+PRUNE clicks 31 -> 1
+ROUTE chunk 1 play 3 of 360 ticks, stopped 'dual portal', total tries 0 at 0/s, clicks
+STEP dt 0.25000 (was 0.00000) tick 0
+TRACE t 0 x 1.29825 mode cube mini 0 | sim y 343.00000 vy 0.00000 st 1 | real y 343.00000 vy 0.00000 st 1 hold 0
+COMMIT tick 3 | x 5.19300 y 342.76709 vy -0.47400 spider speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len -3 drifted 0
+OBJ458 pos 187.50000 302.25000 box 186.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 112.50000 302.25000 box 111.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 97.50000 302.25000 box 96.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 127.50000 302.25000 box 126.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 142.50000 302.25000 box 141.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 157.50000 302.25000 box 156.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos 172.50000 302.25000 box 171.20000 299.85001 2.60000 4.80000 disabled 0 notouch 0 groups 0
+OBJ458 pos -11.50000 -15.25000 box -12.80000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 18.50000 -15.25000 box 17.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 33.50000 -15.25000 box 32.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 48.50000 -15.25000 box 47.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 63.50000 -15.25000 box 62.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 3.50000 -15.25000 box 2.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 78.50000 -15.25000 box 77.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 108.50000 -15.25000 box 107.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 93.50000 -15.25000 box 92.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 123.50000 -15.25000 box 122.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 153.50000 -15.25000 box 152.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 168.50000 -15.25000 box 167.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 183.50000 -15.25000 box 182.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 138.50000 -15.25000 box 137.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 198.50000 -15.25000 box 197.20000 -17.65000 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos -11.50000 335.25000 box -12.80000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 3.50000 335.25000 box 2.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 18.50000 335.25000 box 17.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 33.50000 335.25000 box 32.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 48.50000 335.25000 box 47.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 63.50000 335.25000 box 62.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 78.50000 335.25000 box 77.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 93.50000 335.25000 box 92.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 108.50000 335.25000 box 107.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 123.50000 335.25000 box 122.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 138.50000 335.25000 box 137.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 153.50000 335.25000 box 152.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 168.50000 335.25000 box 167.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 183.50000 335.25000 box 182.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+OBJ458 pos 198.50000 335.25000 box 197.20000 332.85001 2.60000 4.80000 disabled 1 notouch 0 groups 3
+STATE dual 1 split 1 stopped 'dual portal'
+SPLIT p2 x 5.19300 y 343.13568 vy 0.47400 spider speed 0.9 ground 0 flip 1 mini 0 hold 0
+SEARCH chunk 2 player 1 tps 240 p1 x 5.19300 y 342.76709 vy -0.47400 spider speed 0.9 ground 0 flip 0 mini 0 hold 0
+NOCLICK 65/360 ticks stopped 0 '' killer 458 last x 89.57928 y 286.14197
+REMEMBERED chunk 2 checking an old route
+PRUNE clicks 31 -> 1
+REJECTED on replay: 65/360 ticks '' killer 458 x 89.57928 y 286.14197
+MAP x -194.56122..165.43878 y 231.85944..411.85944 | 140@(58.00000,455.00000) 1704@(105.00000,285.00000) 1332@(103.50000,285.00000) 1332@(106.50000,285.00000) 1704@(120.00000,285.00000) 1332@(118.50000,285.00000) 1332@(121.50000,285.00000) 1751@(150.00000,285.00000)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                   ^                |
+|                   ^        ####    |
+|                       .X   ####    |
+|                            ########|
+|                            ########|
+|                             ^^^^^^^|
+|                             OOO OO |
+|                             OOO OO |
+|                      ##############|
+|                      ####          |
+|                      ####          |
+|                   #######          |
+DEAD END chunk 2 step 8 tries 14 at 411/s | farthest 31 at x 45.43878 y 321.85944 | hit0=4 survived=10 | player box 27.00000 x 27.00000 mode 6 mini 0 killer 0
+ENTRIES
+PORTAL id 1331 at 0: 20 entries, x 2.59650..6.49125 y 342.63141..342.95139, best lived 65 ticks after entering at x 6.49125 y 342.63141
+MAP x -194.56122..165.43878 y 231.85944..411.85944 | 140@(58.00000,455.00000) 1704@(105.00000,285.00000) 1332@(103.50000,285.00000) 1332@(106.50000,285.00000) 1704@(120.00000,285.00000) 1332@(118.50000,285.00000) 1332@(121.50000,285.00000) 1751@(150.00000,285.00000)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                   ^                |
+|                   ^        ####    |
+|                       .X   ####    |
+|                            ########|
+|                            ########|
+|                             ^^^^^^^|
+|                             OOO OO |
+|                             OOO OO |
+|                      ##############|
+|                      ####          |
+|                      ####          |
+|                   #######          |
+DEAD END chunk 2 step 4 tries 30 at 902/s | farthest 31 at x 45.43878 y 321.85944 | hit0=4 survived=26 | player box 27.00000 x 27.00000 mode 6 mini 0 killer 0
+ENTRIES
+PORTAL id 1331 at 0: 2 entries, x 6.49125..6.49125 y 342.63141..342.63141, best lived 3 ticks after entering at x 6.49125 y 342.63141
