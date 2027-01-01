@@ -1,0 +1,65 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+SEARCH chunk 1 player 1 tps 240 p1 x 1.29825 y 343.00000 vy 0.00000 cube speed 0.9 ground 1 flip 0 mini 0 hold 0
+REMEMBERED chunk 1 checking an old route
+ROUTE chunk 1 play 3 of 360 ticks, stopped 'dual portal', total tries 0 at 0/s, clicks
+STEP dt 0.25000 (was 0.00000) tick 0
+TRACE t 0 x 1.29825 mode cube mini 0 | sim y 343.00000 vy 0.00000 st 1 | real y 343.00000 vy 0.00000 st 1 hold 0
+COMMIT tick 6 | x 9.08775 y 342.27298 vy -0.86100 spider speed 0.9 ground 0 flip 0 mini 0 hold 0
+CARRY len -6 drifted 0
+SEARCH chunk 2 player 1 tps 240 p1 x 9.08775 y 342.27298 vy -0.86100 spider speed 0.9 ground 0 flip 0 mini 0 hold 0
+REMEMBERED chunk 2 checking an old route
+REJECTED on replay: 62/360 ticks '' killer 458 x 89.57928 y 286.14197
+MAP x -190.66647..169.33353 y 226.56812..406.56812 | 140@(58.00000,455.00000) 1704@(105.00000,285.00000) 1332@(103.50000,285.00000) 1332@(106.50000,285.00000) 1704@(120.00000,285.00000) 1332@(118.50000,285.00000) 1332@(121.50000,285.00000) 1751@(150.00000,285.00000)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                  ^                 |
+|                  ^         ####    |
+|                       .    ####    |
+|                       .X   ########|
+|                            ########|
+|                            ^^^^^^^^|
+|                             ___    |
+|                            OOOO OO |
+|                      ######OOOO#OO#|
+|                      ####          |
+|                      ####          |
+|                   #######          |
+|                   ####             |
+DEAD END chunk 2 step 8 tries 14 at 549/s | farthest 28 at x 49.33353 y 316.56812 | hit0=4 survived=10 | player box 27.00000 x 27.00000 mode 6 mini 0 killer 0
+ENTRIES
+PORTAL id 1331 at 0: 8 entries, x 2.59650..10.38600 y 342.05023..342.95139, best lived 62 ticks after entering at x 10.38600 y 342.05023
+MAP x -195.85947..164.14053 y 233.44861..413.44861 | 140@(58.00000,455.00000) 1704@(105.00000,285.00000) 1332@(103.50000,285.00000) 1332@(106.50000,285.00000) 1704@(120.00000,285.00000) 1332@(118.50000,285.00000) 1332@(121.50000,285.00000) 1751@(150.00000,285.00000)
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                   ^                |
+|                   ^        ####    |
+|                       .X   ####    |
+|                            ########|
+|                            ########|
+|                             ^^^^^^^|
+|                             OOO OO |
+|                             OOO OO |
+|                      ##############|
+|                      ####          |
+|                      ####          |
+|                   #######          |
+DEAD END chunk 2 step 4 tries 30 at 909/s | farthest 28 at x 44.14053 y 323.44861 | hit0=4 survived=26
+ENTRIES
+PORTAL id 1331 at 0: 2 entries, x 10.38600..10.38600 y 342.05023..342.05023, best lived 3 ticks after entering at x 10.38600 y 342.05023
+GRAVITY per step, dt 0.250000
+  cube mini 0 flip 0: real 0.216000 (46 steps) sim 0.216000 (37347 steps)
+  spider mini 0 flip 0: real 0.253951 (2021 steps) sim 0.274757 (709848 steps)
+  spider mini 0 flip 1: real 0.000000 (0 steps) sim 0.129000 (1361 steps)
+COST 58 ticks per try, 15346 orb tries, whole level 1
+STOP off | total tries 15690 at 428/s over 36.7s | farthest 62 at x 88.28103 y 283.47098 | hit0=6 hit458=13 survived=255
