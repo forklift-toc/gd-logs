@@ -1,0 +1,32 @@
+=== HAND CLICKS ===
+RELEASE before t 245.8619 x 83471.34 y 1023.42 vy 7.33 ground 0 ringjump 0 buffered 0
+  after t 245.8619 x 83471.34 y 1023.42 vy 7.33 ground 0 ringjump 0 buffered 0
+  step t 245.8619 x 83472.26 y 1024.35 vy 7.22 ground 0 ringjump 0 buffered 0
+  step t 245.8643 x 83473.18 y 1025.26 vy 7.11 ground 0 ringjump 0 buffered 0
+  step t 245.8667 x 83474.10 y 1026.16 vy 7.00 ground 0 ringjump 0 buffered 0
+  step t 245.8691 x 83475.02 y 1027.05 vy 6.89 ground 0 ringjump 0 buffered 0
+  step t 245.8714 x 83475.95 y 1027.92 vy 6.78 ground 0 ringjump 0 buffered 0
+  step t 245.8738 x 83476.87 y 1028.78 vy 6.67 ground 0 ringjump 0 buffered 0
+  step t 245.8762 x 83477.79 y 1029.62 vy 6.56 ground 0 ringjump 0 buffered 0
+  step t 245.8786 x 83478.71 y 1030.45 vy 6.45 ground 0 ringjump 0 buffered 0
+PRESS before t 246.0191 x 83532.18 y 1054.10 vy 0.01 ground 0 ringjump 0 buffered 0
+  orb fired t 246.0191 x 83532.18 y 1054.10 vy 8.22 ground 0 ringjump 0 buffered 1
+  after t 246.0191 x 83532.18 y 1054.10 vy 8.22 ground 0 ringjump 0 buffered 1
+  step t 246.0191 x 83533.10 y 1055.14 vy 8.11 ground 0 ringjump 0 buffered 1
+  step t 246.0214 x 83534.02 y 1056.17 vy 8.00 ground 0 ringjump 0 buffered 1
+  step t 246.0238 x 83534.95 y 1057.19 vy 7.89 ground 0 ringjump 0 buffered 1
+  step t 246.0262 x 83535.87 y 1058.19 vy 7.78 ground 0 ringjump 0 buffered 1
+  step t 246.0286 x 83536.79 y 1059.17 vy 7.67 ground 0 ringjump 0 buffered 1
+  step t 246.0310 x 83537.71 y 1060.14 vy 7.56 ground 0 ringjump 0 buffered 1
+  step t 246.0333 x 83538.63 y 1061.10 vy 7.45 ground 0 ringjump 0 buffered 1
+  step t 246.0357 x 83539.55 y 1062.04 vy 7.33 ground 0 ringjump 0 buffered 1
+RELEASE before t 246.1857 x 83596.71 y 1092.64 vy 0.45 ground 0 ringjump 0 buffered 1
+  after t 246.1857 x 83596.71 y 1092.64 vy 0.45 ground 0 ringjump 0 buffered 0
+  step t 246.1857 x 83597.63 y 1092.68 vy 0.34 ground 0 ringjump 0 buffered 0
+  step t 246.1881 x 83598.55 y 1092.71 vy 0.23 ground 0 ringjump 0 buffered 0
+  step t 246.1905 x 83599.48 y 1092.72 vy 0.12 ground 0 ringjump 0 buffered 0
+  step t 246.1929 x 83600.40 y 1092.72 vy 0.01 ground 0 ringjump 0 buffered 0
+  step t 246.1952 x 83601.32 y 1092.71 vy -0.10 ground 0 ringjump 0 buffered 0
+  step t 246.1976 x 83602.24 y 1092.68 vy -0.21 ground 0 ringjump 0 buffered 0
+  step t 246.2000 x 83603.16 y 1092.64 vy -0.33 ground 0 ringjump 0 buffered 0
+  step t 246.2024 x 83604.09 y 1092.59 vy -0.44 ground 0 ringjump 0 buffered 0
