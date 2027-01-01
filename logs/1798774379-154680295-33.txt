@@ -1,0 +1,18 @@
+=== HAND CLICKS ===
+RELEASE before t 32.4786 x 10951.03 y 774.99 vy -2.61 ground 0 ringjump 0 buffered 0
+  after t 32.4786 x 10951.03 y 774.99 vy -2.61 ground 0 ringjump 0 buffered 0
+  step t 32.4786 x 10951.77 y 774.64 vy -2.71 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4786 x 10951.77 y 774.64 vy -2.71 ground 0 ringjump 0 buffered 0
+  step t 32.4810 x 10952.51 y 774.28 vy -2.81 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4810 x 10952.51 y 774.28 vy -2.81 ground 0 ringjump 0 buffered 0
+  step t 32.4833 x 10953.25 y 773.90 vy -2.91 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4833 x 10953.25 y 773.90 vy -2.91 ground 0 ringjump 0 buffered 0
+  step t 32.4857 x 10954.00 y 773.52 vy -3.01 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4857 x 10954.00 y 773.52 vy -3.01 ground 0 ringjump 0 buffered 0
+  step t 32.4881 x 10954.74 y 773.12 vy -3.11 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4881 x 10954.74 y 773.12 vy -3.11 ground 0 ringjump 0 buffered 0
+  step t 32.4905 x 10955.48 y 772.70 vy -3.21 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4905 x 10955.48 y 772.70 vy -3.21 ground 0 ringjump 0 buffered 0
+  step t 32.4929 x 10956.22 y 772.28 vy -3.31 ground 0 ringjump 0 buffered 0
+  orb fired t 32.4929 x 10956.22 y 772.28 vy -3.31 ground 0 ringjump 0 buffered 0
+  step t 32.4952 x 10956.96 y 771.84 vy -3.41 ground 0 ringjump 0 buffered 0
