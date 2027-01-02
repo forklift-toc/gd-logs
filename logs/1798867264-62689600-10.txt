@@ -1,0 +1,65 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+P2 DIED killer id 0 | sim lived 65 ticks | x 2756.22241 y 386.52426
+  t 6 sim y 313.64114 | real x 2612.22827 y 313.64114 vy 6.15300 hold 0
+  t 7 sim y 315.05460 | real x 2614.62817 y 315.05460 vy 6.28200 hold 0
+  t 8 sim y 316.49707 | real x 2617.02808 y 316.49707 vy 6.41100 hold 0
+  t 9 sim y 317.96857 | real x 2619.42798 y 317.96857 vy 6.54000 hold 0
+  t 10 sim y 319.46909 | real x 2621.82788 y 319.46909 vy 6.66900 hold 0
+  t 11 sim y 320.99863 | real x 2624.22778 y 320.99863 vy 6.79800 hold 0
+  t 12 sim y 322.55719 | real x 2626.62769 y 322.55719 vy 6.92700 hold 0
+  t 13 sim y 324.14478 | real x 2629.02759 y 324.14478 vy 7.05600 hold 0
+  t 14 sim y 325.76141 | real x 2631.42749 y 325.76141 vy 7.18500 hold 0
+  t 15 sim y 327.40707 | real x 2633.82739 y 327.40707 vy 7.31400 hold 0
+  t 16 sim y 329.08176 | real x 2636.22729 y 329.08176 vy 7.44300 hold 0
+  t 17 sim y 330.78546 | real x 2638.62720 y 330.78546 vy 7.57200 hold 0
+  t 18 sim y 332.51819 | real x 2641.02710 y 332.51819 vy 7.70100 hold 0
+  t 19 sim y 334.27994 | real x 2643.42700 y 334.27994 vy 7.83000 hold 0
+  t 20 sim y 336.07071 | real x 2645.82690 y 336.07071 vy 7.95900 hold 0
+  t 21 sim y 337.89050 | real x 2648.22681 y 337.89050 vy 8.08800 hold 0
+  t 22 sim y 339.73932 | real x 2650.62671 y 339.73932 vy 8.21700 hold 0
+  t 23 sim y 341.61716 | real x 2653.02661 y 341.61716 vy 8.34600 hold 0
+  t 24 sim y 343.52402 | real x 2655.42651 y 343.52402 vy 8.47500 hold 0
+  t 25 sim y 345.45993 | real x 2657.82642 y 345.45993 vy 8.60400 hold 0
+  t 26 sim y 347.42487 | real x 2660.22632 y 347.42487 vy 8.73300 hold 0
+  t 27 sim y 349.41882 | real x 2662.62622 y 349.41882 vy 8.86200 hold 0
+  t 28 sim y 351.44180 | real x 2665.02612 y 351.44180 vy 8.99100 hold 0
+  t 29 sim y 353.49380 | real x 2667.42603 y 353.49380 vy 9.12000 hold 0
+  t 30 sim y 355.57483 | real x 2669.82593 y 355.57483 vy 9.24900 hold 0
+  t 31 sim y 357.68488 | real x 2672.22583 y 357.68488 vy 9.37800 hold 0
+  t 32 sim y 359.82394 | real x 2674.62573 y 359.82394 vy 9.50700 hold 0
+  t 33 sim y 361.99203 | real x 2677.02563 y 361.99203 vy 9.63600 hold 0
+  t 34 sim y 364.18915 | real x 2679.42554 y 364.18915 vy 9.76500 hold 0
+  t 35 sim y 366.41528 | real x 2681.82544 y 366.41528 vy 4.94700 hold 0
+  t 36 sim y 367.49933 | real x 2684.22534 y 367.49933 vy 4.81800 hold 0
+  t 37 sim y 368.55435 | real x 2686.62524 y 368.55435 vy 4.68900 hold 0
+  t 38 sim y 369.58035 | real x 2689.02515 y 369.58035 vy 4.56000 hold 0
+  t 39 sim y 370.57733 | real x 2691.42505 y 370.57733 vy 4.43100 hold 0
+  t 40 sim y 371.54529 | real x 2693.82495 y 371.54529 vy 4.30200 hold 0
+  t 41 sim y 372.48422 | real x 2696.22485 y 372.48422 vy 4.17300 hold 0
+  t 42 sim y 373.39413 | real x 2698.62476 y 373.39413 vy 4.04400 hold 0
+  t 43 sim y 374.27502 | real x 2701.02466 y 374.27502 vy 3.91500 hold 0
+  t 44 sim y 375.12686 | real x 2703.42456 y 375.12686 vy 3.78600 hold 0
+  t 45 sim y 375.94968 | real x 2705.82446 y 375.94968 vy 3.65700 hold 0
+  t 46 sim y 376.74347 | real x 2708.22437 y 376.74347 vy 3.52800 hold 0
+  t 47 sim y 377.50824 | real x 2710.62427 y 377.50824 vy 3.39900 hold 0
+  t 48 sim y 378.24399 | real x 2713.02417 y 378.24399 vy 3.27000 hold 0
+  t 49 sim y 378.95071 | real x 2715.42407 y 378.95071 vy 3.14100 hold 0
+  t 50 sim y 379.62842 | real x 2717.82397 y 379.62842 vy 3.01200 hold 0
+  t 51 sim y 380.27710 | real x 2720.22388 y 380.27710 vy 2.88300 hold 0
+  t 52 sim y 380.89676 | real x 2722.62378 y 380.89676 vy 2.75400 hold 0
+  t 53 sim y 381.48740 | real x 2725.02368 y 381.48740 vy 2.62500 hold 0
+  t 54 sim y 382.04901 | real x 2727.42358 y 382.04901 vy 2.49600 hold 0
+  t 55 sim y 382.58157 | real x 2729.82349 y 382.58157 vy 2.36700 hold 0
+  t 56 sim y 383.08511 | real x 2732.22339 y 383.08511 vy 2.23800 hold 0
+  t 57 sim y 383.55963 | real x 2734.62329 y 383.55963 vy 2.10900 hold 0
+  t 58 sim y 384.00513 | real x 2737.02319 y 384.00513 vy 1.98000 hold 0
+  t 59 sim y 384.42160 | real x 2739.42310 y 384.42160 vy 1.85100 hold 0
+  t 60 sim y 384.80905 | real x 2741.82300 y 384.80905 vy 1.72200 hold 0
+  t 61 sim y 385.16748 | real x 2744.22290 y 385.16748 vy 1.59300 hold 0
+  t 62 sim y 385.49689 | real x 2746.62280 y 385.49689 vy 1.46400 hold 0
+  t 63 sim y 385.79727 | real x 2749.02271 y 385.79727 vy 1.33500 hold 0
+  t 64 sim y 386.06863 | real x 2751.42261 y 386.06863 vy 1.20600 hold 0
+  t 65 sim y 386.31097 | real x 2753.82251 y 386.31097 vy 1.07700 hold 0
