@@ -1,0 +1,4281 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 185 x 563.81854 dashing 0
+  slope on 0 was 0 angle 0.46365 slopeVel 0.00000 curYVel 0.00000
+  near 10 at x 555.00000 y 1005.00000 rot -90.00000 box 538.50000 999.50000 33.00000 11.00000 player 554.81854 984.37549 18.00000 18.00000
+  near 11 at x 525.00000 y 981.00000 rot 90.00000 box 512.62500 976.87500 24.75000 8.25000 player 554.81854 984.37549 18.00000 18.00000
+  LEARNDBG p1 tick 185 | 4 kept portals:
+  route clicks near: none
+  t 174 sim y 1000.61237 vy -1.85500 st 0 | real y 1000.98364 vy -1.80200 st 0 hold 0
+  t 175 sim y 1000.14728 vy -2.06700 st 0 | real y 1000.53052 vy -2.01400 st 0 hold 0
+  t 176 sim y 999.63452 vy -2.27900 st 0 | real y 1000.02966 vy -2.22600 st 0 hold 0
+  t 177 sim y 999.07404 vy -2.49100 st 0 | real y 999.48114 vy -2.43800 st 0 hold 0
+  t 178 sim y 998.46588 vy -2.70300 st 0 | real y 998.88489 vy -2.65000 st 0 hold 0
+  t 179 sim y 997.81000 vy -2.91500 st 0 | real y 998.24097 vy -2.86200 st 0 hold 0
+  t 180 sim y 997.10645 vy -3.12700 st 0 | real y 997.54932 vy -3.07400 st 0 hold 0
+  t 181 sim y 996.35516 vy -3.33900 st 0 | real y 996.80994 vy -3.28600 st 0 hold 0
+  t 182 sim y 995.55621 vy -3.55100 st 0 | real y 996.02289 vy -3.49800 st 0 hold 0
+  t 183 sim y 994.70953 vy -3.76300 st 0 | real y 995.18811 vy -3.71000 st 0 hold 0
+MISMATCH tick 86 x 836.95734 dashing 0
+  slope on 0 was 0 angle 0.46365 slopeVel 0.00000 curYVel 0.00000
+  LEARNDBG p1 tick 86 | 1 kept portals:
+  route clicks near: none
+  t 75 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.82764 vy 0.00000 st 1 hold 0
+  t 76 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.74219 vy 0.00000 st 1 hold 0
+  t 77 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.65723 vy 0.00000 st 1 hold 0
+  t 78 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.57269 vy 0.00000 st 1 hold 0
+  t 79 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.48865 vy 0.00000 st 1 hold 0
+  t 80 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.40503 vy 0.00000 st 1 hold 0
+  t 81 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.32190 vy 0.00000 st 1 hold 0
+  t 82 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.23920 vy 0.00000 st 1 hold 0
+  t 83 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.15698 vy 0.00000 st 1 hold 0
+  t 84 sim y 1013.00000 vy 0.00000 st 1 | real y 1012.07520 vy 0.00000 st 1 hold 0
+  t 85 sim y 1013.00000 vy 0.00000 st 1 | real y 1011.99384 vy 0.00000 st 1 hold 0
+  t 86 sim y 1013.00000 vy 0.00000 st 1 | real y 1011.91296 vy 0.00000 st 1 hold 0
+--- log ---
+TRACE t 22 x 1568.46692 mode cube mini 1 | sim y 1069.13611 vy -8.28400 st 2 | real y 1069.13611 vy -8.28400 st 2 hold 1
+TRACE t 23 x 1569.51343 mode cube mini 1 | sim y 1067.31995 vy -8.07200 st 2 | real y 1067.31995 vy -8.07200 st 2 hold 1
+TRACE t 24 x 1570.55994 mode cube mini 1 | sim y 1065.55139 vy -7.86000 st 2 | real y 1065.55139 vy -7.86000 st 2 hold 1
+TRACE t 25 x 1571.60645 mode cube mini 1 | sim y 1063.83057 vy -7.64800 st 2 | real y 1063.83057 vy -7.64800 st 2 hold 0
+TRACE t 26 x 1572.65295 mode cube mini 1 | sim y 1062.15747 vy -7.43600 st 2 | real y 1062.15747 vy -7.43600 st 2 hold 0
+TRACE t 27 x 1573.69946 mode cube mini 1 | sim y 1060.53210 vy -7.22400 st 2 | real y 1060.53210 vy -7.22400 st 2 hold 0
+TRACE t 28 x 1574.74597 mode cube mini 1 | sim y 1058.95435 vy -7.01200 st 2 | real y 1058.95435 vy -7.01200 st 2 hold 0
+TRACE t 29 x 1575.79248 mode cube mini 1 | sim y 1057.42432 vy -6.80000 st 2 | real y 1057.42432 vy -6.80000 st 2 hold 0
+TRACE t 30 x 1576.83899 mode cube mini 1 | sim y 1055.94202 vy -6.58800 st 2 | real y 1055.94202 vy -6.58800 st 2 hold 0
+TRACE t 31 x 1577.88550 mode cube mini 1 | sim y 1054.50745 vy -6.37600 st 2 | real y 1054.50745 vy -6.37600 st 2 hold 0
+TRACE t 32 x 1578.93201 mode cube mini 1 | sim y 1053.12061 vy -6.16400 st 2 | real y 1053.12061 vy -6.16400 st 2 hold 0
+TRACE t 33 x 1579.97852 mode cube mini 1 | sim y 1051.78137 vy -5.95200 st 2 | real y 1051.78137 vy -5.95200 st 2 hold 0
+TRACE t 34 x 1581.02502 mode cube mini 1 | sim y 1050.48987 vy -5.74000 st 2 | real y 1050.48987 vy -5.74000 st 2 hold 0
+TRACE t 35 x 1582.07153 mode cube mini 1 | sim y 1049.24609 vy -5.52800 st 2 | real y 1049.24609 vy -5.52800 st 2 hold 0
+TRACE t 36 x 1583.11804 mode cube mini 1 | sim y 1048.05005 vy -5.31600 st 2 | real y 1048.05005 vy -5.31600 st 2 hold 0
+TRACE t 37 x 1584.16455 mode cube mini 1 | sim y 1046.90161 vy -5.10400 st 2 | real y 1046.90161 vy -5.10400 st 2 hold 0
+TRACE t 38 x 1585.21106 mode cube mini 1 | sim y 1045.80090 vy -4.89200 st 2 | real y 1045.80090 vy -4.89200 st 2 hold 0
+TRACE t 39 x 1586.25757 mode cube mini 1 | sim y 1044.74792 vy -4.68000 st 2 | real y 1044.74792 vy -4.68000 st 2 hold 0
+TRACE t 40 x 1587.30408 mode cube mini 1 | sim y 1043.74268 vy -4.46800 st 2 | real y 1043.74268 vy -4.46800 st 2 hold 0
+TRACE t 41 x 1588.35059 mode cube mini 1 | sim y 1042.78503 vy -4.25600 st 2 | real y 1042.78503 vy -4.25600 st 2 hold 0
+TRACE t 42 x 1589.39709 mode cube mini 1 | sim y 1041.87512 vy -4.04400 st 2 | real y 1041.87512 vy -4.04400 st 2 hold 0
+TRACE t 43 x 1590.44360 mode cube mini 1 | sim y 1041.01294 vy -3.83200 st 2 | real y 1041.01294 vy -3.83200 st 2 hold 0
+TRACE t 44 x 1591.49011 mode cube mini 1 | sim y 1040.19849 vy -3.62000 st 2 | real y 1040.19849 vy -3.62000 st 2 hold 0
+TRACE t 45 x 1592.53662 mode cube mini 1 | sim y 1039.43164 vy -3.40800 st 2 | real y 1039.43164 vy -3.40800 st 2 hold 0
+TRACE t 46 x 1593.58313 mode cube mini 1 | sim y 1038.71252 vy -3.19600 st 2 | real y 1038.71252 vy -3.19600 st 2 hold 0
+TRACE t 47 x 1594.62964 mode cube mini 1 | sim y 1038.04114 vy -2.98400 st 2 | real y 1038.04114 vy -2.98400 st 2 hold 0
+TRACE t 48 x 1595.67615 mode cube mini 1 | sim y 1037.41748 vy -2.77200 st 2 | real y 1037.41748 vy -2.77200 st 2 hold 0
+TRACE t 49 x 1596.72266 mode cube mini 1 | sim y 1036.84143 vy -2.56000 st 2 | real y 1036.84143 vy -2.56000 st 2 hold 0
+TRACE t 50 x 1597.76917 mode cube mini 1 | sim y 1036.31311 vy -2.34800 st 2 | real y 1036.31311 vy -2.34800 st 2 hold 0
+TRACE t 51 x 1598.81567 mode cube mini 1 | sim y 1035.83252 vy -2.13600 st 2 | real y 1035.83252 vy -2.13600 st 2 hold 0
+TRACE t 52 x 1599.86218 mode cube mini 1 | sim y 1035.39966 vy -1.92400 st 2 | real y 1035.39966 vy -1.92400 st 2 hold 0
+TRACE t 53 x 1600.90869 mode cube mini 1 | sim y 1035.01440 vy -1.71200 st 2 | real y 1035.01440 vy -1.71200 st 2 hold 0
+TRACE t 54 x 1601.95520 mode cube mini 1 | sim y 1034.67688 vy -1.50000 st 2 | real y 1034.67688 vy -1.50000 st 2 hold 0
+TRACE t 55 x 1603.00171 mode cube mini 1 | sim y 1034.38708 vy -1.28800 st 2 | real y 1034.38708 vy -1.28800 st 2 hold 0
+TRACE t 56 x 1604.04822 mode cube mini 1 | sim y 1034.14502 vy -1.07600 st 2 | real y 1034.14502 vy -1.07600 st 2 hold 0
+TRACE t 57 x 1605.09473 mode cube mini 1 | sim y 1033.95056 vy -0.86400 st 2 | real y 1033.95056 vy -0.86400 st 2 hold 0
+TRACE t 58 x 1606.14124 mode cube mini 1 | sim y 1033.80383 vy -0.65200 st 2 | real y 1033.80383 vy -0.65200 st 2 hold 0
+TRACE t 59 x 1607.18774 mode cube mini 1 | sim y 1033.70483 vy -0.44000 st 2 | real y 1033.70483 vy -0.44000 st 2 hold 0
+TRACE t 60 x 1608.23425 mode cube mini 1 | sim y 1033.65356 vy -0.22800 st 2 | real y 1033.65356 vy -0.22800 st 2 hold 0
+TRACE t 61 x 1609.28076 mode cube mini 1 | sim y 1033.65002 vy -0.01600 st 2 | real y 1033.65002 vy -0.01600 st 2 hold 0
+TRACE t 62 x 1610.32727 mode cube mini 1 | sim y 1033.69409 vy 0.19600 st 2 | real y 1033.69409 vy 0.19600 st 2 hold 0
+TRACE t 63 x 1611.37378 mode cube mini 1 | sim y 1033.78589 vy 0.40800 st 2 | real y 1033.78589 vy 0.40800 st 2 hold 0
+TRACE t 64 x 1612.42029 mode cube mini 1 | sim y 1033.92542 vy 0.62000 st 2 | real y 1033.92542 vy 0.62000 st 2 hold 0
+COMMIT tick 65 | x 1613.46680 y 1034.11267 vy 0.83200 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 120 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 6 player 1 tps 240 p1 x 1613.46680 y 1034.11267 vy 0.83200 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 95/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+REMEMBERED chunk 6 checking an old route
+REJECTED on replay: 86/360 ticks '' killer 1736 x 1703.46655 y 1020.29907
+SOFT wall chunk 6 tick 127: grouped or moving, walking up to look
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 6 player 1 tps 240 p1 x 1613.46680 y 1034.11267 vy 0.83200 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 95/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+ROUTE chunk 6 play 39 of 119 ticks, stopped '', total tries 2507 at 2770/s, clicks
+TRACE t 0 x 1613.46680 mode cube mini 1 | sim y 1034.11267 vy 0.83200 st 2 | real y 1034.11267 vy 0.83200 st 2 hold 0
+TRACE t 1 x 1614.51331 mode cube mini 1 | sim y 1034.34753 vy 1.04400 st 2 | real y 1034.34753 vy 1.04400 st 2 hold 0
+TRACE t 2 x 1615.55981 mode cube mini 1 | sim y 1034.63013 vy 1.25600 st 2 | real y 1034.63013 vy 1.25600 st 2 hold 0
+TRACE t 3 x 1616.60632 mode cube mini 1 | sim y 1034.96045 vy 1.46800 st 2 | real y 1034.96045 vy 1.46800 st 2 hold 0
+TRACE t 4 x 1617.65283 mode cube mini 1 | sim y 1035.33850 vy 1.68000 st 2 | real y 1035.33850 vy 1.68000 st 2 hold 0
+TRACE t 5 x 1618.69934 mode cube mini 1 | sim y 1035.76416 vy 1.89200 st 2 | real y 1035.76416 vy 1.89200 st 2 hold 0
+TRACE t 6 x 1619.74585 mode cube mini 1 | sim y 1036.23755 vy 2.10400 st 2 | real y 1036.23755 vy 2.10400 st 2 hold 0
+TRACE t 7 x 1620.79236 mode cube mini 1 | sim y 1036.75867 vy 2.31600 st 2 | real y 1036.75867 vy 2.31600 st 2 hold 0
+TRACE t 8 x 1621.83887 mode cube mini 1 | sim y 1037.32751 vy 2.52800 st 2 | real y 1037.32751 vy 2.52800 st 2 hold 0
+TRACE t 9 x 1622.88538 mode cube mini 1 | sim y 1037.94397 vy 2.74000 st 2 | real y 1037.94397 vy 2.74000 st 2 hold 0
+TRACE t 10 x 1623.93188 mode cube mini 1 | sim y 1038.60815 vy 2.95200 st 2 | real y 1038.60815 vy 2.95200 st 2 hold 0
+TRACE t 11 x 1624.97839 mode cube mini 1 | sim y 1039.32007 vy 3.16400 st 2 | real y 1039.32007 vy 3.16400 st 2 hold 0
+TRACE t 12 x 1626.02490 mode cube mini 1 | sim y 1040.07971 vy 3.37600 st 2 | real y 1040.07971 vy 3.37600 st 2 hold 0
+TRACE t 13 x 1627.07141 mode cube mini 1 | sim y 1040.88696 vy 3.58800 st 2 | real y 1040.88696 vy 3.58800 st 2 hold 0
+TRACE t 14 x 1628.11792 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 15 x 1629.16443 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 16 x 1630.21094 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 17 x 1631.25745 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 18 x 1632.30396 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 19 x 1633.35046 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 20 x 1634.39697 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 21 x 1635.44348 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 22 x 1636.48999 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 23 x 1637.53650 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 24 x 1638.58301 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 25 x 1639.62952 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 26 x 1640.67603 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 27 x 1641.72253 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 28 x 1642.76904 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 29 x 1643.81555 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 30 x 1644.86206 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 31 x 1645.90857 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 32 x 1646.95508 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 33 x 1648.00159 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 34 x 1649.04810 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 35 x 1650.09460 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 36 x 1651.14111 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 37 x 1652.18762 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 38 x 1653.23413 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+COMMIT tick 39 | x 1654.28064 y 1041.00000 vy 0.00000 cube speed 0.7 ground 1 flip 1 mini 1 hold 0
+CARRY len 80 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 7 player 1 tps 240 p1 x 1654.28064 y 1041.00000 vy 0.00000 cube speed 0.7 ground 1 flip 1 mini 1 hold 0
+NOCLICK 56/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+REMEMBERED chunk 7 checking an old route
+REJECTED on replay: 47/360 ticks '' killer 1736 x 1703.46655 y 1004.96045
+SOFT wall chunk 7 tick 88: grouped or moving, walking up to look
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 7 player 1 tps 240 p1 x 1654.28064 y 1041.00000 vy 0.00000 cube speed 0.7 ground 1 flip 1 mini 1 hold 0
+NOCLICK 56/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+MAP x 1506.37341..1866.37341 y 887.47644..1067.47644 | 1594@(1575.00000,1035.00000) 36@(1665.00000,1005.00000) 35@(1905.00000,1078.00000) 1751@(1905.00000,1047.00000)
+|OOOOOOOOOOO####O     ^           ^  |
+|OOOOOOOOOOO####O                    |
+|OOOOOOOOOOOOOOOO            ^       |
+|OOOOOOOOOOOOOOOO   ^^^^           ^^|
+|OOOOOOOOOOOOOOOO   ^^^^         ####|
+|OOOOOOOOOOOOOOOOOO ^^^^         ####|
+|OOOOOOOOOOOOOOOOOO ^^^^         ####|
+|###OOOOO####OOOOOO        ##########|
+|###OOOOO####OOOOOO    ^ X ##########|
+|###OOOOO####OO####     .  ##########|
+|###OOOOO####OO####### ^   ##########|
+|OOOOOOOOOOOOOO#######     ######### |
+|OOOOOOOOOOOOOO#######     ######### |
+|#####   #############     ######### |
+|  ###      ######            ###### |
+|  ###      ######            ###### |
+|  ###      ######            ###### |
+|  ###      ###               ###### |
+DEAD END chunk 7 step 12 tries 1018 at 1315/s | farthest 88 at x 1746.37341 y 977.47644 | hit1736=87 hit216=55 hit218=73 hit458=29 survived=70 | player box 18.00000 x 18.00000 mode 0 mini 1 killer 218 | sim killer 218 box x 1733.19995 y 987.00000 w 7.60000 h 4.00000 groups 1 moving 0
+ENTRIES
+PORTAL id 745 at 1785: 216 entries, x 1762.07104..1763.11755 y 991.23541..991.23901, best lived 25 ticks after entering at x 1763.11755 y 991.23541
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+FINER step 2 at tick 106
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+FINER step 1 at tick 106
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 8 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+MAP x 1524.16406..1884.16406 y 900.61353..1080.61353 | 1594@(1575.00000,1035.00000) 36@(1665.00000,1005.00000) 35@(1905.00000,1078.00000) 1751@(1905.00000,1047.00000)
+|OOOOOO#######OO^  ####### ^   ######|
+|OOOOOOOOO####OO    ^           ^   O|
+|OOOOOOOOO####OO    ^           ^   O|
+|OOOOOOOOO####OO           ^        O|
+|OOOOOOOOOOOOOOO                  ^^^|
+|OOOOOOOOOOOOOOO   ^^^^         ^ ^^^|
+|OOOOOOOOOOOOOOOO  ^^^^        ####^^|
+|OOOOOOOOOOOOOOOO  ^^^^        ####^^|
+|OOOOOOOOOOOOOOOO  ^^^^  X     ####^^|
+|#OOOOO####OOOOOO    ^   ############|
+|#OOOOO####OO####        ##########  |
+|#OOOOO####OO####        ##########  |
+|#OOOOO####OO####### ^   ##########  |
+|OOOOOOOOOOOO#######     #########   |
+|###   #############     #########   |
+|###      ##########        ######   |
+|###      ######            ######   |
+|###      ######            ######   |
+DEAD END chunk 7 step 1 tries 6203 at 899/s | farthest 106 at x 1764.16406 y 990.61353 | hit0=10 hit1736=103 hit216=19 hit218=99 hit458=37 survived=2873
+ENTRIES
+PORTAL id 745 at 1785: 11 entries, x 1764.16406..1764.16406 y 990.61353..990.61353, best lived 2 ticks after entering at x 1764.16406 y 990.61353
+PRUNE clicks 9 -> 5
+ROUTE chunk 5 play 59 of 179 ticks, stopped '', total tries 12486 at 895/s, clicks 0 25
+TRACE t 0 x 1545.44373 mode cube mini 1 | sim y 1058.57727 vy 10.49400 st 2 | real y 1058.57727 vy 10.49400 st 2 hold 1
+TRACE t 1 x 1546.49023 mode cube mini 1 | sim y 1060.98608 vy 10.70600 st 2 | real y 1060.98608 vy 10.70600 st 2 hold 1
+TRACE t 2 x 1547.53674 mode cube mini 1 | sim y 1063.44263 vy 10.91800 st 2 | real y 1063.44263 vy 10.91800 st 2 hold 1
+TRACE t 3 x 1548.58325 mode cube mini 1 | sim y 1065.94690 vy 11.13000 st 2 | real y 1065.94690 vy 11.13000 st 2 hold 1
+TRACE t 4 x 1549.62976 mode cube mini 1 | sim y 1068.49890 vy 11.34200 st 2 | real y 1068.49890 vy 11.34200 st 2 hold 1
+TRACE t 5 x 1550.67627 mode cube mini 1 | sim y 1071.09851 vy 11.55400 st 2 | real y 1071.09851 vy 11.55400 st 2 hold 1
+TRACE t 6 x 1551.72278 mode cube mini 1 | sim y 1071.00000 vy 0.00000 st 3 | real y 1071.00000 vy 0.00000 st 3 hold 1
+TRACE t 7 x 1552.76929 mode cube mini 1 | sim y 1069.08838 vy -8.49600 st 2 | real y 1069.08838 vy -8.49600 st 2 hold 1
+TRACE t 8 x 1553.81580 mode cube mini 1 | sim y 1067.22449 vy -8.28400 st 2 | real y 1067.22449 vy -8.28400 st 2 hold 1
+TRACE t 9 x 1554.86230 mode cube mini 1 | sim y 1065.40833 vy -8.07200 st 2 | real y 1065.40833 vy -8.07200 st 2 hold 1
+TRACE t 10 x 1555.90881 mode cube mini 1 | sim y 1063.63977 vy -7.86000 st 2 | real y 1063.63977 vy -7.86000 st 2 hold 1
+TRACE t 11 x 1556.95532 mode cube mini 1 | sim y 1061.91895 vy -7.64800 st 2 | real y 1061.91895 vy -7.64800 st 2 hold 1
+TRACE t 12 x 1558.00183 mode cube mini 1 | sim y 1060.24585 vy -7.43600 st 2 | real y 1060.24585 vy -7.43600 st 2 hold 1
+TRACE t 13 x 1559.04834 mode cube mini 1 | sim y 1058.62048 vy -7.22400 st 2 | real y 1058.62048 vy -7.22400 st 2 hold 1
+TRACE t 14 x 1560.09485 mode cube mini 1 | sim y 1057.04272 vy -7.01200 st 2 | real y 1057.04272 vy -7.01200 st 2 hold 1
+TRACE t 15 x 1561.14136 mode cube mini 1 | sim y 1055.51270 vy -6.80000 st 2 | real y 1055.51270 vy -6.80000 st 2 hold 1
+TRACE t 16 x 1562.18787 mode cube mini 1 | sim y 1054.03040 vy -6.58800 st 2 | real y 1054.03040 vy -6.58800 st 2 hold 1
+TRACE t 17 x 1563.23438 mode cube mini 1 | sim y 1052.59583 vy -6.37600 st 2 | real y 1052.59583 vy -6.37600 st 2 hold 1
+TRACE t 18 x 1564.28088 mode cube mini 1 | sim y 1051.20898 vy -6.16400 st 2 | real y 1051.20898 vy -6.16400 st 2 hold 1
+TRACE t 19 x 1565.32739 mode cube mini 1 | sim y 1049.86975 vy -5.95200 st 2 | real y 1049.86975 vy -5.95200 st 2 hold 1
+TRACE t 20 x 1566.37390 mode cube mini 1 | sim y 1048.57825 vy -5.74000 st 2 | real y 1048.57825 vy -5.74000 st 2 hold 1
+TRACE t 21 x 1567.42041 mode cube mini 1 | sim y 1047.33447 vy -5.52800 st 2 | real y 1047.33447 vy -5.52800 st 2 hold 1
+TRACE t 22 x 1568.46692 mode cube mini 1 | sim y 1046.13843 vy -5.31600 st 2 | real y 1046.13843 vy -5.31600 st 2 hold 1
+TRACE t 23 x 1569.51343 mode cube mini 1 | sim y 1044.98999 vy -5.10400 st 2 | real y 1044.98999 vy -5.10400 st 2 hold 1
+TRACE t 24 x 1570.55994 mode cube mini 1 | sim y 1043.88928 vy -4.89200 st 2 | real y 1043.88928 vy -4.89200 st 2 hold 1
+TRACE t 25 x 1571.60645 mode cube mini 1 | sim y 1042.83630 vy -4.68000 st 2 | real y 1042.83630 vy -4.68000 st 2 hold 0
+TRACE t 26 x 1572.65295 mode cube mini 1 | sim y 1041.83105 vy -4.46800 st 2 | real y 1041.83105 vy -4.46800 st 2 hold 0
+TRACE t 27 x 1573.69946 mode cube mini 1 | sim y 1040.87341 vy -4.25600 st 2 | real y 1040.87341 vy -4.25600 st 2 hold 0
+TRACE t 28 x 1574.74597 mode cube mini 1 | sim y 1039.96350 vy -4.04400 st 2 | real y 1039.96350 vy -4.04400 st 2 hold 0
+TRACE t 29 x 1575.79248 mode cube mini 1 | sim y 1039.10132 vy -3.83200 st 2 | real y 1039.10132 vy -3.83200 st 2 hold 0
+TRACE t 30 x 1576.83899 mode cube mini 1 | sim y 1038.28687 vy -3.62000 st 2 | real y 1038.28687 vy -3.62000 st 2 hold 0
+TRACE t 31 x 1577.88550 mode cube mini 1 | sim y 1037.52002 vy -3.40800 st 2 | real y 1037.52002 vy -3.40800 st 2 hold 0
+TRACE t 32 x 1578.93201 mode cube mini 1 | sim y 1036.80090 vy -3.19600 st 2 | real y 1036.80090 vy -3.19600 st 2 hold 0
+TRACE t 33 x 1579.97852 mode cube mini 1 | sim y 1036.12952 vy -2.98400 st 2 | real y 1036.12952 vy -2.98400 st 2 hold 0
+TRACE t 34 x 1581.02502 mode cube mini 1 | sim y 1035.50586 vy -2.77200 st 2 | real y 1035.50586 vy -2.77200 st 2 hold 0
+TRACE t 35 x 1582.07153 mode cube mini 1 | sim y 1034.92981 vy -2.56000 st 2 | real y 1034.92981 vy -2.56000 st 2 hold 0
+TRACE t 36 x 1583.11804 mode cube mini 1 | sim y 1034.40149 vy -2.34800 st 2 | real y 1034.40149 vy -2.34800 st 2 hold 0
+TRACE t 37 x 1584.16455 mode cube mini 1 | sim y 1033.92090 vy -2.13600 st 2 | real y 1033.92090 vy -2.13600 st 2 hold 0
+TRACE t 38 x 1585.21106 mode cube mini 1 | sim y 1033.48804 vy -1.92400 st 2 | real y 1033.48804 vy -1.92400 st 2 hold 0
+TRACE t 39 x 1586.25757 mode cube mini 1 | sim y 1033.10278 vy -1.71200 st 2 | real y 1033.10278 vy -1.71200 st 2 hold 0
+TRACE t 40 x 1587.30408 mode cube mini 1 | sim y 1032.76526 vy -1.50000 st 2 | real y 1032.76526 vy -1.50000 st 2 hold 0
+TRACE t 41 x 1588.35059 mode cube mini 1 | sim y 1032.47546 vy -1.28800 st 2 | real y 1032.47546 vy -1.28800 st 2 hold 0
+TRACE t 42 x 1589.39709 mode cube mini 1 | sim y 1032.23340 vy -1.07600 st 2 | real y 1032.23340 vy -1.07600 st 2 hold 0
+TRACE t 43 x 1590.44360 mode cube mini 1 | sim y 1032.03894 vy -0.86400 st 2 | real y 1032.03894 vy -0.86400 st 2 hold 0
+TRACE t 44 x 1591.49011 mode cube mini 1 | sim y 1031.89221 vy -0.65200 st 2 | real y 1031.89221 vy -0.65200 st 2 hold 0
+TRACE t 45 x 1592.53662 mode cube mini 1 | sim y 1031.79321 vy -0.44000 st 2 | real y 1031.79321 vy -0.44000 st 2 hold 0
+TRACE t 46 x 1593.58313 mode cube mini 1 | sim y 1031.74194 vy -0.22800 st 2 | real y 1031.74194 vy -0.22800 st 2 hold 0
+TRACE t 47 x 1594.62964 mode cube mini 1 | sim y 1031.73840 vy -0.01600 st 2 | real y 1031.73840 vy -0.01600 st 2 hold 0
+TRACE t 48 x 1595.67615 mode cube mini 1 | sim y 1031.78247 vy 0.19600 st 2 | real y 1031.78247 vy 0.19600 st 2 hold 0
+TRACE t 49 x 1596.72266 mode cube mini 1 | sim y 1031.87427 vy 0.40800 st 2 | real y 1031.87427 vy 0.40800 st 2 hold 0
+TRACE t 50 x 1597.76917 mode cube mini 1 | sim y 1032.01379 vy 0.62000 st 2 | real y 1032.01379 vy 0.62000 st 2 hold 0
+TRACE t 51 x 1598.81567 mode cube mini 1 | sim y 1032.20105 vy 0.83200 st 2 | real y 1032.20105 vy 0.83200 st 2 hold 0
+TRACE t 52 x 1599.86218 mode cube mini 1 | sim y 1032.43591 vy 1.04400 st 2 | real y 1032.43591 vy 1.04400 st 2 hold 0
+TRACE t 53 x 1600.90869 mode cube mini 1 | sim y 1032.71851 vy 1.25600 st 2 | real y 1032.71851 vy 1.25600 st 2 hold 0
+TRACE t 54 x 1601.95520 mode cube mini 1 | sim y 1033.04883 vy 1.46800 st 2 | real y 1033.04883 vy 1.46800 st 2 hold 0
+TRACE t 55 x 1603.00171 mode cube mini 1 | sim y 1033.42688 vy 1.68000 st 2 | real y 1033.42688 vy 1.68000 st 2 hold 0
+TRACE t 56 x 1604.04822 mode cube mini 1 | sim y 1033.85254 vy 1.89200 st 2 | real y 1033.85254 vy 1.89200 st 2 hold 0
+TRACE t 57 x 1605.09473 mode cube mini 1 | sim y 1034.32593 vy 2.10400 st 2 | real y 1034.32593 vy 2.10400 st 2 hold 0
+TRACE t 58 x 1606.14124 mode cube mini 1 | sim y 1034.84705 vy 2.31600 st 2 | real y 1034.84705 vy 2.31600 st 2 hold 0
+COMMIT tick 59 | x 1607.18774 y 1035.41589 vy 2.52800 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 120 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 6 player 1 tps 240 p1 x 1607.18774 y 1035.41589 vy 2.52800 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 101/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+REMEMBERED chunk 6 checking an old route
+REJECTED on replay: 92/360 ticks '' killer 1736 x 1703.46655 y 1020.29907
+SOFT wall chunk 6 tick 134: grouped or moving, walking up to look
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 6 player 1 tps 240 p1 x 1607.18774 y 1035.41589 vy 2.52800 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 101/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+PRUNE clicks 6 -> 4
+ROUTE chunk 6 play 43 of 129 ticks, stopped '', total tries 13429 at 945/s, clicks 21 25
+TRACE t 0 x 1607.18774 mode cube mini 1 | sim y 1035.41589 vy 2.52800 st 2 | real y 1035.41589 vy 2.52800 st 2 hold 0
+TRACE t 1 x 1608.23425 mode cube mini 1 | sim y 1036.03235 vy 2.74000 st 2 | real y 1036.03235 vy 2.74000 st 2 hold 0
+TRACE t 2 x 1609.28076 mode cube mini 1 | sim y 1036.69653 vy 2.95200 st 2 | real y 1036.69653 vy 2.95200 st 2 hold 0
+TRACE t 3 x 1610.32727 mode cube mini 1 | sim y 1037.40845 vy 3.16400 st 2 | real y 1037.40845 vy 3.16400 st 2 hold 0
+TRACE t 4 x 1611.37378 mode cube mini 1 | sim y 1038.16809 vy 3.37600 st 2 | real y 1038.16809 vy 3.37600 st 2 hold 0
+TRACE t 5 x 1612.42029 mode cube mini 1 | sim y 1038.97534 vy 3.58800 st 2 | real y 1038.97534 vy 3.58800 st 2 hold 0
+TRACE t 6 x 1613.46680 mode cube mini 1 | sim y 1039.83032 vy 3.80000 st 2 | real y 1039.83032 vy 3.80000 st 2 hold 0
+TRACE t 7 x 1614.51331 mode cube mini 1 | sim y 1040.73303 vy 4.01200 st 2 | real y 1040.73303 vy 4.01200 st 2 hold 0
+TRACE t 8 x 1615.55981 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 9 x 1616.60632 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 10 x 1617.65283 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 11 x 1618.69934 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 12 x 1619.74585 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 13 x 1620.79236 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 14 x 1621.83887 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 15 x 1622.88538 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 16 x 1623.93188 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 17 x 1624.97839 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 18 x 1626.02490 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 19 x 1627.07141 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 20 x 1628.11792 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 21 x 1629.16443 mode cube mini 1 | sim y 1041.00000 vy -8.49600 st 2 | real y 1041.00000 vy -8.49600 st 2 hold 1
+TRACE t 22 x 1630.21094 mode cube mini 1 | sim y 1039.13611 vy -8.28400 st 2 | real y 1039.13611 vy -8.28400 st 2 hold 1
+TRACE t 23 x 1631.25745 mode cube mini 1 | sim y 1037.31995 vy -8.07200 st 2 | real y 1037.31995 vy -8.07200 st 2 hold 1
+TRACE t 24 x 1632.30396 mode cube mini 1 | sim y 1035.55139 vy -7.86000 st 2 | real y 1035.55139 vy -7.86000 st 2 hold 1
+TRACE t 25 x 1633.35046 mode cube mini 1 | sim y 1033.83057 vy -7.64800 st 2 | real y 1033.83057 vy -7.64800 st 2 hold 0
+TRACE t 26 x 1634.39697 mode cube mini 1 | sim y 1032.15747 vy -7.43600 st 2 | real y 1032.15747 vy -7.43600 st 2 hold 0
+TRACE t 27 x 1635.44348 mode cube mini 1 | sim y 1030.53210 vy -7.22400 st 2 | real y 1030.53210 vy -7.22400 st 2 hold 0
+TRACE t 28 x 1636.48999 mode cube mini 1 | sim y 1028.95435 vy -7.01200 st 2 | real y 1028.95435 vy -7.01200 st 2 hold 0
+TRACE t 29 x 1637.53650 mode cube mini 1 | sim y 1027.42432 vy -6.80000 st 2 | real y 1027.42432 vy -6.80000 st 2 hold 0
+TRACE t 30 x 1638.58301 mode cube mini 1 | sim y 1025.94202 vy -6.58800 st 2 | real y 1025.94202 vy -6.58800 st 2 hold 0
+TRACE t 31 x 1639.62952 mode cube mini 1 | sim y 1024.50745 vy -6.37600 st 2 | real y 1024.50745 vy -6.37600 st 2 hold 0
+TRACE t 32 x 1640.67603 mode cube mini 1 | sim y 1023.12054 vy -6.16400 st 2 | real y 1023.12054 vy -6.16400 st 2 hold 0
+TRACE t 33 x 1641.72253 mode cube mini 1 | sim y 1021.78137 vy -5.95200 st 2 | real y 1021.78137 vy -5.95200 st 2 hold 0
+TRACE t 34 x 1642.76904 mode cube mini 1 | sim y 1020.48987 vy -5.74000 st 2 | real y 1020.48987 vy -5.74000 st 2 hold 0
+TRACE t 35 x 1643.81555 mode cube mini 1 | sim y 1019.24609 vy -5.52800 st 2 | real y 1019.24609 vy -5.52800 st 2 hold 0
+TRACE t 36 x 1644.86206 mode cube mini 1 | sim y 1018.04999 vy -5.31600 st 2 | real y 1018.04999 vy -5.31600 st 2 hold 0
+TRACE t 37 x 1645.90857 mode cube mini 1 | sim y 1016.90161 vy -5.10400 st 2 | real y 1016.90161 vy -5.10400 st 2 hold 0
+TRACE t 38 x 1646.95508 mode cube mini 1 | sim y 1015.80090 vy -4.89200 st 2 | real y 1015.80090 vy -4.89200 st 2 hold 0
+TRACE t 39 x 1648.00159 mode cube mini 1 | sim y 1014.74792 vy -4.68000 st 2 | real y 1014.74792 vy -4.68000 st 2 hold 0
+TRACE t 40 x 1649.04810 mode cube mini 1 | sim y 1013.74261 vy -4.46800 st 2 | real y 1013.74261 vy -4.46800 st 2 hold 0
+TRACE t 41 x 1650.09460 mode cube mini 1 | sim y 1012.78503 vy -4.25600 st 2 | real y 1012.78503 vy -4.25600 st 2 hold 0
+TRACE t 42 x 1651.14111 mode cube mini 1 | sim y 1011.87512 vy -4.04400 st 2 | real y 1011.87512 vy -4.04400 st 2 hold 0
+COMMIT tick 43 | x 1652.18762 y 1011.01294 vy -3.83200 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 86 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 7 player 1 tps 240 p1 x 1652.18762 y 1011.01294 vy -3.83200 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 61/360 ticks stopped 0 '' killer 216 last x 1716.02466 y 1048.61938
+REMEMBERED chunk 7 checking an old route
+REJECTED on replay: 10/360 ticks '' killer 0 x 1662.65271 y 994.52039
+SOFT wall chunk 7 tick 87: grouped or moving, walking up to look
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 7 player 1 tps 240 p1 x 1652.18762 y 1011.01294 vy -3.83200 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 61/360 ticks stopped 0 '' killer 216 last x 1716.02466 y 1048.61938
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 3 -> 1
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+FINER step 6 at tick 87
+FINER step 3 at tick 87
+MAP x 1503.23389..1863.23389 y 887.50061..1067.50061 | 1594@(1575.00000,1035.00000) 36@(1665.00000,1005.00000) 35@(1905.00000,1078.00000) 1751@(1905.00000,1047.00000)
+|OOOOOOOOOOO####OO    ^           ^  |
+|OOOOOOOOOOO####OO                   |
+|OOOOOOOOOOOOOOOOO           ^       |
+|OOOOOOOOOOOOOOOOO   ^^^^           ^|
+|OOOOOOOOOOOOOOOOO   ^^^^        ####|
+|OOOOOOOOOOOOOOOOOO  ^^^^        ####|
+|OOOOOOOOOOOOOOOOOO  ^^^^        ####|
+|###OOOOO####OOOOOO        ##########|
+|###OOOOO####OOOOOO    ^ X ##########|
+|###OOOOO####OO####     .  ##########|
+|###OOOOO####OO####### ^   ##########|
+|OOOOOOOOOOOOOO#######     ######### |
+|OOOOOOOOOOOOOO#######     ######### |
+|#####   #############     ######### |
+|  ###      ######            ###### |
+|  ###      ######            ###### |
+|  ###      ######            ###### |
+|  ###      ###               ###### |
+DEAD END chunk 7 step 3 tries 6575 at 1326/s | farthest 87 at x 1743.23389 y 977.50061 | hit0=68 hit216=18 hit218=27 survived=60 | player box 18.00000 x 18.00000 mode 0 mini 1 killer 218 | sim killer 218 box x 1733.19995 y 987.00000 w 7.60000 h 4.00000 groups 1 moving 0
+ENTRIES
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 11 -> 1
+PRUNE clicks 6 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 9 -> 1
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 8 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 9 -> 1
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 11 -> 1
+PRUNE clicks 6 -> 2
+PRUNE clicks 10 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 14 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 13 -> 1
+PRUNE clicks 4 -> 2
+PRUNE clicks 14 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 13 -> 1
+PRUNE clicks 6 -> 2
+PRUNE clicks 14 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 14 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 13 -> 1
+PRUNE clicks 6 -> 2
+PRUNE clicks 14 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 14 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 15 -> 1
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 15 -> 1
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 15 -> 1
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 15 -> 1
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 16 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 4 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+PRUNE clicks 6 -> 2
+MAP x 1504.28040..1864.28040 y 887.83093..1067.83093 | 1594@(1575.00000,1035.00000) 36@(1665.00000,1005.00000) 35@(1905.00000,1078.00000) 1751@(1905.00000,1047.00000)
+|OOOOOOOOOOO####OO    ^           ^  |
+|OOOOOOOOOOO####OO                   |
+|OOOOOOOOOOOOOOOOO           ^       |
+|OOOOOOOOOOOOOOOOO   ^^^^           ^|
+|OOOOOOOOOOOOOOOOO   ^^^^        ####|
+|OOOOOOOOOOOOOOOOOO  ^^^^        ####|
+|OOOOOOOOOOOOOOOOOO  ^^^^        ####|
+|###OOOOO####OOOOOO        ##########|
+|###OOOOO####OOOOOO    ^ X ##########|
+|###OOOOO####OO####        ##########|
+|###OOOOO####OO####### ^   ##########|
+|OOOOOOOOOOOOOO#######     ######### |
+|OOOOOOOOOOOOOO#######     ######### |
+|#####   #############     ######### |
+|  ###      ######            ###### |
+|  ###      ######            ###### |
+|  ###      ######            ###### |
+|  ###      ###               ###### |
+DEAD END chunk 7 step 1 tries 5557 at 984/s | farthest 88 at x 1744.28040 y 977.83093 | hit0=150 hit216=3 hit218=34 hit458=10 survived=2582 | sim killer 218 box x 1733.19995 y 987.00000 w 7.60000 h 4.00000 groups 1 moving 0
+ENTRIES
+PRUNE clicks 8 -> 6
+ROUTE chunk 5 play 64 of 184 ticks, stopped '', total tries 27047 at 983/s, clicks 0 57
+TRACE t 0 x 1545.44373 mode cube mini 1 | sim y 1058.57727 vy 10.49400 st 2 | real y 1058.57727 vy 10.49400 st 2 hold 1
+TRACE t 1 x 1546.49023 mode cube mini 1 | sim y 1060.98608 vy 10.70600 st 2 | real y 1060.98608 vy 10.70600 st 2 hold 1
+TRACE t 2 x 1547.53674 mode cube mini 1 | sim y 1063.44263 vy 10.91800 st 2 | real y 1063.44263 vy 10.91800 st 2 hold 1
+TRACE t 3 x 1548.58325 mode cube mini 1 | sim y 1065.94690 vy 11.13000 st 2 | real y 1065.94690 vy 11.13000 st 2 hold 1
+TRACE t 4 x 1549.62976 mode cube mini 1 | sim y 1068.49890 vy 11.34200 st 2 | real y 1068.49890 vy 11.34200 st 2 hold 1
+TRACE t 5 x 1550.67627 mode cube mini 1 | sim y 1071.09851 vy 11.55400 st 2 | real y 1071.09851 vy 11.55400 st 2 hold 1
+TRACE t 6 x 1551.72278 mode cube mini 1 | sim y 1071.00000 vy 0.00000 st 3 | real y 1071.00000 vy 0.00000 st 3 hold 1
+TRACE t 7 x 1552.76929 mode cube mini 1 | sim y 1069.08838 vy -8.49600 st 2 | real y 1069.08838 vy -8.49600 st 2 hold 1
+TRACE t 8 x 1553.81580 mode cube mini 1 | sim y 1067.22449 vy -8.28400 st 2 | real y 1067.22449 vy -8.28400 st 2 hold 1
+TRACE t 9 x 1554.86230 mode cube mini 1 | sim y 1065.40833 vy -8.07200 st 2 | real y 1065.40833 vy -8.07200 st 2 hold 1
+TRACE t 10 x 1555.90881 mode cube mini 1 | sim y 1063.63977 vy -7.86000 st 2 | real y 1063.63977 vy -7.86000 st 2 hold 1
+TRACE t 11 x 1556.95532 mode cube mini 1 | sim y 1061.91895 vy -7.64800 st 2 | real y 1061.91895 vy -7.64800 st 2 hold 1
+TRACE t 12 x 1558.00183 mode cube mini 1 | sim y 1060.24585 vy -7.43600 st 2 | real y 1060.24585 vy -7.43600 st 2 hold 1
+TRACE t 13 x 1559.04834 mode cube mini 1 | sim y 1058.62048 vy -7.22400 st 2 | real y 1058.62048 vy -7.22400 st 2 hold 1
+TRACE t 14 x 1560.09485 mode cube mini 1 | sim y 1057.04272 vy -7.01200 st 2 | real y 1057.04272 vy -7.01200 st 2 hold 1
+TRACE t 15 x 1561.14136 mode cube mini 1 | sim y 1055.51270 vy -6.80000 st 2 | real y 1055.51270 vy -6.80000 st 2 hold 1
+TRACE t 16 x 1562.18787 mode cube mini 1 | sim y 1054.03040 vy -6.58800 st 2 | real y 1054.03040 vy -6.58800 st 2 hold 1
+TRACE t 17 x 1563.23438 mode cube mini 1 | sim y 1052.59583 vy -6.37600 st 2 | real y 1052.59583 vy -6.37600 st 2 hold 1
+TRACE t 18 x 1564.28088 mode cube mini 1 | sim y 1051.20898 vy -6.16400 st 2 | real y 1051.20898 vy -6.16400 st 2 hold 1
+TRACE t 19 x 1565.32739 mode cube mini 1 | sim y 1049.86975 vy -5.95200 st 2 | real y 1049.86975 vy -5.95200 st 2 hold 1
+TRACE t 20 x 1566.37390 mode cube mini 1 | sim y 1048.57825 vy -5.74000 st 2 | real y 1048.57825 vy -5.74000 st 2 hold 1
+TRACE t 21 x 1567.42041 mode cube mini 1 | sim y 1047.33447 vy -5.52800 st 2 | real y 1047.33447 vy -5.52800 st 2 hold 1
+TRACE t 22 x 1568.46692 mode cube mini 1 | sim y 1046.13843 vy -5.31600 st 2 | real y 1046.13843 vy -5.31600 st 2 hold 1
+TRACE t 23 x 1569.51343 mode cube mini 1 | sim y 1044.98999 vy -5.10400 st 2 | real y 1044.98999 vy -5.10400 st 2 hold 1
+TRACE t 24 x 1570.55994 mode cube mini 1 | sim y 1043.88928 vy -4.89200 st 2 | real y 1043.88928 vy -4.89200 st 2 hold 1
+TRACE t 25 x 1571.60645 mode cube mini 1 | sim y 1042.83630 vy -4.68000 st 2 | real y 1042.83630 vy -4.68000 st 2 hold 1
+TRACE t 26 x 1572.65295 mode cube mini 1 | sim y 1041.83105 vy -4.46800 st 2 | real y 1041.83105 vy -4.46800 st 2 hold 1
+TRACE t 27 x 1573.69946 mode cube mini 1 | sim y 1040.87341 vy -4.25600 st 2 | real y 1040.87341 vy -4.25600 st 2 hold 1
+TRACE t 28 x 1574.74597 mode cube mini 1 | sim y 1039.96350 vy -4.04400 st 2 | real y 1039.96350 vy -4.04400 st 2 hold 1
+TRACE t 29 x 1575.79248 mode cube mini 1 | sim y 1039.10132 vy -3.83200 st 2 | real y 1039.10132 vy -3.83200 st 2 hold 1
+TRACE t 30 x 1576.83899 mode cube mini 1 | sim y 1038.28687 vy -3.62000 st 2 | real y 1038.28687 vy -3.62000 st 2 hold 1
+TRACE t 31 x 1577.88550 mode cube mini 1 | sim y 1037.52002 vy -3.40800 st 2 | real y 1037.52002 vy -3.40800 st 2 hold 1
+TRACE t 32 x 1578.93201 mode cube mini 1 | sim y 1036.80090 vy -3.19600 st 2 | real y 1036.80090 vy -3.19600 st 2 hold 1
+TRACE t 33 x 1579.97852 mode cube mini 1 | sim y 1036.12952 vy -2.98400 st 2 | real y 1036.12952 vy -2.98400 st 2 hold 1
+TRACE t 34 x 1581.02502 mode cube mini 1 | sim y 1035.50586 vy -2.77200 st 2 | real y 1035.50586 vy -2.77200 st 2 hold 1
+TRACE t 35 x 1582.07153 mode cube mini 1 | sim y 1034.92981 vy -2.56000 st 2 | real y 1034.92981 vy -2.56000 st 2 hold 1
+TRACE t 36 x 1583.11804 mode cube mini 1 | sim y 1034.40149 vy -2.34800 st 2 | real y 1034.40149 vy -2.34800 st 2 hold 1
+TRACE t 37 x 1584.16455 mode cube mini 1 | sim y 1033.92090 vy -2.13600 st 2 | real y 1033.92090 vy -2.13600 st 2 hold 1
+TRACE t 38 x 1585.21106 mode cube mini 1 | sim y 1033.48804 vy -1.92400 st 2 | real y 1033.48804 vy -1.92400 st 2 hold 1
+TRACE t 39 x 1586.25757 mode cube mini 1 | sim y 1033.10278 vy -1.71200 st 2 | real y 1033.10278 vy -1.71200 st 2 hold 1
+TRACE t 40 x 1587.30408 mode cube mini 1 | sim y 1032.76526 vy -1.50000 st 2 | real y 1032.76526 vy -1.50000 st 2 hold 1
+TRACE t 41 x 1588.35059 mode cube mini 1 | sim y 1032.47546 vy -1.28800 st 2 | real y 1032.47546 vy -1.28800 st 2 hold 1
+TRACE t 42 x 1589.39709 mode cube mini 1 | sim y 1032.23340 vy -1.07600 st 2 | real y 1032.23340 vy -1.07600 st 2 hold 1
+TRACE t 43 x 1590.44360 mode cube mini 1 | sim y 1032.03894 vy -0.86400 st 2 | real y 1032.03894 vy -0.86400 st 2 hold 1
+TRACE t 44 x 1591.49011 mode cube mini 1 | sim y 1031.89221 vy -0.65200 st 2 | real y 1031.89221 vy -0.65200 st 2 hold 1
+TRACE t 45 x 1592.53662 mode cube mini 1 | sim y 1031.79321 vy -0.44000 st 2 | real y 1031.79321 vy -0.44000 st 2 hold 1
+TRACE t 46 x 1593.58313 mode cube mini 1 | sim y 1031.74194 vy -0.22800 st 2 | real y 1031.74194 vy -0.22800 st 2 hold 1
+TRACE t 47 x 1594.62964 mode cube mini 1 | sim y 1031.73840 vy -0.01600 st 2 | real y 1031.73840 vy -0.01600 st 2 hold 1
+TRACE t 48 x 1595.67615 mode cube mini 1 | sim y 1031.78247 vy 0.19600 st 2 | real y 1031.78247 vy 0.19600 st 2 hold 1
+TRACE t 49 x 1596.72266 mode cube mini 1 | sim y 1031.87427 vy 0.40800 st 2 | real y 1031.87427 vy 0.40800 st 2 hold 1
+TRACE t 50 x 1597.76917 mode cube mini 1 | sim y 1032.01379 vy 0.62000 st 2 | real y 1032.01379 vy 0.62000 st 2 hold 1
+TRACE t 51 x 1598.81567 mode cube mini 1 | sim y 1032.20105 vy 0.83200 st 2 | real y 1032.20105 vy 0.83200 st 2 hold 1
+TRACE t 52 x 1599.86218 mode cube mini 1 | sim y 1032.43591 vy 1.04400 st 2 | real y 1032.43591 vy 1.04400 st 2 hold 1
+TRACE t 53 x 1600.90869 mode cube mini 1 | sim y 1032.71851 vy 1.25600 st 2 | real y 1032.71851 vy 1.25600 st 2 hold 1
+TRACE t 54 x 1601.95520 mode cube mini 1 | sim y 1033.04883 vy 1.46800 st 2 | real y 1033.04883 vy 1.46800 st 2 hold 1
+TRACE t 55 x 1603.00171 mode cube mini 1 | sim y 1033.42688 vy 1.68000 st 2 | real y 1033.42688 vy 1.68000 st 2 hold 1
+TRACE t 56 x 1604.04822 mode cube mini 1 | sim y 1033.85254 vy 1.89200 st 2 | real y 1033.85254 vy 1.89200 st 2 hold 1
+TRACE t 57 x 1605.09473 mode cube mini 1 | sim y 1034.32593 vy 2.10400 st 2 | real y 1034.32593 vy 2.10400 st 2 hold 0
+TRACE t 58 x 1606.14124 mode cube mini 1 | sim y 1034.84705 vy 2.31600 st 2 | real y 1034.84705 vy 2.31600 st 2 hold 0
+TRACE t 59 x 1607.18774 mode cube mini 1 | sim y 1035.41589 vy 2.52800 st 2 | real y 1035.41589 vy 2.52800 st 2 hold 0
+TRACE t 60 x 1608.23425 mode cube mini 1 | sim y 1036.03235 vy 2.74000 st 2 | real y 1036.03235 vy 2.74000 st 2 hold 0
+TRACE t 61 x 1609.28076 mode cube mini 1 | sim y 1036.69653 vy 2.95200 st 2 | real y 1036.69653 vy 2.95200 st 2 hold 0
+TRACE t 62 x 1610.32727 mode cube mini 1 | sim y 1037.40845 vy 3.16400 st 2 | real y 1037.40845 vy 3.16400 st 2 hold 0
+TRACE t 63 x 1611.37378 mode cube mini 1 | sim y 1038.16809 vy 3.37600 st 2 | real y 1038.16809 vy 3.37600 st 2 hold 0
+COMMIT tick 64 | x 1612.42029 y 1038.97534 vy 3.58800 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+CARRY len 120 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 6 player 1 tps 240 p1 x 1612.42029 y 1038.97534 vy 3.58800 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 96/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+REMEMBERED chunk 6 checking an old route
+REJECTED on replay: 87/360 ticks '' killer 1736 x 1703.46655 y 1020.29907
+SOFT wall chunk 6 tick 168: grouped or moving, walking up to look
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 6 player 1 tps 240 p1 x 1612.42029 y 1038.97534 vy 3.58800 cube speed 0.7 ground 0 flip 1 mini 1 hold 0
+NOCLICK 96/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+FINER step 6 at tick 125
+FINER step 3 at tick 125
+FINER step 1 at tick 125
+MAP x 1547.18726..1907.18726 y 945.46509..1125.46509 | 1594@(1575.00000,1035.00000) 36@(1665.00000,1005.00000) 35@(1905.00000,1078.00000) 1751@(1905.00000,1047.00000)
+|OOOO######OO #############        ##|
+|OOOO######OO #############  ########|
+|OOOO######OO    #######     ########|
+|OOOO######OO    #######     ########|
+|OOOO#######O    ####### ^   ########|
+|OOOOOOO####O^    ^           ^      |
+|OOOOOOO####O     ^           ^   OOO|
+|OOOOOOO####O            ^        OOO|
+|OOOOOOOOOOOO            X        OOO|
+|OOOOOOOOOOOO   ^^^^           ^^^^^O|
+|OOOOOOOOOOOOO  ^^^^         ####^^^O|
+|OOOOOOOOOOOOO  ^^^^         ####^^^ |
+|OOOOOOOOOOOOO  ^^^^         ####^^^ |
+|OOOO####OOOOO#    ^   ##########^^^ |
+|OOOO####OO####        ##########    |
+|OOOO####OO####        ##########    |
+|OOOO####OO####### ^   ##########    |
+|OOOOOOOOOO#######     #########     |
+DEAD END chunk 6 step 1 tries 9557 at 1213/s | farthest 168 at x 1787.18726 y 1035.46509 | hit0=110 hit1736=63 hit216=51 hit218=125 hit458=42 survived=1004
+ENTRIES
+PORTAL id 745 at 1785: 10 entries, x 1762.07104..1762.07104 y 990.67206..990.67206, best lived 21 ticks after entering at x 1762.07104 y 990.67206
+FARTHEST chunk 6 trying 125 ticks, playing 180
+PRUNE clicks 6 -> 4
+ROUTE chunk 6 play 24 of 125 ticks, stopped '', total tries 37780 at 1213/s, clicks
+TRACE t 0 x 1612.42029 mode cube mini 1 | sim y 1038.97534 vy 3.58800 st 2 | real y 1038.97534 vy 3.58800 st 2 hold 0
+TRACE t 1 x 1613.46680 mode cube mini 1 | sim y 1039.83032 vy 3.80000 st 2 | real y 1039.83032 vy 3.80000 st 2 hold 0
+TRACE t 2 x 1614.51331 mode cube mini 1 | sim y 1040.73303 vy 4.01200 st 2 | real y 1040.73303 vy 4.01200 st 2 hold 0
+TRACE t 3 x 1615.55981 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 4 x 1616.60632 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 5 x 1617.65283 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 6 x 1618.69934 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 7 x 1619.74585 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 8 x 1620.79236 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 9 x 1621.83887 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 10 x 1622.88538 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 11 x 1623.93188 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 12 x 1624.97839 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 13 x 1626.02490 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 14 x 1627.07141 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 15 x 1628.11792 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 16 x 1629.16443 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 17 x 1630.21094 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 18 x 1631.25745 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 19 x 1632.30396 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 20 x 1633.35046 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 21 x 1634.39697 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 22 x 1635.44348 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+TRACE t 23 x 1636.48999 mode cube mini 1 | sim y 1041.00000 vy 0.00000 st 3 | real y 1041.00000 vy 0.00000 st 3 hold 0
+COMMIT tick 24 | x 1637.53650 y 1041.00000 vy 0.00000 cube speed 0.7 ground 1 flip 1 mini 1 hold 0
+CARRY len 101 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 7 player 1 tps 240 p1 x 1637.53650 y 1041.00000 vy 0.00000 cube speed 0.7 ground 1 flip 1 mini 1 hold 0
+NOCLICK 72/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+REMEMBERED chunk 7 checking an old route
+REJECTED on replay: 63/360 ticks '' killer 1736 x 1703.46655 y 1016.73242
+SOFT wall chunk 7 tick 104: grouped or moving, walking up to look
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 7 player 1 tps 240 p1 x 1637.53650 y 1041.00000 vy 0.00000 cube speed 0.7 ground 1 flip 1 mini 1 hold 0
+NOCLICK 72/360 ticks stopped 0 '' killer 216 last x 1712.88513 y 1071.00000
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 7 -> 3
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 5 -> 3
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 5 -> 3
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+PRUNE clicks 6 -> 4
+FINER step 6 at tick 112
+GRAVITY per step, dt 0.250000
+  cube mini 1 flip 0: real 0.214332 (15854 steps) sim 0.215259 (2231884 steps)
+  cube mini 1 flip 1: real 0.211935 (794 steps) sim 0.212000 (2962683 steps)
+  robot mini 1 flip 1: real 0.000000 (0 steps) sim 0.190000 (707 steps)
+COST 25 ticks per try, 29041 orb tries, whole level 1
+STOP off | total tries 41836 at 1256/s over 33.3s | farthest 122 at x 1765.21057 y 992.03595 | hit0=70 hit1736=47 hit216=37 hit218=40 hit458=42 survived=144 | player box 18.00000 x 18.00000 mode 5 mini 1 killer 0
