@@ -1,0 +1,1094 @@
+=== TREE LOG ===
+--- every death this run ---
+MISMATCH tick 119 x 577.87073 dashing 0
+  FLOOR id 1903 groups 4
+  slope on 0 was 0 angle 0.46365 slopeVel 0.00000 curYVel 0.00000
+  near 10 at x 555.00000 y 1005.00000 rot -90.00000 box 538.50000 999.50000 33.00000 11.00000 player 568.87073 972.97400 18.00000 18.00000
+  near 11 at x 525.00000 y 981.00000 rot 90.00000 box 512.62500 976.87500 24.75000 8.25000 player 568.87073 972.97400 18.00000 18.00000
+  LEARNDBG p1 tick 119 | 2 kept portals:
+  route clicks near: none
+  t 108 sim y 983.00000 vy 0.00000 st 1 | real y 982.29840 vy 0.00000 st 1 hold 0
+  t 109 sim y 983.00000 vy 0.00000 st 1 | real y 982.26862 vy 0.00000 st 1 hold 0
+  t 110 sim y 983.00000 vy 0.00000 st 1 | real y 982.23889 vy 0.00000 st 1 hold 0
+  t 111 sim y 983.00000 vy 0.00000 st 1 | real y 982.20923 vy 0.00000 st 1 hold 0
+  t 112 sim y 983.00000 vy 0.00000 st 1 | real y 982.17963 vy 0.00000 st 1 hold 0
+  t 113 sim y 983.00000 vy 0.00000 st 1 | real y 982.15009 vy 0.00000 st 1 hold 0
+  t 114 sim y 983.00000 vy 0.00000 st 1 | real y 982.12054 vy 0.00000 st 1 hold 0
+  t 115 sim y 983.00000 vy 0.00000 st 1 | real y 982.09113 vy 0.00000 st 1 hold 0
+  t 116 sim y 983.00000 vy 0.00000 st 1 | real y 982.06177 vy 0.00000 st 1 hold 0
+chunk 2 DIED tick 824 player 1 killer id 216 | x 684.15430 y 989.89380 vy 6.18600 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+  before death: wave 0 ground 0 vy 6.18600
+KILLER at x 674.09186 y 1004.79919 groups 0 moving 0
+--- log ---
+TRACE t 1361 x 401.33447 mode cube mini 1 | sim y 1023.55969 vy -15.00000 st 0 | real y 1023.60938 vy -15.00000 st 0 hold 1
+TRACE t 1362 x 401.48523 mode cube mini 1 | sim y 1023.07349 vy -15.00000 st 0 | real y 1023.12317 vy -15.00000 st 0 hold 1
+TRACE t 1363 x 401.63599 mode cube mini 1 | sim y 1022.58728 vy -15.00000 st 0 | real y 1022.63696 vy -15.00000 st 0 hold 1
+TRACE t 1364 x 401.78674 mode cube mini 1 | sim y 1022.10107 vy -15.00000 st 0 | real y 1022.15076 vy -15.00000 st 0 hold 1
+TRACE t 1365 x 401.93750 mode cube mini 1 | sim y 1021.61487 vy -15.00000 st 0 | real y 1021.66455 vy -15.00000 st 0 hold 1
+TRACE t 1366 x 402.08826 mode cube mini 1 | sim y 1021.12866 vy -15.00000 st 0 | real y 1021.17834 vy -15.00000 st 0 hold 1
+TRACE t 1367 x 402.23901 mode cube mini 1 | sim y 1020.64246 vy -15.00000 st 0 | real y 1020.69214 vy -15.00000 st 0 hold 1
+TRACE t 1368 x 402.38977 mode cube mini 1 | sim y 1020.15625 vy -15.00000 st 0 | real y 1020.20593 vy -15.00000 st 0 hold 1
+TRACE t 1369 x 402.54053 mode cube mini 1 | sim y 1019.67004 vy -15.00000 st 0 | real y 1019.71973 vy -15.00000 st 0 hold 1
+TRACE t 1370 x 402.69128 mode cube mini 1 | sim y 1019.18384 vy -15.00000 st 0 | real y 1019.23352 vy -15.00000 st 0 hold 1
+TRACE t 1371 x 402.84204 mode cube mini 1 | sim y 1018.69763 vy -15.00000 st 0 | real y 1018.74731 vy -15.00000 st 0 hold 1
+TRACE t 1372 x 402.99280 mode cube mini 1 | sim y 1018.21143 vy -15.00000 st 0 | real y 1018.26111 vy -15.00000 st 0 hold 1
+TRACE t 1373 x 403.14355 mode cube mini 1 | sim y 1017.72522 vy -15.00000 st 0 | real y 1017.77490 vy -15.00000 st 0 hold 1
+TRACE t 1374 x 403.29431 mode cube mini 1 | sim y 1017.23901 vy -15.00000 st 0 | real y 1017.28870 vy -15.00000 st 0 hold 1
+TRACE t 1375 x 403.44507 mode cube mini 1 | sim y 1016.75281 vy -15.00000 st 0 | real y 1016.80249 vy -15.00000 st 0 hold 1
+TRACE t 1376 x 403.59583 mode cube mini 1 | sim y 1016.26660 vy -15.00000 st 0 | real y 1016.31628 vy -15.00000 st 0 hold 1
+TRACE t 1377 x 403.74658 mode cube mini 1 | sim y 1015.78040 vy -15.00000 st 0 | real y 1015.83008 vy -15.00000 st 0 hold 1
+TRACE t 1378 x 403.89734 mode cube mini 1 | sim y 1015.29419 vy -15.00000 st 0 | real y 1015.34387 vy -15.00000 st 0 hold 1
+TRACE t 1379 x 404.04810 mode cube mini 1 | sim y 1014.80798 vy -15.00000 st 0 | real y 1014.85767 vy -15.00000 st 0 hold 1
+TRACE t 1380 x 404.19885 mode cube mini 1 | sim y 1014.32178 vy -15.00000 st 0 | real y 1014.37146 vy -15.00000 st 0 hold 1
+TRACE t 1381 x 404.34961 mode cube mini 1 | sim y 1013.83557 vy -15.00000 st 0 | real y 1013.88525 vy -15.00000 st 0 hold 1
+TRACE t 1382 x 404.50037 mode cube mini 1 | sim y 1013.34937 vy -15.00000 st 0 | real y 1013.39905 vy -15.00000 st 0 hold 1
+TRACE t 1383 x 404.65112 mode cube mini 1 | sim y 1012.86316 vy -15.00000 st 0 | real y 1012.91284 vy -15.00000 st 0 hold 1
+TRACE t 1384 x 404.80188 mode cube mini 1 | sim y 1012.37695 vy -15.00000 st 0 | real y 1012.42664 vy -15.00000 st 0 hold 1
+TRACE t 1385 x 404.95264 mode cube mini 1 | sim y 1011.89075 vy -15.00000 st 0 | real y 1011.94043 vy -15.00000 st 0 hold 1
+TRACE t 1386 x 405.10339 mode cube mini 1 | sim y 1011.40454 vy -15.00000 st 0 | real y 1011.45422 vy -15.00000 st 0 hold 1
+TRACE t 1387 x 405.25415 mode cube mini 1 | sim y 1010.91833 vy -15.00000 st 0 | real y 1010.96802 vy -15.00000 st 0 hold 1
+TRACE t 1388 x 405.40491 mode cube mini 1 | sim y 1010.43213 vy -15.00000 st 0 | real y 1010.48181 vy -15.00000 st 0 hold 1
+TRACE t 1389 x 405.55566 mode cube mini 1 | sim y 1009.94592 vy -15.00000 st 0 | real y 1009.99561 vy -15.00000 st 0 hold 1
+TRACE t 1390 x 405.70642 mode cube mini 1 | sim y 1009.45972 vy -15.00000 st 0 | real y 1009.50940 vy -15.00000 st 0 hold 1
+TRACE t 1391 x 405.85718 mode cube mini 1 | sim y 1008.97351 vy -15.00000 st 0 | real y 1009.02319 vy -15.00000 st 0 hold 1
+TRACE t 1392 x 406.00793 mode cube mini 1 | sim y 1008.48730 vy -15.00000 st 0 | real y 1008.53699 vy -15.00000 st 0 hold 1
+TRACE t 1393 x 406.15869 mode cube mini 1 | sim y 1008.00110 vy -15.00000 st 0 | real y 1008.05078 vy -15.00000 st 0 hold 1
+TRACE t 1394 x 406.30945 mode cube mini 1 | sim y 1007.51489 vy -15.00000 st 0 | real y 1007.56458 vy -15.00000 st 0 hold 1
+TRACE t 1395 x 406.46021 mode cube mini 1 | sim y 1007.02869 vy -15.00000 st 0 | real y 1007.07837 vy -15.00000 st 0 hold 1
+TRACE t 1396 x 406.61096 mode cube mini 1 | sim y 1006.54248 vy -15.00000 st 0 | real y 1006.59216 vy -15.00000 st 0 hold 1
+TRACE t 1397 x 406.76172 mode cube mini 1 | sim y 1006.05627 vy -15.00000 st 0 | real y 1006.10596 vy -15.00000 st 0 hold 1
+TRACE t 1398 x 406.91248 mode cube mini 1 | sim y 1005.57007 vy -15.00000 st 0 | real y 1005.61975 vy -15.00000 st 0 hold 1
+TRACE t 1399 x 407.06323 mode cube mini 1 | sim y 1005.08386 vy -15.00000 st 0 | real y 1005.13354 vy -15.00000 st 0 hold 1
+TRACE t 1400 x 407.21399 mode cube mini 1 | sim y 1004.59766 vy -15.00000 st 0 | real y 1004.64734 vy -15.00000 st 0 hold 1
+TRACE t 1401 x 407.36475 mode cube mini 1 | sim y 1004.11145 vy -15.00000 st 0 | real y 1004.16113 vy -15.00000 st 0 hold 1
+TRACE t 1402 x 407.51550 mode cube mini 1 | sim y 1003.62524 vy -15.00000 st 0 | real y 1003.67493 vy -15.00000 st 0 hold 1
+TRACE t 1403 x 407.66626 mode cube mini 1 | sim y 1003.13904 vy -15.00000 st 0 | real y 1003.18872 vy -15.00000 st 0 hold 1
+TRACE t 1404 x 407.81702 mode cube mini 1 | sim y 1002.65283 vy -15.00000 st 0 | real y 1002.70251 vy -15.00000 st 0 hold 1
+TRACE t 1405 x 407.96777 mode cube mini 1 | sim y 1002.16663 vy -15.00000 st 0 | real y 1002.21631 vy -15.00000 st 0 hold 1
+TRACE t 1406 x 408.11853 mode cube mini 1 | sim y 1001.68042 vy -15.00000 st 0 | real y 1001.73010 vy -15.00000 st 0 hold 1
+TRACE t 1407 x 408.26929 mode cube mini 1 | sim y 1001.19421 vy -15.00000 st 0 | real y 1001.24390 vy -15.00000 st 0 hold 1
+TRACE t 1408 x 408.42004 mode cube mini 1 | sim y 1000.70801 vy -15.00000 st 0 | real y 1000.75769 vy -15.00000 st 0 hold 1
+TRACE t 1409 x 408.57080 mode cube mini 1 | sim y 1000.22180 vy -15.00000 st 0 | real y 1000.27148 vy -15.00000 st 0 hold 1
+TRACE t 1410 x 408.72156 mode cube mini 1 | sim y 999.73560 vy -15.00000 st 0 | real y 999.78528 vy -15.00000 st 0 hold 1
+TRACE t 1411 x 408.87231 mode cube mini 1 | sim y 999.24939 vy -15.00000 st 0 | real y 999.29907 vy -15.00000 st 0 hold 1
+TRACE t 1412 x 409.02307 mode cube mini 1 | sim y 999.00000 vy 0.00000 st 1 | real y 999.00000 vy 0.00000 st 1 hold 1
+TRACE t 1413 x 409.17383 mode cube mini 1 | sim y 999.27539 vy 8.49600 st 0 | real y 999.27539 vy 8.49600 st 0 hold 1
+TRACE t 1414 x 409.32458 mode cube mini 1 | sim y 999.54980 vy 8.46600 st 0 | real y 999.54980 vy 8.46600 st 0 hold 1
+TRACE t 1415 x 409.47534 mode cube mini 1 | sim y 999.82324 vy 8.43600 st 0 | real y 999.82324 vy 8.43600 st 0 hold 1
+TRACE t 1416 x 409.62610 mode cube mini 1 | sim y 1000.09570 vy 8.40600 st 0 | real y 1000.09570 vy 8.40600 st 0 hold 1
+TRACE t 1417 x 409.77686 mode cube mini 1 | sim y 1000.36719 vy 8.37600 st 0 | real y 1000.36719 vy 8.37600 st 0 hold 1
+TRACE t 1418 x 409.92761 mode cube mini 1 | sim y 1000.63770 vy 8.34600 st 0 | real y 1000.63770 vy 8.34600 st 0 hold 1
+TRACE t 1419 x 410.07837 mode cube mini 1 | sim y 1000.90723 vy 8.31600 st 0 | real y 1000.90723 vy 8.31600 st 0 hold 1
+TRACE t 1420 x 410.22913 mode cube mini 1 | sim y 1001.17578 vy 8.28600 st 0 | real y 1001.17578 vy 8.28600 st 0 hold 1
+TRACE t 1421 x 410.37988 mode cube mini 1 | sim y 1001.44336 vy 8.25600 st 0 | real y 1001.44336 vy 8.25600 st 0 hold 1
+TRACE t 1422 x 410.53064 mode cube mini 1 | sim y 1001.70996 vy 8.22600 st 0 | real y 1001.70996 vy 8.22600 st 0 hold 1
+TRACE t 1423 x 410.68140 mode cube mini 1 | sim y 1001.97565 vy 8.19600 st 0 | real y 1001.97565 vy 8.19600 st 0 hold 1
+TRACE t 1424 x 410.83215 mode cube mini 1 | sim y 1002.24036 vy 8.16600 st 0 | real y 1002.24036 vy 8.16600 st 0 hold 1
+TRACE t 1425 x 410.98291 mode cube mini 1 | sim y 1002.50409 vy 8.13600 st 0 | real y 1002.50409 vy 8.13600 st 0 hold 1
+TRACE t 1426 x 411.13367 mode cube mini 1 | sim y 1002.76685 vy 8.10600 st 0 | real y 1002.76685 vy 8.10600 st 0 hold 1
+TRACE t 1427 x 411.28442 mode cube mini 1 | sim y 1003.02863 vy 8.07600 st 0 | real y 1003.02863 vy 8.07600 st 0 hold 1
+TRACE t 1428 x 411.43518 mode cube mini 1 | sim y 1003.28943 vy 8.04600 st 0 | real y 1003.28943 vy 8.04600 st 0 hold 1
+TRACE t 1429 x 411.58594 mode cube mini 1 | sim y 1003.54926 vy 8.01600 st 0 | real y 1003.54926 vy 8.01600 st 0 hold 1
+TRACE t 1430 x 411.73669 mode cube mini 1 | sim y 1003.80811 vy 7.98600 st 0 | real y 1003.80811 vy 7.98600 st 0 hold 1
+TRACE t 1431 x 411.88745 mode cube mini 1 | sim y 1004.06598 vy 7.95600 st 0 | real y 1004.06598 vy 7.95600 st 0 hold 1
+TRACE t 1432 x 412.03821 mode cube mini 1 | sim y 1004.32288 vy 7.92600 st 0 | real y 1004.32288 vy 7.92600 st 0 hold 1
+TRACE t 1433 x 412.18896 mode cube mini 1 | sim y 1004.57880 vy 7.89600 st 0 | real y 1004.57880 vy 7.89600 st 0 hold 1
+TRACE t 1434 x 412.33972 mode cube mini 1 | sim y 1004.83374 vy 7.86600 st 0 | real y 1004.83374 vy 7.86600 st 0 hold 1
+TRACE t 1435 x 412.49048 mode cube mini 1 | sim y 1005.08771 vy 7.83600 st 0 | real y 1005.08771 vy 7.83600 st 0 hold 1
+TRACE t 1436 x 412.64124 mode cube mini 1 | sim y 1005.34070 vy 7.80600 st 0 | real y 1005.34070 vy 7.80600 st 0 hold 1
+TRACE t 1437 x 412.79199 mode cube mini 1 | sim y 1005.59271 vy 7.77600 st 0 | real y 1005.59271 vy 7.77600 st 0 hold 1
+TRACE t 1438 x 412.94275 mode cube mini 1 | sim y 1005.84381 vy 7.74600 st 0 | real y 1005.84381 vy 7.74600 st 0 hold 1
+TRACE t 1439 x 413.09351 mode cube mini 1 | sim y 1006.09393 vy 7.71600 st 0 | real y 1006.09393 vy 7.71600 st 0 hold 1
+TRACE t 1440 x 413.24426 mode cube mini 1 | sim y 1006.34308 vy 7.68600 st 0 | real y 1006.34308 vy 7.68600 st 0 hold 1
+TRACE t 1441 x 413.39502 mode cube mini 1 | sim y 1006.59125 vy 7.65600 st 0 | real y 1006.59125 vy 7.65600 st 0 hold 1
+TRACE t 1442 x 413.54578 mode cube mini 1 | sim y 1006.83844 vy 7.62600 st 0 | real y 1006.83844 vy 7.62600 st 0 hold 1
+TRACE t 1443 x 413.69653 mode cube mini 1 | sim y 1007.08466 vy 7.59600 st 0 | real y 1007.08466 vy 7.59600 st 0 hold 1
+TRACE t 1444 x 413.84729 mode cube mini 1 | sim y 1007.32990 vy 7.56600 st 0 | real y 1007.32990 vy 7.56600 st 0 hold 1
+TRACE t 1445 x 413.99805 mode cube mini 1 | sim y 1007.57416 vy 7.53600 st 0 | real y 1007.57416 vy 7.53600 st 0 hold 1
+TRACE t 1446 x 414.14880 mode cube mini 1 | sim y 1007.81744 vy 7.50600 st 0 | real y 1007.81744 vy 7.50600 st 0 hold 1
+TRACE t 1447 x 414.29956 mode cube mini 1 | sim y 1008.05975 vy 7.47600 st 0 | real y 1008.05975 vy 7.47600 st 0 hold 1
+TRACE t 1448 x 414.45032 mode cube mini 1 | sim y 1008.30109 vy 7.44600 st 0 | real y 1008.30109 vy 7.44600 st 0 hold 1
+TRACE t 1449 x 414.60107 mode cube mini 1 | sim y 1008.54144 vy 7.41600 st 0 | real y 1008.54144 vy 7.41600 st 0 hold 1
+TRACE t 1450 x 414.75183 mode cube mini 1 | sim y 1008.78082 vy 7.38600 st 0 | real y 1008.78082 vy 7.38600 st 0 hold 1
+TRACE t 1451 x 414.90259 mode cube mini 1 | sim y 1009.01923 vy 7.35600 st 0 | real y 1009.01923 vy 7.35600 st 0 hold 1
+TRACE t 1452 x 415.05334 mode cube mini 1 | sim y 1009.25671 vy 7.32600 st 0 | real y 1009.25671 vy 7.32600 st 0 hold 1
+TRACE t 1453 x 415.20410 mode cube mini 1 | sim y 1009.49323 vy 7.29600 st 0 | real y 1009.49323 vy 7.29600 st 0 hold 1
+TRACE t 1454 x 415.35486 mode cube mini 1 | sim y 1009.72876 vy 7.26600 st 0 | real y 1009.72876 vy 7.26600 st 0 hold 1
+TRACE t 1455 x 415.50562 mode cube mini 1 | sim y 1009.96332 vy 7.23600 st 0 | real y 1009.96332 vy 7.23600 st 0 hold 1
+TRACE t 1456 x 415.65637 mode cube mini 1 | sim y 1010.19690 vy 7.20600 st 0 | real y 1010.19690 vy 7.20600 st 0 hold 1
+TRACE t 1457 x 415.80713 mode cube mini 1 | sim y 1010.42950 vy 7.17600 st 0 | real y 1010.42950 vy 7.17600 st 0 hold 1
+TRACE t 1458 x 415.95789 mode cube mini 1 | sim y 1010.66113 vy 7.14600 st 0 | real y 1010.66113 vy 7.14600 st 0 hold 1
+TRACE t 1459 x 416.10864 mode cube mini 1 | sim y 1010.89178 vy 7.11600 st 0 | real y 1010.89178 vy 7.11600 st 0 hold 1
+TRACE t 1460 x 416.25940 mode cube mini 1 | sim y 1011.12146 vy 7.08600 st 0 | real y 1011.12146 vy 7.08600 st 0 hold 1
+TRACE t 1461 x 416.41016 mode cube mini 1 | sim y 1011.35016 vy 7.05600 st 0 | real y 1011.35016 vy 7.05600 st 0 hold 1
+TRACE t 1462 x 416.56091 mode cube mini 1 | sim y 1011.57788 vy 7.02600 st 0 | real y 1011.57788 vy 7.02600 st 0 hold 1
+TRACE t 1463 x 416.71167 mode cube mini 1 | sim y 1011.80463 vy 6.99600 st 0 | real y 1011.80463 vy 6.99600 st 0 hold 1
+TRACE t 1464 x 416.86243 mode cube mini 1 | sim y 1012.03040 vy 6.96600 st 0 | real y 1012.03040 vy 6.96600 st 0 hold 1
+TRACE t 1465 x 417.01318 mode cube mini 1 | sim y 1012.25519 vy 6.93600 st 0 | real y 1012.25519 vy 6.93600 st 0 hold 1
+TRACE t 1466 x 417.16394 mode cube mini 1 | sim y 1012.47900 vy 6.90600 st 0 | real y 1012.47900 vy 6.90600 st 0 hold 1
+TRACE t 1467 x 417.31470 mode cube mini 1 | sim y 1012.70190 vy 6.87600 st 0 | real y 1012.70190 vy 6.87600 st 0 hold 1
+TRACE t 1468 x 417.46545 mode cube mini 1 | sim y 1012.92383 vy 6.84600 st 0 | real y 1012.92383 vy 6.84600 st 0 hold 1
+TRACE t 1469 x 417.61621 mode cube mini 1 | sim y 1013.14478 vy 6.81600 st 0 | real y 1013.14478 vy 6.81600 st 0 hold 1
+TRACE t 1470 x 417.76697 mode cube mini 1 | sim y 1013.36475 vy 6.78600 st 0 | real y 1013.36475 vy 6.78600 st 0 hold 1
+TRACE t 1471 x 417.91772 mode cube mini 1 | sim y 1013.58374 vy 6.75600 st 0 | real y 1013.58374 vy 6.75600 st 0 hold 1
+TRACE t 1472 x 418.06848 mode cube mini 1 | sim y 1013.80176 vy 6.72600 st 0 | real y 1013.80176 vy 6.72600 st 0 hold 1
+TRACE t 1473 x 418.21924 mode cube mini 1 | sim y 1014.01880 vy 6.69600 st 0 | real y 1014.01880 vy 6.69600 st 0 hold 1
+TRACE t 1474 x 418.37000 mode cube mini 1 | sim y 1014.23486 vy 6.66600 st 0 | real y 1014.23486 vy 6.66600 st 0 hold 1
+TRACE t 1475 x 418.52075 mode cube mini 1 | sim y 1014.44995 vy 6.63600 st 0 | real y 1014.44995 vy 6.63600 st 0 hold 1
+TRACE t 1476 x 418.67151 mode cube mini 1 | sim y 1014.66406 vy 6.60600 st 0 | real y 1014.66406 vy 6.60600 st 0 hold 1
+TRACE t 1477 x 418.82227 mode cube mini 1 | sim y 1014.87720 vy 6.57600 st 0 | real y 1014.87720 vy 6.57600 st 0 hold 1
+TRACE t 1478 x 418.97302 mode cube mini 1 | sim y 1015.08936 vy 6.54600 st 0 | real y 1015.08936 vy 6.54600 st 0 hold 1
+TRACE t 1479 x 419.12378 mode cube mini 1 | sim y 1015.30054 vy 6.51600 st 0 | real y 1015.30054 vy 6.51600 st 0 hold 1
+TRACE t 1480 x 419.27454 mode cube mini 1 | sim y 1015.51074 vy 6.48600 st 0 | real y 1015.51074 vy 6.48600 st 0 hold 1
+TRACE t 1481 x 419.42529 mode cube mini 1 | sim y 1015.71997 vy 6.45600 st 0 | real y 1015.71997 vy 6.45600 st 0 hold 1
+TRACE t 1482 x 419.57605 mode cube mini 1 | sim y 1015.92828 vy 6.42600 st 0 | real y 1015.92828 vy 6.42600 st 0 hold 1
+TRACE t 1483 x 419.72681 mode cube mini 1 | sim y 1016.13562 vy 6.39600 st 0 | real y 1016.13562 vy 6.39600 st 0 hold 1
+TRACE t 1484 x 419.87756 mode cube mini 1 | sim y 1016.34198 vy 6.36600 st 0 | real y 1016.34198 vy 6.36600 st 0 hold 1
+TRACE t 1485 x 420.02832 mode cube mini 1 | sim y 1016.54736 vy 6.33600 st 0 | real y 1016.54736 vy 6.33600 st 0 hold 1
+TRACE t 1486 x 420.17908 mode cube mini 1 | sim y 1016.75177 vy 6.30600 st 0 | real y 1016.75177 vy 6.30600 st 0 hold 1
+TRACE t 1487 x 420.32983 mode cube mini 1 | sim y 1016.95520 vy 6.27600 st 0 | real y 1016.95520 vy 6.27600 st 0 hold 1
+TRACE t 1488 x 420.48059 mode cube mini 1 | sim y 1017.15765 vy 6.24600 st 0 | real y 1017.15765 vy 6.24600 st 0 hold 1
+TRACE t 1489 x 420.63135 mode cube mini 1 | sim y 1017.35913 vy 6.21600 st 0 | real y 1017.35913 vy 6.21600 st 0 hold 1
+TRACE t 1490 x 420.78210 mode cube mini 1 | sim y 1017.55963 vy 6.18600 st 0 | real y 1017.55963 vy 6.18600 st 0 hold 1
+TRACE t 1491 x 420.93286 mode cube mini 1 | sim y 1017.75916 vy 6.15600 st 0 | real y 1017.75916 vy 6.15600 st 0 hold 1
+TRACE t 1492 x 421.08362 mode cube mini 1 | sim y 1017.95770 vy 6.12600 st 0 | real y 1017.95770 vy 6.12600 st 0 hold 1
+TRACE t 1493 x 421.23438 mode cube mini 1 | sim y 1018.15527 vy 6.09600 st 0 | real y 1018.15527 vy 6.09600 st 0 hold 1
+TRACE t 1494 x 421.38513 mode cube mini 1 | sim y 1018.35187 vy 6.06600 st 0 | real y 1018.35187 vy 6.06600 st 0 hold 1
+TRACE t 1495 x 421.53589 mode cube mini 1 | sim y 1018.54749 vy 6.03600 st 0 | real y 1018.54749 vy 6.03600 st 0 hold 1
+TRACE t 1496 x 421.68665 mode cube mini 1 | sim y 1018.74219 vy 6.00600 st 0 | real y 1018.74219 vy 6.00600 st 0 hold 1
+SIM WRONG: alive past tick 1496 | sim hitbox 18.00000 x 18.00000, killer 216 box x 431.89999 y 998.84998 w 6.00000 h 12.00000 | real hitbox 18.00000 x 18.00000 at x 422.13892 y 1019.32043
+SPEED tick 1593 x 436.31006 speed 0.7 0 hold 1 0 touch [] []
+COMMIT tick 2413 | x 559.93066 y 995.74860 vy -3.45000 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+CARRY len -2413 drifted 1
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 2 player 1 tps 1666 p1 x 559.93066 y 995.74860 vy -3.45000 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+NOCLICK 832/2520 ticks stopped 0 '' killer 0 last x 685.36035 y 969.00000
+REMEMBERED chunk 2 checking an old route
+REJECTED on replay: 832/2520 ticks '' killer 0 x 685.36035 y 971.70026
+MAP x 445.36035..805.36035 y 879.00000..1059.00000 | 1330@(405.00000,1019.00000) 1333@(915.00000,1005.00000) 140@(932.00000,1035.00000)
+|#########################           |
+|         ################  ^     ^  |
+|         ################           |
+|         ################     ^     |
+| ^                                  |
+| ^           ^  ^     ^             |
+|####         ^        ^ ###########^|
+|####////                ############|
+|####////    ####       .X###########|
+|####//########################^#####|
+|##############################   ###|
+|##############################   ###|
+|##############################   ###|
+|#        ####  ###############  ^   |
+|#     ^^^####  ###############      |
+|#     ^^^####  ###############      |
+|#     ^^^^        #########   ^^^^  |
+|#     ^^^^        #########   ^^^^  |
+DEAD END chunk 2 step 84 tries 157 at 400/s | farthest 832 at x 685.36035 y 969.00000 | hit0=15 hit216=30 hit218=1 survived=40 | player box 18.00000 x 18.00000 mode 0 mini 1 killer 0
+ENTRIES
+MAP x 445.36035..805.36035 y 879.00000..1059.00000 | 1330@(405.00000,1019.00000) 1333@(915.00000,1005.00000) 140@(932.00000,1035.00000)
+|#########################           |
+|         ################  ^     ^  |
+|         ################           |
+|         ################     ^     |
+| ^                                  |
+| ^           ^  ^     ^             |
+|####         ^        ^ ###########^|
+|####////                ############|
+|####////    ####       .X###########|
+|####//########################^#####|
+|##############################   ###|
+|##############################   ###|
+|##############################   ###|
+|#        ####  ###############  ^   |
+|#     ^^^####  ###############      |
+|#     ^^^####  ###############      |
+|#     ^^^^        #########   ^^^^  |
+|#     ^^^^        #########   ^^^^  |
+DEAD END chunk 2 step 28 tries 845 at 482/s | farthest 832 at x 685.36035 y 969.00000 | hit0=74 hit216=117 hit218=12 survived=396 | player box 18.00000 x 18.00000 mode 0 mini 1 killer 0
+ENTRIES
+FINER step 3 at tick 830
+FARTHEST chunk 2 trying 2822 ticks, playing 1260
+PRUNE clicks 14 -> 10
+ROUTE chunk 2 play 1260 of 2822 ticks, stopped '', total tries 5734 at 459/s, clicks 747 775
+TRACE t 0 x 559.93066 mode cube mini 1 | sim y 995.74860 vy -3.45000 st 0 | real y 995.74860 vy -3.45000 st 0 hold 0
+TRACE t 1 x 560.08142 mode cube mini 1 | sim y 995.63580 vy -3.48000 st 0 | real y 995.63580 vy -3.48000 st 0 hold 0
+TRACE t 2 x 560.23218 mode cube mini 1 | sim y 995.52203 vy -3.51000 st 0 | real y 995.52203 vy -3.51000 st 0 hold 0
+TRACE t 3 x 560.38293 mode cube mini 1 | sim y 995.40729 vy -3.54000 st 0 | real y 995.40729 vy -3.54000 st 0 hold 0
+TRACE t 4 x 560.53369 mode cube mini 1 | sim y 995.29156 vy -3.57000 st 0 | real y 995.29156 vy -3.57000 st 0 hold 0
+TRACE t 5 x 560.68445 mode cube mini 1 | sim y 995.17487 vy -3.60000 st 0 | real y 995.17487 vy -3.60000 st 0 hold 0
+TRACE t 6 x 560.83521 mode cube mini 1 | sim y 995.05719 vy -3.63000 st 0 | real y 995.05719 vy -3.63000 st 0 hold 0
+TRACE t 7 x 560.98596 mode cube mini 1 | sim y 994.93854 vy -3.66000 st 0 | real y 994.93854 vy -3.66000 st 0 hold 0
+TRACE t 8 x 561.13672 mode cube mini 1 | sim y 994.81891 vy -3.69000 st 0 | real y 994.81891 vy -3.69000 st 0 hold 0
+TRACE t 9 x 561.28748 mode cube mini 1 | sim y 994.69830 vy -3.72000 st 0 | real y 994.69830 vy -3.72000 st 0 hold 0
+TRACE t 10 x 561.43823 mode cube mini 1 | sim y 994.57678 vy -3.75000 st 0 | real y 994.57678 vy -3.75000 st 0 hold 0
+TRACE t 11 x 561.58899 mode cube mini 1 | sim y 994.45428 vy -3.78000 st 0 | real y 994.45428 vy -3.78000 st 0 hold 0
+TRACE t 12 x 561.73975 mode cube mini 1 | sim y 994.33081 vy -3.81000 st 0 | real y 994.33081 vy -3.81000 st 0 hold 0
+TRACE t 13 x 561.89050 mode cube mini 1 | sim y 994.20636 vy -3.84000 st 0 | real y 994.20636 vy -3.84000 st 0 hold 0
+TRACE t 14 x 562.04126 mode cube mini 1 | sim y 994.08093 vy -3.87000 st 0 | real y 994.08093 vy -3.87000 st 0 hold 0
+TRACE t 15 x 562.19202 mode cube mini 1 | sim y 993.95453 vy -3.90000 st 0 | real y 993.95453 vy -3.90000 st 0 hold 0
+TRACE t 16 x 562.34277 mode cube mini 1 | sim y 993.82715 vy -3.93000 st 0 | real y 993.82715 vy -3.93000 st 0 hold 0
+TRACE t 17 x 562.49353 mode cube mini 1 | sim y 993.69879 vy -3.96000 st 0 | real y 993.69879 vy -3.96000 st 0 hold 0
+TRACE t 18 x 562.64429 mode cube mini 1 | sim y 993.56946 vy -3.99000 st 0 | real y 993.56946 vy -3.99000 st 0 hold 0
+TRACE t 19 x 562.79504 mode cube mini 1 | sim y 993.43915 vy -4.02000 st 0 | real y 993.43915 vy -4.02000 st 0 hold 0
+TRACE t 20 x 562.94580 mode cube mini 1 | sim y 993.30786 vy -4.05000 st 0 | real y 993.30786 vy -4.05000 st 0 hold 0
+TRACE t 21 x 563.09656 mode cube mini 1 | sim y 993.17560 vy -4.08000 st 0 | real y 993.17560 vy -4.08000 st 0 hold 0
+TRACE t 22 x 563.24731 mode cube mini 1 | sim y 993.04236 vy -4.11000 st 0 | real y 993.04236 vy -4.11000 st 0 hold 0
+TRACE t 23 x 563.39807 mode cube mini 1 | sim y 992.90814 vy -4.14000 st 0 | real y 992.90814 vy -4.14000 st 0 hold 0
+TRACE t 24 x 563.54883 mode cube mini 1 | sim y 992.77301 vy -4.17000 st 0 | real y 992.77301 vy -4.17000 st 0 hold 0
+TRACE t 25 x 563.69958 mode cube mini 1 | sim y 992.63690 vy -4.20000 st 0 | real y 992.63690 vy -4.20000 st 0 hold 0
+TRACE t 26 x 563.85034 mode cube mini 1 | sim y 992.49982 vy -4.23000 st 0 | real y 992.49982 vy -4.23000 st 0 hold 0
+TRACE t 27 x 564.00110 mode cube mini 1 | sim y 992.36176 vy -4.26000 st 0 | real y 992.36176 vy -4.26000 st 0 hold 0
+TRACE t 28 x 564.15186 mode cube mini 1 | sim y 992.22272 vy -4.29000 st 0 | real y 992.22272 vy -4.29000 st 0 hold 0
+TRACE t 29 x 564.30261 mode cube mini 1 | sim y 992.08270 vy -4.32000 st 0 | real y 992.08270 vy -4.32000 st 0 hold 0
+TRACE t 30 x 564.45337 mode cube mini 1 | sim y 991.94171 vy -4.35000 st 0 | real y 991.94171 vy -4.35000 st 0 hold 0
+TRACE t 31 x 564.60413 mode cube mini 1 | sim y 991.79974 vy -4.38000 st 0 | real y 991.79974 vy -4.38000 st 0 hold 0
+TRACE t 32 x 564.75488 mode cube mini 1 | sim y 991.65680 vy -4.41000 st 0 | real y 991.65680 vy -4.41000 st 0 hold 0
+TRACE t 33 x 564.90564 mode cube mini 1 | sim y 991.51288 vy -4.44000 st 0 | real y 991.51288 vy -4.44000 st 0 hold 0
+TRACE t 34 x 565.05640 mode cube mini 1 | sim y 991.36798 vy -4.47000 st 0 | real y 991.36798 vy -4.47000 st 0 hold 0
+TRACE t 35 x 565.20715 mode cube mini 1 | sim y 991.22211 vy -4.50000 st 0 | real y 991.22211 vy -4.50000 st 0 hold 0
+TRACE t 36 x 565.35791 mode cube mini 1 | sim y 991.07526 vy -4.53000 st 0 | real y 991.07526 vy -4.53000 st 0 hold 0
+TRACE t 37 x 565.50867 mode cube mini 1 | sim y 990.92743 vy -4.56000 st 0 | real y 990.92743 vy -4.56000 st 0 hold 0
+TRACE t 38 x 565.65942 mode cube mini 1 | sim y 990.77863 vy -4.59000 st 0 | real y 990.77863 vy -4.59000 st 0 hold 0
+TRACE t 39 x 565.81018 mode cube mini 1 | sim y 990.62891 vy -4.62000 st 0 | real y 990.62891 vy -4.62000 st 0 hold 0
+TRACE t 40 x 565.96094 mode cube mini 1 | sim y 990.47821 vy -4.65000 st 0 | real y 990.47821 vy -4.65000 st 0 hold 0
+TRACE t 41 x 566.11169 mode cube mini 1 | sim y 990.32654 vy -4.68000 st 0 | real y 990.32654 vy -4.68000 st 0 hold 0
+TRACE t 42 x 566.26245 mode cube mini 1 | sim y 990.17389 vy -4.71000 st 0 | real y 990.17389 vy -4.71000 st 0 hold 0
+TRACE t 43 x 566.41321 mode cube mini 1 | sim y 990.02026 vy -4.74000 st 0 | real y 990.02026 vy -4.74000 st 0 hold 0
+TRACE t 44 x 566.56396 mode cube mini 1 | sim y 989.86566 vy -4.77000 st 0 | real y 989.86566 vy -4.77000 st 0 hold 0
+TRACE t 45 x 566.71472 mode cube mini 1 | sim y 989.71008 vy -4.80000 st 0 | real y 989.71008 vy -4.80000 st 0 hold 0
+TRACE t 46 x 566.86548 mode cube mini 1 | sim y 989.55353 vy -4.83000 st 0 | real y 989.55353 vy -4.83000 st 0 hold 0
+TRACE t 47 x 567.01624 mode cube mini 1 | sim y 989.39600 vy -4.86000 st 0 | real y 989.39600 vy -4.86000 st 0 hold 0
+TRACE t 48 x 567.16699 mode cube mini 1 | sim y 989.23749 vy -4.89000 st 0 | real y 989.23749 vy -4.89000 st 0 hold 0
+TRACE t 49 x 567.31775 mode cube mini 1 | sim y 989.07800 vy -4.92000 st 0 | real y 989.07800 vy -4.92000 st 0 hold 0
+TRACE t 50 x 567.46851 mode cube mini 1 | sim y 988.91754 vy -4.95000 st 0 | real y 988.91754 vy -4.95000 st 0 hold 0
+TRACE t 51 x 567.61926 mode cube mini 1 | sim y 988.75610 vy -4.98000 st 0 | real y 988.75610 vy -4.98000 st 0 hold 0
+TRACE t 52 x 567.77002 mode cube mini 1 | sim y 988.59369 vy -5.01000 st 0 | real y 988.59369 vy -5.01000 st 0 hold 0
+TRACE t 53 x 567.92078 mode cube mini 1 | sim y 988.43030 vy -5.04000 st 0 | real y 988.43030 vy -5.04000 st 0 hold 0
+TRACE t 54 x 568.07153 mode cube mini 1 | sim y 988.26599 vy -5.07000 st 0 | real y 988.26599 vy -5.07000 st 0 hold 0
+TRACE t 55 x 568.22229 mode cube mini 1 | sim y 988.10071 vy -5.10000 st 0 | real y 988.10071 vy -5.10000 st 0 hold 0
+TRACE t 56 x 568.37305 mode cube mini 1 | sim y 987.93445 vy -5.13000 st 0 | real y 987.93445 vy -5.13000 st 0 hold 0
+TRACE t 57 x 568.52380 mode cube mini 1 | sim y 987.76721 vy -5.16000 st 0 | real y 987.76721 vy -5.16000 st 0 hold 0
+TRACE t 58 x 568.67456 mode cube mini 1 | sim y 987.59900 vy -5.19000 st 0 | real y 987.59900 vy -5.19000 st 0 hold 0
+TRACE t 59 x 568.82532 mode cube mini 1 | sim y 987.42981 vy -5.22000 st 0 | real y 987.42981 vy -5.22000 st 0 hold 0
+TRACE t 60 x 568.97607 mode cube mini 1 | sim y 987.25964 vy -5.25000 st 0 | real y 987.25964 vy -5.25000 st 0 hold 0
+TRACE t 61 x 569.12683 mode cube mini 1 | sim y 987.08850 vy -5.28000 st 0 | real y 987.08850 vy -5.28000 st 0 hold 0
+TRACE t 62 x 569.27759 mode cube mini 1 | sim y 986.91638 vy -5.31000 st 0 | real y 986.91638 vy -5.31000 st 0 hold 0
+TRACE t 63 x 569.42834 mode cube mini 1 | sim y 986.74329 vy -5.34000 st 0 | real y 986.74329 vy -5.34000 st 0 hold 0
+TRACE t 64 x 569.57910 mode cube mini 1 | sim y 986.56921 vy -5.37000 st 0 | real y 986.56921 vy -5.37000 st 0 hold 0
+TRACE t 65 x 569.72986 mode cube mini 1 | sim y 986.39417 vy -5.40000 st 0 | real y 986.39417 vy -5.40000 st 0 hold 0
+TRACE t 66 x 569.88062 mode cube mini 1 | sim y 986.21814 vy -5.43000 st 0 | real y 986.21814 vy -5.43000 st 0 hold 0
+TRACE t 67 x 570.03137 mode cube mini 1 | sim y 986.04114 vy -5.46000 st 0 | real y 986.04114 vy -5.46000 st 0 hold 0
+TRACE t 68 x 570.18213 mode cube mini 1 | sim y 985.86322 vy -5.49000 st 0 | real y 985.86322 vy -5.49000 st 0 hold 0
+TRACE t 69 x 570.33289 mode cube mini 1 | sim y 985.68433 vy -5.52000 st 0 | real y 985.68433 vy -5.52000 st 0 hold 0
+TRACE t 70 x 570.48364 mode cube mini 1 | sim y 985.50446 vy -5.55000 st 0 | real y 985.50446 vy -5.55000 st 0 hold 0
+TRACE t 71 x 570.63440 mode cube mini 1 | sim y 985.32361 vy -5.58000 st 0 | real y 985.32361 vy -5.58000 st 0 hold 0
+TRACE t 72 x 570.78516 mode cube mini 1 | sim y 985.14178 vy -5.61000 st 0 | real y 985.14178 vy -5.61000 st 0 hold 0
+TRACE t 73 x 570.93591 mode cube mini 1 | sim y 984.95898 vy -5.64000 st 0 | real y 984.95898 vy -5.64000 st 0 hold 0
+TRACE t 74 x 571.08667 mode cube mini 1 | sim y 984.77521 vy -5.67000 st 0 | real y 984.77521 vy -5.67000 st 0 hold 0
+TRACE t 75 x 571.23743 mode cube mini 1 | sim y 984.59045 vy -5.70000 st 0 | real y 984.59045 vy -5.70000 st 0 hold 0
+TRACE t 76 x 571.38818 mode cube mini 1 | sim y 984.40472 vy -5.73000 st 0 | real y 984.40472 vy -5.73000 st 0 hold 0
+TRACE t 77 x 571.53894 mode cube mini 1 | sim y 984.21802 vy -5.76000 st 0 | real y 984.21802 vy -5.76000 st 0 hold 0
+TRACE t 78 x 571.68970 mode cube mini 1 | sim y 984.03033 vy -5.79000 st 0 | real y 984.03033 vy -5.79000 st 0 hold 0
+TRACE t 79 x 571.84045 mode cube mini 1 | sim y 983.84167 vy -5.82000 st 0 | real y 983.84167 vy -5.82000 st 0 hold 0
+TRACE t 80 x 571.99121 mode cube mini 1 | sim y 983.65204 vy -5.85000 st 0 | real y 983.65204 vy -5.85000 st 0 hold 0
+TRACE t 81 x 572.14197 mode cube mini 1 | sim y 983.46143 vy -5.88000 st 0 | real y 983.46143 vy -5.88000 st 0 hold 0
+TRACE t 82 x 572.29272 mode cube mini 1 | sim y 983.26984 vy -5.91000 st 0 | real y 983.26984 vy -5.91000 st 0 hold 0
+TRACE t 83 x 572.44348 mode cube mini 1 | sim y 983.07733 vy -5.94000 st 0 | real y 983.07733 vy -5.94000 st 0 hold 0
+TRACE t 84 x 572.59424 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 983.00000 vy 0.00000 st 1 hold 0
+TRACE t 85 x 572.74500 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 983.00000 vy 0.00000 st 1 hold 0
+TRACE t 86 x 572.89575 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.96881 vy 0.00000 st 1 hold 0
+TRACE t 87 x 573.04651 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.93774 vy 0.00000 st 1 hold 0
+TRACE t 88 x 573.19727 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.90668 vy 0.00000 st 1 hold 0
+TRACE t 89 x 573.34802 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.87567 vy 0.00000 st 1 hold 0
+TRACE t 90 x 573.49878 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.84473 vy 0.00000 st 1 hold 0
+TRACE t 91 x 573.64954 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.81390 vy 0.00000 st 1 hold 0
+TRACE t 92 x 573.80029 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.78308 vy 0.00000 st 1 hold 0
+TRACE t 93 x 573.95105 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.75232 vy 0.00000 st 1 hold 0
+TRACE t 94 x 574.10181 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.72168 vy 0.00000 st 1 hold 0
+TRACE t 95 x 574.25256 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.69104 vy 0.00000 st 1 hold 0
+TRACE t 96 x 574.40332 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.66046 vy 0.00000 st 1 hold 0
+TRACE t 97 x 574.55408 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.62994 vy 0.00000 st 1 hold 0
+TRACE t 98 x 574.70483 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.59955 vy 0.00000 st 1 hold 0
+TRACE t 99 x 574.85559 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.56915 vy 0.00000 st 1 hold 0
+TRACE t 100 x 575.00635 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.53882 vy 0.00000 st 1 hold 0
+TRACE t 101 x 575.15710 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.50854 vy 0.00000 st 1 hold 0
+TRACE t 102 x 575.30786 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.47833 vy 0.00000 st 1 hold 0
+TRACE t 103 x 575.45862 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.44824 vy 0.00000 st 1 hold 0
+TRACE t 104 x 575.60938 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.41815 vy 0.00000 st 1 hold 0
+TRACE t 105 x 575.76013 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.38812 vy 0.00000 st 1 hold 0
+TRACE t 106 x 575.91089 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.35815 vy 0.00000 st 1 hold 0
+TRACE t 107 x 576.06165 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.32825 vy 0.00000 st 1 hold 0
+TRACE t 108 x 576.21240 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.29840 vy 0.00000 st 1 hold 0
+TRACE t 109 x 576.36316 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.26862 vy 0.00000 st 1 hold 0
+TRACE t 110 x 576.51392 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.23889 vy 0.00000 st 1 hold 0
+TRACE t 111 x 576.66467 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.20923 vy 0.00000 st 1 hold 0
+TRACE t 112 x 576.81543 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.17963 vy 0.00000 st 1 hold 0
+TRACE t 113 x 576.96619 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.15009 vy 0.00000 st 1 hold 0
+TRACE t 114 x 577.11694 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.12054 vy 0.00000 st 1 hold 0
+TRACE t 115 x 577.26770 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.09113 vy 0.00000 st 1 hold 0
+TRACE t 116 x 577.41846 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.06177 vy 0.00000 st 1 hold 0
+TRACE t 117 x 577.56921 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.03247 vy 0.00000 st 1 hold 0
+TRACE t 118 x 577.71997 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 982.00317 vy 0.00000 st 1 hold 0
+TRACE t 119 x 577.87073 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.97400 vy 0.00000 st 1 hold 0
+MISMATCH tick 119 x 577.87073 dashing 0
+  FLOOR id 1903 groups 4
+  slope on 0 was 0 angle 0.46365 slopeVel 0.00000 curYVel 0.00000
+  near 10 at x 555.00000 y 1005.00000 rot -90.00000 box 538.50000 999.50000 33.00000 11.00000 player 568.87073 972.97400 18.00000 18.00000
+  near 11 at x 525.00000 y 981.00000 rot 90.00000 box 512.62500 976.87500 24.75000 8.25000 player 568.87073 972.97400 18.00000 18.00000
+  LEARNDBG p1 tick 119 | 2 kept portals:
+  route clicks near: none
+  t 108 sim y 983.00000 vy 0.00000 st 1 | real y 982.29840 vy 0.00000 st 1 hold 0
+  t 109 sim y 983.00000 vy 0.00000 st 1 | real y 982.26862 vy 0.00000 st 1 hold 0
+  t 110 sim y 983.00000 vy 0.00000 st 1 | real y 982.23889 vy 0.00000 st 1 hold 0
+  t 111 sim y 983.00000 vy 0.00000 st 1 | real y 982.20923 vy 0.00000 st 1 hold 0
+  t 112 sim y 983.00000 vy 0.00000 st 1 | real y 982.17963 vy 0.00000 st 1 hold 0
+  t 113 sim y 983.00000 vy 0.00000 st 1 | real y 982.15009 vy 0.00000 st 1 hold 0
+  t 114 sim y 983.00000 vy 0.00000 st 1 | real y 982.12054 vy 0.00000 st 1 hold 0
+  t 115 sim y 983.00000 vy 0.00000 st 1 | real y 982.09113 vy 0.00000 st 1 hold 0
+  t 116 sim y 983.00000 vy 0.00000 st 1 | real y 982.06177 vy 0.00000 st 1 hold 0
+  t 117 sim y 983.00000 vy 0.00000 st 1 | real y 982.03247 vy 0.00000 st 1 hold 0
+  t 118 sim y 983.00000 vy 0.00000 st 1 | real y 982.00317 vy 0.00000 st 1 hold 0
+  t 119 sim y 983.00000 vy 0.00000 st 1 | real y 981.97400 vy 0.00000 st 1 hold 0
+TRACE t 120 x 578.02148 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.94482 vy 0.00000 st 1 hold 0
+  t 120 sim y 983.00000 vy 0.00000 st 1 | real y 981.94482 vy 0.00000 st 1 hold 0
+TRACE t 121 x 578.17224 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.91577 vy 0.00000 st 1 hold 0
+  t 121 sim y 983.00000 vy 0.00000 st 1 | real y 981.91577 vy 0.00000 st 1 hold 0
+TRACE t 122 x 578.32300 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.88672 vy 0.00000 st 1 hold 0
+  t 122 sim y 983.00000 vy 0.00000 st 1 | real y 981.88672 vy 0.00000 st 1 hold 0
+TRACE t 123 x 578.47375 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.85779 vy 0.00000 st 1 hold 0
+  t 123 sim y 983.00000 vy 0.00000 st 1 | real y 981.85779 vy 0.00000 st 1 hold 0
+TRACE t 124 x 578.62451 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.82886 vy 0.00000 st 1 hold 0
+  t 124 sim y 983.00000 vy 0.00000 st 1 | real y 981.82886 vy 0.00000 st 1 hold 0
+TRACE t 125 x 578.77527 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.79999 vy 0.00000 st 1 hold 0
+  t 125 sim y 983.00000 vy 0.00000 st 1 | real y 981.79999 vy 0.00000 st 1 hold 0
+TRACE t 126 x 578.92603 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.77124 vy 0.00000 st 1 hold 0
+  t 126 sim y 983.00000 vy 0.00000 st 1 | real y 981.77124 vy 0.00000 st 1 hold 0
+TRACE t 127 x 579.07678 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.74249 vy 0.00000 st 1 hold 0
+  t 127 sim y 983.00000 vy 0.00000 st 1 | real y 981.74249 vy 0.00000 st 1 hold 0
+TRACE t 128 x 579.22754 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.71381 vy 0.00000 st 1 hold 0
+TRACE t 129 x 579.37830 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.68518 vy 0.00000 st 1 hold 0
+TRACE t 130 x 579.52905 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.65662 vy 0.00000 st 1 hold 0
+TRACE t 131 x 579.67981 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.62811 vy 0.00000 st 1 hold 0
+TRACE t 132 x 579.83057 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.59961 vy 0.00000 st 1 hold 0
+TRACE t 133 x 579.98132 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.57123 vy 0.00000 st 1 hold 0
+TRACE t 134 x 580.13208 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.54291 vy 0.00000 st 1 hold 0
+TRACE t 135 x 580.28284 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.51459 vy 0.00000 st 1 hold 0
+TRACE t 136 x 580.43359 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.48639 vy 0.00000 st 1 hold 0
+TRACE t 137 x 580.58435 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.45819 vy 0.00000 st 1 hold 0
+TRACE t 138 x 580.73511 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.43005 vy 0.00000 st 1 hold 0
+TRACE t 139 x 580.88586 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.40204 vy 0.00000 st 1 hold 0
+TRACE t 140 x 581.03662 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.37402 vy 0.00000 st 1 hold 0
+TRACE t 141 x 581.18738 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.34607 vy 0.00000 st 1 hold 0
+TRACE t 142 x 581.33813 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.31818 vy 0.00000 st 1 hold 0
+TRACE t 143 x 581.48889 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.29034 vy 0.00000 st 1 hold 0
+TRACE t 144 x 581.63965 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.26257 vy 0.00000 st 1 hold 0
+TRACE t 145 x 581.79041 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.23480 vy 0.00000 st 1 hold 0
+TRACE t 146 x 581.94116 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.20715 vy 0.00000 st 1 hold 0
+TRACE t 147 x 582.09192 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.17950 vy 0.00000 st 1 hold 0
+TRACE t 148 x 582.24268 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.15198 vy 0.00000 st 1 hold 0
+TRACE t 149 x 582.39343 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.12445 vy 0.00000 st 1 hold 0
+TRACE t 150 x 582.54419 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.09698 vy 0.00000 st 1 hold 0
+TRACE t 151 x 582.69495 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.06958 vy 0.00000 st 1 hold 0
+TRACE t 152 x 582.84570 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.04224 vy 0.00000 st 1 hold 0
+TRACE t 153 x 582.99646 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 981.01495 vy 0.00000 st 1 hold 0
+TRACE t 154 x 583.14722 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.98773 vy 0.00000 st 1 hold 0
+TRACE t 155 x 583.29797 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.96057 vy 0.00000 st 1 hold 0
+TRACE t 156 x 583.44873 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.93341 vy 0.00000 st 1 hold 0
+TRACE t 157 x 583.59949 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.90637 vy 0.00000 st 1 hold 0
+TRACE t 158 x 583.75024 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.87933 vy 0.00000 st 1 hold 0
+TRACE t 159 x 583.90100 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.85236 vy 0.00000 st 1 hold 0
+TRACE t 160 x 584.05176 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.82544 vy 0.00000 st 1 hold 0
+TRACE t 161 x 584.20251 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.79858 vy 0.00000 st 1 hold 0
+TRACE t 162 x 584.35327 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.77179 vy 0.00000 st 1 hold 0
+TRACE t 163 x 584.50403 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.74506 vy 0.00000 st 1 hold 0
+TRACE t 164 x 584.65479 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.71832 vy 0.00000 st 1 hold 0
+TRACE t 165 x 584.80554 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.69171 vy 0.00000 st 1 hold 0
+TRACE t 166 x 584.95630 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.66510 vy 0.00000 st 1 hold 0
+TRACE t 167 x 585.10706 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.63855 vy 0.00000 st 1 hold 0
+TRACE t 168 x 585.25781 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.61206 vy 0.00000 st 1 hold 0
+TRACE t 169 x 585.40857 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.58563 vy 0.00000 st 1 hold 0
+TRACE t 170 x 585.55933 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.55927 vy 0.00000 st 1 hold 0
+TRACE t 171 x 585.71008 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.53296 vy 0.00000 st 1 hold 0
+TRACE t 172 x 585.86084 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.50665 vy 0.00000 st 1 hold 0
+TRACE t 173 x 586.01160 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.48047 vy 0.00000 st 1 hold 0
+TRACE t 174 x 586.16235 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.45428 vy 0.00000 st 1 hold 0
+TRACE t 175 x 586.31311 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.42816 vy 0.00000 st 1 hold 0
+TRACE t 176 x 586.46387 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.40210 vy 0.00000 st 1 hold 0
+TRACE t 177 x 586.61462 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.37610 vy 0.00000 st 1 hold 0
+TRACE t 178 x 586.76538 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.35010 vy 0.00000 st 1 hold 0
+TRACE t 179 x 586.91614 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.32422 vy 0.00000 st 1 hold 0
+TRACE t 180 x 587.06689 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.29834 vy 0.00000 st 1 hold 0
+TRACE t 181 x 587.21765 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.27252 vy 0.00000 st 1 hold 0
+TRACE t 182 x 587.36841 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.24677 vy 0.00000 st 1 hold 0
+TRACE t 183 x 587.51917 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.22107 vy 0.00000 st 1 hold 0
+TRACE t 184 x 587.66992 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.19543 vy 0.00000 st 1 hold 0
+TRACE t 185 x 587.82068 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.16980 vy 0.00000 st 1 hold 0
+TRACE t 186 x 587.97144 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.14429 vy 0.00000 st 1 hold 0
+TRACE t 187 x 588.12219 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.11877 vy 0.00000 st 1 hold 0
+TRACE t 188 x 588.27295 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.09332 vy 0.00000 st 1 hold 0
+TRACE t 189 x 588.42371 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.06793 vy 0.00000 st 1 hold 0
+TRACE t 190 x 588.57446 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.04260 vy 0.00000 st 1 hold 0
+TRACE t 191 x 588.72522 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 980.01727 vy 0.00000 st 1 hold 0
+TRACE t 192 x 588.87598 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.99207 vy 0.00000 st 1 hold 0
+TRACE t 193 x 589.02673 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.96686 vy 0.00000 st 1 hold 0
+TRACE t 194 x 589.17749 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.94171 vy 0.00000 st 1 hold 0
+TRACE t 195 x 589.32825 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.91663 vy 0.00000 st 1 hold 0
+TRACE t 196 x 589.47900 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.89154 vy 0.00000 st 1 hold 0
+TRACE t 197 x 589.62976 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.86658 vy 0.00000 st 1 hold 0
+TRACE t 198 x 589.78052 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.84161 vy 0.00000 st 1 hold 0
+TRACE t 199 x 589.93127 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.81671 vy 0.00000 st 1 hold 0
+TRACE t 200 x 590.08203 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.79187 vy 0.00000 st 1 hold 0
+TRACE t 201 x 590.23279 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.76709 vy 0.00000 st 1 hold 0
+TRACE t 202 x 590.38354 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.74237 vy 0.00000 st 1 hold 0
+TRACE t 203 x 590.53430 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.71765 vy 0.00000 st 1 hold 0
+TRACE t 204 x 590.68506 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.69299 vy 0.00000 st 1 hold 0
+TRACE t 205 x 590.83582 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.66840 vy 0.00000 st 1 hold 0
+TRACE t 206 x 590.98657 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.64386 vy 0.00000 st 1 hold 0
+TRACE t 207 x 591.13733 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.61938 vy 0.00000 st 1 hold 0
+TRACE t 208 x 591.28809 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.59491 vy 0.00000 st 1 hold 0
+TRACE t 209 x 591.43884 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.57050 vy 0.00000 st 1 hold 0
+TRACE t 210 x 591.58960 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.54620 vy 0.00000 st 1 hold 0
+TRACE t 211 x 591.74036 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.52185 vy 0.00000 st 1 hold 0
+TRACE t 212 x 591.89111 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.49762 vy 0.00000 st 1 hold 0
+TRACE t 213 x 592.04187 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.47339 vy 0.00000 st 1 hold 0
+TRACE t 214 x 592.19263 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.44928 vy 0.00000 st 1 hold 0
+TRACE t 215 x 592.34338 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.42517 vy 0.00000 st 1 hold 0
+TRACE t 216 x 592.49414 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.40106 vy 0.00000 st 1 hold 0
+TRACE t 217 x 592.64490 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.37708 vy 0.00000 st 1 hold 0
+TRACE t 218 x 592.79565 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.35309 vy 0.00000 st 1 hold 0
+TRACE t 219 x 592.94641 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.32922 vy 0.00000 st 1 hold 0
+TRACE t 220 x 593.09717 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.30536 vy 0.00000 st 1 hold 0
+TRACE t 221 x 593.24792 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.28149 vy 0.00000 st 1 hold 0
+TRACE t 222 x 593.39868 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.25775 vy 0.00000 st 1 hold 0
+TRACE t 223 x 593.54944 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.23401 vy 0.00000 st 1 hold 0
+TRACE t 224 x 593.70020 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.21033 vy 0.00000 st 1 hold 0
+TRACE t 225 x 593.85095 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.18671 vy 0.00000 st 1 hold 0
+TRACE t 226 x 594.00171 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.16315 vy 0.00000 st 1 hold 0
+TRACE t 227 x 594.15247 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.13959 vy 0.00000 st 1 hold 0
+TRACE t 228 x 594.30322 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.11609 vy 0.00000 st 1 hold 0
+TRACE t 229 x 594.45398 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.09265 vy 0.00000 st 1 hold 0
+TRACE t 230 x 594.60474 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.06927 vy 0.00000 st 1 hold 0
+TRACE t 231 x 594.75549 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.04596 vy 0.00000 st 1 hold 0
+TRACE t 232 x 594.90625 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 979.02264 vy 0.00000 st 1 hold 0
+TRACE t 233 x 595.05701 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.99939 vy 0.00000 st 1 hold 0
+TRACE t 234 x 595.20776 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.97620 vy 0.00000 st 1 hold 0
+TRACE t 235 x 595.35852 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.95300 vy 0.00000 st 1 hold 0
+TRACE t 236 x 595.50928 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.92993 vy 0.00000 st 1 hold 0
+TRACE t 237 x 595.66003 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.90686 vy 0.00000 st 1 hold 0
+TRACE t 238 x 595.81079 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.88385 vy 0.00000 st 1 hold 0
+TRACE t 239 x 595.96155 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.86084 vy 0.00000 st 1 hold 0
+TRACE t 240 x 596.11230 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.83795 vy 0.00000 st 1 hold 0
+TRACE t 241 x 596.26306 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.81506 vy 0.00000 st 1 hold 0
+TRACE t 242 x 596.41382 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.79224 vy 0.00000 st 1 hold 0
+TRACE t 243 x 596.56458 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.76941 vy 0.00000 st 1 hold 0
+TRACE t 244 x 596.71533 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.74670 vy 0.00000 st 1 hold 0
+TRACE t 245 x 596.86609 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.72400 vy 0.00000 st 1 hold 0
+TRACE t 246 x 597.01685 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.70135 vy 0.00000 st 1 hold 0
+TRACE t 247 x 597.16760 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.67871 vy 0.00000 st 1 hold 0
+TRACE t 248 x 597.31836 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.65619 vy 0.00000 st 1 hold 0
+TRACE t 249 x 597.46912 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.63367 vy 0.00000 st 1 hold 0
+TRACE t 250 x 597.61987 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.61121 vy 0.00000 st 1 hold 0
+TRACE t 251 x 597.77063 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.58875 vy 0.00000 st 1 hold 0
+TRACE t 252 x 597.92139 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.56641 vy 0.00000 st 1 hold 0
+TRACE t 253 x 598.07214 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.54407 vy 0.00000 st 1 hold 0
+TRACE t 254 x 598.22290 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.52173 vy 0.00000 st 1 hold 0
+TRACE t 255 x 598.37366 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.49951 vy 0.00000 st 1 hold 0
+TRACE t 256 x 598.52441 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.47729 vy 0.00000 st 1 hold 0
+TRACE t 257 x 598.67517 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.45514 vy 0.00000 st 1 hold 0
+TRACE t 258 x 598.82593 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.43304 vy 0.00000 st 1 hold 0
+TRACE t 259 x 598.97668 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.41095 vy 0.00000 st 1 hold 0
+TRACE t 260 x 599.12744 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.38898 vy 0.00000 st 1 hold 0
+TRACE t 261 x 599.27820 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.36700 vy 0.00000 st 1 hold 0
+TRACE t 262 x 599.42896 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.34503 vy 0.00000 st 1 hold 0
+TRACE t 263 x 599.57971 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.32318 vy 0.00000 st 1 hold 0
+TRACE t 264 x 599.73047 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.30133 vy 0.00000 st 1 hold 0
+TRACE t 265 x 599.88123 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.27954 vy 0.00000 st 1 hold 0
+TRACE t 266 x 600.03198 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.25775 vy 0.00000 st 1 hold 0
+TRACE t 267 x 600.18274 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.23602 vy 0.00000 st 1 hold 0
+TRACE t 268 x 600.33350 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.21436 vy 0.00000 st 1 hold 0
+TRACE t 269 x 600.48425 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.19275 vy 0.00000 st 1 hold 0
+TRACE t 270 x 600.63501 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.17114 vy 0.00000 st 1 hold 0
+TRACE t 271 x 600.78577 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.14966 vy 0.00000 st 1 hold 0
+TRACE t 272 x 600.93652 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.12811 vy 0.00000 st 1 hold 0
+TRACE t 273 x 601.08728 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.10669 vy 0.00000 st 1 hold 0
+TRACE t 274 x 601.23804 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.08527 vy 0.00000 st 1 hold 0
+TRACE t 275 x 601.38879 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.06390 vy 0.00000 st 1 hold 0
+TRACE t 276 x 601.53955 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.04260 vy 0.00000 st 1 hold 0
+TRACE t 277 x 601.69031 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.02130 vy 0.00000 st 1 hold 0
+TRACE t 278 x 601.84106 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 978.00006 vy 0.00000 st 1 hold 0
+TRACE t 279 x 601.99182 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.97888 vy 0.00000 st 1 hold 0
+TRACE t 280 x 602.14258 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.95776 vy 0.00000 st 1 hold 0
+TRACE t 281 x 602.29333 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.93665 vy 0.00000 st 1 hold 0
+TRACE t 282 x 602.44409 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.91559 vy 0.00000 st 1 hold 0
+TRACE t 283 x 602.59485 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.89453 vy 0.00000 st 1 hold 0
+TRACE t 284 x 602.74561 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.87354 vy 0.00000 st 1 hold 0
+TRACE t 285 x 602.89636 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.85260 vy 0.00000 st 1 hold 0
+TRACE t 286 x 603.04712 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.83173 vy 0.00000 st 1 hold 0
+TRACE t 287 x 603.19788 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.81085 vy 0.00000 st 1 hold 0
+TRACE t 288 x 603.34863 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.79004 vy 0.00000 st 1 hold 0
+TRACE t 289 x 603.49939 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.76929 vy 0.00000 st 1 hold 0
+TRACE t 290 x 603.65015 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.74860 vy 0.00000 st 1 hold 0
+TRACE t 291 x 603.80090 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.72791 vy 0.00000 st 1 hold 0
+TRACE t 292 x 603.95166 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.70721 vy 0.00000 st 1 hold 0
+TRACE t 293 x 604.10242 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.68665 vy 0.00000 st 1 hold 0
+TRACE t 294 x 604.25317 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.66608 vy 0.00000 st 1 hold 0
+TRACE t 295 x 604.40393 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.64557 vy 0.00000 st 1 hold 0
+TRACE t 296 x 604.55469 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.62506 vy 0.00000 st 1 hold 0
+TRACE t 297 x 604.70544 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.60468 vy 0.00000 st 1 hold 0
+TRACE t 298 x 604.85620 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.58423 vy 0.00000 st 1 hold 0
+TRACE t 299 x 605.00696 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.56390 vy 0.00000 st 1 hold 0
+TRACE t 300 x 605.15771 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.54358 vy 0.00000 st 1 hold 0
+TRACE t 301 x 605.30847 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.52332 vy 0.00000 st 1 hold 0
+TRACE t 302 x 605.45923 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.50311 vy 0.00000 st 1 hold 0
+TRACE t 303 x 605.60999 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.48291 vy 0.00000 st 1 hold 0
+TRACE t 304 x 605.76074 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.46277 vy 0.00000 st 1 hold 0
+TRACE t 305 x 605.91150 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.44263 vy 0.00000 st 1 hold 0
+TRACE t 306 x 606.06226 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.42261 vy 0.00000 st 1 hold 0
+TRACE t 307 x 606.21301 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.40259 vy 0.00000 st 1 hold 0
+TRACE t 308 x 606.36377 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.38257 vy 0.00000 st 1 hold 0
+TRACE t 309 x 606.51453 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.36261 vy 0.00000 st 1 hold 0
+TRACE t 310 x 606.66528 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.34271 vy 0.00000 st 1 hold 0
+TRACE t 311 x 606.81604 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.32288 vy 0.00000 st 1 hold 0
+TRACE t 312 x 606.96680 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.30304 vy 0.00000 st 1 hold 0
+TRACE t 313 x 607.11755 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.28326 vy 0.00000 st 1 hold 0
+TRACE t 314 x 607.26831 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.26349 vy 0.00000 st 1 hold 0
+TRACE t 315 x 607.41907 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.24384 vy 0.00000 st 1 hold 0
+TRACE t 316 x 607.56982 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.22412 vy 0.00000 st 1 hold 0
+TRACE t 317 x 607.72058 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.20453 vy 0.00000 st 1 hold 0
+TRACE t 318 x 607.87134 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.18494 vy 0.00000 st 1 hold 0
+TRACE t 319 x 608.02209 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.16541 vy 0.00000 st 1 hold 0
+TRACE t 320 x 608.17285 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.14587 vy 0.00000 st 1 hold 0
+TRACE t 321 x 608.32361 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.12640 vy 0.00000 st 1 hold 0
+TRACE t 322 x 608.47437 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.10699 vy 0.00000 st 1 hold 0
+TRACE t 323 x 608.62512 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.08765 vy 0.00000 st 1 hold 0
+TRACE t 324 x 608.77588 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.06830 vy 0.00000 st 1 hold 0
+TRACE t 325 x 608.92664 mode cube mini 1 | sim y 983.00000 vy 0.00000 st 1 | real y 977.04895 vy 0.00000 st 1 hold 0
+TRACE t 326 x 609.07739 mode cube mini 1 | sim y 982.99902 vy -0.03000 st 0 | real y 977.02972 vy 0.00000 st 1 hold 0
+TRACE t 327 x 609.22815 mode cube mini 1 | sim y 982.99707 vy -0.06000 st 0 | real y 977.01044 vy 0.00000 st 1 hold 0
+TRACE t 328 x 609.37891 mode cube mini 1 | sim y 982.99414 vy -0.09000 st 0 | real y 976.99127 vy 0.00000 st 1 hold 0
+TRACE t 329 x 609.52966 mode cube mini 1 | sim y 982.99023 vy -0.12000 st 0 | real y 976.97211 vy 0.00000 st 1 hold 0
+TRACE t 330 x 609.68042 mode cube mini 1 | sim y 982.98535 vy -0.15000 st 0 | real y 976.95300 vy 0.00000 st 1 hold 0
+TRACE t 331 x 609.83118 mode cube mini 1 | sim y 982.97949 vy -0.18000 st 0 | real y 976.93396 vy 0.00000 st 1 hold 0
+TRACE t 332 x 609.98193 mode cube mini 1 | sim y 982.97266 vy -0.21000 st 0 | real y 976.91492 vy 0.00000 st 1 hold 0
+TRACE t 333 x 610.13269 mode cube mini 1 | sim y 982.96490 vy -0.24000 st 0 | real y 976.89594 vy 0.00000 st 1 hold 0
+TRACE t 334 x 610.28345 mode cube mini 1 | sim y 982.95618 vy -0.27000 st 0 | real y 976.87695 vy 0.00000 st 1 hold 0
+TRACE t 335 x 610.43420 mode cube mini 1 | sim y 982.94647 vy -0.30000 st 0 | real y 976.85803 vy 0.00000 st 1 hold 0
+TRACE t 336 x 610.58496 mode cube mini 1 | sim y 982.93579 vy -0.33000 st 0 | real y 976.83917 vy 0.00000 st 1 hold 0
+TRACE t 337 x 610.73572 mode cube mini 1 | sim y 982.92413 vy -0.36000 st 0 | real y 976.82031 vy 0.00000 st 1 hold 0
+TRACE t 338 x 610.88647 mode cube mini 1 | sim y 982.91150 vy -0.39000 st 0 | real y 976.80151 vy 0.00000 st 1 hold 0
+TRACE t 339 x 611.03723 mode cube mini 1 | sim y 982.89789 vy -0.42000 st 0 | real y 976.78271 vy 0.00000 st 1 hold 0
+TRACE t 340 x 611.18799 mode cube mini 1 | sim y 982.88330 vy -0.45000 st 0 | real y 976.76404 vy 0.00000 st 1 hold 0
+TRACE t 341 x 611.33875 mode cube mini 1 | sim y 982.86774 vy -0.48000 st 0 | real y 976.74530 vy 0.00000 st 1 hold 0
+TRACE t 342 x 611.48950 mode cube mini 1 | sim y 982.85120 vy -0.51000 st 0 | real y 976.72668 vy 0.00000 st 1 hold 0
+TRACE t 343 x 611.64026 mode cube mini 1 | sim y 982.83368 vy -0.54000 st 0 | real y 976.70807 vy 0.00000 st 1 hold 0
+TRACE t 344 x 611.79102 mode cube mini 1 | sim y 982.81519 vy -0.57000 st 0 | real y 976.68945 vy 0.00000 st 1 hold 0
+TRACE t 345 x 611.94177 mode cube mini 1 | sim y 982.79572 vy -0.60000 st 0 | real y 976.67096 vy 0.00000 st 1 hold 0
+TRACE t 346 x 612.09253 mode cube mini 1 | sim y 982.77527 vy -0.63000 st 0 | real y 976.65247 vy 0.00000 st 1 hold 0
+TRACE t 347 x 612.24329 mode cube mini 1 | sim y 982.75391 vy -0.66000 st 0 | real y 976.63397 vy 0.00000 st 1 hold 0
+TRACE t 348 x 612.39404 mode cube mini 1 | sim y 982.73157 vy -0.69000 st 0 | real y 976.61554 vy 0.00000 st 1 hold 0
+TRACE t 349 x 612.54480 mode cube mini 1 | sim y 982.70825 vy -0.72000 st 0 | real y 976.59717 vy 0.00000 st 1 hold 0
+TRACE t 350 x 612.69556 mode cube mini 1 | sim y 982.68396 vy -0.75000 st 0 | real y 976.57880 vy 0.00000 st 1 hold 0
+TRACE t 351 x 612.84631 mode cube mini 1 | sim y 982.65869 vy -0.78000 st 0 | real y 976.56049 vy 0.00000 st 1 hold 0
+TRACE t 352 x 612.99707 mode cube mini 1 | sim y 982.63245 vy -0.81000 st 0 | real y 976.54224 vy 0.00000 st 1 hold 0
+TRACE t 353 x 613.14783 mode cube mini 1 | sim y 982.60522 vy -0.84000 st 0 | real y 976.52399 vy 0.00000 st 1 hold 0
+TRACE t 354 x 613.29858 mode cube mini 1 | sim y 982.57703 vy -0.87000 st 0 | real y 976.50580 vy 0.00000 st 1 hold 0
+TRACE t 355 x 613.44934 mode cube mini 1 | sim y 982.54785 vy -0.90000 st 0 | real y 976.48761 vy 0.00000 st 1 hold 0
+TRACE t 356 x 613.60010 mode cube mini 1 | sim y 982.51770 vy -0.93000 st 0 | real y 976.46948 vy 0.00000 st 1 hold 0
+TRACE t 357 x 613.75085 mode cube mini 1 | sim y 982.48657 vy -0.96000 st 0 | real y 976.45142 vy 0.00000 st 1 hold 0
+TRACE t 358 x 613.90161 mode cube mini 1 | sim y 982.45447 vy -0.99000 st 0 | real y 976.43335 vy 0.00000 st 1 hold 0
+TRACE t 359 x 614.05237 mode cube mini 1 | sim y 982.42139 vy -1.02000 st 0 | real y 976.41534 vy 0.00000 st 1 hold 0
+TRACE t 360 x 614.20312 mode cube mini 1 | sim y 982.38733 vy -1.05000 st 0 | real y 976.39734 vy 0.00000 st 1 hold 0
+TRACE t 361 x 614.35388 mode cube mini 1 | sim y 982.35229 vy -1.08000 st 0 | real y 976.37939 vy 0.00000 st 1 hold 0
+TRACE t 362 x 614.50464 mode cube mini 1 | sim y 982.31635 vy -1.11000 st 0 | real y 976.36151 vy 0.00000 st 1 hold 0
+TRACE t 363 x 614.65540 mode cube mini 1 | sim y 982.27942 vy -1.14000 st 0 | real y 976.34363 vy 0.00000 st 1 hold 0
+TRACE t 364 x 614.80615 mode cube mini 1 | sim y 982.24152 vy -1.17000 st 0 | real y 976.32581 vy 0.00000 st 1 hold 0
+TRACE t 365 x 614.95691 mode cube mini 1 | sim y 982.20264 vy -1.20000 st 0 | real y 976.30798 vy 0.00000 st 1 hold 0
+TRACE t 366 x 615.10767 mode cube mini 1 | sim y 982.16278 vy -1.23000 st 0 | real y 976.29022 vy 0.00000 st 1 hold 0
+TRACE t 367 x 615.25842 mode cube mini 1 | sim y 982.12195 vy -1.26000 st 0 | real y 976.27252 vy 0.00000 st 1 hold 0
+TRACE t 368 x 615.40918 mode cube mini 1 | sim y 982.08014 vy -1.29000 st 0 | real y 976.25482 vy 0.00000 st 1 hold 0
+TRACE t 369 x 615.55994 mode cube mini 1 | sim y 982.03735 vy -1.32000 st 0 | real y 976.23718 vy 0.00000 st 1 hold 0
+TRACE t 370 x 615.71069 mode cube mini 1 | sim y 981.99359 vy -1.35000 st 0 | real y 976.21954 vy 0.00000 st 1 hold 0
+TRACE t 371 x 615.86145 mode cube mini 1 | sim y 981.94885 vy -1.38000 st 0 | real y 976.20197 vy 0.00000 st 1 hold 0
+TRACE t 372 x 616.01221 mode cube mini 1 | sim y 981.90314 vy -1.41000 st 0 | real y 976.18445 vy 0.00000 st 1 hold 0
+TRACE t 373 x 616.16296 mode cube mini 1 | sim y 981.85645 vy -1.44000 st 0 | real y 976.16693 vy 0.00000 st 1 hold 0
+TRACE t 374 x 616.31372 mode cube mini 1 | sim y 981.80878 vy -1.47000 st 0 | real y 976.14941 vy 0.00000 st 1 hold 0
+TRACE t 375 x 616.46448 mode cube mini 1 | sim y 981.76013 vy -1.50000 st 0 | real y 976.13202 vy 0.00000 st 1 hold 0
+TRACE t 376 x 616.61523 mode cube mini 1 | sim y 981.71051 vy -1.53000 st 0 | real y 976.11462 vy 0.00000 st 1 hold 0
+TRACE t 377 x 616.76599 mode cube mini 1 | sim y 981.65997 vy -1.56000 st 0 | real y 976.09723 vy 0.00000 st 1 hold 0
+TRACE t 378 x 616.91675 mode cube mini 1 | sim y 981.60846 vy -1.59000 st 0 | real y 976.07990 vy 0.00000 st 1 hold 0
+TRACE t 379 x 617.06750 mode cube mini 1 | sim y 981.55597 vy -1.62000 st 0 | real y 976.06262 vy 0.00000 st 1 hold 0
+TRACE t 380 x 617.21826 mode cube mini 1 | sim y 981.50250 vy -1.65000 st 0 | real y 976.04535 vy 0.00000 st 1 hold 0
+TRACE t 381 x 617.36902 mode cube mini 1 | sim y 981.44806 vy -1.68000 st 0 | real y 976.02814 vy 0.00000 st 1 hold 0
+TRACE t 382 x 617.51978 mode cube mini 1 | sim y 981.39264 vy -1.71000 st 0 | real y 976.01093 vy 0.00000 st 1 hold 0
+TRACE t 383 x 617.67053 mode cube mini 1 | sim y 981.33624 vy -1.74000 st 0 | real y 975.99377 vy 0.00000 st 1 hold 0
+TRACE t 384 x 617.82129 mode cube mini 1 | sim y 981.27887 vy -1.77000 st 0 | real y 975.97662 vy 0.00000 st 1 hold 0
+TRACE t 385 x 617.97205 mode cube mini 1 | sim y 981.22052 vy -1.80000 st 0 | real y 975.95953 vy 0.00000 st 1 hold 0
+TRACE t 386 x 618.12280 mode cube mini 1 | sim y 981.16119 vy -1.83000 st 0 | real y 975.94250 vy 0.00000 st 1 hold 0
+TRACE t 387 x 618.27356 mode cube mini 1 | sim y 981.10089 vy -1.86000 st 0 | real y 975.92548 vy 0.00000 st 1 hold 0
+TRACE t 388 x 618.42432 mode cube mini 1 | sim y 981.03961 vy -1.89000 st 0 | real y 975.90851 vy 0.00000 st 1 hold 0
+TRACE t 389 x 618.57507 mode cube mini 1 | sim y 980.97736 vy -1.92000 st 0 | real y 975.89154 vy 0.00000 st 1 hold 0
+TRACE t 390 x 618.72583 mode cube mini 1 | sim y 980.91412 vy -1.95000 st 0 | real y 975.87463 vy 0.00000 st 1 hold 0
+TRACE t 391 x 618.87659 mode cube mini 1 | sim y 980.84998 vy -1.98000 st 0 | real y 975.85779 vy 0.00000 st 1 hold 0
+TRACE t 392 x 619.02734 mode cube mini 1 | sim y 980.78485 vy -2.01000 st 0 | real y 975.84094 vy 0.00000 st 1 hold 0
+TRACE t 393 x 619.17810 mode cube mini 1 | sim y 980.71875 vy -2.04000 st 0 | real y 975.82410 vy 0.00000 st 1 hold 0
+TRACE t 394 x 619.32886 mode cube mini 1 | sim y 980.65167 vy -2.07000 st 0 | real y 975.80737 vy 0.00000 st 1 hold 0
+TRACE t 395 x 619.47961 mode cube mini 1 | sim y 980.58362 vy -2.10000 st 0 | real y 975.79059 vy 0.00000 st 1 hold 0
+TRACE t 396 x 619.63037 mode cube mini 1 | sim y 980.51459 vy -2.13000 st 0 | real y 975.77393 vy 0.00000 st 1 hold 0
+TRACE t 397 x 619.78113 mode cube mini 1 | sim y 980.44458 vy -2.16000 st 0 | real y 975.75720 vy 0.00000 st 1 hold 0
+TRACE t 398 x 619.93188 mode cube mini 1 | sim y 980.37360 vy -2.19000 st 0 | real y 975.74060 vy 0.00000 st 1 hold 0
+TRACE t 399 x 620.08264 mode cube mini 1 | sim y 980.30164 vy -2.22000 st 0 | real y 975.72400 vy 0.00000 st 1 hold 0
+TRACE t 400 x 620.23340 mode cube mini 1 | sim y 980.22870 vy -2.25000 st 0 | real y 975.70740 vy 0.00000 st 1 hold 0
+TRACE t 401 x 620.38416 mode cube mini 1 | sim y 980.15479 vy -2.28000 st 0 | real y 975.69086 vy 0.00000 st 1 hold 0
+TRACE t 402 x 620.53491 mode cube mini 1 | sim y 980.07990 vy -2.31000 st 0 | real y 975.67438 vy 0.00000 st 1 hold 0
+TRACE t 403 x 620.68567 mode cube mini 1 | sim y 980.00403 vy -2.34000 st 0 | real y 975.65790 vy 0.00000 st 1 hold 0
+TRACE t 404 x 620.83643 mode cube mini 1 | sim y 979.92719 vy -2.37000 st 0 | real y 975.64148 vy 0.00000 st 1 hold 0
+TRACE t 405 x 620.98718 mode cube mini 1 | sim y 979.84937 vy -2.40000 st 0 | real y 975.62506 vy 0.00000 st 1 hold 0
+TRACE t 406 x 621.13794 mode cube mini 1 | sim y 979.77063 vy -2.43000 st 0 | real y 975.60870 vy 0.00000 st 1 hold 0
+TRACE t 407 x 621.28870 mode cube mini 1 | sim y 979.69092 vy -2.46000 st 0 | real y 975.59235 vy 0.00000 st 1 hold 0
+TRACE t 408 x 621.43945 mode cube mini 1 | sim y 979.61023 vy -2.49000 st 0 | real y 975.57605 vy 0.00000 st 1 hold 0
+TRACE t 409 x 621.59021 mode cube mini 1 | sim y 979.52856 vy -2.52000 st 0 | real y 975.55981 vy 0.00000 st 1 hold 0
+TRACE t 410 x 621.74097 mode cube mini 1 | sim y 979.44592 vy -2.55000 st 0 | real y 975.54358 vy 0.00000 st 1 hold 0
+TRACE t 411 x 621.89172 mode cube mini 1 | sim y 979.36230 vy -2.58000 st 0 | real y 975.52734 vy 0.00000 st 1 hold 0
+TRACE t 412 x 622.04248 mode cube mini 1 | sim y 979.27771 vy -2.61000 st 0 | real y 975.51117 vy 0.00000 st 1 hold 0
+TRACE t 413 x 622.19324 mode cube mini 1 | sim y 979.19214 vy -2.64000 st 0 | real y 975.49506 vy 0.00000 st 1 hold 0
+TRACE t 414 x 622.34399 mode cube mini 1 | sim y 979.10559 vy -2.67000 st 0 | real y 975.47894 vy 0.00000 st 1 hold 0
+TRACE t 415 x 622.49475 mode cube mini 1 | sim y 979.01807 vy -2.70000 st 0 | real y 975.46289 vy 0.00000 st 1 hold 0
+TRACE t 416 x 622.64551 mode cube mini 1 | sim y 978.92957 vy -2.73000 st 0 | real y 975.44684 vy 0.00000 st 1 hold 0
+TRACE t 417 x 622.79626 mode cube mini 1 | sim y 978.84009 vy -2.76000 st 0 | real y 975.43085 vy 0.00000 st 1 hold 0
+TRACE t 418 x 622.94702 mode cube mini 1 | sim y 978.74963 vy -2.79000 st 0 | real y 975.41486 vy 0.00000 st 1 hold 0
+TRACE t 419 x 623.09778 mode cube mini 1 | sim y 978.65820 vy -2.82000 st 0 | real y 975.39893 vy 0.00000 st 1 hold 0
+TRACE t 420 x 623.24854 mode cube mini 1 | sim y 978.56580 vy -2.85000 st 0 | real y 975.38306 vy 0.00000 st 1 hold 0
+TRACE t 421 x 623.39929 mode cube mini 1 | sim y 978.47247 vy -2.88000 st 0 | real y 975.36719 vy 0.00000 st 1 hold 0
+TRACE t 422 x 623.55005 mode cube mini 1 | sim y 978.37817 vy -2.91000 st 0 | real y 975.35132 vy 0.00000 st 1 hold 0
+TRACE t 423 x 623.70081 mode cube mini 1 | sim y 978.28290 vy -2.94000 st 0 | real y 975.33551 vy 0.00000 st 1 hold 0
+TRACE t 424 x 623.85156 mode cube mini 1 | sim y 978.18665 vy -2.97000 st 0 | real y 975.31976 vy 0.00000 st 1 hold 0
+TRACE t 425 x 624.00232 mode cube mini 1 | sim y 978.08942 vy -3.00000 st 0 | real y 975.30402 vy 0.00000 st 1 hold 0
+TRACE t 426 x 624.15308 mode cube mini 1 | sim y 977.99121 vy -3.03000 st 0 | real y 975.28827 vy 0.00000 st 1 hold 0
+TRACE t 427 x 624.30383 mode cube mini 1 | sim y 977.89203 vy -3.06000 st 0 | real y 975.27264 vy 0.00000 st 1 hold 0
+TRACE t 428 x 624.45459 mode cube mini 1 | sim y 977.79187 vy -3.09000 st 0 | real y 975.25696 vy 0.00000 st 1 hold 0
+TRACE t 429 x 624.60535 mode cube mini 1 | sim y 977.69073 vy -3.12000 st 0 | real y 975.24133 vy 0.00000 st 1 hold 0
+TRACE t 430 x 624.75610 mode cube mini 1 | sim y 977.58862 vy -3.15000 st 0 | real y 975.22577 vy 0.00000 st 1 hold 0
+TRACE t 431 x 624.90686 mode cube mini 1 | sim y 977.48553 vy -3.18000 st 0 | real y 975.21021 vy 0.00000 st 1 hold 0
+TRACE t 432 x 625.05762 mode cube mini 1 | sim y 977.38147 vy -3.21000 st 0 | real y 975.19470 vy 0.00000 st 1 hold 0
+TRACE t 433 x 625.20837 mode cube mini 1 | sim y 977.27643 vy -3.24000 st 0 | real y 975.17920 vy 0.00000 st 1 hold 0
+TRACE t 434 x 625.35913 mode cube mini 1 | sim y 977.17041 vy -3.27000 st 0 | real y 975.16376 vy 0.00000 st 1 hold 0
+TRACE t 435 x 625.50989 mode cube mini 1 | sim y 977.06348 vy -3.30000 st 0 | real y 975.14832 vy 0.00000 st 1 hold 0
+TRACE t 436 x 625.66064 mode cube mini 1 | sim y 976.95557 vy -3.33000 st 0 | real y 975.13293 vy 0.00000 st 1 hold 0
+TRACE t 437 x 625.81140 mode cube mini 1 | sim y 976.84668 vy -3.36000 st 0 | real y 975.11761 vy 0.00000 st 1 hold 0
+TRACE t 438 x 625.96216 mode cube mini 1 | sim y 976.73682 vy -3.39000 st 0 | real y 975.10223 vy 0.00000 st 1 hold 0
+TRACE t 439 x 626.11292 mode cube mini 1 | sim y 976.62598 vy -3.42000 st 0 | real y 975.08698 vy 0.00000 st 1 hold 0
+TRACE t 440 x 626.26367 mode cube mini 1 | sim y 976.51416 vy -3.45000 st 0 | real y 975.07172 vy 0.00000 st 1 hold 0
+TRACE t 441 x 626.41443 mode cube mini 1 | sim y 976.40137 vy -3.48000 st 0 | real y 975.05646 vy 0.00000 st 1 hold 0
+TRACE t 442 x 626.56519 mode cube mini 1 | sim y 976.28760 vy -3.51000 st 0 | real y 975.04126 vy 0.00000 st 1 hold 0
+TRACE t 443 x 626.71594 mode cube mini 1 | sim y 976.17285 vy -3.54000 st 0 | real y 975.02612 vy 0.00000 st 1 hold 0
+TRACE t 444 x 626.86670 mode cube mini 1 | sim y 976.05713 vy -3.57000 st 0 | real y 975.01093 vy 0.00000 st 1 hold 0
+TRACE t 445 x 627.01746 mode cube mini 1 | sim y 975.94043 vy -3.60000 st 0 | real y 974.99585 vy 0.00000 st 1 hold 0
+TRACE t 446 x 627.16821 mode cube mini 1 | sim y 975.82275 vy -3.63000 st 0 | real y 974.98077 vy 0.00000 st 1 hold 0
+TRACE t 447 x 627.31897 mode cube mini 1 | sim y 975.70410 vy -3.66000 st 0 | real y 974.96570 vy 0.00000 st 1 hold 0
+TRACE t 448 x 627.46973 mode cube mini 1 | sim y 975.58447 vy -3.69000 st 0 | real y 974.95068 vy 0.00000 st 1 hold 0
+TRACE t 449 x 627.62048 mode cube mini 1 | sim y 975.46387 vy -3.72000 st 0 | real y 974.93573 vy 0.00000 st 1 hold 0
+TRACE t 450 x 627.77124 mode cube mini 1 | sim y 975.34235 vy -3.75000 st 0 | real y 974.92078 vy 0.00000 st 1 hold 0
+TRACE t 451 x 627.92200 mode cube mini 1 | sim y 975.21985 vy -3.78000 st 0 | real y 974.90582 vy 0.00000 st 1 hold 0
+TRACE t 452 x 628.07275 mode cube mini 1 | sim y 975.09637 vy -3.81000 st 0 | real y 974.89093 vy 0.00000 st 1 hold 0
+TRACE t 453 x 628.22351 mode cube mini 1 | sim y 974.97192 vy -3.84000 st 0 | real y 974.87610 vy 0.00000 st 1 hold 0
+TRACE t 454 x 628.37427 mode cube mini 1 | sim y 974.84650 vy -3.87000 st 0 | real y 974.86127 vy 0.00000 st 1 hold 0
+TRACE t 455 x 628.52502 mode cube mini 1 | sim y 974.72009 vy -3.90000 st 0 | real y 974.84644 vy 0.00000 st 1 hold 0
+TRACE t 456 x 628.67578 mode cube mini 1 | sim y 974.59271 vy -3.93000 st 0 | real y 974.83167 vy 0.00000 st 1 hold 0
+TRACE t 457 x 628.82654 mode cube mini 1 | sim y 974.46436 vy -3.96000 st 0 | real y 974.81696 vy 0.00000 st 1 hold 0
+TRACE t 458 x 628.97729 mode cube mini 1 | sim y 974.33502 vy -3.99000 st 0 | real y 974.80225 vy 0.00000 st 1 hold 0
+TRACE t 459 x 629.12805 mode cube mini 1 | sim y 974.20471 vy -4.02000 st 0 | real y 974.78754 vy 0.00000 st 1 hold 0
+TRACE t 460 x 629.27881 mode cube mini 1 | sim y 974.07343 vy -4.05000 st 0 | real y 974.77289 vy 0.00000 st 1 hold 0
+TRACE t 461 x 629.42957 mode cube mini 1 | sim y 973.94116 vy -4.08000 st 0 | real y 974.75830 vy 0.00000 st 1 hold 0
+TRACE t 462 x 629.58032 mode cube mini 1 | sim y 973.80792 vy -4.11000 st 0 | real y 974.74371 vy 0.00000 st 1 hold 0
+TRACE t 463 x 629.73108 mode cube mini 1 | sim y 973.67371 vy -4.14000 st 0 | real y 974.72913 vy 0.00000 st 1 hold 0
+TRACE t 464 x 629.88184 mode cube mini 1 | sim y 973.53857 vy -4.17000 st 0 | real y 974.71460 vy 0.00000 st 1 hold 0
+TRACE t 465 x 630.03259 mode cube mini 1 | sim y 973.40247 vy -4.20000 st 0 | real y 974.70007 vy 0.00000 st 1 hold 0
+TRACE t 466 x 630.18335 mode cube mini 1 | sim y 973.26538 vy -4.23000 st 0 | real y 974.68561 vy 0.00000 st 1 hold 0
+TRACE t 467 x 630.33411 mode cube mini 1 | sim y 973.12732 vy -4.26000 st 0 | real y 974.67120 vy 0.00000 st 1 hold 0
+TRACE t 468 x 630.48486 mode cube mini 1 | sim y 972.98828 vy -4.29000 st 0 | real y 974.65680 vy 0.00000 st 1 hold 0
+TRACE t 469 x 630.63562 mode cube mini 1 | sim y 972.84827 vy -4.32000 st 0 | real y 974.64240 vy 0.00000 st 1 hold 0
+TRACE t 470 x 630.78638 mode cube mini 1 | sim y 972.70728 vy -4.35000 st 0 | real y 974.62805 vy 0.00000 st 1 hold 0
+TRACE t 471 x 630.93713 mode cube mini 1 | sim y 972.56531 vy -4.38000 st 0 | real y 974.61371 vy 0.00000 st 1 hold 0
+TRACE t 472 x 631.08789 mode cube mini 1 | sim y 972.42236 vy -4.41000 st 0 | real y 974.59943 vy 0.00000 st 1 hold 0
+TRACE t 473 x 631.23865 mode cube mini 1 | sim y 972.27844 vy -4.44000 st 0 | real y 974.58521 vy 0.00000 st 1 hold 0
+TRACE t 474 x 631.38940 mode cube mini 1 | sim y 972.13354 vy -4.47000 st 0 | real y 974.57092 vy 0.00000 st 1 hold 0
+TRACE t 475 x 631.54016 mode cube mini 1 | sim y 971.98767 vy -4.50000 st 0 | real y 974.55676 vy 0.00000 st 1 hold 0
+TRACE t 476 x 631.69092 mode cube mini 1 | sim y 971.84082 vy -4.53000 st 0 | real y 974.54254 vy 0.00000 st 1 hold 0
+TRACE t 477 x 631.84167 mode cube mini 1 | sim y 971.69299 vy -4.56000 st 0 | real y 974.52844 vy 0.00000 st 1 hold 0
+TRACE t 478 x 631.99243 mode cube mini 1 | sim y 971.54419 vy -4.59000 st 0 | real y 974.51428 vy 0.00000 st 1 hold 0
+TRACE t 479 x 632.14319 mode cube mini 1 | sim y 971.39447 vy -4.62000 st 0 | real y 974.50024 vy 0.00000 st 1 hold 0
+TRACE t 480 x 632.29395 mode cube mini 1 | sim y 971.24377 vy -4.65000 st 0 | real y 974.48615 vy 0.00000 st 1 hold 0
+TRACE t 481 x 632.44470 mode cube mini 1 | sim y 971.09210 vy -4.68000 st 0 | real y 974.47211 vy 0.00000 st 1 hold 0
+TRACE t 482 x 632.59546 mode cube mini 1 | sim y 970.93945 vy -4.71000 st 0 | real y 974.45813 vy 0.00000 st 1 hold 0
+TRACE t 483 x 632.74622 mode cube mini 1 | sim y 970.78583 vy -4.74000 st 0 | real y 974.44415 vy 0.00000 st 1 hold 0
+TRACE t 484 x 632.89697 mode cube mini 1 | sim y 970.63123 vy -4.77000 st 0 | real y 974.43024 vy 0.00000 st 1 hold 0
+TRACE t 485 x 633.04773 mode cube mini 1 | sim y 970.47565 vy -4.80000 st 0 | real y 974.41632 vy 0.00000 st 1 hold 0
+TRACE t 486 x 633.19849 mode cube mini 1 | sim y 970.31909 vy -4.83000 st 0 | real y 974.40240 vy 0.00000 st 1 hold 0
+TRACE t 487 x 633.34924 mode cube mini 1 | sim y 970.16156 vy -4.86000 st 0 | real y 974.38855 vy 0.00000 st 1 hold 0
+TRACE t 488 x 633.50000 mode cube mini 1 | sim y 970.00305 vy -4.89000 st 0 | real y 974.37476 vy 0.00000 st 1 hold 0
+TRACE t 489 x 633.65076 mode cube mini 1 | sim y 969.84357 vy -4.92000 st 0 | real y 974.36096 vy 0.00000 st 1 hold 0
+TRACE t 490 x 633.80151 mode cube mini 1 | sim y 969.68311 vy -4.95000 st 0 | real y 974.34717 vy 0.00000 st 1 hold 0
+TRACE t 491 x 633.95227 mode cube mini 1 | sim y 969.52167 vy -4.98000 st 0 | real y 974.33344 vy 0.00000 st 1 hold 0
+TRACE t 492 x 634.10303 mode cube mini 1 | sim y 969.35925 vy -5.01000 st 0 | real y 974.31970 vy 0.00000 st 1 hold 0
+TRACE t 493 x 634.25378 mode cube mini 1 | sim y 969.19586 vy -5.04000 st 0 | real y 974.30603 vy 0.00000 st 1 hold 0
+TRACE t 494 x 634.40454 mode cube mini 1 | sim y 969.03156 vy -5.07000 st 0 | real y 974.29236 vy 0.00000 st 1 hold 0
+TRACE t 495 x 634.55530 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.27875 vy 0.00000 st 1 hold 0
+TRACE t 496 x 634.70605 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.26514 vy 0.00000 st 1 hold 0
+TRACE t 497 x 634.85681 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.25159 vy 0.00000 st 1 hold 0
+TRACE t 498 x 635.00757 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.23804 vy 0.00000 st 1 hold 0
+TRACE t 499 x 635.15833 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.22449 vy 0.00000 st 1 hold 0
+TRACE t 500 x 635.30908 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.21100 vy 0.00000 st 1 hold 0
+TRACE t 501 x 635.45984 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.19757 vy 0.00000 st 1 hold 0
+TRACE t 502 x 635.61060 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.18408 vy 0.00000 st 1 hold 0
+TRACE t 503 x 635.76135 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.17072 vy 0.00000 st 1 hold 0
+TRACE t 504 x 635.91211 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.15735 vy 0.00000 st 1 hold 0
+TRACE t 505 x 636.06287 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.14398 vy 0.00000 st 1 hold 0
+TRACE t 506 x 636.21362 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.13068 vy 0.00000 st 1 hold 0
+TRACE t 507 x 636.36438 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.11737 vy 0.00000 st 1 hold 0
+TRACE t 508 x 636.51514 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.10406 vy 0.00000 st 1 hold 0
+TRACE t 509 x 636.66589 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.09088 vy 0.00000 st 1 hold 0
+TRACE t 510 x 636.81665 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.07764 vy 0.00000 st 1 hold 0
+TRACE t 511 x 636.96741 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.06445 vy 0.00000 st 1 hold 0
+TRACE t 512 x 637.11816 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.05127 vy 0.00000 st 1 hold 0
+TRACE t 513 x 637.26892 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.03815 vy 0.00000 st 1 hold 0
+TRACE t 514 x 637.41968 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.02509 vy 0.00000 st 1 hold 0
+TRACE t 515 x 637.57043 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 974.01196 vy 0.00000 st 1 hold 0
+TRACE t 516 x 637.72119 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.99890 vy 0.00000 st 1 hold 0
+TRACE t 517 x 637.87195 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.98590 vy 0.00000 st 1 hold 0
+TRACE t 518 x 638.02271 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.97290 vy 0.00000 st 1 hold 0
+TRACE t 519 x 638.17346 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.95996 vy 0.00000 st 1 hold 0
+TRACE t 520 x 638.32422 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.94702 vy 0.00000 st 1 hold 0
+TRACE t 521 x 638.47498 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.93408 vy 0.00000 st 1 hold 0
+TRACE t 522 x 638.62573 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.92120 vy 0.00000 st 1 hold 0
+TRACE t 523 x 638.77649 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.90833 vy 0.00000 st 1 hold 0
+TRACE t 524 x 638.92725 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.89551 vy 0.00000 st 1 hold 0
+TRACE t 525 x 639.07800 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.88269 vy 0.00000 st 1 hold 0
+TRACE t 526 x 639.22876 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.86993 vy 0.00000 st 1 hold 0
+TRACE t 527 x 639.37952 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.85718 vy 0.00000 st 1 hold 0
+TRACE t 528 x 639.53027 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.84442 vy 0.00000 st 1 hold 0
+TRACE t 529 x 639.68103 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.83173 vy 0.00000 st 1 hold 0
+TRACE t 530 x 639.83179 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.81903 vy 0.00000 st 1 hold 0
+TRACE t 531 x 639.98254 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.80640 vy 0.00000 st 1 hold 0
+TRACE t 532 x 640.13330 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.79376 vy 0.00000 st 1 hold 0
+TRACE t 533 x 640.28406 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.78119 vy 0.00000 st 1 hold 0
+TRACE t 534 x 640.43481 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.76862 vy 0.00000 st 1 hold 0
+TRACE t 535 x 640.58557 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.75604 vy 0.00000 st 1 hold 0
+TRACE t 536 x 640.73633 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.74353 vy 0.00000 st 1 hold 0
+TRACE t 537 x 640.88708 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.73102 vy 0.00000 st 1 hold 0
+TRACE t 538 x 641.03784 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.71857 vy 0.00000 st 1 hold 0
+TRACE t 539 x 641.18860 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.70612 vy 0.00000 st 1 hold 0
+TRACE t 540 x 641.33936 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.69373 vy 0.00000 st 1 hold 0
+TRACE t 541 x 641.49011 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.68134 vy 0.00000 st 1 hold 0
+TRACE t 542 x 641.64087 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.66895 vy 0.00000 st 1 hold 0
+TRACE t 543 x 641.79163 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.65662 vy 0.00000 st 1 hold 0
+TRACE t 544 x 641.94238 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.64429 vy 0.00000 st 1 hold 0
+TRACE t 545 x 642.09314 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.63202 vy 0.00000 st 1 hold 0
+TRACE t 546 x 642.24390 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.61975 vy 0.00000 st 1 hold 0
+TRACE t 547 x 642.39465 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.60748 vy 0.00000 st 1 hold 0
+TRACE t 548 x 642.54541 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.59528 vy 0.00000 st 1 hold 0
+TRACE t 549 x 642.69617 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.58313 vy 0.00000 st 1 hold 0
+TRACE t 550 x 642.84692 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.57092 vy 0.00000 st 1 hold 0
+TRACE t 551 x 642.99768 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.55884 vy 0.00000 st 1 hold 0
+TRACE t 552 x 643.14844 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.54669 vy 0.00000 st 1 hold 0
+TRACE t 553 x 643.29919 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.53461 vy 0.00000 st 1 hold 0
+TRACE t 554 x 643.44995 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.52258 vy 0.00000 st 1 hold 0
+TRACE t 555 x 643.60071 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.51050 vy 0.00000 st 1 hold 0
+TRACE t 556 x 643.75146 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.49854 vy 0.00000 st 1 hold 0
+TRACE t 557 x 643.90222 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.48651 vy 0.00000 st 1 hold 0
+TRACE t 558 x 644.05298 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.47455 vy 0.00000 st 1 hold 0
+TRACE t 559 x 644.20374 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.46265 vy 0.00000 st 1 hold 0
+TRACE t 560 x 644.35449 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.45074 vy 0.00000 st 1 hold 0
+TRACE t 561 x 644.50525 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.43884 vy 0.00000 st 1 hold 0
+TRACE t 562 x 644.65601 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.42700 vy 0.00000 st 1 hold 0
+TRACE t 563 x 644.80676 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.41516 vy 0.00000 st 1 hold 0
+TRACE t 564 x 644.95752 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.40332 vy 0.00000 st 1 hold 0
+TRACE t 565 x 645.10828 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.39154 vy 0.00000 st 1 hold 0
+TRACE t 566 x 645.25903 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.37976 vy 0.00000 st 1 hold 0
+TRACE t 567 x 645.40979 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.36804 vy 0.00000 st 1 hold 0
+TRACE t 568 x 645.56055 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.35632 vy 0.00000 st 1 hold 0
+TRACE t 569 x 645.71130 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.34460 vy 0.00000 st 1 hold 0
+TRACE t 570 x 645.86206 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.33295 vy 0.00000 st 1 hold 0
+TRACE t 571 x 646.01282 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.32135 vy 0.00000 st 1 hold 0
+TRACE t 572 x 646.16357 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.30969 vy 0.00000 st 1 hold 0
+TRACE t 573 x 646.31433 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.29810 vy 0.00000 st 1 hold 0
+TRACE t 574 x 646.46509 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.28656 vy 0.00000 st 1 hold 0
+TRACE t 575 x 646.61584 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.27502 vy 0.00000 st 1 hold 0
+TRACE t 576 x 646.76660 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.26349 vy 0.00000 st 1 hold 0
+TRACE t 577 x 646.91736 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.25201 vy 0.00000 st 1 hold 0
+TRACE t 578 x 647.06812 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.24054 vy 0.00000 st 1 hold 0
+TRACE t 579 x 647.21887 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.22906 vy 0.00000 st 1 hold 0
+TRACE t 580 x 647.36963 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.21765 vy 0.00000 st 1 hold 0
+TRACE t 581 x 647.52039 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.20624 vy 0.00000 st 1 hold 0
+TRACE t 582 x 647.67114 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.19489 vy 0.00000 st 1 hold 0
+TRACE t 583 x 647.82190 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.18353 vy 0.00000 st 1 hold 0
+TRACE t 584 x 647.97266 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.17218 vy 0.00000 st 1 hold 0
+TRACE t 585 x 648.12341 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.16089 vy 0.00000 st 1 hold 0
+TRACE t 586 x 648.27417 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.14960 vy 0.00000 st 1 hold 0
+TRACE t 587 x 648.42493 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.13831 vy 0.00000 st 1 hold 0
+TRACE t 588 x 648.57568 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.12708 vy 0.00000 st 1 hold 0
+TRACE t 589 x 648.72644 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.11591 vy 0.00000 st 1 hold 0
+TRACE t 590 x 648.87720 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.10468 vy 0.00000 st 1 hold 0
+TRACE t 591 x 649.02795 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.09351 vy 0.00000 st 1 hold 0
+TRACE t 592 x 649.17871 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.08240 vy 0.00000 st 1 hold 0
+TRACE t 593 x 649.32947 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.07129 vy 0.00000 st 1 hold 0
+TRACE t 594 x 649.48022 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.06018 vy 0.00000 st 1 hold 0
+TRACE t 595 x 649.63098 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.04907 vy 0.00000 st 1 hold 0
+TRACE t 596 x 649.78174 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.03802 vy 0.00000 st 1 hold 0
+TRACE t 597 x 649.93250 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.02704 vy 0.00000 st 1 hold 0
+TRACE t 598 x 650.08325 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.01599 vy 0.00000 st 1 hold 0
+TRACE t 599 x 650.23401 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 973.00500 vy 0.00000 st 1 hold 0
+TRACE t 600 x 650.38477 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.99408 vy 0.00000 st 1 hold 0
+TRACE t 601 x 650.53552 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.98315 vy 0.00000 st 1 hold 0
+TRACE t 602 x 650.68628 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.97223 vy 0.00000 st 1 hold 0
+TRACE t 603 x 650.83704 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.96136 vy 0.00000 st 1 hold 0
+TRACE t 604 x 650.98779 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.95050 vy 0.00000 st 1 hold 0
+TRACE t 605 x 651.13855 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.93964 vy 0.00000 st 1 hold 0
+TRACE t 606 x 651.28931 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.92883 vy 0.00000 st 1 hold 0
+TRACE t 607 x 651.44006 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.91803 vy 0.00000 st 1 hold 0
+TRACE t 608 x 651.59082 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.90723 vy 0.00000 st 1 hold 0
+TRACE t 609 x 651.74158 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.89648 vy 0.00000 st 1 hold 0
+TRACE t 610 x 651.89233 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.88574 vy 0.00000 st 1 hold 0
+TRACE t 611 x 652.04309 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.87506 vy 0.00000 st 1 hold 0
+TRACE t 612 x 652.19385 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.86438 vy 0.00000 st 1 hold 0
+TRACE t 613 x 652.34460 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.85370 vy 0.00000 st 1 hold 0
+TRACE t 614 x 652.49536 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.84302 vy 0.00000 st 1 hold 0
+TRACE t 615 x 652.64612 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.83240 vy 0.00000 st 1 hold 0
+TRACE t 616 x 652.79688 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.82184 vy 0.00000 st 1 hold 0
+TRACE t 617 x 652.94763 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.81128 vy 0.00000 st 1 hold 0
+TRACE t 618 x 653.09839 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.80072 vy 0.00000 st 1 hold 0
+TRACE t 619 x 653.24915 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.79016 vy 0.00000 st 1 hold 0
+TRACE t 620 x 653.39990 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.77966 vy 0.00000 st 1 hold 0
+TRACE t 621 x 653.55066 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.76917 vy 0.00000 st 1 hold 0
+TRACE t 622 x 653.70142 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.75873 vy 0.00000 st 1 hold 0
+TRACE t 623 x 653.85217 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.74829 vy 0.00000 st 1 hold 0
+TRACE t 624 x 654.00293 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.73785 vy 0.00000 st 1 hold 0
+TRACE t 625 x 654.15369 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.72742 vy 0.00000 st 1 hold 0
+TRACE t 626 x 654.30444 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.71704 vy 0.00000 st 1 hold 0
+TRACE t 627 x 654.45520 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.70673 vy 0.00000 st 1 hold 0
+TRACE t 628 x 654.60596 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.69635 vy 0.00000 st 1 hold 0
+TRACE t 629 x 654.75671 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.68604 vy 0.00000 st 1 hold 0
+TRACE t 630 x 654.90747 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.67578 vy 0.00000 st 1 hold 0
+TRACE t 631 x 655.05823 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.66553 vy 0.00000 st 1 hold 0
+TRACE t 632 x 655.20898 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.65527 vy 0.00000 st 1 hold 0
+TRACE t 633 x 655.35974 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.64502 vy 0.00000 st 1 hold 0
+TRACE t 634 x 655.51050 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.63483 vy 0.00000 st 1 hold 0
+TRACE t 635 x 655.66125 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.62463 vy 0.00000 st 1 hold 0
+TRACE t 636 x 655.81201 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.61450 vy 0.00000 st 1 hold 0
+TRACE t 637 x 655.96277 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.60431 vy 0.00000 st 1 hold 0
+TRACE t 638 x 656.11353 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.59424 vy 0.00000 st 1 hold 0
+TRACE t 639 x 656.26428 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.58411 vy 0.00000 st 1 hold 0
+TRACE t 640 x 656.41504 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.57404 vy 0.00000 st 1 hold 0
+TRACE t 641 x 656.56580 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.56396 vy 0.00000 st 1 hold 0
+TRACE t 642 x 656.71655 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.55396 vy 0.00000 st 1 hold 0
+TRACE t 643 x 656.86731 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.54395 vy 0.00000 st 1 hold 0
+TRACE t 644 x 657.01807 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.53394 vy 0.00000 st 1 hold 0
+TRACE t 645 x 657.16882 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.52399 vy 0.00000 st 1 hold 0
+TRACE t 646 x 657.31958 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.51404 vy 0.00000 st 1 hold 0
+TRACE t 647 x 657.47034 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.50409 vy 0.00000 st 1 hold 0
+TRACE t 648 x 657.62109 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.49420 vy 0.00000 st 1 hold 0
+TRACE t 649 x 657.77185 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.48431 vy 0.00000 st 1 hold 0
+TRACE t 650 x 657.92261 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.47443 vy 0.00000 st 1 hold 0
+TRACE t 651 x 658.07336 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.46454 vy 0.00000 st 1 hold 0
+TRACE t 652 x 658.22412 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.45471 vy 0.00000 st 1 hold 0
+TRACE t 653 x 658.37488 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.44495 vy 0.00000 st 1 hold 0
+TRACE t 654 x 658.52563 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.43512 vy 0.00000 st 1 hold 0
+TRACE t 655 x 658.67639 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.42535 vy 0.00000 st 1 hold 0
+TRACE t 656 x 658.82715 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.41565 vy 0.00000 st 1 hold 0
+TRACE t 657 x 658.97791 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.40588 vy 0.00000 st 1 hold 0
+TRACE t 658 x 659.12866 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.39624 vy 0.00000 st 1 hold 0
+TRACE t 659 x 659.27942 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.38654 vy 0.00000 st 1 hold 0
+TRACE t 660 x 659.43018 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.37689 vy 0.00000 st 1 hold 0
+TRACE t 661 x 659.58093 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.36725 vy 0.00000 st 1 hold 0
+TRACE t 662 x 659.73169 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.35760 vy 0.00000 st 1 hold 0
+TRACE t 663 x 659.88245 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.34802 vy 0.00000 st 1 hold 0
+TRACE t 664 x 660.03320 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.33844 vy 0.00000 st 1 hold 0
+TRACE t 665 x 660.18396 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.32886 vy 0.00000 st 1 hold 0
+TRACE t 666 x 660.33472 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.31934 vy 0.00000 st 1 hold 0
+TRACE t 667 x 660.48547 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.30981 vy 0.00000 st 1 hold 0
+TRACE t 668 x 660.63623 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.30029 vy 0.00000 st 1 hold 0
+TRACE t 669 x 660.78699 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.29077 vy 0.00000 st 1 hold 0
+TRACE t 670 x 660.93774 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.28131 vy 0.00000 st 1 hold 0
+TRACE t 671 x 661.08850 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.27191 vy 0.00000 st 1 hold 0
+TRACE t 672 x 661.23926 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.26245 vy 0.00000 st 1 hold 0
+TRACE t 673 x 661.39001 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.25305 vy 0.00000 st 1 hold 0
+TRACE t 674 x 661.54077 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.24371 vy 0.00000 st 1 hold 0
+TRACE t 675 x 661.69153 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.23431 vy 0.00000 st 1 hold 0
+TRACE t 676 x 661.84229 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.22498 vy 0.00000 st 1 hold 0
+TRACE t 677 x 661.99304 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.21564 vy 0.00000 st 1 hold 0
+TRACE t 678 x 662.14380 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.20636 vy 0.00000 st 1 hold 0
+TRACE t 679 x 662.29456 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.19708 vy 0.00000 st 1 hold 0
+TRACE t 680 x 662.44531 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.18781 vy 0.00000 st 1 hold 0
+TRACE t 681 x 662.59607 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.17859 vy 0.00000 st 1 hold 0
+TRACE t 682 x 662.74683 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.16931 vy 0.00000 st 1 hold 0
+TRACE t 683 x 662.89758 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.16016 vy 0.00000 st 1 hold 0
+TRACE t 684 x 663.04834 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.15094 vy 0.00000 st 1 hold 0
+TRACE t 685 x 663.19910 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.14178 vy 0.00000 st 1 hold 0
+TRACE t 686 x 663.34985 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.13263 vy 0.00000 st 1 hold 0
+TRACE t 687 x 663.50061 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.12347 vy 0.00000 st 1 hold 0
+TRACE t 688 x 663.65137 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.11438 vy 0.00000 st 1 hold 0
+TRACE t 689 x 663.80212 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.10529 vy 0.00000 st 1 hold 0
+TRACE t 690 x 663.95288 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.09619 vy 0.00000 st 1 hold 0
+TRACE t 691 x 664.10364 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.08716 vy 0.00000 st 1 hold 0
+TRACE t 692 x 664.25439 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.07812 vy 0.00000 st 1 hold 0
+TRACE t 693 x 664.40515 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.06909 vy 0.00000 st 1 hold 0
+TRACE t 694 x 664.55591 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.06012 vy 0.00000 st 1 hold 0
+TRACE t 695 x 664.70667 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.05115 vy 0.00000 st 1 hold 0
+TRACE t 696 x 664.85742 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.04218 vy 0.00000 st 1 hold 0
+TRACE t 697 x 665.00818 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.03326 vy 0.00000 st 1 hold 0
+TRACE t 698 x 665.15894 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.02435 vy 0.00000 st 1 hold 0
+TRACE t 699 x 665.30969 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.01544 vy 0.00000 st 1 hold 0
+TRACE t 700 x 665.46045 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 972.00653 vy 0.00000 st 1 hold 0
+TRACE t 701 x 665.61121 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.99768 vy 0.00000 st 1 hold 0
+TRACE t 702 x 665.76196 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.98883 vy 0.00000 st 1 hold 0
+TRACE t 703 x 665.91272 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.98004 vy 0.00000 st 1 hold 0
+TRACE t 704 x 666.06348 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.97119 vy 0.00000 st 1 hold 0
+TRACE t 705 x 666.21423 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.96240 vy 0.00000 st 1 hold 0
+TRACE t 706 x 666.36499 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.95367 vy 0.00000 st 1 hold 0
+TRACE t 707 x 666.51575 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.94489 vy 0.00000 st 1 hold 0
+TRACE t 708 x 666.66650 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.93616 vy 0.00000 st 1 hold 0
+TRACE t 709 x 666.81726 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.92743 vy 0.00000 st 1 hold 0
+TRACE t 710 x 666.96802 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.91876 vy 0.00000 st 1 hold 0
+TRACE t 711 x 667.11877 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.91010 vy 0.00000 st 1 hold 0
+TRACE t 712 x 667.26953 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.90143 vy 0.00000 st 1 hold 0
+TRACE t 713 x 667.42029 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.89276 vy 0.00000 st 1 hold 0
+TRACE t 714 x 667.57104 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.88416 vy 0.00000 st 1 hold 0
+TRACE t 715 x 667.72180 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.87555 vy 0.00000 st 1 hold 0
+TRACE t 716 x 667.87256 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.86694 vy 0.00000 st 1 hold 0
+TRACE t 717 x 668.02332 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.85840 vy 0.00000 st 1 hold 0
+TRACE t 718 x 668.17407 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.84985 vy 0.00000 st 1 hold 0
+TRACE t 719 x 668.32483 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.84131 vy 0.00000 st 1 hold 0
+TRACE t 720 x 668.47559 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.83276 vy 0.00000 st 1 hold 0
+TRACE t 721 x 668.62634 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.82428 vy 0.00000 st 1 hold 0
+TRACE t 722 x 668.77710 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.81580 vy 0.00000 st 1 hold 0
+TRACE t 723 x 668.92786 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.80737 vy 0.00000 st 1 hold 0
+TRACE t 724 x 669.07861 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.79889 vy 0.00000 st 1 hold 0
+TRACE t 725 x 669.22937 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.79047 vy 0.00000 st 1 hold 0
+TRACE t 726 x 669.38013 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.78204 vy 0.00000 st 1 hold 0
+TRACE t 727 x 669.53088 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.77368 vy 0.00000 st 1 hold 0
+TRACE t 728 x 669.68164 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.76532 vy 0.00000 st 1 hold 0
+TRACE t 729 x 669.83240 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.75696 vy 0.00000 st 1 hold 0
+TRACE t 730 x 669.98315 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.74860 vy 0.00000 st 1 hold 0
+TRACE t 731 x 670.13391 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.74030 vy 0.00000 st 1 hold 0
+TRACE t 732 x 670.28467 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.73199 vy 0.00000 st 1 hold 0
+TRACE t 733 x 670.43542 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.72369 vy 0.00000 st 1 hold 0
+TRACE t 734 x 670.58618 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.71545 vy 0.00000 st 1 hold 0
+TRACE t 735 x 670.73694 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.70721 vy 0.00000 st 1 hold 0
+TRACE t 736 x 670.88770 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.69897 vy 0.00000 st 1 hold 0
+TRACE t 737 x 671.03845 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.69073 vy 0.00000 st 1 hold 0
+TRACE t 738 x 671.18921 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.68256 vy 0.00000 st 1 hold 0
+TRACE t 739 x 671.33997 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.67438 vy 0.00000 st 1 hold 0
+TRACE t 740 x 671.49072 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.66620 vy 0.00000 st 1 hold 0
+TRACE t 741 x 671.64148 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.65808 vy 0.00000 st 1 hold 0
+TRACE t 742 x 671.79224 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.64996 vy 0.00000 st 1 hold 0
+TRACE t 743 x 671.94299 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.64185 vy 0.00000 st 1 hold 0
+TRACE t 744 x 672.09375 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.63373 vy 0.00000 st 1 hold 0
+TRACE t 745 x 672.24451 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.62567 vy 0.00000 st 1 hold 0
+TRACE t 746 x 672.39526 mode cube mini 1 | sim y 969.00000 vy 0.00000 st 1 | real y 971.61761 vy 0.00000 st 1 hold 0
+TRACE t 747 x 672.54602 mode cube mini 1 | sim y 969.00000 vy 8.49600 st 0 | real y 971.60956 vy 8.49600 st 0 hold 1
+TRACE t 748 x 672.69678 mode cube mini 1 | sim y 969.27441 vy 8.46600 st 0 | real y 971.88397 vy 8.46600 st 0 hold 1
+TRACE t 749 x 672.84753 mode cube mini 1 | sim y 969.54785 vy 8.43600 st 0 | real y 972.15741 vy 8.43600 st 0 hold 1
+TRACE t 750 x 672.99829 mode cube mini 1 | sim y 969.82031 vy 8.40600 st 0 | real y 972.42987 vy 8.40600 st 0 hold 1
+TRACE t 751 x 673.14905 mode cube mini 1 | sim y 970.09180 vy 8.37600 st 0 | real y 972.70135 vy 8.37600 st 0 hold 1
+TRACE t 752 x 673.29980 mode cube mini 1 | sim y 970.36230 vy 8.34600 st 0 | real y 972.97186 vy 8.34600 st 0 hold 1
+TRACE t 753 x 673.45056 mode cube mini 1 | sim y 970.63184 vy 8.31600 st 0 | real y 973.24139 vy 8.31600 st 0 hold 1
+TRACE t 754 x 673.60132 mode cube mini 1 | sim y 970.90039 vy 8.28600 st 0 | real y 973.50995 vy 8.28600 st 0 hold 1
+TRACE t 755 x 673.75208 mode cube mini 1 | sim y 971.16797 vy 8.25600 st 0 | real y 973.77753 vy 8.25600 st 0 hold 1
+TRACE t 756 x 673.90283 mode cube mini 1 | sim y 971.43457 vy 8.22600 st 0 | real y 974.04413 vy 8.22600 st 0 hold 1
+TRACE t 757 x 674.05359 mode cube mini 1 | sim y 971.70026 vy 8.19600 st 0 | real y 974.30981 vy 8.19600 st 0 hold 1
+TRACE t 758 x 674.20435 mode cube mini 1 | sim y 971.96497 vy 8.16600 st 0 | real y 974.57452 vy 8.16600 st 0 hold 1
+TRACE t 759 x 674.35510 mode cube mini 1 | sim y 972.22870 vy 8.13600 st 0 | real y 974.83826 vy 8.13600 st 0 hold 1
+TRACE t 760 x 674.50586 mode cube mini 1 | sim y 972.49146 vy 8.10600 st 0 | real y 975.10101 vy 8.10600 st 0 hold 1
+TRACE t 761 x 674.65662 mode cube mini 1 | sim y 972.75323 vy 8.07600 st 0 | real y 975.36279 vy 8.07600 st 0 hold 1
+TRACE t 762 x 674.80737 mode cube mini 1 | sim y 973.01404 vy 8.04600 st 0 | real y 975.62360 vy 8.04600 st 0 hold 1
+TRACE t 763 x 674.95813 mode cube mini 1 | sim y 973.27386 vy 8.01600 st 0 | real y 975.88342 vy 8.01600 st 0 hold 1
+TRACE t 764 x 675.10889 mode cube mini 1 | sim y 973.53271 vy 7.98600 st 0 | real y 976.14227 vy 7.98600 st 0 hold 1
+TRACE t 765 x 675.25964 mode cube mini 1 | sim y 973.79059 vy 7.95600 st 0 | real y 976.40015 vy 7.95600 st 0 hold 1
+TRACE t 766 x 675.41040 mode cube mini 1 | sim y 974.04749 vy 7.92600 st 0 | real y 976.65704 vy 7.92600 st 0 hold 1
+TRACE t 767 x 675.56116 mode cube mini 1 | sim y 974.30341 vy 7.89600 st 0 | real y 976.91296 vy 7.89600 st 0 hold 1
+TRACE t 768 x 675.71191 mode cube mini 1 | sim y 974.55835 vy 7.86600 st 0 | real y 977.16791 vy 7.86600 st 0 hold 1
+TRACE t 769 x 675.86267 mode cube mini 1 | sim y 974.81232 vy 7.83600 st 0 | real y 977.42188 vy 7.83600 st 0 hold 1
+TRACE t 770 x 676.01343 mode cube mini 1 | sim y 975.06531 vy 7.80600 st 0 | real y 977.67487 vy 7.80600 st 0 hold 1
+TRACE t 771 x 676.16418 mode cube mini 1 | sim y 975.31732 vy 7.77600 st 0 | real y 977.92688 vy 7.77600 st 0 hold 1
+TRACE t 772 x 676.31494 mode cube mini 1 | sim y 975.56842 vy 7.74600 st 0 | real y 978.17798 vy 7.74600 st 0 hold 1
+TRACE t 773 x 676.46570 mode cube mini 1 | sim y 975.81854 vy 7.71600 st 0 | real y 978.42810 vy 7.71600 st 0 hold 1
+TRACE t 774 x 676.61646 mode cube mini 1 | sim y 976.06769 vy 7.68600 st 0 | real y 978.67725 vy 7.68600 st 0 hold 1
+TRACE t 775 x 676.76721 mode cube mini 1 | sim y 976.31586 vy 7.65600 st 0 | real y 978.92542 vy 7.65600 st 0 hold 0
+TRACE t 776 x 676.91797 mode cube mini 1 | sim y 976.56305 vy 7.62600 st 0 | real y 979.17261 vy 7.62600 st 0 hold 0
+TRACE t 777 x 677.06873 mode cube mini 1 | sim y 976.80927 vy 7.59600 st 0 | real y 979.41882 vy 7.59600 st 0 hold 0
+TRACE t 778 x 677.21948 mode cube mini 1 | sim y 977.05450 vy 7.56600 st 0 | real y 979.66406 vy 7.56600 st 0 hold 0
+TRACE t 779 x 677.37024 mode cube mini 1 | sim y 977.29877 vy 7.53600 st 0 | real y 979.90833 vy 7.53600 st 0 hold 0
+TRACE t 780 x 677.52100 mode cube mini 1 | sim y 977.54205 vy 7.50600 st 0 | real y 980.15161 vy 7.50600 st 0 hold 0
+TRACE t 781 x 677.67175 mode cube mini 1 | sim y 977.78436 vy 7.47600 st 0 | real y 980.39392 vy 7.47600 st 0 hold 0
+TRACE t 782 x 677.82251 mode cube mini 1 | sim y 978.02570 vy 7.44600 st 0 | real y 980.63525 vy 7.44600 st 0 hold 0
+TRACE t 783 x 677.97327 mode cube mini 1 | sim y 978.26605 vy 7.41600 st 0 | real y 980.87561 vy 7.41600 st 0 hold 0
+TRACE t 784 x 678.12402 mode cube mini 1 | sim y 978.50543 vy 7.38600 st 0 | real y 981.11499 vy 7.38600 st 0 hold 0
+TRACE t 785 x 678.27478 mode cube mini 1 | sim y 978.74384 vy 7.35600 st 0 | real y 981.35339 vy 7.35600 st 0 hold 0
+TRACE t 786 x 678.42554 mode cube mini 1 | sim y 978.98132 vy 7.32600 st 0 | real y 981.59088 vy 7.32600 st 0 hold 0
+TRACE t 787 x 678.57629 mode cube mini 1 | sim y 979.21783 vy 7.29600 st 0 | real y 981.82739 vy 7.29600 st 0 hold 0
+TRACE t 788 x 678.72705 mode cube mini 1 | sim y 979.45337 vy 7.26600 st 0 | real y 982.06293 vy 7.26600 st 0 hold 0
+TRACE t 789 x 678.87781 mode cube mini 1 | sim y 979.68793 vy 7.23600 st 0 | real y 982.29749 vy 7.23600 st 0 hold 0
+TRACE t 790 x 679.02856 mode cube mini 1 | sim y 979.92151 vy 7.20600 st 0 | real y 982.53107 vy 7.20600 st 0 hold 0
+TRACE t 791 x 679.17932 mode cube mini 1 | sim y 980.15411 vy 7.17600 st 0 | real y 982.76367 vy 7.17600 st 0 hold 0
+TRACE t 792 x 679.33008 mode cube mini 1 | sim y 980.38574 vy 7.14600 st 0 | real y 982.99530 vy 7.14600 st 0 hold 0
+TRACE t 793 x 679.48083 mode cube mini 1 | sim y 980.61639 vy 7.11600 st 0 | real y 983.22595 vy 7.11600 st 0 hold 0
+TRACE t 794 x 679.63159 mode cube mini 1 | sim y 980.84607 vy 7.08600 st 0 | real y 983.45563 vy 7.08600 st 0 hold 0
+TRACE t 795 x 679.78235 mode cube mini 1 | sim y 981.07477 vy 7.05600 st 0 | real y 983.68433 vy 7.05600 st 0 hold 0
+TRACE t 796 x 679.93311 mode cube mini 1 | sim y 981.30249 vy 7.02600 st 0 | real y 983.91205 vy 7.02600 st 0 hold 0
+TRACE t 797 x 680.08386 mode cube mini 1 | sim y 981.52924 vy 6.99600 st 0 | real y 984.13879 vy 6.99600 st 0 hold 0
+TRACE t 798 x 680.23462 mode cube mini 1 | sim y 981.75500 vy 6.96600 st 0 | real y 984.36456 vy 6.96600 st 0 hold 0
+TRACE t 799 x 680.38538 mode cube mini 1 | sim y 981.97980 vy 6.93600 st 0 | real y 984.58936 vy 6.93600 st 0 hold 0
+TRACE t 800 x 680.53613 mode cube mini 1 | sim y 982.20361 vy 6.90600 st 0 | real y 984.81317 vy 6.90600 st 0 hold 0
+TRACE t 801 x 680.68689 mode cube mini 1 | sim y 982.42651 vy 6.87600 st 0 | real y 985.03607 vy 6.87600 st 0 hold 0
+TRACE t 802 x 680.83765 mode cube mini 1 | sim y 982.64844 vy 6.84600 st 0 | real y 985.25800 vy 6.84600 st 0 hold 0
+TRACE t 803 x 680.98840 mode cube mini 1 | sim y 982.86938 vy 6.81600 st 0 | real y 985.47894 vy 6.81600 st 0 hold 0
+TRACE t 804 x 681.13916 mode cube mini 1 | sim y 983.08936 vy 6.78600 st 0 | real y 985.69891 vy 6.78600 st 0 hold 0
+TRACE t 805 x 681.28992 mode cube mini 1 | sim y 983.30835 vy 6.75600 st 0 | real y 985.91791 vy 6.75600 st 0 hold 0
+TRACE t 806 x 681.44067 mode cube mini 1 | sim y 983.52637 vy 6.72600 st 0 | real y 986.13593 vy 6.72600 st 0 hold 0
+TRACE t 807 x 681.59143 mode cube mini 1 | sim y 983.74341 vy 6.69600 st 0 | real y 986.35297 vy 6.69600 st 0 hold 0
+TRACE t 808 x 681.74219 mode cube mini 1 | sim y 983.95947 vy 6.66600 st 0 | real y 986.56903 vy 6.66600 st 0 hold 0
+TRACE t 809 x 681.89294 mode cube mini 1 | sim y 984.17456 vy 6.63600 st 0 | real y 986.78412 vy 6.63600 st 0 hold 0
+TRACE t 810 x 682.04370 mode cube mini 1 | sim y 984.38867 vy 6.60600 st 0 | real y 986.99823 vy 6.60600 st 0 hold 0
+TRACE t 811 x 682.19446 mode cube mini 1 | sim y 984.60181 vy 6.57600 st 0 | real y 987.21136 vy 6.57600 st 0 hold 0
+TRACE t 812 x 682.34521 mode cube mini 1 | sim y 984.81396 vy 6.54600 st 0 | real y 987.42352 vy 6.54600 st 0 hold 0
+TRACE t 813 x 682.49597 mode cube mini 1 | sim y 985.02515 vy 6.51600 st 0 | real y 987.63470 vy 6.51600 st 0 hold 0
+TRACE t 814 x 682.64673 mode cube mini 1 | sim y 985.23535 vy 6.48600 st 0 | real y 987.84491 vy 6.48600 st 0 hold 0
+TRACE t 815 x 682.79749 mode cube mini 1 | sim y 985.44458 vy 6.45600 st 0 | real y 988.05414 vy 6.45600 st 0 hold 0
+TRACE t 816 x 682.94824 mode cube mini 1 | sim y 985.65289 vy 6.42600 st 0 | real y 988.26245 vy 6.42600 st 0 hold 0
+TRACE t 817 x 683.09900 mode cube mini 1 | sim y 985.86023 vy 6.39600 st 0 | real y 988.46979 vy 6.39600 st 0 hold 0
+TRACE t 818 x 683.24976 mode cube mini 1 | sim y 986.06659 vy 6.36600 st 0 | real y 988.67615 vy 6.36600 st 0 hold 0
+TRACE t 819 x 683.40051 mode cube mini 1 | sim y 986.27197 vy 6.33600 st 0 | real y 988.88153 vy 6.33600 st 0 hold 0
+TRACE t 820 x 683.55127 mode cube mini 1 | sim y 986.47638 vy 6.30600 st 0 | real y 989.08594 vy 6.30600 st 0 hold 0
+TRACE t 821 x 683.70203 mode cube mini 1 | sim y 986.67981 vy 6.27600 st 0 | real y 989.28937 vy 6.27600 st 0 hold 0
+TRACE t 822 x 683.85278 mode cube mini 1 | sim y 986.88226 vy 6.24600 st 0 | real y 989.49182 vy 6.24600 st 0 hold 0
+TRACE t 823 x 684.00354 mode cube mini 1 | sim y 987.08374 vy 6.21600 st 0 | real y 989.69330 vy 6.21600 st 0 hold 0
+DIED tick 824 player 1 killer id 216 | x 684.15430 y 989.89380 vy 6.18600 cube speed 0.7 ground 0 flip 0 mini 1 hold 0
+  before death: wave 0 ground 0 vy 6.18600
+KILLER at x 674.09186 y 1004.79919 groups 0 moving 0
+  near 11 at x 735.00000 y 1005.00000 rot 90.00000 box 719.25000 999.75000 31.50000 10.50000 player 675.15430 980.89380 18.00000 18.00000
+  LEARNDBG p1 tick 824 | 2 kept portals:
+MAP x 444.15430..804.15430 y 899.89380..1079.89380 | 1330@(405.00000,1019.00000) 1333@(915.00000,1005.00000) 140@(932.00000,1035.00000)
+|######################              |
+|######################          ... |
+|######################        ... ..|
+|         ################  ^  .  ^ .|
+|         ################    ..     |
+|         ################   ..      |
+|               ####  ####  ..  ^    |
+| ^           ^  ^     ^  ...        |
+|#^##       ..^        ^ X##########^|
+|####////    ......     .############|
+|####////         ..   ..############|
+|####//##############################|
+|############################## ^ ###|
+|##############################   ###|
+|##############################   ###|
+|#        ####  ###############  ^   |
+|#        ####  ###############      |
+|#     ^^^####  ###############      |
+TRIMMED 1 extra checkpoints after chunk 2
+GRAVITY per step, dt 0.036014
+  cube mini 1 flip 0: real 0.030329 (14219 steps) sim 0.030031 (924016 steps)
+  cube mini 1 flip 1: real 0.030000 (688 steps) sim 0.030000 (79697 steps)
+COST 205 ticks per try, 1608 orb tries, whole level 1
+STOP off | total tries 6554 at 437/s over 15.0s | farthest 2824 at x 985.66797 y 1087.39258 | hit0=78 hit216=11 hit217=3 hit218=245 survived=3127 | player box 18.00000 x 18.00000 mode 0 mini 1 killer 0
