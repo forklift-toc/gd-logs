@@ -1,0 +1,13 @@
+=== TREE LOG ===
+--- every death this run ---
+none
+--- log ---
+TAPE 0 moving objects
+GRAVITY per step, dt 0.111111
+  cube mini 0 flip 0: real 0.096000 (2270 steps) sim 0.097907 (18370 steps)
+  ship mini 0 flip 0: real 0.036820 (594 steps) sim 0.035652 (360192 steps)
+  ship mini 0 flip 1: real 0.035250 (12 steps) sim 0.040209 (103 steps)
+  ball mini 0 flip 0: real 0.057000 (1686 steps) sim 0.057000 (12571 steps)
+  ball mini 0 flip 1: real 0.057000 (564 steps) sim 0.057000 (5984 steps)
+COST 0 ticks per try, 0 orb tries, whole level 1
+STOP off | total tries 0 at 0/s over 0.0s | farthest 0 at x 2017.25842 y 208.09213 |
