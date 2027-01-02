@@ -1,0 +1,1344 @@
+=== TREE LOG ===
+--- every death this run ---
+P2 MISMATCH tick 17 x 2956.77124
+  near 10 at x 3015.00000 y 285.00000 rot 0.00000 box 3002.50000 247.50000 25.00000 75.00000 player 2941.77124 259.16434 30.00000 30.00000
+  near 140 at x 3015.00000 y 242.00000 rot 0.00000 box 3002.50000 239.50000 25.00000 5.00000 player 2941.77124 259.16434 30.00000 30.00000
+  LEARNDBG p2 split 0 p2At -1 p2Tick 0 offset 0 rebase 0 real flip 1 sim states
+  LEARNDBG p2 tick 17 | 8 kept portals: [t24 id202 x3015.00000 slow-1 early-1 skip0] [t29 id13 x3015.00000 slow-1 early-1 skip0] [t32 id10 x3015.00000 slow-1 early-1 skip0] [t24 id202 x3015.00000 slow-1 early-1 skip0]
+  p2 t 6 sim y 295.86917 vy -9.15000 | real x 2930.37231 y 295.86917 vy -9.15000 flip 0 ground 0 hold 0
+  p2 t 7 sim y 293.78140 vy -9.27900 | real x 2932.77222 y 293.78140 vy -9.27900 flip 0 ground 0 hold 0
+  p2 t 8 sim y 291.66461 vy -9.40800 | real x 2935.17212 y 291.66461 vy -9.40800 flip 0 ground 0 hold 0
+  p2 t 9 sim y 289.51880 vy -9.53700 | real x 2937.57202 y 289.51880 vy -9.53700 flip 0 ground 0 hold 0
+  p2 t 10 sim y 287.34396 vy -9.66600 | real x 2939.97192 y 287.34396 vy -9.66600 flip 0 ground 0 hold 0
+  p2 t 11 sim y 285.14008 vy -9.79500 | real x 2942.37183 y 285.14008 vy -9.79500 flip 0 ground 0 hold 0
+  p2 t 12 sim y 282.90717 vy -9.92400 | real x 2944.77173 y 282.90717 vy -9.92400 flip 0 ground 0 hold 0
+  p2 t 13 sim y 280.64523 vy -10.05300 | real x 2947.17163 y 280.64523 vy -10.05300 flip 0 ground 0 hold 0
+  p2 t 14 sim y 278.35428 vy -10.18200 | real x 2949.57153 y 278.35428 vy -10.18200 flip 0 ground 0 hold 0
+  p2 t 15 sim y 276.03430 vy -10.31100 | real x 2951.97144 y 276.03430 vy -10.31100 flip 0 ground 0 hold 0
+  p2 t 16 sim y 273.68530 vy -10.44000 | real x 2954.37134 y 273.68530 vy 2.00000 flip 1 ground 0 hold 0
+MISMATCH tick 5 x 3234.95142 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  near 101 at x 3255.00000 y 255.00000 rot 0.00000 box 3247.25000 232.50000 15.50000 45.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3268.00000 y 235.23647 rot -90.00000 box 3265.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3272.00000 y 235.23647 rot -90.00000 box 3269.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 11 at x 3255.00000 y 255.00000 rot 0.00000 box 3248.75000 236.25000 12.50000 37.50000 player 3225.95142 217.53841 18.00000 18.00000
+  LEARNDBG p1 tick 5 | 6 kept portals: [t0 id1334 x3255.00000 slow-1 early-1 skip0] [t3 id12 x3255.00000 slow-1 early-1 skip0] [t4 id101 x3255.00000 slow-1 early2 skip0] [t4 id11 x3255.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 230.91962 vy -4.56700 st 0 | real y 230.91962 vy -4.56700 st 0 hold 1
+  t 1 sim y 229.91634 vy -4.45900 st 0 | real y 229.91634 vy -4.45900 st 0 hold 1
+  t 2 sim y 228.93736 vy -4.35100 st 0 | real y 228.93736 vy -4.35100 st 0 hold 1
+  t 3 sim y 227.98268 vy -4.24300 st 0 | real y 227.98268 vy -4.24300 st 0 hold 1
+  t 4 sim y 227.05231 vy -2.06750 st 0 | real y 227.05231 vy -2.06750 st 0 hold 1
+  t 5 sim y 226.53841 vy -1.14200 st 2 | real y 226.53841 vy -2.28400 st 0 hold 1
+LEARNED late portal at x 3234.95142
+TRACE t 6 x 3237.35132 mode cube mini 1 | sim y 226.33006 vy -0.92600 st 2 | real y 225.97591 vy -2.50000 st 0 hold 1
+MISMATCH tick 5 x 3234.95142 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  near 101 at x 3255.00000 y 255.00000 rot 0.00000 box 3247.25000 232.50000 15.50000 45.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3268.00000 y 231.03850 rot -90.00000 box 3265.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3272.00000 y 231.03850 rot -90.00000 box 3269.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 11 at x 3255.00000 y 255.00000 rot 0.00000 box 3248.75000 236.25000 12.50000 37.50000 player 3225.95142 217.53841 18.00000 18.00000
+  LEARNDBG p1 tick 5 | 6 kept portals: [t0 id1334 x3255.00000 slow-1 early-1 skip0] [t3 id12 x3255.00000 slow-1 early-1 skip0] [t4 id101 x3255.00000 slow-1 early2 skip0] [t4 id11 x3255.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 230.91962 vy -4.56700 st 0 | real y 230.91962 vy -4.56700 st 0 hold 1
+  t 1 sim y 229.91634 vy -4.45900 st 0 | real y 229.91634 vy -4.45900 st 0 hold 1
+  t 2 sim y 228.93736 vy -4.35100 st 0 | real y 228.93736 vy -4.35100 st 0 hold 1
+  t 3 sim y 227.98268 vy -4.24300 st 0 | real y 227.98268 vy -4.24300 st 0 hold 1
+  t 4 sim y 227.05231 vy -2.06750 st 0 | real y 227.05231 vy -2.06750 st 0 hold 1
+  t 5 sim y 226.53841 vy -1.14200 st 2 | real y 226.53841 vy -2.28400 st 0 hold 1
+LEARNED late portal at x 3234.95142
+STATE dual 0 split 0 stopped 'new orb (hit it once)'
+MISMATCH tick 5 x 3234.95142 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  near 101 at x 3255.00000 y 255.00000 rot 0.00000 box 3247.25000 232.50000 15.50000 45.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3268.00000 y 230.04195 rot -90.00000 box 3265.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3272.00000 y 230.04195 rot -90.00000 box 3269.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 11 at x 3255.00000 y 255.00000 rot 0.00000 box 3248.75000 236.25000 12.50000 37.50000 player 3225.95142 217.53841 18.00000 18.00000
+  LEARNDBG p1 tick 5 | 6 kept portals: [t0 id1334 x3255.00000 slow-1 early-1 skip0] [t3 id12 x3255.00000 slow-1 early-1 skip0] [t4 id101 x3255.00000 slow-1 early3 skip0] [t4 id11 x3255.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 230.91962 vy -4.56700 st 0 | real y 230.91962 vy -4.56700 st 0 hold 1
+  t 1 sim y 229.91634 vy -4.45900 st 0 | real y 229.91634 vy -4.45900 st 0 hold 1
+  t 2 sim y 228.93736 vy -4.35100 st 0 | real y 228.93736 vy -4.35100 st 0 hold 1
+  t 3 sim y 227.98268 vy -4.24300 st 0 | real y 227.98268 vy -4.24300 st 0 hold 1
+  t 4 sim y 227.05231 vy -2.06750 st 0 | real y 227.05231 vy -2.06750 st 0 hold 1
+  t 5 sim y 226.53841 vy -1.14200 st 2 | real y 226.53841 vy -2.28400 st 0 hold 1
+LEARNED late portal at x 3234.95142
+TRACE t 6 x 3237.35132 mode cube mini 1 | sim y 226.33006 vy -0.92600 st 2 | real y 225.97591 vy -2.50000 st 0 hold 1
+MISMATCH tick 5 x 3234.95142 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  near 101 at x 3255.00000 y 255.00000 rot 0.00000 box 3247.25000 232.50000 15.50000 45.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3268.00000 y 230.04195 rot -90.00000 box 3265.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 140 at x 3272.00000 y 230.04195 rot -90.00000 box 3269.50000 216.66606 5.00000 25.00000 player 3225.95142 217.53841 18.00000 18.00000
+  near 11 at x 3255.00000 y 255.00000 rot 0.00000 box 3248.75000 236.25000 12.50000 37.50000 player 3225.95142 217.53841 18.00000 18.00000
+  LEARNDBG p1 tick 5 | 6 kept portals: [t0 id1334 x3255.00000 slow-1 early-1 skip0] [t3 id12 x3255.00000 slow-1 early-1 skip0] [t4 id101 x3255.00000 slow-1 early3 skip0] [t4 id11 x3255.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 230.91962 vy -4.56700 st 0 | real y 230.91962 vy -4.56700 st 0 hold 1
+  t 1 sim y 229.91634 vy -4.45900 st 0 | real y 229.91634 vy -4.45900 st 0 hold 1
+  t 2 sim y 228.93736 vy -4.35100 st 0 | real y 228.93736 vy -4.35100 st 0 hold 1
+  t 3 sim y 227.98268 vy -4.24300 st 0 | real y 227.98268 vy -4.24300 st 0 hold 1
+  t 4 sim y 227.05231 vy -2.06750 st 0 | real y 227.05231 vy -2.06750 st 0 hold 1
+  t 5 sim y 226.53841 vy -1.14200 st 2 | real y 226.53841 vy -2.28400 st 0 hold 1
+LEARNED late portal at x 3234.95142
+TRACE t 6 x 3237.35132 mode cube mini 1 | sim y 226.33006 vy -0.92600 st 2 | real y 225.97591 vy -2.50000 st 0 hold 1
+MISMATCH tick 38 x 7945.89014 dashing 0
+  FLOOR id 1903 groups 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  LEARNDBG p1 tick 38 | 6 kept portals: [t30 id1334 x7965.00000 slow-1 early-1 skip0] [t35 id745 x7965.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 27 sim y 373.23422 vy 14.09500 st 2 | real y 373.23422 vy 14.09500 st 2 hold 1
+  t 28 sim y 376.45419 vy 14.31100 st 2 | real y 376.45419 vy 14.31100 st 2 hold 1
+  t 29 sim y 379.72278 vy 14.52700 st 2 | real y 379.72278 vy 14.52700 st 2 hold 1
+  t 30 sim y 383.03995 vy 14.74300 st 2 | real y 383.03995 vy 14.74300 st 2 hold 1
+  t 31 sim y 386.40573 vy 14.95900 st 2 | real y 386.40573 vy 14.95900 st 2 hold 1
+  t 32 sim y 389.78073 vy 15.00000 st 2 | real y 389.78073 vy 15.00000 st 2 hold 1
+  t 33 sim y 393.15573 vy 15.00000 st 2 | real y 393.15573 vy 15.00000 st 2 hold 1
+  t 34 sim y 396.53073 vy 15.00000 st 2 | real y 396.53073 vy 15.00000 st 2 hold 1
+  t 35 sim y 399.90573 vy 15.00000 st 2 | real y 399.90573 vy 15.00000 st 2 hold 1
+  t 36 sim y 403.28073 vy 15.00000 st 2 | real y 403.28073 vy 15.00000 st 2 hold 1
+  t 37 sim y 405.00000 vy 0.00000 st 3 | real y 405.00000 vy 0.00000 st 3 hold 1
+chunk 31 DIED tick 76 player 1 killer id 0 | x 8037.08643 y 412.50262 vy 3.51000 robot speed 1.6 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy 3.51000
+MISMATCH tick 9 x 7654.11328 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  orb id 1333 at x 7685.00000 y 390.00000 multi 0 moving 0
+  LEARNDBG p1 tick 9 | 12 kept portals: [t2 id12 x7665.00000 slow-1 early-1 skip0] [t8 id203 x7665.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 428.44159 vy 2.29500 st 2 | real y 428.44159 vy 2.29500 st 2 hold 1
+  t 1 sim y 428.93365 vy 2.18700 st 2 | real y 428.93365 vy 2.18700 st 2 hold 1
+  t 2 sim y 429.40143 vy 2.07900 st 2 | real y 429.40143 vy 2.07900 st 2 hold 1
+  t 3 sim y 429.84491 vy 0.98550 st 2 | real y 429.84491 vy 0.98550 st 2 hold 1
+  t 4 sim y 430.11536 vy 1.20200 st 2 | real y 430.11536 vy 1.20200 st 2 hold 1
+  t 5 sim y 430.43442 vy 1.41800 st 2 | real y 430.43442 vy 1.41800 st 2 hold 1
+  t 6 sim y 430.80206 vy 1.63400 st 2 | real y 430.80206 vy 1.63400 st 2 hold 1
+  t 7 sim y 431.21832 vy 1.85000 st 2 | real y 431.21832 vy 1.85000 st 2 hold 1
+  t 8 sim y 391.00000 vy 2.06600 st 2 | real y 391.00000 vy 2.06600 st 2 hold 1
+  t 9 sim y 391.51346 vy -15.49700 st 2 | real y 391.51346 vy 2.28200 st 2 hold 1
+SPEED tick 9 x 7654.11328 speed 1.3 0 hold 1 0 touch [203@7665.00000 ] []
+MISMATCH tick 66 x 7945.89014 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  LEARNDBG p1 tick 66 | 10 kept portals: [t58 id1334 x7965.00000 slow0 early-1 skip0] [t63 id745 x7965.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 55 sim y 363.38010 vy 13.23100 st 2 | real y 363.38010 vy 13.23100 st 2 hold 1
+  t 56 sim y 366.40567 vy 13.44700 st 2 | real y 366.40567 vy 13.44700 st 2 hold 1
+  t 57 sim y 369.47986 vy 13.66300 st 2 | real y 369.47986 vy 13.66300 st 2 hold 1
+  t 58 sim y 372.60263 vy 13.87900 st 2 | real y 372.60263 vy 13.87900 st 2 hold 1
+  t 59 sim y 375.77402 vy 14.09500 st 2 | real y 375.77402 vy 14.09500 st 2 hold 1
+  t 60 sim y 378.99399 vy 14.31100 st 2 | real y 378.99399 vy 14.31100 st 2 hold 1
+  t 61 sim y 382.26257 vy 14.52700 st 2 | real y 382.26257 vy 14.52700 st 2 hold 1
+  t 62 sim y 385.57974 vy 14.74300 st 2 | real y 385.57974 vy 14.74300 st 2 hold 1
+  t 63 sim y 388.94553 vy 14.95900 st 2 | real y 388.94553 vy 14.95900 st 2 hold 1
+  t 64 sim y 392.32053 vy 15.00000 st 2 | real y 392.32053 vy 15.00000 st 2 hold 1
+  t 65 sim y 395.69553 vy 15.00000 st 2 | real y 395.69553 vy 15.00000 st 2 hold 1
+  t 66 sim y 405.00000 vy 0.00000 st 3 | real y 399.07053 vy 15.00000 st 2 hold 1
+chunk 31 DIED tick 104 player 1 killer id 0 | x 8037.08643 y 412.50262 vy 3.51000 robot speed 1.6 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy 3.51000
+--- log ---
+TRACE t 89 x 8068.28516 mode robot mini 0 | sim y 339.30493 vy -5.61500 st 2 | real y 339.30493 vy -5.61500 st 2 hold 1
+TRACE t 90 x 8070.68506 mode robot mini 0 | sim y 338.04156 vy -5.61500 st 2 | real y 338.04156 vy -5.61500 st 2 hold 1
+TRACE t 91 x 8073.08496 mode robot mini 0 | sim y 336.77820 vy -5.61500 st 2 | real y 336.77820 vy -5.61500 st 2 hold 1
+TRACE t 92 x 8075.48486 mode robot mini 0 | sim y 335.51483 vy -5.61500 st 2 | real y 335.51483 vy -5.61500 st 2 hold 1
+TRACE t 93 x 8077.88477 mode robot mini 0 | sim y 334.25146 vy -5.61500 st 2 | real y 334.25146 vy -5.61500 st 2 hold 1
+TRACE t 94 x 8080.28467 mode robot mini 0 | sim y 332.98810 vy -5.61500 st 2 | real y 332.98810 vy -5.61500 st 2 hold 1
+TRACE t 95 x 8082.68457 mode robot mini 0 | sim y 331.72473 vy -5.61500 st 2 | real y 331.72473 vy -5.61500 st 2 hold 1
+TRACE t 96 x 8085.08447 mode robot mini 0 | sim y 330.46136 vy -5.61500 st 2 | real y 330.46136 vy -5.61500 st 2 hold 1
+TRACE t 97 x 8087.48438 mode robot mini 0 | sim y 329.19800 vy -5.61500 st 2 | real y 329.19800 vy -5.61500 st 2 hold 1
+TRACE t 98 x 8089.88428 mode robot mini 0 | sim y 327.93463 vy -5.61500 st 2 | real y 327.93463 vy -5.61500 st 2 hold 1
+TRACE t 99 x 8092.28418 mode robot mini 0 | sim y 326.67126 vy -5.61500 st 2 | real y 326.67126 vy -5.61500 st 2 hold 1
+TRACE t 100 x 8094.68408 mode robot mini 0 | sim y 325.40790 vy -5.61500 st 2 | real y 325.40790 vy -5.61500 st 2 hold 0
+SPEED tick 100 x 8094.68408 speed 1.6 0 hold 0 0 touch [] []
+TRACE t 101 x 8097.08398 mode robot mini 0 | sim y 324.18839 vy -5.42000 st 2 | real y 324.18839 vy -5.42000 st 2 hold 0
+TRACE t 102 x 8099.48389 mode robot mini 0 | sim y 323.01276 vy -5.22500 st 2 | real y 323.01276 vy -5.22500 st 2 hold 0
+TRACE t 103 x 8101.88379 mode robot mini 0 | sim y 321.88101 vy -5.03000 st 2 | real y 321.88101 vy -5.03000 st 2 hold 0
+TRACE t 104 x 8104.28369 mode robot mini 0 | sim y 320.79315 vy -4.83500 st 2 | real y 320.79315 vy -4.83500 st 2 hold 0
+TRACE t 105 x 8106.68359 mode robot mini 0 | sim y 319.74915 vy -4.64000 st 2 | real y 319.74915 vy -4.64000 st 2 hold 0
+TRACE t 106 x 8109.08350 mode robot mini 0 | sim y 318.74902 vy -4.44500 st 2 | real y 318.74902 vy -4.44500 st 2 hold 0
+TRACE t 107 x 8111.48340 mode robot mini 0 | sim y 317.79279 vy -4.25000 st 2 | real y 317.79279 vy -4.25000 st 2 hold 0
+TRACE t 108 x 8113.88330 mode robot mini 0 | sim y 316.88040 vy -4.05500 st 2 | real y 316.88040 vy -4.05500 st 2 hold 0
+TRACE t 109 x 8116.28320 mode robot mini 0 | sim y 316.01190 vy -3.86000 st 2 | real y 316.01190 vy -3.86000 st 2 hold 0
+TRACE t 110 x 8118.68311 mode robot mini 0 | sim y 315.18729 vy -3.66500 st 2 | real y 315.18729 vy -3.66500 st 2 hold 0
+TRACE t 111 x 8121.08301 mode robot mini 0 | sim y 314.40652 vy -3.47000 st 2 | real y 314.40652 vy -3.47000 st 2 hold 0
+TRACE t 112 x 8123.48291 mode robot mini 0 | sim y 313.66965 vy -3.27500 st 2 | real y 313.66965 vy -3.27500 st 2 hold 0
+TRACE t 113 x 8125.88281 mode robot mini 0 | sim y 312.97665 vy -3.08000 st 2 | real y 312.97665 vy -3.08000 st 2 hold 0
+TRACE t 114 x 8128.28271 mode robot mini 0 | sim y 312.32751 vy -2.88500 st 2 | real y 312.32751 vy -2.88500 st 2 hold 0
+TRACE t 115 x 8130.68262 mode robot mini 0 | sim y 311.72226 vy -2.69000 st 2 | real y 311.72226 vy -2.69000 st 2 hold 0
+TRACE t 116 x 8133.08252 mode robot mini 0 | sim y 311.16089 vy -2.49500 st 2 | real y 311.16089 vy -2.49500 st 2 hold 0
+TRACE t 117 x 8135.48242 mode robot mini 0 | sim y 310.64340 vy -2.30000 st 2 | real y 310.64340 vy -2.30000 st 2 hold 0
+TRACE t 118 x 8137.88232 mode robot mini 0 | sim y 310.16977 vy -2.10500 st 2 | real y 310.16977 vy -2.10500 st 2 hold 0
+TRACE t 119 x 8140.28223 mode robot mini 0 | sim y 309.74002 vy -1.91000 st 2 | real y 309.74002 vy -1.91000 st 2 hold 0
+TRACE t 120 x 8142.68213 mode robot mini 0 | sim y 309.35416 vy -1.71500 st 2 | real y 309.35416 vy -1.71500 st 2 hold 0
+TRACE t 121 x 8145.08203 mode robot mini 0 | sim y 309.01215 vy -1.52000 st 2 | real y 309.01215 vy -1.52000 st 2 hold 0
+TRACE t 122 x 8147.48193 mode robot mini 0 | sim y 308.71402 vy -1.32500 st 2 | real y 308.71402 vy -1.32500 st 2 hold 0
+TRACE t 123 x 8149.88184 mode robot mini 0 | sim y 308.45978 vy -1.13000 st 2 | real y 308.45978 vy -1.13000 st 2 hold 0
+TRACE t 124 x 8152.28174 mode robot mini 0 | sim y 308.24939 vy -0.93500 st 2 | real y 308.24939 vy -0.93500 st 2 hold 0
+TRACE t 125 x 8154.68164 mode robot mini 0 | sim y 308.08289 vy -0.74000 st 2 | real y 308.08289 vy -0.74000 st 2 hold 0
+TRACE t 126 x 8157.08154 mode robot mini 0 | sim y 307.96027 vy -0.54500 st 2 | real y 307.96027 vy -0.54500 st 2 hold 0
+TRACE t 127 x 8159.48145 mode robot mini 0 | sim y 307.88153 vy -0.35000 st 2 | real y 307.88153 vy -0.35000 st 2 hold 0
+TRACE t 128 x 8161.88135 mode robot mini 0 | sim y 307.84665 vy -0.15500 st 2 | real y 307.84665 vy -0.15500 st 2 hold 0
+TRACE t 129 x 8164.28125 mode robot mini 0 | sim y 307.85565 vy 0.04000 st 2 | real y 307.85565 vy 0.04000 st 2 hold 0
+TRACE t 130 x 8166.68115 mode robot mini 0 | sim y 307.90854 vy 0.23500 st 2 | real y 307.90854 vy 0.23500 st 2 hold 0
+TRACE t 131 x 8169.08105 mode robot mini 0 | sim y 308.00528 vy 0.43000 st 2 | real y 308.00528 vy 0.43000 st 2 hold 0
+TRACE t 132 x 8171.48096 mode robot mini 0 | sim y 308.14590 vy 0.62500 st 2 | real y 308.14590 vy 0.62500 st 2 hold 0
+TRACE t 133 x 8173.88086 mode robot mini 0 | sim y 308.33041 vy 0.82000 st 2 | real y 308.33041 vy 0.82000 st 2 hold 0
+TRACE t 134 x 8176.28076 mode robot mini 0 | sim y 308.55878 vy 1.01500 st 2 | real y 308.55878 vy 1.01500 st 2 hold 0
+TRACE t 135 x 8178.68066 mode robot mini 0 | sim y 308.83102 vy 1.21000 st 2 | real y 308.83102 vy 1.21000 st 2 hold 0
+TRACE t 136 x 8181.08057 mode robot mini 0 | sim y 309.14716 vy 1.40500 st 2 | real y 309.14716 vy 1.40500 st 2 hold 0
+TRACE t 137 x 8183.48047 mode robot mini 0 | sim y 309.50714 vy 1.60000 st 2 | real y 309.50714 vy 1.60000 st 2 hold 0
+TRACE t 138 x 8185.88037 mode robot mini 0 | sim y 309.91101 vy 1.79500 st 2 | real y 309.91101 vy 1.79500 st 2 hold 0
+TRACE t 139 x 8188.28027 mode robot mini 0 | sim y 310.35876 vy 1.99000 st 2 | real y 310.35876 vy 1.99000 st 2 hold 0
+TRACE t 140 x 8190.68018 mode robot mini 0 | sim y 310.85040 vy 2.18500 st 2 | real y 310.85040 vy 2.18500 st 2 hold 0
+TRACE t 141 x 8193.08008 mode robot mini 0 | sim y 311.38589 vy 2.38000 st 2 | real y 311.38589 vy 2.38000 st 2 hold 0
+TRACE t 142 x 8195.48047 mode robot mini 0 | sim y 311.96527 vy 2.57500 st 2 | real y 311.96527 vy 2.57500 st 2 hold 0
+TRACE t 143 x 8197.88086 mode robot mini 0 | sim y 312.58853 vy 2.77000 st 2 | real y 312.58853 vy 2.77000 st 2 hold 0
+TRACE t 144 x 8200.28125 mode robot mini 0 | sim y 313.25565 vy 2.96500 st 2 | real y 313.25565 vy 2.96500 st 2 hold 0
+TRACE t 145 x 8202.68164 mode robot mini 0 | sim y 313.96664 vy 3.16000 st 2 | real y 313.96664 vy 3.16000 st 2 hold 0
+TRACE t 146 x 8205.08203 mode robot mini 0 | sim y 314.72153 vy 3.35500 st 2 | real y 314.72153 vy 3.35500 st 2 hold 0
+TRACE t 147 x 8207.48242 mode robot mini 0 | sim y 315.52026 vy 3.55000 st 2 | real y 315.52026 vy 3.55000 st 2 hold 0
+TRACE t 148 x 8209.88281 mode robot mini 0 | sim y 316.36288 vy 3.74500 st 2 | real y 316.36288 vy 3.74500 st 2 hold 0
+TRACE t 149 x 8212.28320 mode robot mini 0 | sim y 317.24939 vy 3.94000 st 2 | real y 317.24939 vy 3.94000 st 2 hold 0
+TRACE t 150 x 8214.68359 mode robot mini 0 | sim y 318.17978 vy 4.13500 st 2 | real y 318.17978 vy 4.13500 st 2 hold 0
+TRACE t 151 x 8217.08398 mode robot mini 0 | sim y 319.15402 vy 4.33000 st 2 | real y 319.15402 vy 4.33000 st 2 hold 0
+TRACE t 152 x 8219.48438 mode robot mini 0 | sim y 320.17215 vy 4.52500 st 2 | real y 320.17215 vy 4.52500 st 2 hold 0
+TRACE t 153 x 8221.88477 mode robot mini 0 | sim y 321.23416 vy 4.72000 st 2 | real y 321.23416 vy 4.72000 st 2 hold 0
+TRACE t 154 x 8224.28516 mode robot mini 0 | sim y 322.34003 vy 4.91500 st 2 | real y 322.34003 vy 4.91500 st 2 hold 0
+TRACE t 155 x 8226.68555 mode robot mini 0 | sim y 323.48978 vy 5.11000 st 2 | real y 323.48978 vy 5.11000 st 2 hold 0
+TRACE t 156 x 8229.08594 mode robot mini 0 | sim y 324.68341 vy 5.30500 st 2 | real y 324.68341 vy 5.30500 st 2 hold 0
+TRACE t 157 x 8231.48633 mode robot mini 0 | sim y 325.92090 vy 5.50000 st 2 | real y 325.92090 vy 5.50000 st 2 hold 0
+TRACE t 158 x 8233.88672 mode robot mini 0 | sim y 327.20227 vy 5.69500 st 2 | real y 327.20227 vy 5.69500 st 2 hold 0
+TRACE t 159 x 8236.28711 mode robot mini 0 | sim y 328.52753 vy 5.89000 st 2 | real y 328.52753 vy 5.89000 st 2 hold 0
+TRACE t 160 x 8238.68750 mode robot mini 0 | sim y 329.89664 vy 6.08500 st 2 | real y 329.89664 vy 6.08500 st 2 hold 0
+TRACE t 161 x 8241.08789 mode robot mini 0 | sim y 331.30963 vy 6.28000 st 2 | real y 331.30963 vy 6.28000 st 2 hold 0
+TRACE t 162 x 8243.48828 mode robot mini 0 | sim y 332.76651 vy 6.47500 st 2 | real y 332.76651 vy 6.47500 st 2 hold 0
+TRACE t 163 x 8245.88867 mode robot mini 0 | sim y 334.26727 vy 6.67000 st 2 | real y 334.26727 vy 6.67000 st 2 hold 0
+TRACE t 164 x 8248.28906 mode robot mini 0 | sim y 335.81189 vy 6.86500 st 2 | real y 335.81189 vy 6.86500 st 2 hold 0
+TRACE t 165 x 8250.68945 mode robot mini 0 | sim y 337.40039 vy 7.06000 st 2 | real y 337.40039 vy 7.06000 st 2 hold 0
+TRACE t 166 x 8253.08984 mode robot mini 0 | sim y 339.03278 vy 7.25500 st 2 | real y 339.03278 vy 7.25500 st 2 hold 0
+TRACE t 167 x 8255.49023 mode robot mini 0 | sim y 340.70901 vy 7.45000 st 2 | real y 340.70901 vy 7.45000 st 2 hold 0
+TRACE t 168 x 8257.89062 mode robot mini 0 | sim y 342.42914 vy 7.64500 st 2 | real y 342.42914 vy 7.64500 st 2 hold 0
+TRACE t 169 x 8260.29102 mode robot mini 0 | sim y 344.19315 vy 7.84000 st 2 | real y 344.19315 vy 7.84000 st 2 hold 0
+TRACE t 170 x 8262.69141 mode robot mini 0 | sim y 346.00101 vy 8.03500 st 2 | real y 346.00101 vy 8.03500 st 2 hold 0
+TRACE t 171 x 8265.09180 mode robot mini 0 | sim y 347.85275 vy 8.23000 st 2 | real y 347.85275 vy 8.23000 st 2 hold 0
+TRACE t 172 x 8267.49219 mode robot mini 0 | sim y 349.74838 vy 8.42500 st 2 | real y 349.74838 vy 8.42500 st 2 hold 0
+TRACE t 173 x 8269.89258 mode robot mini 0 | sim y 351.68790 vy 8.62000 st 2 | real y 351.68790 vy 8.62000 st 2 hold 0
+TRACE t 174 x 8272.29297 mode robot mini 0 | sim y 353.67126 vy 8.81500 st 2 | real y 353.67126 vy 8.81500 st 2 hold 0
+TRACE t 175 x 8274.69336 mode robot mini 0 | sim y 355.69852 vy 4.50500 st 0 | real y 355.69852 vy 4.50500 st 0 hold 0
+TRACE t 176 x 8277.09375 mode robot mini 0 | sim y 356.66827 vy 4.31000 st 0 | real y 356.66827 vy 4.31000 st 0 hold 0
+TRACE t 177 x 8279.49414 mode robot mini 0 | sim y 357.59415 vy 4.11500 st 0 | real y 357.59415 vy 4.11500 st 0 hold 0
+TRACE t 178 x 8281.89453 mode robot mini 0 | sim y 358.47614 vy 3.92000 st 0 | real y 358.47614 vy 3.92000 st 0 hold 0
+TRACE t 179 x 8284.29492 mode robot mini 0 | sim y 359.31427 vy 3.72500 st 0 | real y 359.31427 vy 3.72500 st 0 hold 0
+TRACE t 180 x 8286.69531 mode robot mini 0 | sim y 360.10852 vy 3.53000 st 0 | real y 360.10852 vy 3.53000 st 0 hold 0
+COMMIT tick 181 | x 8289.09570 y 360.85889 vy 3.33500 robot speed 1.6 ground 0 flip 0 mini 0 hold 0
+CARRY len 197 drifted 0
+TRACE t 0 x 8289.09570 mode robot mini 0 | sim y 360.85889 vy 3.33500 st 0 | real y 360.85889 vy 3.33500 st 0 hold 0
+TRACE t 1 x 8291.49609 mode robot mini 0 | sim y 361.56540 vy 3.14000 st 0 | real y 361.56540 vy 3.14000 st 0 hold 0
+TRACE t 2 x 8293.89648 mode robot mini 0 | sim y 362.22803 vy 2.94500 st 0 | real y 362.22803 vy 2.94500 st 0 hold 0
+TRACE t 3 x 8296.29688 mode robot mini 0 | sim y 362.84677 vy 2.75000 st 0 | real y 362.84677 vy 2.75000 st 0 hold 0
+TRACE t 4 x 8298.69727 mode robot mini 0 | sim y 363.42166 vy 2.55500 st 0 | real y 363.42166 vy 2.55500 st 0 hold 0
+TRACE t 5 x 8301.09766 mode robot mini 0 | sim y 363.95267 vy 2.36000 st 0 | real y 363.95267 vy 2.36000 st 0 hold 0
+TRACE t 6 x 8303.49805 mode robot mini 0 | sim y 364.43979 vy 2.16500 st 0 | real y 364.43979 vy 2.16500 st 0 hold 0
+TRACE t 7 x 8305.89844 mode robot mini 0 | sim y 364.88303 vy 1.97000 st 0 | real y 364.88303 vy 1.97000 st 0 hold 0
+TRACE t 8 x 8308.29883 mode robot mini 0 | sim y 365.28241 vy 1.77500 st 0 | real y 365.28241 vy 1.77500 st 0 hold 0
+TRACE t 9 x 8310.69922 mode robot mini 0 | sim y 365.63791 vy 1.58000 st 0 | real y 365.63791 vy 1.58000 st 0 hold 0
+TRACE t 10 x 8313.09961 mode robot mini 0 | sim y 365.94952 vy 1.38500 st 0 | real y 365.94952 vy 1.38500 st 0 hold 0
+TRACE t 11 x 8315.50000 mode robot mini 0 | sim y 366.21729 vy 1.19000 st 0 | real y 366.21729 vy 1.19000 st 0 hold 0
+TRACE t 12 x 8317.90039 mode robot mini 0 | sim y 366.44116 vy 0.99500 st 0 | real y 366.44116 vy 0.99500 st 0 hold 0
+TRACE t 13 x 8320.30078 mode robot mini 0 | sim y 366.62115 vy 0.80000 st 0 | real y 366.62115 vy 0.80000 st 0 hold 0
+TRACE t 14 x 8322.70117 mode robot mini 0 | sim y 366.75729 vy 0.60500 st 0 | real y 366.75729 vy 0.60500 st 0 hold 0
+TRACE t 15 x 8325.10156 mode robot mini 0 | sim y 366.84955 vy 0.41000 st 0 | real y 366.84955 vy 0.41000 st 0 hold 0
+TRACE t 16 x 8327.50195 mode robot mini 0 | sim y 366.89792 vy 0.21500 st 0 | real y 366.89792 vy 0.21500 st 0 hold 0
+TRACE t 17 x 8329.90234 mode robot mini 0 | sim y 366.90240 vy 0.02000 st 0 | real y 366.90240 vy 0.02000 st 0 hold 0
+TRACE t 18 x 8332.30273 mode robot mini 0 | sim y 366.86304 vy -0.17500 st 0 | real y 366.86304 vy -0.17500 st 0 hold 0
+TRACE t 19 x 8334.70312 mode robot mini 0 | sim y 366.77979 vy -0.37000 st 0 | real y 366.77979 vy -0.37000 st 0 hold 0
+TRACE t 20 x 8337.10352 mode robot mini 0 | sim y 366.65265 vy -0.56500 st 0 | real y 366.65265 vy -0.56500 st 0 hold 0
+TRACE t 21 x 8339.50391 mode robot mini 0 | sim y 366.48166 vy -0.76000 st 0 | real y 366.48166 vy -0.76000 st 0 hold 0
+TRACE t 22 x 8341.90430 mode robot mini 0 | sim y 366.26678 vy -0.95500 st 0 | real y 366.26678 vy -0.95500 st 0 hold 0
+TRACE t 23 x 8344.30469 mode robot mini 0 | sim y 366.00803 vy -1.15000 st 0 | real y 366.00803 vy -1.15000 st 0 hold 0
+TRACE t 24 x 8346.70508 mode robot mini 0 | sim y 365.70541 vy -1.34500 st 0 | real y 365.70541 vy -1.34500 st 0 hold 0
+TRACE t 25 x 8349.10547 mode robot mini 0 | sim y 365.35892 vy -1.54000 st 0 | real y 365.35892 vy -1.54000 st 0 hold 0
+TRACE t 26 x 8351.50586 mode robot mini 0 | sim y 364.96854 vy -1.73500 st 0 | real y 364.96854 vy -1.73500 st 0 hold 0
+TRACE t 27 x 8353.90625 mode robot mini 0 | sim y 364.53427 vy -1.93000 st 0 | real y 364.53427 vy -1.93000 st 0 hold 0
+TRACE t 28 x 8356.30664 mode robot mini 0 | sim y 364.05615 vy -2.12500 st 0 | real y 364.05615 vy -2.12500 st 0 hold 0
+TRACE t 29 x 8358.70703 mode robot mini 0 | sim y 363.53415 vy -2.32000 st 0 | real y 363.53415 vy -2.32000 st 0 hold 1
+TRACE t 30 x 8361.10742 mode robot mini 0 | sim y 362.96826 vy -2.51500 st 0 | real y 362.96826 vy -2.51500 st 0 hold 1
+TRACE t 31 x 8363.50781 mode robot mini 0 | sim y 362.35852 vy -2.71000 st 0 | real y 362.35852 vy -2.71000 st 0 hold 1
+TRACE t 32 x 8365.90820 mode robot mini 0 | sim y 361.70490 vy -2.90500 st 0 | real y 361.70490 vy -2.90500 st 0 hold 1
+TRACE t 33 x 8368.30859 mode robot mini 0 | sim y 361.00739 vy -3.10000 st 0 | real y 361.00739 vy -3.10000 st 0 hold 1
+TRACE t 34 x 8370.70898 mode robot mini 0 | sim y 360.26602 vy -3.29500 st 0 | real y 360.26602 vy -3.29500 st 0 hold 1
+TRACE t 35 x 8373.10938 mode robot mini 0 | sim y 359.48077 vy -3.49000 st 0 | real y 359.48077 vy -3.49000 st 0 hold 0
+SPEED tick 35 x 8373.10938 speed 1.1 0 hold 0 0 touch [202@8400.00000 ] []
+TRACE t 36 x 8374.72363 mode robot mini 0 | sim y 358.65189 vy -3.68400 st 0 | real y 358.65189 vy -3.68400 st 0 hold 1
+SPEED sim step 1.61426 at tick 36
+SPEED tick 36 x 8374.72363 speed 1.1 0 hold 1 0 touch [202@8400.00000 ] []
+TRACE t 37 x 8376.33789 mode robot mini 0 | sim y 357.77933 vy -3.87800 st 0 | real y 357.77933 vy -3.87800 st 0 hold 1
+SPEED sim step 1.61426 at tick 37
+TRACE t 38 x 8377.95215 mode ufo mini 0 | sim y 356.86313 vy -2.03600 st 0 | real y 356.86313 vy -2.03600 st 0 hold 1
+TRACE t 39 x 8379.56641 mode ufo mini 0 | sim y 358.40912 vy 3.43550 st 2 | real y 358.40912 vy 3.43550 st 2 hold 1
+TRACE t 40 x 8381.18066 mode ufo mini 0 | sim y 359.20157 vy 3.52200 st 2 | real y 359.20157 vy 3.52200 st 2 hold 1
+TRACE t 41 x 8382.79492 mode ufo mini 0 | sim y 360.01337 vy 3.60800 st 2 | real y 360.01337 vy 3.60800 st 2 hold 1
+TRACE t 42 x 8384.40918 mode ufo mini 0 | sim y 360.84451 vy 3.69400 st 2 | real y 360.84451 vy 3.69400 st 2 hold 1
+TRACE t 43 x 8386.02344 mode ufo mini 0 | sim y 361.69501 vy 3.78000 st 2 | real y 361.69501 vy 3.78000 st 2 hold 1
+TRACE t 44 x 8387.63770 mode ufo mini 0 | sim y 362.56485 vy 3.86600 st 2 | real y 362.56485 vy 3.86600 st 2 hold 1
+TRACE t 45 x 8389.25195 mode ufo mini 0 | sim y 363.45404 vy 3.95200 st 2 | real y 363.45404 vy 3.95200 st 2 hold 1
+TRACE t 46 x 8390.86621 mode ufo mini 0 | sim y 364.36258 vy 4.03800 st 2 | real y 364.36258 vy 4.03800 st 2 hold 1
+TRACE t 47 x 8392.48047 mode ufo mini 0 | sim y 365.29047 vy 4.12400 st 2 | real y 365.29047 vy 4.12400 st 2 hold 1
+TRACE t 48 x 8394.09473 mode ufo mini 0 | sim y 366.23770 vy -6.40000 st 2 | real y 366.23770 vy -6.40000 st 2 hold 1
+TRACE t 49 x 8395.70898 mode ufo mini 0 | sim y 364.82672 vy -6.27100 st 2 | real y 364.82672 vy -6.27100 st 2 hold 1
+TRACE t 50 x 8397.32324 mode ufo mini 0 | sim y 363.44476 vy -6.40000 st 2 | real y 363.44476 vy -6.40000 st 2 hold 1
+TRACE t 51 x 8398.93750 mode ufo mini 0 | sim y 362.03378 vy -6.27100 st 2 | real y 362.03378 vy -6.27100 st 2 hold 1
+TRACE t 52 x 8400.55176 mode ufo mini 0 | sim y 360.65182 vy -6.14200 st 2 | real y 360.65182 vy -6.14200 st 2 hold 1
+TRACE t 53 x 8402.16602 mode ufo mini 0 | sim y 359.29889 vy -6.01300 st 2 | real y 359.29889 vy -6.01300 st 2 hold 1
+TRACE t 54 x 8403.78027 mode ufo mini 0 | sim y 357.97498 vy -5.88400 st 2 | real y 357.97498 vy -5.88400 st 2 hold 1
+TRACE t 55 x 8405.39453 mode ufo mini 0 | sim y 356.68011 vy -5.75500 st 2 | real y 356.68011 vy -5.75500 st 2 hold 1
+TRACE t 56 x 8407.00879 mode ufo mini 0 | sim y 355.41428 vy -5.62600 st 2 | real y 355.41428 vy -5.62600 st 2 hold 1
+TRACE t 57 x 8408.62305 mode ufo mini 0 | sim y 354.17746 vy -5.49700 st 2 | real y 354.17746 vy -5.49700 st 2 hold 1
+TRACE t 58 x 8410.23730 mode ufo mini 0 | sim y 352.96967 vy -5.36800 st 2 | real y 352.96967 vy -5.36800 st 2 hold 1
+TRACE t 59 x 8411.85156 mode ufo mini 0 | sim y 351.79089 vy -5.23900 st 2 | real y 351.79089 vy -5.23900 st 2 hold 1
+TRACE t 60 x 8413.46582 mode ufo mini 0 | sim y 350.64114 vy -5.11000 st 2 | real y 350.64114 vy -5.11000 st 2 hold 1
+TRACE t 61 x 8415.08008 mode ufo mini 0 | sim y 349.52042 vy -4.98100 st 2 | real y 349.52042 vy -4.98100 st 2 hold 1
+TRACE t 62 x 8416.69434 mode ufo mini 0 | sim y 348.42871 vy -4.85200 st 2 | real y 348.42871 vy -4.85200 st 2 hold 1
+TRACE t 63 x 8418.30859 mode ufo mini 0 | sim y 347.36603 vy -4.72300 st 2 | real y 347.36603 vy -4.72300 st 2 hold 1
+TRACE t 64 x 8419.92285 mode ufo mini 0 | sim y 346.33237 vy -4.59400 st 2 | real y 346.33237 vy -4.59400 st 2 hold 1
+TRACE t 65 x 8421.53711 mode ufo mini 0 | sim y 345.32773 vy -4.46500 st 2 | real y 345.32773 vy -4.46500 st 2 hold 1
+TRACE t 66 x 8423.15137 mode ufo mini 0 | sim y 344.35214 vy -4.33600 st 2 | real y 344.35214 vy -4.33600 st 2 hold 1
+TRACE t 67 x 8424.76562 mode ufo mini 0 | sim y 343.40558 vy -4.20700 st 2 | real y 343.40558 vy -4.20700 st 2 hold 1
+TRACE t 68 x 8426.37988 mode ufo mini 0 | sim y 342.48804 vy -4.07800 st 2 | real y 342.48804 vy -4.07800 st 2 hold 1
+TRACE t 69 x 8427.99414 mode ufo mini 0 | sim y 341.59952 vy -3.94900 st 2 | real y 341.59952 vy -3.94900 st 2 hold 1
+SPEED tick 69 x 8427.99414 speed 1.1 0 hold 1 0 touch [] []
+TRACE t 70 x 8429.60840 mode ufo mini 0 | sim y 340.74002 vy -3.82000 st 2 | real y 340.74002 vy -3.82000 st 2 hold 1
+TRACE t 71 x 8431.22266 mode ufo mini 0 | sim y 339.90955 vy -3.69100 st 2 | real y 339.90955 vy -3.69100 st 2 hold 1
+TRACE t 72 x 8432.83691 mode ufo mini 0 | sim y 339.10809 vy -3.56200 st 2 | real y 339.10809 vy -3.56200 st 2 hold 1
+TRACE t 73 x 8434.45117 mode ufo mini 0 | sim y 338.33566 vy -3.43300 st 2 | real y 338.33566 vy -3.43300 st 2 hold 1
+TRACE t 74 x 8436.06543 mode ufo mini 0 | sim y 337.59225 vy -3.30400 st 2 | real y 337.59225 vy -3.30400 st 2 hold 1
+TRACE t 75 x 8437.67969 mode ufo mini 0 | sim y 336.87787 vy -3.17500 st 2 | real y 336.87787 vy -3.17500 st 2 hold 1
+TRACE t 76 x 8439.29395 mode ufo mini 0 | sim y 336.19250 vy -3.04600 st 2 | real y 336.19250 vy -3.04600 st 2 hold 1
+TRACE t 77 x 8440.90820 mode ufo mini 0 | sim y 335.53619 vy -2.91700 st 2 | real y 335.53619 vy -2.91700 st 2 hold 1
+COMMIT tick 78 | x 8442.52246 y 334.90891 vy -2.78800 ufo speed 1.1 ground 0 flip 1 mini 0 hold 1
+CARRY len 119 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 33 player 1 tps 240 p1 x 8442.52246 y 334.90891 vy -2.78800 ufo speed 1.1 ground 0 flip 1 mini 0 hold 1
+NOCLICK 256/360 ticks stopped 0 '' killer 1706 last x 8983.12598 y 329.60699
+REMEMBERED chunk 33 checking an old route
+ROUTE chunk 33 play 180 of 313 ticks, stopped '', total tries 50117 at 2557/s, clicks 0 23 39 55 61 63 65 66 73 74 81 82 88 89 96 97 104 105 111 112 119 120 126 127 134 135 142 143 149 150 157 158 165 166 172 173
+TRACE t 0 x 8442.52246 mode ufo mini 0 | sim y 334.90891 vy -2.78800 st 2 | real y 334.90891 vy -2.78800 st 2 hold 0
+SPEED tick 0 x 8442.52246 speed 1.1 0 hold 0 0 touch [] []
+TRACE t 1 x 8444.13672 mode ufo mini 0 | sim y 334.31064 vy -2.65900 st 2 | real y 334.31064 vy -2.65900 st 2 hold 0
+TRACE t 2 x 8445.75098 mode ufo mini 0 | sim y 333.74139 vy -2.53000 st 2 | real y 333.74139 vy -2.53000 st 2 hold 0
+TRACE t 3 x 8447.36523 mode ufo mini 0 | sim y 333.20117 vy -2.40100 st 2 | real y 333.20117 vy -2.40100 st 2 hold 0
+TRACE t 4 x 8448.97949 mode ufo mini 0 | sim y 332.68997 vy -2.27200 st 2 | real y 332.68997 vy -2.27200 st 2 hold 0
+TRACE t 5 x 8450.59375 mode ufo mini 0 | sim y 332.20779 vy -2.14300 st 2 | real y 332.20779 vy -2.14300 st 2 hold 0
+TRACE t 6 x 8452.20801 mode ufo mini 0 | sim y 331.75464 vy -2.01400 st 2 | real y 331.75464 vy -2.01400 st 2 hold 0
+TRACE t 7 x 8453.82227 mode ufo mini 0 | sim y 331.33051 vy -1.88500 st 2 | real y 331.33051 vy -1.88500 st 2 hold 0
+TRACE t 8 x 8455.43652 mode ufo mini 0 | sim y 330.93539 vy -1.75600 st 2 | real y 330.93539 vy -1.75600 st 2 hold 0
+TRACE t 9 x 8457.05078 mode ufo mini 0 | sim y 330.56931 vy -1.62700 st 2 | real y 330.56931 vy -1.62700 st 2 hold 0
+TRACE t 10 x 8458.66504 mode ufo mini 0 | sim y 330.23227 vy -1.49800 st 2 | real y 330.23227 vy -1.49800 st 2 hold 0
+TRACE t 11 x 8460.27930 mode ufo mini 0 | sim y 329.92426 vy -1.36900 st 2 | real y 329.92426 vy -1.36900 st 2 hold 0
+TRACE t 12 x 8461.89355 mode ufo mini 0 | sim y 329.64526 vy -1.24000 st 2 | real y 329.64526 vy -1.24000 st 2 hold 0
+TRACE t 13 x 8463.50781 mode ufo mini 0 | sim y 329.39529 vy -1.11100 st 2 | real y 329.39529 vy -1.11100 st 2 hold 0
+TRACE t 14 x 8465.12207 mode ufo mini 0 | sim y 329.17435 vy -0.98200 st 2 | real y 329.17435 vy -0.98200 st 2 hold 0
+TRACE t 15 x 8466.73633 mode ufo mini 0 | sim y 328.98242 vy -0.85300 st 2 | real y 328.98242 vy -0.85300 st 2 hold 0
+TRACE t 16 x 8468.35059 mode ufo mini 0 | sim y 328.81952 vy -0.72400 st 2 | real y 328.81952 vy -0.72400 st 2 hold 0
+TRACE t 17 x 8469.96484 mode ufo mini 0 | sim y 328.68564 vy -0.59500 st 2 | real y 328.68564 vy -0.59500 st 2 hold 0
+TRACE t 18 x 8471.57910 mode ufo mini 0 | sim y 328.58078 vy -0.46600 st 2 | real y 328.58078 vy -0.46600 st 2 hold 0
+TRACE t 19 x 8473.19336 mode ufo mini 0 | sim y 328.50494 vy -0.33700 st 2 | real y 328.50494 vy -0.33700 st 2 hold 0
+TRACE t 20 x 8474.80762 mode ufo mini 0 | sim y 328.45813 vy -0.20800 st 2 | real y 328.45813 vy -0.20800 st 2 hold 0
+TRACE t 21 x 8476.42188 mode ufo mini 0 | sim y 328.44037 vy -0.07900 st 2 | real y 328.44037 vy -0.07900 st 2 hold 0
+TRACE t 22 x 8478.03613 mode ufo mini 0 | sim y 328.45163 vy 0.05000 st 2 | real y 328.45163 vy 0.05000 st 2 hold 0
+TRACE t 23 x 8479.65039 mode ufo mini 0 | sim y 328.49191 vy 0.17900 st 2 | real y 328.49191 vy 0.17900 st 2 hold 1
+SPEED tick 23 x 8479.65039 speed 1.1 0 hold 1 0 touch [] []
+TRACE t 24 x 8481.26465 mode ufo mini 0 | sim y 326.94592 vy -6.87100 st 2 | real y 326.94592 vy -6.87100 st 2 hold 1
+TRACE t 25 x 8482.87891 mode ufo mini 0 | sim y 325.42899 vy -6.74200 st 2 | real y 325.42899 vy -6.74200 st 2 hold 1
+TRACE t 26 x 8484.49316 mode ufo mini 0 | sim y 323.94107 vy -6.61300 st 2 | real y 323.94107 vy -6.61300 st 2 hold 1
+TRACE t 27 x 8486.10742 mode ufo mini 0 | sim y 322.48218 vy -6.48400 st 2 | real y 322.48218 vy -6.48400 st 2 hold 1
+TRACE t 28 x 8487.72168 mode ufo mini 0 | sim y 321.05231 vy -6.35500 st 2 | real y 321.05231 vy -6.35500 st 2 hold 1
+TRACE t 29 x 8489.33594 mode ufo mini 0 | sim y 319.65146 vy -6.22600 st 2 | real y 319.65146 vy -6.22600 st 2 hold 1
+TRACE t 30 x 8490.95020 mode ufo mini 0 | sim y 318.27963 vy -6.09700 st 2 | real y 318.27963 vy -6.09700 st 2 hold 1
+TRACE t 31 x 8492.56445 mode ufo mini 0 | sim y 316.93683 vy -5.96800 st 2 | real y 316.93683 vy -5.96800 st 2 hold 1
+TRACE t 32 x 8494.17871 mode ufo mini 0 | sim y 315.62305 vy -5.83900 st 2 | real y 315.62305 vy -5.83900 st 2 hold 1
+TRACE t 33 x 8495.79297 mode ufo mini 0 | sim y 314.33829 vy -5.71000 st 2 | real y 314.33829 vy -5.71000 st 2 hold 1
+TRACE t 34 x 8497.40723 mode ufo mini 0 | sim y 313.08255 vy -5.58100 st 2 | real y 313.08255 vy -5.58100 st 2 hold 1
+TRACE t 35 x 8499.02148 mode ufo mini 0 | sim y 311.85583 vy -5.45200 st 2 | real y 311.85583 vy -5.45200 st 2 hold 1
+TRACE t 36 x 8500.63574 mode ufo mini 0 | sim y 310.65817 vy -5.32300 st 2 | real y 310.65817 vy -5.32300 st 2 hold 1
+TRACE t 37 x 8502.25000 mode ufo mini 0 | sim y 309.48953 vy -5.19400 st 2 | real y 309.48953 vy -5.19400 st 2 hold 1
+TRACE t 38 x 8503.86426 mode ufo mini 0 | sim y 308.34991 vy -5.06500 st 2 | real y 308.34991 vy -5.06500 st 2 hold 1
+TRACE t 39 x 8505.47852 mode ufo mini 0 | sim y 307.23932 vy -4.93600 st 2 | real y 307.23932 vy -4.93600 st 2 hold 0
+TRACE t 40 x 8507.09277 mode ufo mini 0 | sim y 306.15775 vy -4.80700 st 2 | real y 306.15775 vy -4.80700 st 2 hold 0
+TRACE t 41 x 8508.70703 mode ufo mini 0 | sim y 305.10519 vy -4.67800 st 2 | real y 305.10519 vy -4.67800 st 2 hold 0
+TRACE t 42 x 8510.32129 mode ufo mini 0 | sim y 304.08167 vy -4.54900 st 2 | real y 304.08167 vy -4.54900 st 2 hold 0
+TRACE t 43 x 8511.93555 mode ufo mini 0 | sim y 303.08716 vy -4.42000 st 2 | real y 303.08716 vy -4.42000 st 2 hold 0
+TRACE t 44 x 8513.54980 mode ufo mini 0 | sim y 302.12167 vy -4.29100 st 2 | real y 302.12167 vy -4.29100 st 2 hold 0
+TRACE t 45 x 8515.16406 mode ufo mini 0 | sim y 301.18521 vy -4.16200 st 2 | real y 301.18521 vy -4.16200 st 2 hold 0
+TRACE t 46 x 8516.77832 mode ufo mini 0 | sim y 300.27777 vy -4.03300 st 2 | real y 300.27777 vy -4.03300 st 2 hold 0
+TRACE t 47 x 8518.39258 mode ufo mini 0 | sim y 299.39938 vy -3.90400 st 2 | real y 299.39938 vy -3.90400 st 2 hold 0
+TRACE t 48 x 8520.00684 mode ufo mini 0 | sim y 298.55002 vy -3.77500 st 2 | real y 298.55002 vy -3.77500 st 2 hold 0
+TRACE t 49 x 8521.62109 mode ufo mini 0 | sim y 297.72968 vy -3.64600 st 2 | real y 297.72968 vy -3.64600 st 2 hold 0
+TRACE t 50 x 8523.23535 mode ufo mini 0 | sim y 296.93835 vy -3.51700 st 2 | real y 296.93835 vy -3.51700 st 2 hold 0
+TRACE t 51 x 8524.84961 mode ufo mini 0 | sim y 296.17606 vy -3.38800 st 2 | real y 296.17606 vy -3.38800 st 2 hold 0
+TRACE t 52 x 8526.46387 mode ufo mini 0 | sim y 295.44278 vy -3.25900 st 2 | real y 295.44278 vy -3.25900 st 2 hold 0
+TRACE t 53 x 8528.07812 mode ufo mini 0 | sim y 294.73853 vy -3.13000 st 2 | real y 294.73853 vy -3.13000 st 2 hold 0
+TRACE t 54 x 8529.69238 mode ufo mini 0 | sim y 294.06329 vy -3.00100 st 2 | real y 294.06329 vy -3.00100 st 2 hold 0
+TRACE t 55 x 8531.30664 mode ufo mini 0 | sim y 293.41708 vy -2.87200 st 2 | real y 293.41708 vy -2.87200 st 2 hold 1
+TRACE t 56 x 8532.92090 mode ufo mini 0 | sim y 291.87109 vy -6.87100 st 2 | real y 291.87109 vy -6.87100 st 2 hold 1
+TRACE t 57 x 8534.53516 mode ufo mini 0 | sim y 290.35416 vy -6.74200 st 2 | real y 290.35416 vy -6.74200 st 2 hold 1
+TRACE t 58 x 8536.14941 mode ufo mini 0 | sim y 288.86624 vy -6.61300 st 2 | real y 288.86624 vy -6.61300 st 2 hold 1
+TRACE t 59 x 8537.76367 mode ufo mini 0 | sim y 287.40735 vy -6.48400 st 2 | real y 287.40735 vy -6.48400 st 2 hold 1
+TRACE t 60 x 8539.37793 mode ufo mini 0 | sim y 285.97748 vy -6.35500 st 2 | real y 285.97748 vy -6.35500 st 2 hold 1
+TRACE t 61 x 8540.99219 mode ufo mini 0 | sim y 284.57663 vy -6.22600 st 2 | real y 284.57663 vy -6.22600 st 2 hold 0
+TRACE t 62 x 8542.60645 mode ufo mini 0 | sim y 283.20480 vy -6.09700 st 2 | real y 283.20480 vy -6.09700 st 2 hold 0
+TRACE t 63 x 8544.22070 mode ufo mini 0 | sim y 281.86200 vy -5.96800 st 2 | real y 281.86200 vy -5.96800 st 2 hold 1
+TRACE t 64 x 8545.83496 mode ufo mini 0 | sim y 280.31601 vy -6.87100 st 2 | real y 280.31601 vy -6.87100 st 2 hold 1
+TRACE t 65 x 8547.44922 mode ufo mini 0 | sim y 278.79907 vy -6.74200 st 2 | real y 278.79907 vy -6.74200 st 2 hold 0
+TRACE t 66 x 8549.06348 mode ufo mini 0 | sim y 277.31116 vy -6.61300 st 2 | real y 277.31116 vy -6.61300 st 2 hold 1
+TRACE t 67 x 8550.67773 mode ufo mini 0 | sim y 275.76517 vy -6.87100 st 2 | real y 275.76517 vy -6.87100 st 2 hold 1
+TRACE t 68 x 8552.29199 mode ufo mini 0 | sim y 274.24823 vy -6.74200 st 2 | real y 274.24823 vy -6.74200 st 2 hold 1
+TRACE t 69 x 8553.90625 mode ufo mini 0 | sim y 272.76031 vy -6.61300 st 2 | real y 272.76031 vy -6.61300 st 2 hold 1
+TRACE t 70 x 8555.52051 mode ufo mini 0 | sim y 271.30142 vy -6.48400 st 2 | real y 271.30142 vy -6.48400 st 2 hold 1
+TRACE t 71 x 8557.13477 mode ufo mini 0 | sim y 269.87155 vy -6.35500 st 2 | real y 269.87155 vy -6.35500 st 2 hold 1
+TRACE t 72 x 8558.74902 mode ufo mini 0 | sim y 268.47070 vy -6.22600 st 2 | real y 268.47070 vy -6.22600 st 2 hold 1
+TRACE t 73 x 8560.36328 mode ufo mini 0 | sim y 267.09888 vy -6.09700 st 2 | real y 267.09888 vy -6.09700 st 2 hold 0
+TRACE t 74 x 8561.97754 mode ufo mini 0 | sim y 265.75607 vy -5.96800 st 2 | real y 265.75607 vy -5.96800 st 2 hold 1
+TRACE t 75 x 8563.59180 mode ufo mini 0 | sim y 264.21008 vy -6.87100 st 2 | real y 264.21008 vy -6.87100 st 2 hold 1
+TRACE t 76 x 8565.20605 mode ufo mini 0 | sim y 262.69315 vy -6.74200 st 2 | real y 262.69315 vy -6.74200 st 2 hold 1
+TRACE t 77 x 8566.82031 mode ufo mini 0 | sim y 261.20523 vy -6.61300 st 2 | real y 261.20523 vy -6.61300 st 2 hold 1
+TRACE t 78 x 8568.43457 mode ufo mini 0 | sim y 259.74634 vy -6.48400 st 2 | real y 259.74634 vy -6.48400 st 2 hold 1
+TRACE t 79 x 8570.04883 mode ufo mini 0 | sim y 258.31647 vy -6.35500 st 2 | real y 258.31647 vy -6.35500 st 2 hold 1
+TRACE t 80 x 8571.66309 mode ufo mini 0 | sim y 256.91562 vy -6.22600 st 2 | real y 256.91562 vy -6.22600 st 2 hold 1
+TRACE t 81 x 8573.27734 mode ufo mini 0 | sim y 255.54379 vy -6.09700 st 2 | real y 255.54379 vy -6.09700 st 2 hold 0
+TRACE t 82 x 8574.89160 mode ufo mini 0 | sim y 254.20099 vy -5.96800 st 2 | real y 254.20099 vy -5.96800 st 2 hold 1
+TRACE t 83 x 8576.50586 mode ufo mini 0 | sim y 252.65501 vy -6.87100 st 2 | real y 252.65501 vy -6.87100 st 2 hold 1
+TRACE t 84 x 8578.12012 mode ufo mini 0 | sim y 251.13806 vy -6.74200 st 2 | real y 251.13806 vy -6.74200 st 2 hold 1
+TRACE t 85 x 8579.73438 mode ufo mini 0 | sim y 249.65013 vy -6.61300 st 2 | real y 249.65013 vy -6.61300 st 2 hold 1
+TRACE t 86 x 8581.34863 mode ufo mini 0 | sim y 248.19124 vy -6.48400 st 2 | real y 248.19124 vy -6.48400 st 2 hold 1
+TRACE t 87 x 8582.96289 mode ufo mini 0 | sim y 246.76137 vy -6.35500 st 2 | real y 246.76137 vy -6.35500 st 2 hold 1
+TRACE t 88 x 8584.57715 mode ufo mini 0 | sim y 245.36052 vy -6.22600 st 2 | real y 245.36052 vy -6.22600 st 2 hold 0
+TRACE t 89 x 8586.19141 mode ufo mini 0 | sim y 243.98869 vy -6.09700 st 2 | real y 243.98869 vy -6.09700 st 2 hold 1
+TRACE t 90 x 8587.80566 mode ufo mini 0 | sim y 242.44272 vy -6.87100 st 2 | real y 242.44272 vy -6.87100 st 2 hold 1
+TRACE t 91 x 8589.41992 mode ufo mini 0 | sim y 240.92577 vy -6.74200 st 2 | real y 240.92577 vy -6.74200 st 2 hold 1
+TRACE t 92 x 8591.03418 mode ufo mini 0 | sim y 239.43784 vy -6.61300 st 2 | real y 239.43784 vy -6.61300 st 2 hold 1
+TRACE t 93 x 8592.64844 mode ufo mini 0 | sim y 237.97894 vy -6.48400 st 2 | real y 237.97894 vy -6.48400 st 2 hold 1
+TRACE t 94 x 8594.26270 mode ufo mini 0 | sim y 236.54907 vy -6.35500 st 2 | real y 236.54907 vy -6.35500 st 2 hold 1
+TRACE t 95 x 8595.87695 mode ufo mini 0 | sim y 235.14822 vy -6.22600 st 2 | real y 235.14822 vy -6.22600 st 2 hold 1
+TRACE t 96 x 8597.49121 mode ufo mini 0 | sim y 233.77640 vy -6.09700 st 2 | real y 233.77640 vy -6.09700 st 2 hold 0
+TRACE t 97 x 8599.10547 mode ufo mini 0 | sim y 232.43359 vy -5.96800 st 2 | real y 232.43359 vy -5.96800 st 2 hold 1
+TRACE t 98 x 8600.71973 mode ufo mini 0 | sim y 230.88762 vy -6.87100 st 2 | real y 230.88762 vy -6.87100 st 2 hold 1
+TRACE t 99 x 8602.33398 mode ufo mini 0 | sim y 229.37067 vy -6.74200 st 2 | real y 229.37067 vy -6.74200 st 2 hold 1
+TRACE t 100 x 8603.94824 mode ufo mini 0 | sim y 227.88274 vy -6.61300 st 2 | real y 227.88274 vy -6.61300 st 2 hold 1
+TRACE t 101 x 8605.56250 mode ufo mini 0 | sim y 226.42384 vy -6.48400 st 2 | real y 226.42384 vy -6.48400 st 2 hold 1
+TRACE t 102 x 8607.17676 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 103 x 8608.79102 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 104 x 8610.40527 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 0
+TRACE t 105 x 8612.01953 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 106 x 8613.63379 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 107 x 8615.24805 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 108 x 8616.86230 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 109 x 8618.47656 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 110 x 8620.09082 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 111 x 8621.70508 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 112 x 8623.31934 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 113 x 8624.93359 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 114 x 8626.54785 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 115 x 8628.16211 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 116 x 8629.77637 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 117 x 8631.39062 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 118 x 8633.00488 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+TRACE t 119 x 8634.61914 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 120 x 8636.23340 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 121 x 8637.84766 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 122 x 8639.46191 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 123 x 8641.07617 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 124 x 8642.69043 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 125 x 8644.30469 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 126 x 8645.91895 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 127 x 8647.53320 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 128 x 8649.14746 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 129 x 8650.76172 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 130 x 8652.37598 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 131 x 8653.99023 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 132 x 8655.60449 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 133 x 8657.21875 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+TRACE t 134 x 8658.83301 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 135 x 8660.44727 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 136 x 8662.06152 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 137 x 8663.67578 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 138 x 8665.29004 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 139 x 8666.90430 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 140 x 8668.51855 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 141 x 8670.13281 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+TRACE t 142 x 8671.74707 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 143 x 8673.36133 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 144 x 8674.97559 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 145 x 8676.58984 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 146 x 8678.20410 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 147 x 8679.81836 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 148 x 8681.43262 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 149 x 8683.04688 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 150 x 8684.66113 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 151 x 8686.27539 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 152 x 8687.88965 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 153 x 8689.50391 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 154 x 8691.11816 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 155 x 8692.73242 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 156 x 8694.34668 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+TRACE t 157 x 8695.96094 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 158 x 8697.57520 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 159 x 8699.18945 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 160 x 8700.80371 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 161 x 8702.41797 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 162 x 8704.03223 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 163 x 8705.64648 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 164 x 8707.26074 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+TRACE t 165 x 8708.87500 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 166 x 8710.48926 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 167 x 8712.10352 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 168 x 8713.71777 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 169 x 8715.33203 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 170 x 8716.94629 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 171 x 8718.56055 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 172 x 8720.17480 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 173 x 8721.78906 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 174 x 8723.40332 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 175 x 8725.01758 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 176 x 8726.63184 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 177 x 8728.24609 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 178 x 8729.86035 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 179 x 8731.47461 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+COMMIT tick 180 | x 8733.08887 y 225.60953 vy 0.77400 ufo speed 1.1 ground 0 flip 1 mini 0 hold 1
+CARRY len 133 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 34 player 1 tps 240 p1 x 8733.08887 y 225.60953 vy 0.77400 ufo speed 1.1 ground 0 flip 1 mini 0 hold 1
+NOCLICK 133/360 ticks stopped 0 '' killer 1706 last x 8947.78516 y 282.43533
+REMEMBERED chunk 34 checking an old route
+REJECTED on replay: 133/360 ticks '' killer 1706 x 8947.78516 y 283.54523
+FINER step 4 at tick 76
+MAP x 8614.15820..8974.15820 y 158.52960..338.52960 | 140@(8658.00000,375.00000) 140@(8662.00000,375.00000)
+|                             ^      |
+|                             ^    ^^|
+| ^^^^^^^                          ^^|
+| ^^^^^^^             ^      ####  ^^|
+| ^^^^^^^            ####    ####  ^^|
+| ^^^^^^^            ####          ^^|
+| ^^^^^^^                          ^^|
+| ^^^^^^^                          ^^|
+| ^^^^^^^                X           |
+|                      ..            |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 34 step 4 tries 1273 at 2534/s | farthest 76 at x 8854.15820 y 248.52960 | hit0=240 survived=378
+ENTRIES
+PORTAL id 12 at 7665: 59 entries, x 7639.71387..7639.71387 y 426.19070..431.55737, best lived 499 ticks after entering at x 7639.71387 y 429.84491
+PORTAL id 111 at 8400: 37 entries, x 8377.95215..8377.95215 y 348.68008..356.86313, best lived 164 ticks after entering at x 8377.95215 y 356.86313
+PORTAL id 745 at 7965: 55 entries, x 7941.09033..7941.09033 y 397.55356..403.38019, best lived 347 ticks after entering at x 7941.09033 y 403.28073
+FARTHEST chunk 34 trying 186 ticks, playing 180
+ROUTE chunk 34 play 66 of 186 ticks, stopped '', total tries 52276 at 2562/s, clicks 3 4 11 12 19 26 27 34 35 41 42 49 50 57 58 64 65
+TRACE t 0 x 8733.08887 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 1 x 8734.70312 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 2 x 8736.31738 mode ufo mini 0 | sim y 226.04489 vy 1.03200 st 2 | real y 226.04489 vy 1.03200 st 2 hold 1
+TRACE t 3 x 8737.93164 mode ufo mini 0 | sim y 226.30612 vy 1.16100 st 2 | real y 226.30612 vy 1.16100 st 2 hold 0
+TRACE t 4 x 8739.54590 mode ufo mini 0 | sim y 226.59637 vy 1.29000 st 2 | real y 226.59637 vy 1.29000 st 2 hold 1
+TRACE t 5 x 8741.16016 mode ufo mini 0 | sim y 225.05040 vy -6.87100 st 2 | real y 225.05040 vy -6.87100 st 2 hold 1
+TRACE t 6 x 8742.77441 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 7 x 8744.38867 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 8 x 8746.00293 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 9 x 8747.61719 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 10 x 8749.23145 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 11 x 8750.84570 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 12 x 8752.45996 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 13 x 8754.07422 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 1
+TRACE t 14 x 8755.68848 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 1
+TRACE t 15 x 8757.30273 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 1
+TRACE t 16 x 8758.91699 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 1
+TRACE t 17 x 8760.53125 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 1
+TRACE t 18 x 8762.14551 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 1
+TRACE t 19 x 8763.75977 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 20 x 8765.37402 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 0
+TRACE t 21 x 8766.98828 mode ufo mini 0 | sim y 226.04489 vy 1.03200 st 2 | real y 226.04489 vy 1.03200 st 2 hold 0
+TRACE t 22 x 8768.60254 mode ufo mini 0 | sim y 226.30612 vy 1.16100 st 2 | real y 226.30612 vy 1.16100 st 2 hold 0
+TRACE t 23 x 8770.21680 mode ufo mini 0 | sim y 226.59637 vy 1.29000 st 2 | real y 226.59637 vy 1.29000 st 2 hold 0
+TRACE t 24 x 8771.83105 mode ufo mini 0 | sim y 226.91565 vy 1.41900 st 2 | real y 226.91565 vy 1.41900 st 2 hold 0
+TRACE t 25 x 8773.44531 mode ufo mini 0 | sim y 227.26395 vy 1.54800 st 2 | real y 227.26395 vy 1.54800 st 2 hold 0
+TRACE t 26 x 8775.05957 mode ufo mini 0 | sim y 227.64127 vy 1.67700 st 2 | real y 227.64127 vy 1.67700 st 2 hold 1
+TRACE t 27 x 8776.67383 mode ufo mini 0 | sim y 226.09529 vy -6.87100 st 2 | real y 226.09529 vy -6.87100 st 2 hold 0
+TRACE t 28 x 8778.28809 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 0
+TRACE t 29 x 8779.90234 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 0
+TRACE t 30 x 8781.51660 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 0
+TRACE t 31 x 8783.13086 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 0
+TRACE t 32 x 8784.74512 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 0
+TRACE t 33 x 8786.35938 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 34 x 8787.97363 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 35 x 8789.58789 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 0
+TRACE t 36 x 8791.20215 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 0
+TRACE t 37 x 8792.81641 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 0
+TRACE t 38 x 8794.43066 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 0
+TRACE t 39 x 8796.04492 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 0
+TRACE t 40 x 8797.65918 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 41 x 8799.27344 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 42 x 8800.88770 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 0
+TRACE t 43 x 8802.50195 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 0
+TRACE t 44 x 8804.11621 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 0
+TRACE t 45 x 8805.73047 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 0
+TRACE t 46 x 8807.34473 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 0
+TRACE t 47 x 8808.95898 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 48 x 8810.57324 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 49 x 8812.18750 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 50 x 8813.80176 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 0
+TRACE t 51 x 8815.41602 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 0
+TRACE t 52 x 8817.03027 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 0
+TRACE t 53 x 8818.64453 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 0
+TRACE t 54 x 8820.25879 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 0
+TRACE t 55 x 8821.87305 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 56 x 8823.48730 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 0
+TRACE t 57 x 8825.10156 mode ufo mini 0 | sim y 225.81270 vy 0.90300 st 2 | real y 225.81270 vy 0.90300 st 2 hold 1
+TRACE t 58 x 8826.71582 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 0
+TRACE t 59 x 8828.33008 mode ufo mini 0 | sim y 225.02902 vy 0.12900 st 2 | real y 225.02902 vy 0.12900 st 2 hold 0
+TRACE t 60 x 8829.94434 mode ufo mini 0 | sim y 225.08707 vy 0.25800 st 2 | real y 225.08707 vy 0.25800 st 2 hold 0
+TRACE t 61 x 8831.55859 mode ufo mini 0 | sim y 225.17415 vy 0.38700 st 2 | real y 225.17415 vy 0.38700 st 2 hold 0
+TRACE t 62 x 8833.17285 mode ufo mini 0 | sim y 225.29025 vy 0.51600 st 2 | real y 225.29025 vy 0.51600 st 2 hold 0
+TRACE t 63 x 8834.78711 mode ufo mini 0 | sim y 225.43538 vy 0.64500 st 2 | real y 225.43538 vy 0.64500 st 2 hold 0
+TRACE t 64 x 8836.40137 mode ufo mini 0 | sim y 225.60953 vy 0.77400 st 2 | real y 225.60953 vy 0.77400 st 2 hold 1
+TRACE t 65 x 8838.01562 mode ufo mini 0 | sim y 225.00000 vy 0.00000 st 2 | real y 225.00000 vy 0.00000 st 2 hold 0
+COMMIT tick 66 | x 8839.62988 y 225.02902 vy 0.12900 ufo speed 1.1 ground 0 flip 1 mini 0 hold 0
+CARRY len 120 drifted 0
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 35 player 1 tps 240 p1 x 8839.62988 y 225.02902 vy 0.12900 ufo speed 1.1 ground 0 flip 1 mini 0 hold 0
+NOCLICK 67/360 ticks stopped 0 '' killer 1706 last x 8947.78516 y 279.22522
+FINER step 4 at tick 77
+MAP x 8722.31348..9082.31348 y 161.57721..341.57721 | 1704@(9225.00000,375.00000)
+|                                    |
+|                  ^    ^^^^^^^      |
+|                  ^    ^^^^^^^      |
+|          ^      ####  ^^^^^^^      |
+|         ####    ####  ^^^^^^^   ^^^|
+|         ####          ^^^^^^^   ^^^|
+|                       ^^^^^^^   ^^^|
+|                       ^^^^^^^   ^^^|
+|                        X        ^^^|
+|                      ..         ^^^|
+|                                 ^^^|
+|                                 ^^^|
+|                                 ^^^|
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 35 step 4 tries 1342 at 2565/s | farthest 77 at x 8962.31348 y 251.57721 | hit0=230 hit1706=20 survived=432
+ENTRIES
+MAP x 8791.72656..9151.72656 y 135.00000..315.00000 | 1704@(9225.00000,375.00000)
+|          ####  ^^^^^^^             |
+|  ##^#    ####  ^^^^^^^   ^^^^^     |
+|  ####          ^^^^^^^   ^^^^^     |
+|                ^^^^^^^   ^^^^^     |
+|                ^^^^^^^   ^^^^^     |
+|                ^^^^^^^   ^^^^^     |
+|                          ^^^^^     |
+|                          ^^^^^     |
+|                        X ^^^^^     |
+|                          ^^^^^     |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+|                                    |
+DEAD END chunk 35 step 1 tries 3120 at 2698/s | farthest 120 at x 9031.72656 y 225.00000 | hit1705=249 survived=2871
+ENTRIES
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 31 player 1 tps 240 p1 x 7868.63477 y 304.66568 vy 8.26300 cube speed 1.3 ground 0 flip 1 mini 0 hold 1
+NOCLICK 75/360 ticks stopped 0 '' killer 0 last x 8034.68652 y 411.71286
+REMEMBERED chunk 31 checking an old route
+PRUNE clicks 22 -> 18
+ROUTE chunk 31 play 180 of 360 ticks, stopped '', total tries 56783 at 2686/s, clicks 100
+REPRESS at chunk start, hold 1
+TRACE t 0 x 7868.63477 mode cube mini 0 | sim y 304.66568 vy 8.26300 st 2 | real y 304.66568 vy 8.26300 st 2 hold 1
+TRACE t 1 x 7870.58496 mode cube mini 0 | sim y 306.57346 vy 8.47900 st 2 | real y 306.57346 vy 8.47900 st 2 hold 1
+TRACE t 2 x 7872.53516 mode cube mini 0 | sim y 308.52982 vy 8.69500 st 2 | real y 308.52982 vy 8.69500 st 2 hold 1
+TRACE t 3 x 7874.48535 mode cube mini 0 | sim y 310.53479 vy 8.91100 st 2 | real y 310.53479 vy 8.91100 st 2 hold 1
+TRACE t 4 x 7876.43555 mode cube mini 0 | sim y 312.58838 vy 9.12700 st 2 | real y 312.58838 vy 9.12700 st 2 hold 1
+TRACE t 5 x 7878.38574 mode cube mini 0 | sim y 314.69055 vy 9.34300 st 2 | real y 314.69055 vy 9.34300 st 2 hold 1
+TRACE t 6 x 7880.33594 mode cube mini 0 | sim y 316.84134 vy 9.55900 st 2 | real y 316.84134 vy 9.55900 st 2 hold 1
+TRACE t 7 x 7882.28613 mode cube mini 0 | sim y 319.04071 vy 9.77500 st 2 | real y 319.04071 vy 9.77500 st 2 hold 1
+TRACE t 8 x 7884.23633 mode cube mini 0 | sim y 321.28870 vy 9.99100 st 2 | real y 321.28870 vy 9.99100 st 2 hold 1
+TRACE t 9 x 7886.18652 mode cube mini 0 | sim y 323.58527 vy 10.20700 st 2 | real y 323.58527 vy 10.20700 st 2 hold 1
+TRACE t 10 x 7888.13672 mode cube mini 0 | sim y 325.93045 vy 10.42300 st 2 | real y 325.93045 vy 10.42300 st 2 hold 1
+TRACE t 11 x 7890.08691 mode cube mini 0 | sim y 328.32422 vy 10.63900 st 2 | real y 328.32422 vy 10.63900 st 2 hold 1
+TRACE t 12 x 7892.03711 mode cube mini 0 | sim y 330.76660 vy 10.85500 st 2 | real y 330.76660 vy 10.85500 st 2 hold 1
+TRACE t 13 x 7893.98730 mode cube mini 0 | sim y 333.25757 vy 11.07100 st 2 | real y 333.25757 vy 11.07100 st 2 hold 1
+TRACE t 14 x 7895.93750 mode cube mini 0 | sim y 335.79715 vy 11.28700 st 2 | real y 335.79715 vy 11.28700 st 2 hold 1
+TRACE t 15 x 7897.88770 mode cube mini 0 | sim y 338.38531 vy 11.50300 st 2 | real y 338.38531 vy 11.50300 st 2 hold 1
+TRACE t 16 x 7899.83789 mode cube mini 0 | sim y 341.02209 vy 11.71900 st 2 | real y 341.02209 vy 11.71900 st 2 hold 1
+TRACE t 17 x 7901.78809 mode cube mini 0 | sim y 343.70746 vy 11.93500 st 2 | real y 343.70746 vy 11.93500 st 2 hold 1
+TRACE t 18 x 7903.73828 mode cube mini 0 | sim y 346.44144 vy 12.15100 st 2 | real y 346.44144 vy 12.15100 st 2 hold 1
+TRACE t 19 x 7905.68848 mode cube mini 0 | sim y 349.22400 vy 12.36700 st 2 | real y 349.22400 vy 12.36700 st 2 hold 1
+TRACE t 20 x 7907.63867 mode cube mini 0 | sim y 352.05518 vy 12.58300 st 2 | real y 352.05518 vy 12.58300 st 2 hold 1
+TRACE t 21 x 7909.58887 mode cube mini 0 | sim y 354.93494 vy 12.79900 st 2 | real y 354.93494 vy 12.79900 st 2 hold 1
+TRACE t 22 x 7911.53906 mode cube mini 0 | sim y 357.86331 vy 13.01500 st 2 | real y 357.86331 vy 13.01500 st 2 hold 1
+TRACE t 23 x 7913.48926 mode cube mini 0 | sim y 360.84030 vy 13.23100 st 2 | real y 360.84030 vy 13.23100 st 2 hold 1
+TRACE t 24 x 7915.43945 mode cube mini 0 | sim y 363.86588 vy 13.44700 st 2 | real y 363.86588 vy 13.44700 st 2 hold 1
+TRACE t 25 x 7917.38965 mode cube mini 0 | sim y 366.94006 vy 13.66300 st 2 | real y 366.94006 vy 13.66300 st 2 hold 1
+TRACE t 26 x 7919.33984 mode cube mini 0 | sim y 370.06284 vy 13.87900 st 2 | real y 370.06284 vy 13.87900 st 2 hold 1
+TRACE t 27 x 7921.29004 mode cube mini 0 | sim y 373.23422 vy 14.09500 st 2 | real y 373.23422 vy 14.09500 st 2 hold 1
+TRACE t 28 x 7923.24023 mode cube mini 0 | sim y 376.45419 vy 14.31100 st 2 | real y 376.45419 vy 14.31100 st 2 hold 1
+TRACE t 29 x 7925.19043 mode cube mini 0 | sim y 379.72278 vy 14.52700 st 2 | real y 379.72278 vy 14.52700 st 2 hold 1
+TRACE t 30 x 7927.14062 mode cube mini 0 | sim y 383.03995 vy 14.74300 st 2 | real y 383.03995 vy 14.74300 st 2 hold 1
+TRACE t 31 x 7929.09082 mode cube mini 0 | sim y 386.40573 vy 14.95900 st 2 | real y 386.40573 vy 14.95900 st 2 hold 1
+SPEED tick 31 x 7929.09082 speed 1.6 0 hold 1 0 touch [1334@7965.00000 ] []
+TRACE t 32 x 7931.49072 mode cube mini 0 | sim y 389.78073 vy 15.00000 st 2 | real y 389.78073 vy 15.00000 st 2 hold 1
+SPEED sim step 2.39990 at tick 32
+TRACE t 33 x 7933.89062 mode cube mini 0 | sim y 393.15573 vy 15.00000 st 2 | real y 393.15573 vy 15.00000 st 2 hold 1
+SPEED sim step 2.39990 at tick 33
+TRACE t 34 x 7936.29053 mode cube mini 0 | sim y 396.53073 vy 15.00000 st 2 | real y 396.53073 vy 15.00000 st 2 hold 1
+TRACE t 35 x 7938.69043 mode cube mini 0 | sim y 399.90573 vy 15.00000 st 2 | real y 399.90573 vy 15.00000 st 2 hold 1
+TRACE t 36 x 7941.09033 mode robot mini 0 | sim y 403.28073 vy 15.00000 st 2 | real y 403.28073 vy 15.00000 st 2 hold 1
+TRACE t 37 x 7943.49023 mode robot mini 0 | sim y 405.00000 vy 0.00000 st 3 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 38 x 7945.89014 mode robot mini 0 | sim y 403.73663 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+MISMATCH tick 38 x 7945.89014 dashing 0
+  FLOOR id 1903 groups 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  LEARNDBG p1 tick 38 | 6 kept portals: [t30 id1334 x7965.00000 slow-1 early-1 skip0] [t35 id745 x7965.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 27 sim y 373.23422 vy 14.09500 st 2 | real y 373.23422 vy 14.09500 st 2 hold 1
+  t 28 sim y 376.45419 vy 14.31100 st 2 | real y 376.45419 vy 14.31100 st 2 hold 1
+  t 29 sim y 379.72278 vy 14.52700 st 2 | real y 379.72278 vy 14.52700 st 2 hold 1
+  t 30 sim y 383.03995 vy 14.74300 st 2 | real y 383.03995 vy 14.74300 st 2 hold 1
+  t 31 sim y 386.40573 vy 14.95900 st 2 | real y 386.40573 vy 14.95900 st 2 hold 1
+  t 32 sim y 389.78073 vy 15.00000 st 2 | real y 389.78073 vy 15.00000 st 2 hold 1
+  t 33 sim y 393.15573 vy 15.00000 st 2 | real y 393.15573 vy 15.00000 st 2 hold 1
+  t 34 sim y 396.53073 vy 15.00000 st 2 | real y 396.53073 vy 15.00000 st 2 hold 1
+  t 35 sim y 399.90573 vy 15.00000 st 2 | real y 399.90573 vy 15.00000 st 2 hold 1
+  t 36 sim y 403.28073 vy 15.00000 st 2 | real y 403.28073 vy 15.00000 st 2 hold 1
+  t 37 sim y 405.00000 vy 0.00000 st 3 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 38 sim y 403.73663 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 39 x 7948.29004 mode robot mini 0 | sim y 402.47327 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 39 sim y 402.47327 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 40 x 7950.68994 mode robot mini 0 | sim y 401.20990 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 40 sim y 401.20990 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 41 x 7953.08984 mode robot mini 0 | sim y 399.94653 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 41 sim y 399.94653 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 42 x 7955.48975 mode robot mini 0 | sim y 398.68317 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 42 sim y 398.68317 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 43 x 7957.88965 mode robot mini 0 | sim y 397.41980 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 43 sim y 397.41980 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 44 x 7960.28955 mode robot mini 0 | sim y 396.15643 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 44 sim y 396.15643 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 45 x 7962.68945 mode robot mini 0 | sim y 394.89307 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 45 sim y 394.89307 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 46 x 7965.08936 mode robot mini 0 | sim y 393.62970 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 46 sim y 393.62970 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 47 x 7967.48926 mode robot mini 0 | sim y 392.36633 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 48 x 7969.88916 mode robot mini 0 | sim y 391.10297 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 49 x 7972.28906 mode robot mini 0 | sim y 389.83960 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 50 x 7974.68896 mode robot mini 0 | sim y 388.57623 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 51 x 7977.08887 mode robot mini 0 | sim y 387.31287 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 52 x 7979.48877 mode robot mini 0 | sim y 386.04950 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 53 x 7981.88867 mode robot mini 0 | sim y 384.78613 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 54 x 7984.28857 mode robot mini 0 | sim y 383.52277 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 55 x 7986.68848 mode robot mini 0 | sim y 382.25940 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 56 x 7989.08838 mode robot mini 0 | sim y 380.99603 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 57 x 7991.48828 mode robot mini 0 | sim y 379.73267 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 58 x 7993.88818 mode robot mini 0 | sim y 378.46930 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 59 x 7996.28809 mode robot mini 0 | sim y 377.20593 vy -5.61500 st 2 | real y 405.04388 vy 0.19500 st 3 hold 1
+TRACE t 60 x 7998.68799 mode robot mini 0 | sim y 375.94257 vy -5.61500 st 2 | real y 405.13162 vy 0.39000 st 3 hold 1
+TRACE t 61 x 8001.08789 mode robot mini 0 | sim y 374.67920 vy -5.61500 st 2 | real y 405.26324 vy 0.58500 st 3 hold 1
+TRACE t 62 x 8003.48779 mode robot mini 0 | sim y 373.41583 vy -5.61500 st 2 | real y 405.43875 vy 0.78000 st 3 hold 1
+SPEED tick 62 x 8003.48779 speed 1.6 0 hold 1 0 touch [] []
+TRACE t 63 x 8005.88770 mode robot mini 0 | sim y 372.15247 vy -5.61500 st 2 | real y 405.65811 vy 0.97500 st 3 hold 1
+TRACE t 64 x 8008.28760 mode robot mini 0 | sim y 370.88910 vy -5.61500 st 2 | real y 405.92136 vy 1.17000 st 3 hold 1
+TRACE t 65 x 8010.68750 mode robot mini 0 | sim y 369.62573 vy -5.61500 st 2 | real y 406.22849 vy 1.36500 st 3 hold 1
+TRACE t 66 x 8013.08740 mode robot mini 0 | sim y 368.36237 vy -5.61500 st 2 | real y 406.57950 vy 1.56000 st 3 hold 1
+TRACE t 67 x 8015.48730 mode robot mini 0 | sim y 367.09900 vy -5.61500 st 2 | real y 406.97437 vy 1.75500 st 3 hold 1
+TRACE t 68 x 8017.88721 mode robot mini 0 | sim y 365.83563 vy -5.61500 st 2 | real y 407.41312 vy 1.95000 st 3 hold 1
+TRACE t 69 x 8020.28711 mode robot mini 0 | sim y 364.57227 vy -5.61500 st 2 | real y 407.89575 vy 2.14500 st 2 hold 1
+TRACE t 70 x 8022.68701 mode robot mini 0 | sim y 363.30890 vy -5.61500 st 2 | real y 408.42224 vy 2.34000 st 2 hold 1
+TRACE t 71 x 8025.08691 mode robot mini 0 | sim y 362.04553 vy -5.61500 st 2 | real y 408.99261 vy 2.53500 st 2 hold 1
+TRACE t 72 x 8027.48682 mode robot mini 0 | sim y 360.78217 vy -5.61500 st 2 | real y 409.60687 vy 2.73000 st 2 hold 1
+TRACE t 73 x 8029.88672 mode robot mini 0 | sim y 359.51880 vy -5.61500 st 2 | real y 410.26498 vy 2.92500 st 2 hold 1
+TRACE t 74 x 8032.28662 mode robot mini 0 | sim y 358.25543 vy -5.61500 st 2 | real y 410.96698 vy 3.12000 st 2 hold 1
+TRACE t 75 x 8034.68652 mode robot mini 0 | sim y 356.99207 vy -5.61500 st 2 | real y 411.71286 vy 3.31500 st 2 hold 1
+DIED tick 76 player 1 killer id 0 | x 8037.08643 y 412.50262 vy 3.51000 robot speed 1.6 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy 3.51000
+  LEARNDBG p1 tick 76 | 6 kept portals:
+  NOKILLER p1 ground y 412.50262 portal limits 180.00000 to 480.00000
+    obj id 103 type 2 at 8055.00000 396.00000 rot 180.00000 box 8053.00000 392.20001 4.00000 7.60000 off 0 notouch 0
+    obj id 1903 type 0 at 8055.00000 412.00000 rot 180.00000 box 8040.00000 405.00000 30.00000 14.00000 off 0 notouch 0
+MAP x 7797.08643..8157.08643 y 322.50262..502.50262 |
+|                        ^^^^^^^^^   |
+|                        ^^^^^^^^^   |
+|                        ^^^^^^^^^   |
+|                        ^^^^^^^^^   |
+|                                    |
+|                                    |
+|                              ^^^^^ |
+|               ####           ^^^^^ |
+|               ####     X###  ^^^^^ |
+|              .         ####  ^^^^^ |
+|^^           ....             ^^^^^ |
+|^^           .   ..      ^    ^^^^^ |
+|^^          .     ...         ^^^^^ |
+|^^ ####    ..       ...       ^^^^^ |
+|^^ ####    .          ...     ^^^^^ |
+|^^  ^     ..    ^       ...         |
+|^^  ^    ..  ^  ^         ...       |
+|^^      ..  #######         ...     |
+FINER step 6 at tick 138
+FINER step 3 at tick 138
+FINER step 1 at tick 138
+MAP x 7943.48047..8303.48047 y 266.20990..446.20990 | 140@(8414.00000,345.00000) 140@(8410.00000,345.00000)
+|               ^^^^^                |
+|####           ^^^^^                |
+|####           ^^^^^                |
+|         ####  ^^^^^                |
+|.        ####  ^^^^^                |
+|..        ^    ^^^^^                |
+| ..            ^^^^^    #######     |
+|  ..           ^^^^^    #######     |
+|    ..         ^^^^^ ...X^  ^       |
+| ^   ..            ...      ^       |
+| ^     ...       ...                |
+|         .........                  |
+|####                                |
+|#### ^^^^^^^                        |
+|     ^^^^^^^                        |
+|     ^^^^^^^                     ^  |
+|     ^^^^^^^                     ^  |
+|     ^^^^^^^                        |
+DEAD END chunk 31 step 1 tries 6663 at 2475/s | farthest 138 at x 8183.48047 y 356.20990 | hit103=320 hit1705=92 survived=5067
+ENTRIES
+PORTAL id 111 at 8400: 23 entries, x 8377.95215..8377.95215 y 354.69189..356.86313, best lived 142 ticks after entering at x 8377.95215 y 356.86313
+PORTAL id 745 at 7965: 7009 entries, x 7941.09033..7941.09033 y 402.47324..405.04861, best lived 325 ticks after entering at x 7941.09033 y 403.28073
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 30 player 1 tps 240 p1 x 7632.51416 y 428.44159 vy 2.29500 ship speed 1.6 ground 0 flip 1 mini 0 hold 1
+NOCLICK 27/360 ticks stopped 0 '' killer 1706 last x 7689.21680 y 410.19904
+REMEMBERED chunk 30 checking an old route
+PRUNE clicks 6 -> 4
+PORTAL 745 at 7965.00000: commit 180 -> 117 ticks
+FARTHEST chunk 30 trying 257 ticks, playing 180
+PRUNE clicks 15 -> 3
+FARTHEST chunk 30 trying 496 ticks, playing 180
+PRUNE clicks 36 -> 8
+ROUTE chunk 30 play 90 of 496 ticks, stopped '', total tries 65675 at 2185/s, clicks
+REPRESS at chunk start, hold 1
+TRACE t 0 x 7632.51416 mode ship mini 0 | sim y 428.44159 vy 2.29500 st 2 | real y 428.44159 vy 2.29500 st 2 hold 1
+TRACE t 1 x 7634.91406 mode ship mini 0 | sim y 428.93365 vy 2.18700 st 2 | real y 428.93365 vy 2.18700 st 2 hold 1
+TRACE t 2 x 7637.31396 mode ship mini 0 | sim y 429.40143 vy 2.07900 st 2 | real y 429.40143 vy 2.07900 st 2 hold 1
+TRACE t 3 x 7639.71387 mode cube mini 0 | sim y 429.84491 vy 0.98550 st 2 | real y 429.84491 vy 0.98550 st 2 hold 1
+TRACE t 4 x 7642.11377 mode cube mini 0 | sim y 430.11536 vy 1.20200 st 2 | real y 430.11536 vy 1.20200 st 2 hold 1
+TRACE t 5 x 7644.51367 mode cube mini 0 | sim y 430.43442 vy 1.41800 st 2 | real y 430.43442 vy 1.41800 st 2 hold 1
+TRACE t 6 x 7646.91357 mode cube mini 0 | sim y 430.80206 vy 1.63400 st 2 | real y 430.80206 vy 1.63400 st 2 hold 1
+TRACE t 7 x 7649.31348 mode cube mini 0 | sim y 431.21832 vy 1.85000 st 2 | real y 431.21832 vy 1.85000 st 2 hold 1
+TRACE t 8 x 7651.71338 mode cube mini 0 | sim y 391.00000 vy 2.06600 st 2 | real y 391.00000 vy 2.06600 st 2 hold 1
+SPEED tick 8 x 7651.71338 speed 1.6 0 hold 1 0 touch [203@7665.00000 ] []
+TRACE t 9 x 7654.11328 mode cube mini 0 | sim y 391.51346 vy -15.49700 st 2 | real y 391.51346 vy 2.28200 st 2 hold 1
+MISMATCH tick 9 x 7654.11328 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  orb id 1333 at x 7685.00000 y 390.00000 multi 0 moving 0
+  LEARNDBG p1 tick 9 | 12 kept portals: [t2 id12 x7665.00000 slow-1 early-1 skip0] [t8 id203 x7665.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 0 sim y 428.44159 vy 2.29500 st 2 | real y 428.44159 vy 2.29500 st 2 hold 1
+  t 1 sim y 428.93365 vy 2.18700 st 2 | real y 428.93365 vy 2.18700 st 2 hold 1
+  t 2 sim y 429.40143 vy 2.07900 st 2 | real y 429.40143 vy 2.07900 st 2 hold 1
+  t 3 sim y 429.84491 vy 0.98550 st 2 | real y 429.84491 vy 0.98550 st 2 hold 1
+  t 4 sim y 430.11536 vy 1.20200 st 2 | real y 430.11536 vy 1.20200 st 2 hold 1
+  t 5 sim y 430.43442 vy 1.41800 st 2 | real y 430.43442 vy 1.41800 st 2 hold 1
+  t 6 sim y 430.80206 vy 1.63400 st 2 | real y 430.80206 vy 1.63400 st 2 hold 1
+  t 7 sim y 431.21832 vy 1.85000 st 2 | real y 431.21832 vy 1.85000 st 2 hold 1
+  t 8 sim y 391.00000 vy 2.06600 st 2 | real y 391.00000 vy 2.06600 st 2 hold 1
+  t 9 sim y 391.51346 vy -15.49700 st 2 | real y 391.51346 vy 2.28200 st 2 hold 1
+SPEED tick 9 x 7654.11328 speed 1.3 0 hold 1 0 touch [203@7665.00000 ] []
+LEARNED late mode portal at x 7654.11328
+TRACE t 10 x 7656.06348 mode cube mini 0 | sim y 388.07523 vy -15.28100 st 2 | real y 392.07550 vy 2.49800 st 2 hold 1
+  t 10 sim y 388.07523 vy -15.28100 st 2 | real y 392.07550 vy 2.49800 st 2 hold 1
+SPEED sim step 1.95020 at tick 10
+LEARNED orb needs a fresh click at x 7656.06348
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 30 player 1 tps 240 p1 x 7632.51416 y 428.44159 vy 2.29500 ship speed 1.6 ground 0 flip 1 mini 0 hold 1
+NOCLICK 27/360 ticks stopped 0 '' killer 1706 last x 7689.66650 y 410.19904
+FARTHEST chunk 30 trying 494 ticks, playing 180
+PRUNE clicks 37 -> 7
+ROUTE chunk 30 play 90 of 494 ticks, stopped '', total tries 66688 at 2056/s, clicks 12 13
+REPRESS at chunk start, hold 1
+TRACE t 0 x 7632.51416 mode ship mini 0 | sim y 428.44159 vy 2.29500 st 2 | real y 428.44159 vy 2.29500 st 2 hold 1
+SPEED tick 0 x 7632.51416 speed 1.6 0 hold 1 0 touch [] []
+TRACE t 1 x 7634.91406 mode ship mini 0 | sim y 428.93365 vy 2.18700 st 2 | real y 428.93365 vy 2.18700 st 2 hold 1
+TRACE t 2 x 7637.31396 mode ship mini 0 | sim y 429.40143 vy 2.07900 st 2 | real y 429.40143 vy 2.07900 st 2 hold 1
+TRACE t 3 x 7639.71387 mode cube mini 0 | sim y 429.84491 vy 0.98550 st 2 | real y 429.84491 vy 0.98550 st 2 hold 1
+TRACE t 4 x 7642.11377 mode cube mini 0 | sim y 430.11536 vy 1.20200 st 2 | real y 430.11536 vy 1.20200 st 2 hold 1
+TRACE t 5 x 7644.51367 mode cube mini 0 | sim y 430.43442 vy 1.41800 st 2 | real y 430.43442 vy 1.41800 st 2 hold 1
+TRACE t 6 x 7646.91357 mode cube mini 0 | sim y 430.80206 vy 1.63400 st 2 | real y 430.80206 vy 1.63400 st 2 hold 1
+TRACE t 7 x 7649.31348 mode cube mini 0 | sim y 431.21832 vy 1.85000 st 2 | real y 431.21832 vy 1.85000 st 2 hold 1
+TRACE t 8 x 7651.71338 mode cube mini 0 | sim y 391.00000 vy 2.06600 st 2 | real y 391.00000 vy 2.06600 st 2 hold 1
+SPEED tick 8 x 7651.71338 speed 1.6 0 hold 1 0 touch [203@7665.00000 ] []
+TRACE t 9 x 7654.11328 mode cube mini 0 | sim y 391.51346 vy 2.28200 st 2 | real y 391.51346 vy 2.28200 st 2 hold 1
+SPEED tick 9 x 7654.11328 speed 1.3 0 hold 1 0 touch [203@7665.00000 ] []
+TRACE t 10 x 7656.06348 mode cube mini 0 | sim y 392.07550 vy 2.49800 st 2 | real y 392.07550 vy 2.49800 st 2 hold 1
+TRACE t 11 x 7658.01367 mode cube mini 0 | sim y 392.68616 vy 2.71400 st 2 | real y 392.68616 vy 2.71400 st 2 hold 1
+SPEED sim step 1.95020 at tick 11
+TRACE t 12 x 7659.96387 mode cube mini 0 | sim y 393.34540 vy 2.93000 st 2 | real y 393.34540 vy 2.93000 st 2 hold 0
+SPEED sim step 1.95020 at tick 12
+SPEED tick 12 x 7659.96387 speed 1.3 0 hold 0 0 touch [203@7665.00000 ] []
+TRACE t 13 x 7661.91406 mode cube mini 0 | sim y 394.05325 vy -15.49700 st 2 | real y 394.05325 vy -15.49700 st 2 hold 1
+SPEED tick 13 x 7661.91406 speed 1.3 0 hold 1 0 touch [203@7665.00000 ] []
+TRACE t 14 x 7663.86426 mode cube mini 0 | sim y 390.61502 vy -15.28100 st 2 | real y 390.61502 vy -15.28100 st 2 hold 1
+TRACE t 15 x 7665.81445 mode cube mini 0 | sim y 387.22540 vy -15.06500 st 2 | real y 387.22540 vy -15.06500 st 2 hold 1
+TRACE t 16 x 7667.76465 mode cube mini 0 | sim y 383.88437 vy -14.84900 st 2 | real y 383.88437 vy -14.84900 st 2 hold 1
+TRACE t 17 x 7669.71484 mode cube mini 0 | sim y 380.59195 vy -14.63300 st 2 | real y 380.59195 vy -14.63300 st 2 hold 1
+TRACE t 18 x 7671.66504 mode cube mini 0 | sim y 377.34811 vy -14.41700 st 2 | real y 377.34811 vy -14.41700 st 2 hold 1
+TRACE t 19 x 7673.61523 mode cube mini 0 | sim y 374.15289 vy -14.20100 st 2 | real y 374.15289 vy -14.20100 st 2 hold 1
+TRACE t 20 x 7675.56543 mode cube mini 0 | sim y 371.00626 vy -13.98500 st 2 | real y 371.00626 vy -13.98500 st 2 hold 1
+TRACE t 21 x 7677.51562 mode cube mini 0 | sim y 367.90823 vy -13.76900 st 2 | real y 367.90823 vy -13.76900 st 2 hold 1
+TRACE t 22 x 7679.46582 mode cube mini 0 | sim y 364.85880 vy -13.55300 st 2 | real y 364.85880 vy -13.55300 st 2 hold 1
+TRACE t 23 x 7681.41602 mode cube mini 0 | sim y 361.85797 vy -13.33700 st 2 | real y 361.85797 vy -13.33700 st 2 hold 1
+TRACE t 24 x 7683.36621 mode cube mini 0 | sim y 358.90573 vy -13.12100 st 2 | real y 358.90573 vy -13.12100 st 2 hold 1
+TRACE t 25 x 7685.31641 mode cube mini 0 | sim y 356.00211 vy -12.90500 st 2 | real y 356.00211 vy -12.90500 st 2 hold 1
+SPEED tick 25 x 7685.31641 speed 1.3 0 hold 1 0 touch [] []
+TRACE t 26 x 7687.26660 mode cube mini 0 | sim y 353.14709 vy -12.68900 st 2 | real y 353.14709 vy -12.68900 st 2 hold 1
+TRACE t 27 x 7689.21680 mode cube mini 0 | sim y 350.34067 vy -12.47300 st 2 | real y 350.34067 vy -12.47300 st 2 hold 1
+TRACE t 28 x 7691.16699 mode cube mini 0 | sim y 347.58286 vy -12.25700 st 2 | real y 347.58286 vy -12.25700 st 2 hold 1
+TRACE t 29 x 7693.11719 mode cube mini 0 | sim y 344.87363 vy -12.04100 st 2 | real y 344.87363 vy -12.04100 st 2 hold 1
+TRACE t 30 x 7695.06738 mode cube mini 0 | sim y 342.21301 vy -11.82500 st 2 | real y 342.21301 vy -11.82500 st 2 hold 1
+TRACE t 31 x 7697.01758 mode cube mini 0 | sim y 339.60098 vy -11.60900 st 2 | real y 339.60098 vy -11.60900 st 2 hold 1
+TRACE t 32 x 7698.96777 mode cube mini 0 | sim y 337.03757 vy -11.39300 st 2 | real y 337.03757 vy -11.39300 st 2 hold 1
+TRACE t 33 x 7700.91797 mode cube mini 0 | sim y 334.52274 vy -11.17700 st 2 | real y 334.52274 vy -11.17700 st 2 hold 1
+TRACE t 34 x 7702.86816 mode cube mini 0 | sim y 332.05652 vy -10.96100 st 2 | real y 332.05652 vy -10.96100 st 2 hold 1
+TRACE t 35 x 7704.81836 mode cube mini 0 | sim y 329.63889 vy -10.74500 st 2 | real y 329.63889 vy -10.74500 st 2 hold 1
+TRACE t 36 x 7706.76855 mode cube mini 0 | sim y 327.26987 vy -10.52900 st 2 | real y 327.26987 vy -10.52900 st 2 hold 1
+TRACE t 37 x 7708.71875 mode cube mini 0 | sim y 324.94943 vy -10.31300 st 2 | real y 324.94943 vy -10.31300 st 2 hold 1
+TRACE t 38 x 7710.66895 mode cube mini 0 | sim y 322.67761 vy -10.09700 st 2 | real y 322.67761 vy -10.09700 st 2 hold 1
+TRACE t 39 x 7712.61914 mode cube mini 0 | sim y 320.45438 vy -9.88100 st 2 | real y 320.45438 vy -9.88100 st 2 hold 1
+TRACE t 40 x 7714.56934 mode cube mini 0 | sim y 318.27975 vy -9.66500 st 2 | real y 318.27975 vy -9.66500 st 2 hold 1
+TRACE t 41 x 7716.51953 mode cube mini 0 | sim y 316.15372 vy -9.44900 st 2 | real y 316.15372 vy -9.44900 st 2 hold 1
+TRACE t 42 x 7718.46973 mode cube mini 0 | sim y 314.07629 vy -9.23300 st 2 | real y 314.07629 vy -9.23300 st 2 hold 1
+TRACE t 43 x 7720.41992 mode cube mini 0 | sim y 312.04745 vy -9.01700 st 2 | real y 312.04745 vy -9.01700 st 2 hold 1
+TRACE t 44 x 7722.37012 mode cube mini 0 | sim y 310.06723 vy -8.80100 st 2 | real y 310.06723 vy -8.80100 st 2 hold 1
+TRACE t 45 x 7724.32031 mode cube mini 0 | sim y 308.13562 vy -8.58500 st 2 | real y 308.13562 vy -8.58500 st 2 hold 1
+TRACE t 46 x 7726.27051 mode cube mini 0 | sim y 306.25259 vy -8.36900 st 2 | real y 306.25259 vy -8.36900 st 2 hold 1
+TRACE t 47 x 7728.22070 mode cube mini 0 | sim y 304.41818 vy -8.15300 st 2 | real y 304.41818 vy -8.15300 st 2 hold 1
+TRACE t 48 x 7730.17090 mode cube mini 0 | sim y 302.63235 vy -7.93700 st 2 | real y 302.63235 vy -7.93700 st 2 hold 1
+TRACE t 49 x 7732.12109 mode cube mini 0 | sim y 300.89514 vy -7.72100 st 2 | real y 300.89514 vy -7.72100 st 2 hold 1
+TRACE t 50 x 7734.07129 mode cube mini 0 | sim y 299.20651 vy -7.50500 st 2 | real y 299.20651 vy -7.50500 st 2 hold 1
+TRACE t 51 x 7736.02148 mode cube mini 0 | sim y 297.56650 vy -7.28900 st 2 | real y 297.56650 vy -7.28900 st 2 hold 1
+TRACE t 52 x 7737.97168 mode cube mini 0 | sim y 295.97507 vy -7.07300 st 2 | real y 295.97507 vy -7.07300 st 2 hold 1
+TRACE t 53 x 7739.92188 mode cube mini 0 | sim y 294.43225 vy -6.85700 st 2 | real y 294.43225 vy -6.85700 st 2 hold 1
+TRACE t 54 x 7741.87207 mode cube mini 0 | sim y 292.93802 vy -6.64100 st 2 | real y 292.93802 vy -6.64100 st 2 hold 1
+TRACE t 55 x 7743.82227 mode cube mini 0 | sim y 291.49240 vy -6.42500 st 2 | real y 291.49240 vy -6.42500 st 2 hold 1
+TRACE t 56 x 7745.77246 mode cube mini 0 | sim y 290.09537 vy -6.20900 st 2 | real y 290.09537 vy -6.20900 st 2 hold 1
+TRACE t 57 x 7747.72266 mode cube mini 0 | sim y 288.74695 vy -5.99300 st 2 | real y 288.74695 vy -5.99300 st 2 hold 1
+TRACE t 58 x 7749.67285 mode cube mini 0 | sim y 287.44711 vy -5.77700 st 2 | real y 287.44711 vy -5.77700 st 2 hold 1
+TRACE t 59 x 7751.62305 mode cube mini 0 | sim y 286.19589 vy -5.56100 st 2 | real y 286.19589 vy -5.56100 st 2 hold 1
+TRACE t 60 x 7753.57324 mode cube mini 0 | sim y 284.99326 vy -5.34500 st 2 | real y 284.99326 vy -5.34500 st 2 hold 1
+TRACE t 61 x 7755.52344 mode cube mini 0 | sim y 283.83923 vy -5.12900 st 2 | real y 283.83923 vy -5.12900 st 2 hold 1
+TRACE t 62 x 7757.47363 mode cube mini 0 | sim y 282.73380 vy -4.91300 st 2 | real y 282.73380 vy -4.91300 st 2 hold 1
+TRACE t 63 x 7759.42383 mode cube mini 0 | sim y 281.67697 vy -4.69700 st 2 | real y 281.67697 vy -4.69700 st 2 hold 1
+TRACE t 64 x 7761.37402 mode cube mini 0 | sim y 280.66873 vy -4.48100 st 2 | real y 280.66873 vy -4.48100 st 2 hold 1
+TRACE t 65 x 7763.32422 mode cube mini 0 | sim y 279.70911 vy -4.26500 st 2 | real y 279.70911 vy -4.26500 st 2 hold 1
+TRACE t 66 x 7765.27441 mode cube mini 0 | sim y 278.79810 vy -4.04900 st 2 | real y 278.79810 vy -4.04900 st 2 hold 1
+TRACE t 67 x 7767.22461 mode cube mini 0 | sim y 277.93567 vy -3.83300 st 2 | real y 277.93567 vy -3.83300 st 2 hold 1
+TRACE t 68 x 7769.17480 mode cube mini 0 | sim y 277.12186 vy -3.61700 st 2 | real y 277.12186 vy -3.61700 st 2 hold 1
+TRACE t 69 x 7771.12500 mode cube mini 0 | sim y 276.35663 vy -3.40100 st 2 | real y 276.35663 vy -3.40100 st 2 hold 1
+TRACE t 70 x 7773.07520 mode cube mini 0 | sim y 275.64001 vy -3.18500 st 2 | real y 275.64001 vy -3.18500 st 2 hold 1
+TRACE t 71 x 7775.02539 mode cube mini 0 | sim y 274.97198 vy -2.96900 st 2 | real y 274.97198 vy -2.96900 st 2 hold 1
+TRACE t 72 x 7776.97559 mode cube mini 0 | sim y 274.35257 vy -2.75300 st 2 | real y 274.35257 vy -2.75300 st 2 hold 1
+TRACE t 73 x 7778.92578 mode cube mini 0 | sim y 273.78174 vy -2.53700 st 2 | real y 273.78174 vy -2.53700 st 2 hold 1
+TRACE t 74 x 7780.87598 mode cube mini 0 | sim y 273.25952 vy -2.32100 st 2 | real y 273.25952 vy -2.32100 st 2 hold 1
+TRACE t 75 x 7782.82617 mode cube mini 0 | sim y 272.78589 vy -2.10500 st 2 | real y 272.78589 vy -2.10500 st 2 hold 1
+TRACE t 76 x 7784.77637 mode cube mini 0 | sim y 272.36087 vy -1.88900 st 2 | real y 272.36087 vy -1.88900 st 2 hold 1
+TRACE t 77 x 7786.72656 mode cube mini 0 | sim y 271.98444 vy -1.67300 st 2 | real y 271.98444 vy -1.67300 st 2 hold 1
+TRACE t 78 x 7788.67676 mode cube mini 0 | sim y 271.65662 vy -1.45700 st 2 | real y 271.65662 vy -1.45700 st 2 hold 1
+TRACE t 79 x 7790.62695 mode cube mini 0 | sim y 271.37738 vy -1.24100 st 2 | real y 271.37738 vy -1.24100 st 2 hold 1
+TRACE t 80 x 7792.57715 mode cube mini 0 | sim y 271.14676 vy -1.02500 st 2 | real y 271.14676 vy -1.02500 st 2 hold 1
+TRACE t 81 x 7794.52734 mode cube mini 0 | sim y 270.96472 vy -0.80900 st 2 | real y 270.96472 vy -0.80900 st 2 hold 1
+TRACE t 82 x 7796.47754 mode cube mini 0 | sim y 270.83130 vy -0.59300 st 2 | real y 270.83130 vy -0.59300 st 2 hold 1
+TRACE t 83 x 7798.42773 mode cube mini 0 | sim y 270.74646 vy -0.37700 st 2 | real y 270.74646 vy -0.37700 st 2 hold 1
+TRACE t 84 x 7800.37793 mode cube mini 0 | sim y 270.71024 vy -0.16100 st 2 | real y 270.71024 vy -0.16100 st 2 hold 1
+TRACE t 85 x 7802.32812 mode cube mini 0 | sim y 270.72263 vy 0.05500 st 2 | real y 270.72263 vy 0.05500 st 2 hold 1
+TRACE t 86 x 7804.27832 mode cube mini 0 | sim y 270.78360 vy 0.27100 st 2 | real y 270.78360 vy 0.27100 st 2 hold 1
+TRACE t 87 x 7806.22852 mode cube mini 0 | sim y 270.89319 vy 0.48700 st 2 | real y 270.89319 vy 0.48700 st 2 hold 1
+TRACE t 88 x 7808.17871 mode cube mini 0 | sim y 271.05136 vy 0.70300 st 2 | real y 271.05136 vy 0.70300 st 2 hold 1
+TRACE t 89 x 7810.12891 mode cube mini 0 | sim y 271.25815 vy 0.91900 st 2 | real y 271.25815 vy 0.91900 st 2 hold 1
+TRACE t 90 x 7812.07910 mode cube mini 0 | sim y 271.51352 vy 1.13500 st 2 | real y 271.51352 vy 1.13500 st 2 hold 1
+COMMIT tick 91 | x 7814.02930 y 271.81750 vy 1.35100 cube speed 1.3 ground 0 flip 1 mini 0 hold 1
+CARRY len 403 drifted 0
+TRACE t 0 x 7814.02930 mode cube mini 0 | sim y 271.81750 vy 1.35100 st 2 | real y 271.81750 vy 1.35100 st 2 hold 1
+TRACE t 1 x 7815.97949 mode cube mini 0 | sim y 272.17007 vy 1.56700 st 2 | real y 272.17007 vy 1.56700 st 2 hold 1
+TRACE t 2 x 7817.92969 mode cube mini 0 | sim y 272.57126 vy 1.78300 st 2 | real y 272.57126 vy 1.78300 st 2 hold 1
+TRACE t 3 x 7819.87988 mode cube mini 0 | sim y 273.02103 vy 1.99900 st 2 | real y 273.02103 vy 1.99900 st 2 hold 1
+TRACE t 4 x 7821.83008 mode cube mini 0 | sim y 273.51941 vy 2.21500 st 2 | real y 273.51941 vy 2.21500 st 2 hold 1
+TRACE t 5 x 7823.78027 mode cube mini 0 | sim y 274.06638 vy 2.43100 st 2 | real y 274.06638 vy 2.43100 st 2 hold 1
+TRACE t 6 x 7825.73047 mode cube mini 0 | sim y 274.66196 vy 2.64700 st 2 | real y 274.66196 vy 2.64700 st 2 hold 1
+TRACE t 7 x 7827.68066 mode cube mini 0 | sim y 275.30612 vy 2.86300 st 2 | real y 275.30612 vy 2.86300 st 2 hold 1
+TRACE t 8 x 7829.63086 mode cube mini 0 | sim y 275.99890 vy 3.07900 st 2 | real y 275.99890 vy 3.07900 st 2 hold 1
+TRACE t 9 x 7831.58105 mode cube mini 0 | sim y 276.74026 vy 3.29500 st 2 | real y 276.74026 vy 3.29500 st 2 hold 1
+TRACE t 10 x 7833.53125 mode cube mini 0 | sim y 277.53024 vy 3.51100 st 2 | real y 277.53024 vy 3.51100 st 2 hold 1
+TRACE t 11 x 7835.48145 mode cube mini 0 | sim y 278.36880 vy 3.72700 st 2 | real y 278.36880 vy 3.72700 st 2 hold 1
+TRACE t 12 x 7837.43164 mode cube mini 0 | sim y 279.25598 vy 3.94300 st 2 | real y 279.25598 vy 3.94300 st 2 hold 1
+TRACE t 13 x 7839.38184 mode cube mini 0 | sim y 280.19174 vy 4.15900 st 2 | real y 280.19174 vy 4.15900 st 2 hold 1
+TRACE t 14 x 7841.33203 mode cube mini 0 | sim y 281.17612 vy 4.37500 st 2 | real y 281.17612 vy 4.37500 st 2 hold 1
+TRACE t 15 x 7843.28223 mode cube mini 0 | sim y 282.20911 vy 4.59100 st 2 | real y 282.20911 vy 4.59100 st 2 hold 1
+TRACE t 16 x 7845.23242 mode cube mini 0 | sim y 283.29068 vy 4.80700 st 2 | real y 283.29068 vy 4.80700 st 2 hold 1
+TRACE t 17 x 7847.18262 mode cube mini 0 | sim y 284.42087 vy 5.02300 st 2 | real y 284.42087 vy 5.02300 st 2 hold 1
+TRACE t 18 x 7849.13281 mode cube mini 0 | sim y 285.59964 vy 5.23900 st 2 | real y 285.59964 vy 5.23900 st 2 hold 1
+TRACE t 19 x 7851.08301 mode cube mini 0 | sim y 286.82703 vy 5.45500 st 2 | real y 286.82703 vy 5.45500 st 2 hold 1
+TRACE t 20 x 7853.03320 mode cube mini 0 | sim y 288.10300 vy 5.67100 st 2 | real y 288.10300 vy 5.67100 st 2 hold 1
+TRACE t 21 x 7854.98340 mode cube mini 0 | sim y 289.42758 vy 5.88700 st 2 | real y 289.42758 vy 5.88700 st 2 hold 1
+TRACE t 22 x 7856.93359 mode cube mini 0 | sim y 290.80075 vy 6.10300 st 2 | real y 290.80075 vy 6.10300 st 2 hold 1
+TRACE t 23 x 7858.88379 mode cube mini 0 | sim y 292.22253 vy 6.31900 st 2 | real y 292.22253 vy 6.31900 st 2 hold 1
+TRACE t 24 x 7860.83398 mode cube mini 0 | sim y 293.69290 vy 6.53500 st 2 | real y 293.69290 vy 6.53500 st 2 hold 1
+TRACE t 25 x 7862.78418 mode cube mini 0 | sim y 295.21188 vy 6.75100 st 2 | real y 295.21188 vy 6.75100 st 2 hold 1
+TRACE t 26 x 7864.73438 mode cube mini 0 | sim y 296.77945 vy 6.96700 st 2 | real y 296.77945 vy 6.96700 st 2 hold 1
+TRACE t 27 x 7866.68457 mode cube mini 0 | sim y 298.39563 vy 7.18300 st 2 | real y 298.39563 vy 7.18300 st 2 hold 1
+TRACE t 28 x 7868.63477 mode cube mini 0 | sim y 300.06039 vy 7.39900 st 2 | real y 300.06039 vy 7.39900 st 2 hold 1
+TRACE t 29 x 7870.58496 mode cube mini 0 | sim y 301.77377 vy 7.61500 st 2 | real y 301.77377 vy 7.61500 st 2 hold 1
+TRACE t 30 x 7872.53516 mode cube mini 0 | sim y 303.53574 vy 7.83100 st 2 | real y 303.53574 vy 7.83100 st 2 hold 1
+TRACE t 31 x 7874.48535 mode cube mini 0 | sim y 305.34631 vy 8.04700 st 2 | real y 305.34631 vy 8.04700 st 2 hold 1
+TRACE t 32 x 7876.43555 mode cube mini 0 | sim y 307.20547 vy 8.26300 st 2 | real y 307.20547 vy 8.26300 st 2 hold 1
+TRACE t 33 x 7878.38574 mode cube mini 0 | sim y 309.11325 vy 8.47900 st 2 | real y 309.11325 vy 8.47900 st 2 hold 1
+TRACE t 34 x 7880.33594 mode cube mini 0 | sim y 311.06961 vy 8.69500 st 2 | real y 311.06961 vy 8.69500 st 2 hold 1
+TRACE t 35 x 7882.28613 mode cube mini 0 | sim y 313.07458 vy 8.91100 st 2 | real y 313.07458 vy 8.91100 st 2 hold 1
+TRACE t 36 x 7884.23633 mode cube mini 0 | sim y 315.12817 vy 9.12700 st 2 | real y 315.12817 vy 9.12700 st 2 hold 1
+TRACE t 37 x 7886.18652 mode cube mini 0 | sim y 317.23035 vy 9.34300 st 2 | real y 317.23035 vy 9.34300 st 2 hold 1
+TRACE t 38 x 7888.13672 mode cube mini 0 | sim y 319.38113 vy 9.55900 st 2 | real y 319.38113 vy 9.55900 st 2 hold 1
+TRACE t 39 x 7890.08691 mode cube mini 0 | sim y 321.58051 vy 9.77500 st 2 | real y 321.58051 vy 9.77500 st 2 hold 1
+TRACE t 40 x 7892.03711 mode cube mini 0 | sim y 323.82849 vy 9.99100 st 2 | real y 323.82849 vy 9.99100 st 2 hold 1
+TRACE t 41 x 7893.98730 mode cube mini 0 | sim y 326.12506 vy 10.20700 st 2 | real y 326.12506 vy 10.20700 st 2 hold 1
+TRACE t 42 x 7895.93750 mode cube mini 0 | sim y 328.47025 vy 10.42300 st 2 | real y 328.47025 vy 10.42300 st 2 hold 1
+TRACE t 43 x 7897.88770 mode cube mini 0 | sim y 330.86401 vy 10.63900 st 2 | real y 330.86401 vy 10.63900 st 2 hold 1
+TRACE t 44 x 7899.83789 mode cube mini 0 | sim y 333.30640 vy 10.85500 st 2 | real y 333.30640 vy 10.85500 st 2 hold 1
+TRACE t 45 x 7901.78809 mode cube mini 0 | sim y 335.79736 vy 11.07100 st 2 | real y 335.79736 vy 11.07100 st 2 hold 1
+TRACE t 46 x 7903.73828 mode cube mini 0 | sim y 338.33694 vy 11.28700 st 2 | real y 338.33694 vy 11.28700 st 2 hold 1
+TRACE t 47 x 7905.68848 mode cube mini 0 | sim y 340.92511 vy 11.50300 st 2 | real y 340.92511 vy 11.50300 st 2 hold 1
+TRACE t 48 x 7907.63867 mode cube mini 0 | sim y 343.56189 vy 11.71900 st 2 | real y 343.56189 vy 11.71900 st 2 hold 1
+TRACE t 49 x 7909.58887 mode cube mini 0 | sim y 346.24725 vy 11.93500 st 2 | real y 346.24725 vy 11.93500 st 2 hold 1
+TRACE t 50 x 7911.53906 mode cube mini 0 | sim y 348.98123 vy 12.15100 st 2 | real y 348.98123 vy 12.15100 st 2 hold 1
+TRACE t 51 x 7913.48926 mode cube mini 0 | sim y 351.76379 vy 12.36700 st 2 | real y 351.76379 vy 12.36700 st 2 hold 1
+TRACE t 52 x 7915.43945 mode cube mini 0 | sim y 354.59497 vy 12.58300 st 2 | real y 354.59497 vy 12.58300 st 2 hold 1
+TRACE t 53 x 7917.38965 mode cube mini 0 | sim y 357.47473 vy 12.79900 st 2 | real y 357.47473 vy 12.79900 st 2 hold 1
+TRACE t 54 x 7919.33984 mode cube mini 0 | sim y 360.40311 vy 13.01500 st 2 | real y 360.40311 vy 13.01500 st 2 hold 1
+TRACE t 55 x 7921.29004 mode cube mini 0 | sim y 363.38010 vy 13.23100 st 2 | real y 363.38010 vy 13.23100 st 2 hold 1
+TRACE t 56 x 7923.24023 mode cube mini 0 | sim y 366.40567 vy 13.44700 st 2 | real y 366.40567 vy 13.44700 st 2 hold 1
+TRACE t 57 x 7925.19043 mode cube mini 0 | sim y 369.47986 vy 13.66300 st 2 | real y 369.47986 vy 13.66300 st 2 hold 1
+TRACE t 58 x 7927.14062 mode cube mini 0 | sim y 372.60263 vy 13.87900 st 2 | real y 372.60263 vy 13.87900 st 2 hold 1
+TRACE t 59 x 7929.09082 mode cube mini 0 | sim y 375.77402 vy 14.09500 st 2 | real y 375.77402 vy 14.09500 st 2 hold 1
+SPEED sim step 2.39990 at tick 59
+SPEED tick 59 x 7929.09082 speed 1.6 0 hold 1 0 touch [1334@7965.00000 ] []
+LEARNED late speed portal at x 7929.09082 (off -0.89941)
+TRACE t 60 x 7931.49072 mode cube mini 0 | sim y 378.99399 vy 14.31100 st 2 | real y 378.99399 vy 14.31100 st 2 hold 1
+SPEED sim step 2.39990 at tick 60
+LEARNED speed portal is 1 steps later
+TRACE t 61 x 7933.89062 mode cube mini 0 | sim y 382.26257 vy 14.52700 st 2 | real y 382.26257 vy 14.52700 st 2 hold 1
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 31 player 1 tps 240 p1 x 7814.02930 y 271.81750 vy 1.35100 cube speed 1.3 ground 0 flip 1 mini 0 hold 1
+NOCLICK 103/360 ticks stopped 0 '' killer 0 last x 8034.23682 y 411.71286
+PRUNE clicks 5 -> 3
+ROUTE chunk 31 play 180 of 403 ticks, stopped '', total tries 66688 at 2055/s, clicks 129
+REPRESS at chunk start, hold 1
+TRACE t 0 x 7814.02930 mode cube mini 0 | sim y 271.81750 vy 1.35100 st 2 | real y 271.81750 vy 1.35100 st 2 hold 1
+SPEED tick 0 x 7814.02930 speed 1.3 0 hold 1 0 touch [] []
+TRACE t 1 x 7815.97949 mode cube mini 0 | sim y 272.17007 vy 1.56700 st 2 | real y 272.17007 vy 1.56700 st 2 hold 1
+TRACE t 2 x 7817.92969 mode cube mini 0 | sim y 272.57126 vy 1.78300 st 2 | real y 272.57126 vy 1.78300 st 2 hold 1
+TRACE t 3 x 7819.87988 mode cube mini 0 | sim y 273.02103 vy 1.99900 st 2 | real y 273.02103 vy 1.99900 st 2 hold 1
+TRACE t 4 x 7821.83008 mode cube mini 0 | sim y 273.51941 vy 2.21500 st 2 | real y 273.51941 vy 2.21500 st 2 hold 1
+TRACE t 5 x 7823.78027 mode cube mini 0 | sim y 274.06638 vy 2.43100 st 2 | real y 274.06638 vy 2.43100 st 2 hold 1
+TRACE t 6 x 7825.73047 mode cube mini 0 | sim y 274.66196 vy 2.64700 st 2 | real y 274.66196 vy 2.64700 st 2 hold 1
+TRACE t 7 x 7827.68066 mode cube mini 0 | sim y 275.30612 vy 2.86300 st 2 | real y 275.30612 vy 2.86300 st 2 hold 1
+TRACE t 8 x 7829.63086 mode cube mini 0 | sim y 275.99890 vy 3.07900 st 2 | real y 275.99890 vy 3.07900 st 2 hold 1
+TRACE t 9 x 7831.58105 mode cube mini 0 | sim y 276.74026 vy 3.29500 st 2 | real y 276.74026 vy 3.29500 st 2 hold 1
+TRACE t 10 x 7833.53125 mode cube mini 0 | sim y 277.53024 vy 3.51100 st 2 | real y 277.53024 vy 3.51100 st 2 hold 1
+TRACE t 11 x 7835.48145 mode cube mini 0 | sim y 278.36880 vy 3.72700 st 2 | real y 278.36880 vy 3.72700 st 2 hold 1
+TRACE t 12 x 7837.43164 mode cube mini 0 | sim y 279.25598 vy 3.94300 st 2 | real y 279.25598 vy 3.94300 st 2 hold 1
+TRACE t 13 x 7839.38184 mode cube mini 0 | sim y 280.19174 vy 4.15900 st 2 | real y 280.19174 vy 4.15900 st 2 hold 1
+TRACE t 14 x 7841.33203 mode cube mini 0 | sim y 281.17612 vy 4.37500 st 2 | real y 281.17612 vy 4.37500 st 2 hold 1
+TRACE t 15 x 7843.28223 mode cube mini 0 | sim y 282.20911 vy 4.59100 st 2 | real y 282.20911 vy 4.59100 st 2 hold 1
+TRACE t 16 x 7845.23242 mode cube mini 0 | sim y 283.29068 vy 4.80700 st 2 | real y 283.29068 vy 4.80700 st 2 hold 1
+TRACE t 17 x 7847.18262 mode cube mini 0 | sim y 284.42087 vy 5.02300 st 2 | real y 284.42087 vy 5.02300 st 2 hold 1
+TRACE t 18 x 7849.13281 mode cube mini 0 | sim y 285.59964 vy 5.23900 st 2 | real y 285.59964 vy 5.23900 st 2 hold 1
+TRACE t 19 x 7851.08301 mode cube mini 0 | sim y 286.82703 vy 5.45500 st 2 | real y 286.82703 vy 5.45500 st 2 hold 1
+TRACE t 20 x 7853.03320 mode cube mini 0 | sim y 288.10300 vy 5.67100 st 2 | real y 288.10300 vy 5.67100 st 2 hold 1
+TRACE t 21 x 7854.98340 mode cube mini 0 | sim y 289.42758 vy 5.88700 st 2 | real y 289.42758 vy 5.88700 st 2 hold 1
+TRACE t 22 x 7856.93359 mode cube mini 0 | sim y 290.80075 vy 6.10300 st 2 | real y 290.80075 vy 6.10300 st 2 hold 1
+TRACE t 23 x 7858.88379 mode cube mini 0 | sim y 292.22253 vy 6.31900 st 2 | real y 292.22253 vy 6.31900 st 2 hold 1
+TRACE t 24 x 7860.83398 mode cube mini 0 | sim y 293.69290 vy 6.53500 st 2 | real y 293.69290 vy 6.53500 st 2 hold 1
+TRACE t 25 x 7862.78418 mode cube mini 0 | sim y 295.21188 vy 6.75100 st 2 | real y 295.21188 vy 6.75100 st 2 hold 1
+TRACE t 26 x 7864.73438 mode cube mini 0 | sim y 296.77945 vy 6.96700 st 2 | real y 296.77945 vy 6.96700 st 2 hold 1
+TRACE t 27 x 7866.68457 mode cube mini 0 | sim y 298.39563 vy 7.18300 st 2 | real y 298.39563 vy 7.18300 st 2 hold 1
+TRACE t 28 x 7868.63477 mode cube mini 0 | sim y 300.06039 vy 7.39900 st 2 | real y 300.06039 vy 7.39900 st 2 hold 1
+TRACE t 29 x 7870.58496 mode cube mini 0 | sim y 301.77377 vy 7.61500 st 2 | real y 301.77377 vy 7.61500 st 2 hold 1
+TRACE t 30 x 7872.53516 mode cube mini 0 | sim y 303.53574 vy 7.83100 st 2 | real y 303.53574 vy 7.83100 st 2 hold 1
+TRACE t 31 x 7874.48535 mode cube mini 0 | sim y 305.34631 vy 8.04700 st 2 | real y 305.34631 vy 8.04700 st 2 hold 1
+TRACE t 32 x 7876.43555 mode cube mini 0 | sim y 307.20547 vy 8.26300 st 2 | real y 307.20547 vy 8.26300 st 2 hold 1
+TRACE t 33 x 7878.38574 mode cube mini 0 | sim y 309.11325 vy 8.47900 st 2 | real y 309.11325 vy 8.47900 st 2 hold 1
+TRACE t 34 x 7880.33594 mode cube mini 0 | sim y 311.06961 vy 8.69500 st 2 | real y 311.06961 vy 8.69500 st 2 hold 1
+TRACE t 35 x 7882.28613 mode cube mini 0 | sim y 313.07458 vy 8.91100 st 2 | real y 313.07458 vy 8.91100 st 2 hold 1
+TRACE t 36 x 7884.23633 mode cube mini 0 | sim y 315.12817 vy 9.12700 st 2 | real y 315.12817 vy 9.12700 st 2 hold 1
+TRACE t 37 x 7886.18652 mode cube mini 0 | sim y 317.23035 vy 9.34300 st 2 | real y 317.23035 vy 9.34300 st 2 hold 1
+TRACE t 38 x 7888.13672 mode cube mini 0 | sim y 319.38113 vy 9.55900 st 2 | real y 319.38113 vy 9.55900 st 2 hold 1
+TRACE t 39 x 7890.08691 mode cube mini 0 | sim y 321.58051 vy 9.77500 st 2 | real y 321.58051 vy 9.77500 st 2 hold 1
+TRACE t 40 x 7892.03711 mode cube mini 0 | sim y 323.82849 vy 9.99100 st 2 | real y 323.82849 vy 9.99100 st 2 hold 1
+TRACE t 41 x 7893.98730 mode cube mini 0 | sim y 326.12506 vy 10.20700 st 2 | real y 326.12506 vy 10.20700 st 2 hold 1
+TRACE t 42 x 7895.93750 mode cube mini 0 | sim y 328.47025 vy 10.42300 st 2 | real y 328.47025 vy 10.42300 st 2 hold 1
+TRACE t 43 x 7897.88770 mode cube mini 0 | sim y 330.86401 vy 10.63900 st 2 | real y 330.86401 vy 10.63900 st 2 hold 1
+TRACE t 44 x 7899.83789 mode cube mini 0 | sim y 333.30640 vy 10.85500 st 2 | real y 333.30640 vy 10.85500 st 2 hold 1
+TRACE t 45 x 7901.78809 mode cube mini 0 | sim y 335.79736 vy 11.07100 st 2 | real y 335.79736 vy 11.07100 st 2 hold 1
+TRACE t 46 x 7903.73828 mode cube mini 0 | sim y 338.33694 vy 11.28700 st 2 | real y 338.33694 vy 11.28700 st 2 hold 1
+TRACE t 47 x 7905.68848 mode cube mini 0 | sim y 340.92511 vy 11.50300 st 2 | real y 340.92511 vy 11.50300 st 2 hold 1
+TRACE t 48 x 7907.63867 mode cube mini 0 | sim y 343.56189 vy 11.71900 st 2 | real y 343.56189 vy 11.71900 st 2 hold 1
+TRACE t 49 x 7909.58887 mode cube mini 0 | sim y 346.24725 vy 11.93500 st 2 | real y 346.24725 vy 11.93500 st 2 hold 1
+TRACE t 50 x 7911.53906 mode cube mini 0 | sim y 348.98123 vy 12.15100 st 2 | real y 348.98123 vy 12.15100 st 2 hold 1
+TRACE t 51 x 7913.48926 mode cube mini 0 | sim y 351.76379 vy 12.36700 st 2 | real y 351.76379 vy 12.36700 st 2 hold 1
+TRACE t 52 x 7915.43945 mode cube mini 0 | sim y 354.59497 vy 12.58300 st 2 | real y 354.59497 vy 12.58300 st 2 hold 1
+TRACE t 53 x 7917.38965 mode cube mini 0 | sim y 357.47473 vy 12.79900 st 2 | real y 357.47473 vy 12.79900 st 2 hold 1
+TRACE t 54 x 7919.33984 mode cube mini 0 | sim y 360.40311 vy 13.01500 st 2 | real y 360.40311 vy 13.01500 st 2 hold 1
+TRACE t 55 x 7921.29004 mode cube mini 0 | sim y 363.38010 vy 13.23100 st 2 | real y 363.38010 vy 13.23100 st 2 hold 1
+TRACE t 56 x 7923.24023 mode cube mini 0 | sim y 366.40567 vy 13.44700 st 2 | real y 366.40567 vy 13.44700 st 2 hold 1
+TRACE t 57 x 7925.19043 mode cube mini 0 | sim y 369.47986 vy 13.66300 st 2 | real y 369.47986 vy 13.66300 st 2 hold 1
+TRACE t 58 x 7927.14062 mode cube mini 0 | sim y 372.60263 vy 13.87900 st 2 | real y 372.60263 vy 13.87900 st 2 hold 1
+TRACE t 59 x 7929.09082 mode cube mini 0 | sim y 375.77402 vy 14.09500 st 2 | real y 375.77402 vy 14.09500 st 2 hold 1
+SPEED tick 59 x 7929.09082 speed 1.6 0 hold 1 0 touch [1334@7965.00000 ] []
+TRACE t 60 x 7931.49072 mode cube mini 0 | sim y 378.99399 vy 14.31100 st 2 | real y 378.99399 vy 14.31100 st 2 hold 1
+TRACE t 61 x 7933.89062 mode cube mini 0 | sim y 382.26257 vy 14.52700 st 2 | real y 382.26257 vy 14.52700 st 2 hold 1
+SPEED sim step 2.39990 at tick 61
+LEARNED early speed portal at x 7933.89062 (off 0.44971)
+TRACE t 62 x 7936.29053 mode cube mini 0 | sim y 385.57974 vy 14.74300 st 2 | real y 385.57974 vy 14.74300 st 2 hold 1
+SPEED sim step 2.39990 at tick 62
+STATE dual 0 split 0 stopped ''
+SEARCH chunk 31 player 1 tps 240 p1 x 7814.02930 y 271.81750 vy 1.35100 cube speed 1.3 ground 0 flip 1 mini 0 hold 1
+NOCLICK 103/360 ticks stopped 0 '' killer 0 last x 8034.68652 y 411.71286
+ROUTE chunk 31 play 180 of 403 ticks, stopped '', total tries 66688 at 2054/s, clicks 129
+REPRESS at chunk start, hold 1
+TRACE t 0 x 7814.02930 mode cube mini 0 | sim y 271.81750 vy 1.35100 st 2 | real y 271.81750 vy 1.35100 st 2 hold 1
+SPEED tick 0 x 7814.02930 speed 1.3 0 hold 1 0 touch [] []
+TRACE t 1 x 7815.97949 mode cube mini 0 | sim y 272.17007 vy 1.56700 st 2 | real y 272.17007 vy 1.56700 st 2 hold 1
+TRACE t 2 x 7817.92969 mode cube mini 0 | sim y 272.57126 vy 1.78300 st 2 | real y 272.57126 vy 1.78300 st 2 hold 1
+TRACE t 3 x 7819.87988 mode cube mini 0 | sim y 273.02103 vy 1.99900 st 2 | real y 273.02103 vy 1.99900 st 2 hold 1
+TRACE t 4 x 7821.83008 mode cube mini 0 | sim y 273.51941 vy 2.21500 st 2 | real y 273.51941 vy 2.21500 st 2 hold 1
+TRACE t 5 x 7823.78027 mode cube mini 0 | sim y 274.06638 vy 2.43100 st 2 | real y 274.06638 vy 2.43100 st 2 hold 1
+TRACE t 6 x 7825.73047 mode cube mini 0 | sim y 274.66196 vy 2.64700 st 2 | real y 274.66196 vy 2.64700 st 2 hold 1
+TRACE t 7 x 7827.68066 mode cube mini 0 | sim y 275.30612 vy 2.86300 st 2 | real y 275.30612 vy 2.86300 st 2 hold 1
+TRACE t 8 x 7829.63086 mode cube mini 0 | sim y 275.99890 vy 3.07900 st 2 | real y 275.99890 vy 3.07900 st 2 hold 1
+TRACE t 9 x 7831.58105 mode cube mini 0 | sim y 276.74026 vy 3.29500 st 2 | real y 276.74026 vy 3.29500 st 2 hold 1
+TRACE t 10 x 7833.53125 mode cube mini 0 | sim y 277.53024 vy 3.51100 st 2 | real y 277.53024 vy 3.51100 st 2 hold 1
+TRACE t 11 x 7835.48145 mode cube mini 0 | sim y 278.36880 vy 3.72700 st 2 | real y 278.36880 vy 3.72700 st 2 hold 1
+TRACE t 12 x 7837.43164 mode cube mini 0 | sim y 279.25598 vy 3.94300 st 2 | real y 279.25598 vy 3.94300 st 2 hold 1
+TRACE t 13 x 7839.38184 mode cube mini 0 | sim y 280.19174 vy 4.15900 st 2 | real y 280.19174 vy 4.15900 st 2 hold 1
+TRACE t 14 x 7841.33203 mode cube mini 0 | sim y 281.17612 vy 4.37500 st 2 | real y 281.17612 vy 4.37500 st 2 hold 1
+TRACE t 15 x 7843.28223 mode cube mini 0 | sim y 282.20911 vy 4.59100 st 2 | real y 282.20911 vy 4.59100 st 2 hold 1
+TRACE t 16 x 7845.23242 mode cube mini 0 | sim y 283.29068 vy 4.80700 st 2 | real y 283.29068 vy 4.80700 st 2 hold 1
+TRACE t 17 x 7847.18262 mode cube mini 0 | sim y 284.42087 vy 5.02300 st 2 | real y 284.42087 vy 5.02300 st 2 hold 1
+TRACE t 18 x 7849.13281 mode cube mini 0 | sim y 285.59964 vy 5.23900 st 2 | real y 285.59964 vy 5.23900 st 2 hold 1
+TRACE t 19 x 7851.08301 mode cube mini 0 | sim y 286.82703 vy 5.45500 st 2 | real y 286.82703 vy 5.45500 st 2 hold 1
+TRACE t 20 x 7853.03320 mode cube mini 0 | sim y 288.10300 vy 5.67100 st 2 | real y 288.10300 vy 5.67100 st 2 hold 1
+TRACE t 21 x 7854.98340 mode cube mini 0 | sim y 289.42758 vy 5.88700 st 2 | real y 289.42758 vy 5.88700 st 2 hold 1
+TRACE t 22 x 7856.93359 mode cube mini 0 | sim y 290.80075 vy 6.10300 st 2 | real y 290.80075 vy 6.10300 st 2 hold 1
+TRACE t 23 x 7858.88379 mode cube mini 0 | sim y 292.22253 vy 6.31900 st 2 | real y 292.22253 vy 6.31900 st 2 hold 1
+TRACE t 24 x 7860.83398 mode cube mini 0 | sim y 293.69290 vy 6.53500 st 2 | real y 293.69290 vy 6.53500 st 2 hold 1
+TRACE t 25 x 7862.78418 mode cube mini 0 | sim y 295.21188 vy 6.75100 st 2 | real y 295.21188 vy 6.75100 st 2 hold 1
+TRACE t 26 x 7864.73438 mode cube mini 0 | sim y 296.77945 vy 6.96700 st 2 | real y 296.77945 vy 6.96700 st 2 hold 1
+TRACE t 27 x 7866.68457 mode cube mini 0 | sim y 298.39563 vy 7.18300 st 2 | real y 298.39563 vy 7.18300 st 2 hold 1
+TRACE t 28 x 7868.63477 mode cube mini 0 | sim y 300.06039 vy 7.39900 st 2 | real y 300.06039 vy 7.39900 st 2 hold 1
+TRACE t 29 x 7870.58496 mode cube mini 0 | sim y 301.77377 vy 7.61500 st 2 | real y 301.77377 vy 7.61500 st 2 hold 1
+TRACE t 30 x 7872.53516 mode cube mini 0 | sim y 303.53574 vy 7.83100 st 2 | real y 303.53574 vy 7.83100 st 2 hold 1
+TRACE t 31 x 7874.48535 mode cube mini 0 | sim y 305.34631 vy 8.04700 st 2 | real y 305.34631 vy 8.04700 st 2 hold 1
+TRACE t 32 x 7876.43555 mode cube mini 0 | sim y 307.20547 vy 8.26300 st 2 | real y 307.20547 vy 8.26300 st 2 hold 1
+TRACE t 33 x 7878.38574 mode cube mini 0 | sim y 309.11325 vy 8.47900 st 2 | real y 309.11325 vy 8.47900 st 2 hold 1
+TRACE t 34 x 7880.33594 mode cube mini 0 | sim y 311.06961 vy 8.69500 st 2 | real y 311.06961 vy 8.69500 st 2 hold 1
+TRACE t 35 x 7882.28613 mode cube mini 0 | sim y 313.07458 vy 8.91100 st 2 | real y 313.07458 vy 8.91100 st 2 hold 1
+TRACE t 36 x 7884.23633 mode cube mini 0 | sim y 315.12817 vy 9.12700 st 2 | real y 315.12817 vy 9.12700 st 2 hold 1
+TRACE t 37 x 7886.18652 mode cube mini 0 | sim y 317.23035 vy 9.34300 st 2 | real y 317.23035 vy 9.34300 st 2 hold 1
+TRACE t 38 x 7888.13672 mode cube mini 0 | sim y 319.38113 vy 9.55900 st 2 | real y 319.38113 vy 9.55900 st 2 hold 1
+TRACE t 39 x 7890.08691 mode cube mini 0 | sim y 321.58051 vy 9.77500 st 2 | real y 321.58051 vy 9.77500 st 2 hold 1
+TRACE t 40 x 7892.03711 mode cube mini 0 | sim y 323.82849 vy 9.99100 st 2 | real y 323.82849 vy 9.99100 st 2 hold 1
+TRACE t 41 x 7893.98730 mode cube mini 0 | sim y 326.12506 vy 10.20700 st 2 | real y 326.12506 vy 10.20700 st 2 hold 1
+TRACE t 42 x 7895.93750 mode cube mini 0 | sim y 328.47025 vy 10.42300 st 2 | real y 328.47025 vy 10.42300 st 2 hold 1
+TRACE t 43 x 7897.88770 mode cube mini 0 | sim y 330.86401 vy 10.63900 st 2 | real y 330.86401 vy 10.63900 st 2 hold 1
+TRACE t 44 x 7899.83789 mode cube mini 0 | sim y 333.30640 vy 10.85500 st 2 | real y 333.30640 vy 10.85500 st 2 hold 1
+TRACE t 45 x 7901.78809 mode cube mini 0 | sim y 335.79736 vy 11.07100 st 2 | real y 335.79736 vy 11.07100 st 2 hold 1
+TRACE t 46 x 7903.73828 mode cube mini 0 | sim y 338.33694 vy 11.28700 st 2 | real y 338.33694 vy 11.28700 st 2 hold 1
+TRACE t 47 x 7905.68848 mode cube mini 0 | sim y 340.92511 vy 11.50300 st 2 | real y 340.92511 vy 11.50300 st 2 hold 1
+TRACE t 48 x 7907.63867 mode cube mini 0 | sim y 343.56189 vy 11.71900 st 2 | real y 343.56189 vy 11.71900 st 2 hold 1
+TRACE t 49 x 7909.58887 mode cube mini 0 | sim y 346.24725 vy 11.93500 st 2 | real y 346.24725 vy 11.93500 st 2 hold 1
+TRACE t 50 x 7911.53906 mode cube mini 0 | sim y 348.98123 vy 12.15100 st 2 | real y 348.98123 vy 12.15100 st 2 hold 1
+TRACE t 51 x 7913.48926 mode cube mini 0 | sim y 351.76379 vy 12.36700 st 2 | real y 351.76379 vy 12.36700 st 2 hold 1
+TRACE t 52 x 7915.43945 mode cube mini 0 | sim y 354.59497 vy 12.58300 st 2 | real y 354.59497 vy 12.58300 st 2 hold 1
+TRACE t 53 x 7917.38965 mode cube mini 0 | sim y 357.47473 vy 12.79900 st 2 | real y 357.47473 vy 12.79900 st 2 hold 1
+TRACE t 54 x 7919.33984 mode cube mini 0 | sim y 360.40311 vy 13.01500 st 2 | real y 360.40311 vy 13.01500 st 2 hold 1
+TRACE t 55 x 7921.29004 mode cube mini 0 | sim y 363.38010 vy 13.23100 st 2 | real y 363.38010 vy 13.23100 st 2 hold 1
+TRACE t 56 x 7923.24023 mode cube mini 0 | sim y 366.40567 vy 13.44700 st 2 | real y 366.40567 vy 13.44700 st 2 hold 1
+TRACE t 57 x 7925.19043 mode cube mini 0 | sim y 369.47986 vy 13.66300 st 2 | real y 369.47986 vy 13.66300 st 2 hold 1
+TRACE t 58 x 7927.14062 mode cube mini 0 | sim y 372.60263 vy 13.87900 st 2 | real y 372.60263 vy 13.87900 st 2 hold 1
+TRACE t 59 x 7929.09082 mode cube mini 0 | sim y 375.77402 vy 14.09500 st 2 | real y 375.77402 vy 14.09500 st 2 hold 1
+SPEED tick 59 x 7929.09082 speed 1.6 0 hold 1 0 touch [1334@7965.00000 ] []
+TRACE t 60 x 7931.49072 mode cube mini 0 | sim y 378.99399 vy 14.31100 st 2 | real y 378.99399 vy 14.31100 st 2 hold 1
+SPEED sim step 2.39990 at tick 60
+TRACE t 61 x 7933.89062 mode cube mini 0 | sim y 382.26257 vy 14.52700 st 2 | real y 382.26257 vy 14.52700 st 2 hold 1
+SPEED sim step 2.39990 at tick 61
+TRACE t 62 x 7936.29053 mode cube mini 0 | sim y 385.57974 vy 14.74300 st 2 | real y 385.57974 vy 14.74300 st 2 hold 1
+TRACE t 63 x 7938.69043 mode cube mini 0 | sim y 388.94553 vy 14.95900 st 2 | real y 388.94553 vy 14.95900 st 2 hold 1
+TRACE t 64 x 7941.09033 mode robot mini 0 | sim y 392.32053 vy 15.00000 st 2 | real y 392.32053 vy 15.00000 st 2 hold 1
+TRACE t 65 x 7943.49023 mode robot mini 0 | sim y 395.69553 vy 15.00000 st 2 | real y 395.69553 vy 15.00000 st 2 hold 1
+TRACE t 66 x 7945.89014 mode robot mini 0 | sim y 405.00000 vy 0.00000 st 3 | real y 399.07053 vy 15.00000 st 2 hold 1
+MISMATCH tick 66 x 7945.89014 dashing 0
+  slope on 0 was 0 angle 0.00000 slopeVel 0.00000 curYVel 0.00000
+  LEARNDBG p1 tick 66 | 10 kept portals: [t58 id1334 x7965.00000 slow0 early-1 skip0] [t63 id745 x7965.00000 slow-1 early-1 skip0]
+  route clicks near: none
+  t 55 sim y 363.38010 vy 13.23100 st 2 | real y 363.38010 vy 13.23100 st 2 hold 1
+  t 56 sim y 366.40567 vy 13.44700 st 2 | real y 366.40567 vy 13.44700 st 2 hold 1
+  t 57 sim y 369.47986 vy 13.66300 st 2 | real y 369.47986 vy 13.66300 st 2 hold 1
+  t 58 sim y 372.60263 vy 13.87900 st 2 | real y 372.60263 vy 13.87900 st 2 hold 1
+  t 59 sim y 375.77402 vy 14.09500 st 2 | real y 375.77402 vy 14.09500 st 2 hold 1
+  t 60 sim y 378.99399 vy 14.31100 st 2 | real y 378.99399 vy 14.31100 st 2 hold 1
+  t 61 sim y 382.26257 vy 14.52700 st 2 | real y 382.26257 vy 14.52700 st 2 hold 1
+  t 62 sim y 385.57974 vy 14.74300 st 2 | real y 385.57974 vy 14.74300 st 2 hold 1
+  t 63 sim y 388.94553 vy 14.95900 st 2 | real y 388.94553 vy 14.95900 st 2 hold 1
+  t 64 sim y 392.32053 vy 15.00000 st 2 | real y 392.32053 vy 15.00000 st 2 hold 1
+  t 65 sim y 395.69553 vy 15.00000 st 2 | real y 395.69553 vy 15.00000 st 2 hold 1
+  t 66 sim y 405.00000 vy 0.00000 st 3 | real y 399.07053 vy 15.00000 st 2 hold 1
+TRACE t 67 x 7948.29004 mode robot mini 0 | sim y 403.73663 vy -5.61500 st 2 | real y 402.44553 vy 15.00000 st 2 hold 1
+  t 67 sim y 403.73663 vy -5.61500 st 2 | real y 402.44553 vy 15.00000 st 2 hold 1
+TRACE t 68 x 7950.68994 mode robot mini 0 | sim y 402.47327 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 68 sim y 402.47327 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 69 x 7953.08984 mode robot mini 0 | sim y 401.20990 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 69 sim y 401.20990 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 70 x 7955.48975 mode robot mini 0 | sim y 399.94653 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 70 sim y 399.94653 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 71 x 7957.88965 mode robot mini 0 | sim y 398.68317 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 71 sim y 398.68317 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 72 x 7960.28955 mode robot mini 0 | sim y 397.41980 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 72 sim y 397.41980 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 73 x 7962.68945 mode robot mini 0 | sim y 396.15643 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 73 sim y 396.15643 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 74 x 7965.08936 mode robot mini 0 | sim y 394.89307 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+  t 74 sim y 394.89307 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 75 x 7967.48926 mode robot mini 0 | sim y 393.62970 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 76 x 7969.88916 mode robot mini 0 | sim y 392.36633 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 77 x 7972.28906 mode robot mini 0 | sim y 391.10297 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 78 x 7974.68896 mode robot mini 0 | sim y 389.83960 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 79 x 7977.08887 mode robot mini 0 | sim y 388.57623 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 80 x 7979.48877 mode robot mini 0 | sim y 387.31287 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 81 x 7981.88867 mode robot mini 0 | sim y 386.04950 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 82 x 7984.28857 mode robot mini 0 | sim y 384.78613 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 83 x 7986.68848 mode robot mini 0 | sim y 383.52277 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 84 x 7989.08838 mode robot mini 0 | sim y 382.25940 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 85 x 7991.48828 mode robot mini 0 | sim y 380.99603 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 86 x 7993.88818 mode robot mini 0 | sim y 379.73267 vy -5.61500 st 2 | real y 405.00000 vy 0.00000 st 3 hold 1
+TRACE t 87 x 7996.28809 mode robot mini 0 | sim y 378.46930 vy -5.61500 st 2 | real y 405.04388 vy 0.19500 st 3 hold 1
+TRACE t 88 x 7998.68799 mode robot mini 0 | sim y 377.20593 vy -5.61500 st 2 | real y 405.13162 vy 0.39000 st 3 hold 1
+TRACE t 89 x 8001.08789 mode robot mini 0 | sim y 375.94257 vy -5.61500 st 2 | real y 405.26324 vy 0.58500 st 3 hold 1
+TRACE t 90 x 8003.48779 mode robot mini 0 | sim y 374.67920 vy -5.61500 st 2 | real y 405.43875 vy 0.78000 st 3 hold 1
+SPEED tick 90 x 8003.48779 speed 1.6 0 hold 1 0 touch [] []
+TRACE t 91 x 8005.88770 mode robot mini 0 | sim y 373.41583 vy -5.61500 st 2 | real y 405.65811 vy 0.97500 st 3 hold 1
+TRACE t 92 x 8008.28760 mode robot mini 0 | sim y 372.15247 vy -5.61500 st 2 | real y 405.92136 vy 1.17000 st 3 hold 1
+TRACE t 93 x 8010.68750 mode robot mini 0 | sim y 370.88910 vy -5.61500 st 2 | real y 406.22849 vy 1.36500 st 3 hold 1
+TRACE t 94 x 8013.08740 mode robot mini 0 | sim y 369.62573 vy -5.61500 st 2 | real y 406.57950 vy 1.56000 st 3 hold 1
+TRACE t 95 x 8015.48730 mode robot mini 0 | sim y 368.36237 vy -5.61500 st 2 | real y 406.97437 vy 1.75500 st 3 hold 1
+TRACE t 96 x 8017.88721 mode robot mini 0 | sim y 367.09900 vy -5.61500 st 2 | real y 407.41312 vy 1.95000 st 3 hold 1
+TRACE t 97 x 8020.28711 mode robot mini 0 | sim y 365.83563 vy -5.61500 st 2 | real y 407.89575 vy 2.14500 st 2 hold 1
+TRACE t 98 x 8022.68701 mode robot mini 0 | sim y 364.57227 vy -5.61500 st 2 | real y 408.42224 vy 2.34000 st 2 hold 1
+TRACE t 99 x 8025.08691 mode robot mini 0 | sim y 363.30890 vy -5.61500 st 2 | real y 408.99261 vy 2.53500 st 2 hold 1
+TRACE t 100 x 8027.48682 mode robot mini 0 | sim y 362.04553 vy -5.61500 st 2 | real y 409.60687 vy 2.73000 st 2 hold 1
+TRACE t 101 x 8029.88672 mode robot mini 0 | sim y 360.78217 vy -5.61500 st 2 | real y 410.26498 vy 2.92500 st 2 hold 1
+TRACE t 102 x 8032.28662 mode robot mini 0 | sim y 359.51880 vy -5.61500 st 2 | real y 410.96698 vy 3.12000 st 2 hold 1
+TRACE t 103 x 8034.68652 mode robot mini 0 | sim y 358.25543 vy -5.61500 st 2 | real y 411.71286 vy 3.31500 st 2 hold 1
+DIED tick 104 player 1 killer id 0 | x 8037.08643 y 412.50262 vy 3.51000 robot speed 1.6 ground 0 flip 1 mini 0 hold 1
+  before death: wave 0 ground 0 vy 3.51000
+  LEARNDBG p1 tick 104 | 10 kept portals:
+  NOKILLER p1 ground y 412.50262 portal limits 180.00000 to 480.00000
+    obj id 103 type 2 at 8055.00000 396.00000 rot 180.00000 box 8053.00000 392.20001 4.00000 7.60000 off 0 notouch 0
+    obj id 1903 type 0 at 8055.00000 412.00000 rot 180.00000 box 8040.00000 405.00000 30.00000 14.00000 off 0 notouch 0
+MAP x 7797.08643..8157.08643 y 322.50262..502.50262 |
+|                        ^^^^^^^^^   |
+|                        ^^^^^^^^^   |
+|                        ^^^^^^^^^   |
+|                        ^^^^^^^^^   |
+|                                    |
+|                                    |
+|                              ^^^^^ |
+|               ####           ^^^^^ |
+|               ####     X###  ^^^^^ |
+|              ..        ####  ^^^^^ |
+|^^            ....            ^^^^^ |
+|^^           ..  ..      ^    ^^^^^ |
+|^^           .     ..         ^^^^^ |
+|^^ ####     .        ..       ^^^^^ |
+|^^ ####    ..          ..     ^^^^^ |
+|^^  ^      .    ^       ...         |
+|^^  ^     .  ^  ^         ...       |
+|^^       .. #######         ...     |
+FINER step 6 at tick 121
+FINER step 3 at tick 121
+FINER step 1 at tick 121
+MAP x 7835.48486..8195.48438 y 286.39697..466.39697 |
+|                                    |
+|                                    |
+|                          ^^^^^     |
+|           ####           ^^^^^     |
+|           ####           ^^^^^     |
+|                    ####  ^^^^^     |
+|           ..       ####  ^^^^^     |
+|          . ...      ^    ^^^^^     |
+|         ..   ....      X ^^^^^    #|
+|###     ..       .......  ^^^^^    #|
+|###     .                 ^^^^^     |
+|^      .    ^                       |
+|^     ..    ^                       |
+|      .  ^                          |
+|     .  #######                     |
+|    .   #######^^^^^^^              |
+|  ..           ^^^^^^^              |
+| ..            ^^^^^^^              |
+DEAD END chunk 31 step 1 tries 7413 at 2018/s | farthest 121 at x 8075.48486 y 376.39697 | hit103=510 hit1705=48 survived=6737
+ENTRIES
+PORTAL id 12 at 7665: 2962 entries, x 7639.71387..7639.71387 y 429.84491..430.08386, best lived 501 ticks after entering at x 7639.71387 y 429.84491
+PORTAL id 111 at 8400: 1819 entries, x 8377.23730..8377.95215 y 350.65567..356.04236, best lived 166 ticks after entering at x 8377.95215 y 352.61221
+PORTAL id 745 at 7965: 10277 entries, x 7939.58984..7941.09033 y 388.94553..405.04861, best lived 349 ticks after entering at x 7941.09033 y 405.04861
+FINER step 4 at tick 494
+FINER step 2 at tick 494
+FINER step 1 at tick 494
+MAP x 8413.55762..8773.55762 y 292.19910..472.19910 | 140@(8414.00000,345.00000) 140@(8410.00000,345.00000) 140@(8658.00000,375.00000) 140@(8662.00000,375.00000)
+|                                    |
+|                      ##########    |
+|                      ##########    |
+|                       ^     ^      |
+|                       ^            |
+|                                    |
+| ^^^^^^^                            |
+| ^^^^^^^ ####                       |
+| ^^^^^^^ ####           X           |
+| ^^^^^^^  ^        ....._      ^^ ^^|
+| ^^^^^^^  ^             _           |
+| ^^^^^^^         ...                |
+| ^^^^^^^       ...                  |
+|             ...                    |
+|.           ..                      |
+|...      ....    ^   ^^^^^^^        |
+|  ........    ^  ^   ^^^^^^^        |
+|^^^^^        ####### ^^^^^^^        |
+DEAD END chunk 30 step 1 tries 7675 at 1551/s | farthest 494 at x 8653.55762 y 382.19910 | hit0=1705 hit103=77 hit1705=638 hit1706=78 hit39=44 survived=3941 | player box 30.00000 x 30.00000 mode 2 mini 0 killer 0
+ENTRIES
+PORTAL id 12 at 7665: 7920 entries, x 7639.71387..7639.71387 y 430.08386..430.08386, best lived 580 ticks after entering at x 7639.71387 y 430.08386
+PORTAL id 111 at 8400: 4869 entries, x 8377.23730..8377.23730 y 347.74072..357.21436, best lived 246 ticks after entering at x 8377.23730 y 347.74072
+PORTAL id 745 at 7965: 6425 entries, x 7939.58984..7939.58984 y 389.24368..399.96536, best lived 429 ticks after entering at x 7939.58984 y 389.24368
+SIM says the remembered route dies at 27 of 180 ticks
+FINER step 4 at tick 631
+FINER step 2 at tick 631
+GRAVITY per step, dt 0.250000
+  cube mini 0 flip 0: real 0.215812 (1551 steps) sim 0.215942 (363909 steps)
+  cube mini 0 flip 1: real 0.215425 (1429 steps) sim 0.214729 (2907331 steps)
+  cube mini 1 flip 0: real 0.216136 (22 steps) sim 0.215011 (5958 steps)
+  cube mini 1 flip 1: real 0.216000 (191 steps) sim 0.215968 (78825 steps)
+  ship mini 0 flip 0: real 0.086671 (414 steps) sim 0.089892 (923518 steps)
+  ship mini 0 flip 1: real 0.088864 (286 steps) sim 0.084167 (393421 steps)
+  ship mini 1 flip 0: real 0.000000 (0 steps) sim 0.111500 (68 steps)
+  ufo mini 0 flip 0: real 0.086000 (1 steps) sim 0.112964 (123555 steps)
+  ufo mini 0 flip 1: real 0.128797 (632 steps) sim 0.122850 (1745569 steps)
+  ball mini 0 flip 0: real 0.129000 (87 steps) sim 0.129000 (297126 steps)
+  ball mini 0 flip 1: real 0.129000 (57 steps) sim 0.129000 (166424 steps)
+  robot mini 0 flip 0: real 0.194924 (86 steps) sim 0.194944 (398980 steps)
+  robot mini 0 flip 1: real 0.195000 (161 steps) sim 0.194412 (1597537 steps)
+  spider mini 0 flip 0: real 0.129000 (65 steps) sim 0.129000 (4513 steps)
+  spider mini 0 flip 1: real 0.129000 (67 steps) sim 0.129000 (2475 steps)
+COST 109 ticks per try, 8873 orb tries, whole level 1
+STOP off | total tries 85821 at 1335/s over 64.3s | farthest 631 at x 8659.73242 y 234.89380 | hit0=1281 hit103=196 hit1705=183 hit1706=13 hit8=187 survived=1650 | player box 30.00000 x 30.00000 mode 2 mini 0 killer 0
